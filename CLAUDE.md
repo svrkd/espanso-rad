@@ -81,7 +81,7 @@ Match files (checked against `ALLOWED_PATHS` in `web/index.html` and `MATCH_FILE
 <!-- /AUTO:arquivos -->
 
 <!-- AUTO:versao -->
-Latest release: `v13`, 2026-11-30.
+Latest release: `v14`, 2026-12-04.
 <!-- /AUTO:versao -->
 
 ## Match file conventions
