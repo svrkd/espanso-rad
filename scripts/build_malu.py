@@ -755,6 +755,38 @@ RODADA_TECNICA_TC = [
 RODADA_PADRAO += RODADA_TECNICA_TC
 
 
+# --- rodada 2026-12-04: técnica de US (pedido do dono do repositório). Toda
+# máscara de US tem "Técnica:" com o transdutor "multifrequencial", antes de
+# "Análise:". A frase de técnica que a autora deixava dentro da análise sobe
+# para "Técnica:"; onde não havia, entra a do us.yml para o mesmo exame. Vem
+# depois de todas as outras regras.
+_TEC_US = "técnica de US padronizada (cabeçalho Técnica: e transdutor multifrequencial)"
+_TL = "Exame realizado com transdutor linear multifrequencial de alta resolução"
+RODADA_TECNICA_US = [
+    # usombro, usombro2
+    (re.compile(r"(?m)^(ULTRASSONOGRAFIA DO OMBRO (?:DIREITO|ESQUERDO))\n\nAnálise:\n"),
+     r"\1\n\nTécnica:\n" + _TL + ".\n\nAnálise:\n", _TEC_US),
+    # uspunho, uspunho2
+    (re.compile(r"(?m)^(ULTRASSONOGRAFIA DA MÃO E PUNHO (?:DIREITO|ESQUERDO))\n\nAnálise:\n"
+                r"Exame realizado com transdutor de alta resolução\.\.?\n"),
+     r"\1\n\nTécnica:\n" + _TL + ".\n\nAnálise:\n", _TEC_US),
+    # usmao
+    (re.compile(r"(?m)^ULTRASSONOGRAFIA DAS PARTES MOLES\n\nAnálise:\n"
+                r"Exame direcionado para avaliação para avaliação de nódulo na região palmar\.\n"),
+     "ULTRASSONOGRAFIA DAS PARTES MOLES\n\nTécnica:\n" + _TL
+     + ", direcionado para a avaliação de nódulo na região palmar.\n\nAnálise:\n", _TEC_US),
+    # usdopplercerv
+    (re.compile(r"(?m)^(ULTRASSONOGRAFIA DOPPLER VENOSO CERVICAL \(SUBCLÁVIAS E JUGULARES\))\n(?=Sinais de trombose)"),
+     r"\1\n\nTécnica:\nExame realizado com transdutor linear multifrequencial, através do modo B, "
+     r"Doppler colorido e espectral.\n\nAnálise:\n", _TEC_US),
+    # usabdome
+    (re.compile(r"(?m)^ULTRASSONOGRAFIA DE ABDOME TOTAL\n(?=Fígado: com contornos serrilhados)"),
+     "ULTRASSONOGRAFIA DE ABDOME TOTAL\n\nTécnica:\nExame realizado com transdutor convexo "
+     "multifrequencial, dirigido para a região abdominal.\n\nAnálise:\n", _TEC_US),
+]
+RODADA_PADRAO += RODADA_TECNICA_US
+
+
 def aplicar_padrao(texto: str, contador: dict) -> str:
     for padrao, novo_txt, nota in RODADA_PADRAO:
         texto, n = padrao.subn(novo_txt, texto)

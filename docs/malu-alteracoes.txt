@@ -393,3 +393,26 @@ rodada 5.
         (tcjoelho6), comparação com TC anterior (tctornozelo4),
         sobreposições para versão/torção (tcperfiltors, tcquadril8),
         "protocolo de baixa dose" (tccorpototal).
+
+7. RODADA DE 2026-12-04: TÉCNICA DE US
+------------------------------------------------------------
+
+Tabela RODADA_TECNICA_US em scripts/build_malu.py (anexada a RODADA_PADRAO,
+roda depois das outras regras). Aplicada à mão no YAML e no gerador, como as
+rodadas 5 e 6.
+
+  7x  cabeçalho "Técnica:" inserido antes de "Análise:", com transdutor
+      "multifrequencial"
+        usombro, usombro2 -> "Exame realizado com transdutor linear
+              multifrequencial de alta resolução." (novo)
+        uspunho, uspunho2 -> idem; sai de dentro da análise "Exame realizado
+              com transdutor de alta resolução.." (o ponto duplicado vai junto)
+        usmao -> "..., direcionado para a avaliação de nódulo na região
+              palmar."; sai da análise "Exame direcionado para avaliação para
+              avaliação de nódulo na região palmar." (repetição corrigida)
+        usdopplercerv -> "Exame realizado com transdutor linear
+              multifrequencial, através do modo B, Doppler colorido e
+              espectral." (novo) + cabeçalho "Análise:"
+        usabdome -> "Exame realizado com transdutor convexo multifrequencial,
+              dirigido para a região abdominal." (novo) + cabeçalho "Análise:"
+      usombro e usombro2 continuam sem "Conclusão:", como no caderno.
