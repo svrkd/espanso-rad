@@ -674,6 +674,87 @@ RODADA_PADRAO = [
 ]
 
 
+# --- rodada 2026-12-04: técnica de TC = texto exato dos matches `sc`/`cc` do
+# tc.yml (pedido do dono do repositório). O parágrafo de técnica inteiro é
+# trocado e o cabeçalho "Método:" vira "Técnica:"; posição, protocolo e
+# comparação ficam como frase própria. Vem depois de todas as outras regras.
+_TEC = "técnica de TC padronizada (texto dos matches sc/cc do tc.yml)"
+_CAB_TEC = r"(?m)^(?:Técnica|Método|TÉCNICA DE EXAME|Técnica de exame):[ ]*\n?"
+RODADA_TECNICA_TC = [
+    # tcombro, tcombro2, tcjoelho5
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ sem\\ contraste\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcombro3
+    (re.compile(_CAB_TEC + 'Exame\\ do\\ ombro\\ direito\\ realizado\\ com\\ cortes\\ axiais\\ de\\ 3\\ mm\\ de\\ espessura\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcpunho
+    (re.compile(_CAB_TEC + 'Estudo\\ realizado\\ com\\ técnica\\ helicoidal/multislice\\ com\\ aquisições\\ axiais\\ e\\ reconstruções\\ multiplanares\\.\\ Administrado\\ meio\\ de\\ contraste\\ iodado\\ por\\ via\\ intravenosa\\.'), 'Técnica:\nImagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcpunho2, tcpunho3
+    (re.compile(_CAB_TEC + 'Exame\\ do\\ punho\\ esquerdo\\ realizado\\ com\\ cortes\\ axiais\\ de\\ 3\\ mm\\ de\\ espessura\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcquadril
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ XXX\\ meio\\ de\\ contraste,\\ com\\ reformatações\\ multiplanares\\ e\\ tridimensionais\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcquadril2
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ sem\\ contraste,\\ com\\ reformatações\\ multiplanares\\ e\\ tridimensionais\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcquadril4, tccoccix
+    (re.compile(_CAB_TEC + 'Realizadas\\ aquisições\\ com\\ cortes\\ axiais\\ em\\ aparelho\\ multislice\\ com\\ posteriores\\ reconstruções\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcquadril5
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcbacia2
+    (re.compile(_CAB_TEC + 'Exame\\ realizado\\ com\\ técnica\\ helicoidal/multislice,\\ com\\ aquisições\\ axiais\\ e\\ reconstruções\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcbacia4, tcquadril6, tcquadril7
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ contraste\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcbacia6
+    (re.compile(_CAB_TEC + 'Exame\\ realizado\\ com\\ técnica\\ helicoidal/multislice,\\ com\\ cortes\\ axiais\\ e\\ reconstruções\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcbacia7
+    (re.compile(_CAB_TEC + 'Exame\\ realizado\\ pela\\ técnica\\ helicoidal\\ em\\ aparelho\\ de\\ multidetectores\\.\\ Foram\\ realizadas\\ reformatações\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tccoxa2
+    (re.compile(_CAB_TEC + 'Exame\\ da\\ coxa\\ esquerda\\ realizado\\ em\\ tomógrafo\\ multislice\\ com\\ cortes\\ axiais\\ de\\ 1,3\\ mm\\ de\\ espessura,\\ sem\\ a\\ adminsitração\\ de\\ contraste\\ endovenoso\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcjoelho
+    (re.compile(_CAB_TEC + 'Foi\\ realizada\\ tomografia\\ computadorizada\\ do\\ joelho\\ durante\\ extensão\\ completa,\\ com\\ flexão\\ e\\ 30\\ graus\\.\\ Foram\\ realizadas\\ medidas\\ de\\ interesse\\ ortopédico\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisições com o joelho em extensão completa e em flexão de 30 graus. Foram realizadas medidas de interesse ortopédico.', _TEC),
+    # tcjoelhos
+    (re.compile(_CAB_TEC + 'Foi\\ realizada\\ tomografia\\ computadorizada\\ dos\\ joelhos\\ durante\\ extensão\\ completa,\\ com\\ flexão\\ de\\ 15\\ e\\ 30\\ graus\\.\\ Foram\\ realizadas\\ medidas\\ de\\ interesse\\ ortopédico\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisições com os joelhos em extensão completa e em flexão de 15 e 30 graus. Foram realizadas medidas de interesse ortopédico.', _TEC),
+    # tcjoelho2
+    (re.compile(_CAB_TEC + 'Realizada\\ aquisição\\ de\\ imagens\\ com\\ técnica\\ "multislice",\\ com\\ os\\ joelhos\\ em\\ extensão,\\ em\\ flexão\\ de\\ 30º\\.lux'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisições com os joelhos em extensão e em flexão de 30º.', _TEC),
+    # tcjoelho3
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ XXX\\ meio\\ de\\ contraste,\\ com\\ os\\ joelhos\\ em\\ extensão\\ e\\ em\\ flexão\\ de\\ 10º\\ e\\ 30º\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisições com os joelhos em extensão e em flexão de 10º e 30º.', _TEC),
+    # tcjoelho4
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ XXX\\ meio\\ de\\ contraste,\\ com\\ os\\ joelhos\\ em\\ extensão\\ e\\ em\\ flexão\\ de\\ 30º\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisições com os joelhos em extensão e em flexão de 30º.', _TEC),
+    # tcjoelho6
+    (re.compile(_CAB_TEC + 'Exame\\ de\\ tomografia\\ computadorizada\\ dos\\ joelhos\\ realizado\\ para\\ avaliação\\ de\\ medidas\\ ortopédicas,\\ com\\ cortes\\ realizados\\ com\\ o\\ joelho\\ em\\ extensão,\\ 15\\ e\\ 30\\ graus\\ de\\ flexão\\ e\\ 30\\ grau\\ de\\ flexão\\ com\\ contração\\ do\\ quadríceps\\.\\\nExame\\ do\\ joelho\\ _\\ realizado\\ com\\ cortes\\ axiais\\ de\\ 3\\ mm\\ de\\ espessura\\.\\\nAdministrado\\ meio\\ de\\ contraste\\ iodado\\ não\\ iônico\\ por\\ via\\ endovenosa\\.\\\nDemarcado\\ local\\ doloroso\\ referido\\ pelo\\ paciente\\.'), 'Técnica:\nImagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.\nAquisições com os joelhos em extensão, em flexão de 15 e 30 graus e em flexão de 30 graus com contração do quadríceps, para avaliação de medidas ortopédicas.\nDemarcado local doloroso referido pelo paciente.', _TEC),
+    # tcjoelho7
+    (re.compile(_CAB_TEC + 'Exame\\ realizado\\ com\\ cortes\\ axiais\\ de\\ 3\\ mm\\ de\\ espessura\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcjoelho8
+    (re.compile(_CAB_TEC + 'Exame\\ do\\ joelho\\ realizado\\ com\\ cortes\\ axiais\\ de\\ 3\\ mm\\ de\\ espessura\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tctornozelo
+    (re.compile(_CAB_TEC + 'Realizado\\ estudo\\ tomográfico\\ com\\ cortes\\ axiais\\ de\\ alta\\ resolução,\\ com\\ técnica\\ helicoidal/multislice\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tctornozelo4
+    (re.compile(_CAB_TEC + 'Realizados\\ cortes\\ axiais\\ em\\ aparelho\\ de\\ múltiplos\\ detectores,\\ permitindo\\ reformações\\ multiplanares\\ e\\ reconstruções\\ tridimensionais\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcpe2
+    (re.compile(_CAB_TEC + 'Realizado\\ estudo\\ tomográfico\\ com\\ cortes\\ axiais\\ de\\ alta\\ resolução,\\ com\\ técnica\\ helicoidal/multislice,\\ com\\ reformatações\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tctibia, tcdorsal3
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ meio\\ de\\ contraste\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tccervical, tccervical3, tcdorsal
+    (re.compile(_CAB_TEC + 'Exame\\ realizado\\ em\\ aparelho\\ helicoidal\\ de\\ múltiplos\\ detectores,\\ sem\\ a\\ administração\\ do\\ contraste\\ iodado\\ endovenoso\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tccervical2
+    (re.compile(_CAB_TEC + 'Estudo\\ realizado\\ com\\ técnica\\ helicoidal/multislice\\ com\\ aquisições\\ axiais\\ e\\ reconstruções\\ multiplanares\\.\\ Sem\\ injeção\\ do\\ meio\\ de\\ contraste\\ conforme\\ solicitação\\ médica\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tclombar
+    (re.compile(_CAB_TEC + 'Realizados\\ cortes\\ da\\ coluna\\ vertebral\\ com\\ técnica\\ volumétrica\\ e\\ reconstruções\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tclombar2
+    (re.compile(_CAB_TEC + 'Foram\\ realizados\\ cortes\\ no\\ plano\\ axial\\ com\\ 1,25\\ mm\\ de\\ espessura,\\ pela\\ técnica\\ helicoidal/multislice,\\ sem\\ a\\ injeção\\ endovenosa\\ do\\ meio\\ de\\ contraste\\ iodado,\\ com\\ reformatações\\ multiplanares\\ nos\\ planos\\ discais,\\ coronais\\ e\\ sagitais\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcdorsal2
+    (re.compile(_CAB_TEC + 'Os\\ cortes\\ tomográficos\\ computadorizados\\ foram\\ obtidos\\ no\\ plano\\ axial,\\ com\\ posteriores\\ reformatações\\ multiplanares\\ e\\ séries\\ pré\\ e\\ pós\\-contraste\\ iodado\\.'), 'Técnica:\nImagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcarcoscostais
+    (re.compile(_CAB_TEC + 'Estudo\\ realizado\\ com\\ técnica\\ helicoidal/multislice\\ com\\ aquisições\\ axiais\\ e\\ reconstruções\\ multiplanares\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tcperfiltors
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice\\ dos\\ quadris,\\ joelhos\\ e\\ tornozelos\\.\\ Obtidas\\ sobreposições\\ de\\ imagens\\ para\\ a\\ medida\\ de\\ versão\\ femoral\\ e\\ torsão\\ tibial\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nObtidas sobreposições de imagens dos quadris, joelhos e tornozelos para a medida de versão femoral e torsão tibial.', _TEC),
+    # tcquadril8
+    (re.compile(_CAB_TEC + 'Aquisição\\ volumétrica\\ multislice,\\ sem\\ meio\\ de\\ contraste\\.\\\nRealizada\\ sobreposição\\ de\\ imagem\\ com\\ o\\ fêmur\\ distal\\ para\\ cálculo\\ de\\ versão\\ femoral\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nRealizada sobreposição de imagem com o fêmur distal para cálculo de versão femoral.', _TEC),
+    # tctorax2
+    (re.compile(_CAB_TEC + 'helicoidal\\ multislice,\\ sem\\ meio\\ de\\ contraste\\ iodado\\ endovenoso\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.', _TEC),
+    # tccorpototal
+    (re.compile(_CAB_TEC + 'aquisição\\ volumétrica\\ do\\ corpo\\ inteiro\\ em\\ protocolo\\ de\\ baixa\\ dose\\ e\\ sem\\ administração\\ do\\ meio\\ de\\ contraste\\.'), 'Técnica:\nImagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.\nAquisição do corpo inteiro em protocolo de baixa dose.', _TEC),
+]
+RODADA_PADRAO += RODADA_TECNICA_TC
+
+
 def aplicar_padrao(texto: str, contador: dict) -> str:
     for padrao, novo_txt, nota in RODADA_PADRAO:
         texto, n = padrao.subn(novo_txt, texto)

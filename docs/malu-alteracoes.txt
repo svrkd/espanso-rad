@@ -370,3 +370,26 @@ Ficam como estão, por não serem lacuna: 48 marcadores de linha ou trecho
 opcional (XXX/XX/###/# abrindo uma alternativa, "SC XXX", "XXX - Próstata",
 "sem XXX meio de contraste", "esquerda XXX e cage", "nível _, XXX com
 extensão", "esquerda XX." final das fístulas) e "raio-X" (4).
+
+6. RODADA DE 2026-12-04: TÉCNICA DE TC NO PADRÃO DOS MATCHES sc/cc
+------------------------------------------------------------
+
+Tabela RODADA_TECNICA_TC em scripts/build_malu.py (anexada a RODADA_PADRAO,
+roda depois das outras regras). Aplicada à mão no YAML e no gerador, como a
+rodada 5.
+
+ 44x  parágrafo de técnica de TC trocado pelo texto exato do sc/cc (tc.yml)
+        41 -> "Imagens obtidas em aparelho multislice sem a administração
+              intravenosa de meio de contraste iodado."
+         3 -> "... antes e após a administração ..." (tcpunho, tcjoelho6,
+              tcdorsal2)
+        24 cabeçalhos "Método:" -> "Técnica:" nessas máscaras
+        Saem: reconstruções/reformatações multiplanares e tridimensionais,
+        espessura de corte, "helicoidal", "conforme solicitação médica",
+        "sem XXX meio de contraste" (o marcador opcional sai junto).
+        Ficam como frase própria: posições da TC dinâmica de joelho
+        (tcjoelho, tcjoelhos, tcjoelho2-4, tcjoelho6), "Foram realizadas
+        medidas de interesse ortopédico.", "Demarcado local doloroso"
+        (tcjoelho6), comparação com TC anterior (tctornozelo4),
+        sobreposições para versão/torção (tcperfiltors, tcquadril8),
+        "protocolo de baixa dose" (tccorpototal).
