@@ -95,6 +95,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 |---|---|
 | usrv | Rins e vias urinárias — normal |
 | usrv2 | Rins e vias urinárias — normal, com medidas e valores de referência |
+| usrvres | Rins e vias urinárias — normal, com volume pré-miccional e resíduo pós-miccional em ml |
 | usrvrn | Aparelho urinário neonatal — normal |
 | usprostata | Próstata via abdominal (modelo) |
 | bx1 | Bexiga: Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo... |
@@ -114,6 +115,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | bx9c | Bexiga: focos gasosos no seu interior (conclusão) |
 | rv3 | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — cálculo único |
 | rv3c | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente |
+| rv3p | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — cálculos no mesmo grupamento, medindo até |
+| rv3pc | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente — cálculos no mesmo grupamento (conclusão) |
 | rv4 | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — múltiplos cálculos |
 | usfocos | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo) |
 | usfocosc | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... |
@@ -121,6 +124,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rv16c | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... |
 | usjuv1 | Ureter (JUV direita): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção... |
 | usjuv2 | Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção... |
+| rvjuv | Ureter: Cálculo na junção ureterovesical direita/ esquerda (achado descritivo) — sem qualificar obstrução |
+| rvjuvc | Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão) |
 | prostn | Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com... |
 | rv1 | Rim: Sinais de nefropatia parenquimatosa crônica (achado descritivo) |
 | rv1c | Rim: Sinais de nefropatia parenquimatosa crônica |
@@ -443,6 +448,9 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | Trigger | Label |
 |---|---|
 | usmamas | Mamas — normal (BI-RADS 1; composição a preencher) |
+| usbr3 | Mama (US): classificação final BI-RADS 3 com conduta |
+| usbr4 | Mama (US): classificação final BI-RADS 4 com conduta |
+| usbr5 | Mama (US): classificação final BI-RADS 5 com conduta |
 | axlb | Mama (linfonodos axilares): Linfonodos de aspecto habitual nos prolongamentos axilares |
 | axle | Mama (linfonodo axilar esquerdo): Linfonodo de aspecto habitual no prolongamento axilar esquerdo |
 | axld | Mama (linfonodo axilar direito): Linfonodo de aspecto habitual no prolongamento axilar direito |
@@ -1472,6 +1480,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 |---|---|
 | uscervical | Região cervical — normal |
 | ustireoide | Tireoide — normal |
+| ustireoiden | Tireoide — com nódulo (ecotextura homogênea exceto pelo nódulo, nódulo em linha própria) |
 | ustireoided | Tireoide com Doppler — normal |
 | ti1 | Tireoide (nódulo): descrição ACR TI-RADS (achado descritivo) — composição: cístico/espongiforme 0, misto 1, sólido 2; ecogenicidade: anecoico 0, hiper/iso 1, hipo 2, acentuadamente hipo 3; forma: mais alto que largo 3; margens: lobuladas/irregulares 2, extensão extratireoidiana 3; focos: macrocalcificações 1, periféricas 2, puntiformes 3 |
 | ti1c | Tireoide (nódulo): conclusão ACR TI-RADS (categoria a preencher) |
@@ -1656,6 +1665,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 
 | Trigger | Label |
 |---|---|
+| usartmmii | Doppler arterial de membro inferior direito/ esquerdo — normal |
 | art3 | Doppler arterial de membros: Ateromatose difusa, sem estenose significativa (achado descritivo) |
 | art3c | Doppler arterial de membros: Ateromatose difusa, sem estenose significativa |
 | art4 | Doppler arterial de membros: Ateromatose difusa em todos os segmentos (achado geral) |

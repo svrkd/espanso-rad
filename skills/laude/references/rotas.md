@@ -135,14 +135,14 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | HÉRNIAS | `tc_abd__hernias` | 22 | 0 |
 | TC | Abdome / Pelve | OUTROS | `tc_abd__outros` | 28 | 0 |
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice` | 76 | 4 |
-| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 54 | 4 |
+| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 58 | 5 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 147 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 10 | 5 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica-snc-fetal` | 44 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica-face-e-pescoco-fetal` | 4 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — TÓRAX FETAL | `us__obstetrica-torax-fetal` | 12 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — PRIMEIRO TRIMESTRE | `us__obstetrica-primeiro-trimestre` | 30 | 0 |
-| US | Mama | MAMAS E LINFONODOS AXILARES | `us__mamas-e-linfonodos-axilares` | 115 | 1 |
+| US | Mama | MAMAS E LINFONODOS AXILARES | `us__mamas-e-linfonodos-axilares` | 118 | 1 |
 | US | Mama | ALIASES DESCRITIVOS DE MA13–MA86 | `us__aliases-descritivos-de-ma13ma86` | 78 | 0 |
 | US | Musculoesquelético (geral) | MÚSCULO-ESQUELÉTICO — PARTES MOLES E MÚSCULOS (GERAL) | `us__musculo-esqueletico-partes-moles-e-musculos-geral` | 97 | 1 |
 | US | Membros superiores | MÚSCULO-ESQUELÉTICO — OMBRO | `us__musculo-esqueletico-ombro__1` a `__2` | 149 | 2 |
@@ -153,15 +153,15 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Membros inferiores | MÚSCULO-ESQUELÉTICO — TORNOZELO E PÉ | `us__musculo-esqueletico-tornozelo-e-pe__1` a `__2` | 154 | 4 |
 | US | Abdome / Pelve | BOLSA ESCROTAL | `us__bolsa-escrotal` | 13 | 3 |
 | US | Abdome / Pelve | PAREDE ABDOMINAL, PARTES MOLES E REGIÃO INGUINAL | `us__parede-abdominal-partes-moles-e-regiao-inguinal` | 14 | 4 |
-| US | Face / Pescoço | TIREOIDE E REGIÃO CERVICAL | `us__tireoide-e-regiao-cervical` | 17 | 3 |
+| US | Face / Pescoço | TIREOIDE E REGIÃO CERVICAL | `us__tireoide-e-regiao-cervical` | 17 | 4 |
 | US | Tórax | TÓRAX | `us__torax` | 28 | 1 |
 | US | Crânio / Encéfalo / SNC | CRÂNIO / TRANSFONTANELA (NEONATAL) | `us__cranio-transfontanela-neonatal` | 25 | 1 |
 | US | Membros inferiores | QUADRIL INFANTIL (MÉTODO DE GRAF) | `us__quadril-infantil-metodo-de-graf` | 20 | 3 |
 | US | Vascular | VASCULAR — DUPLEX SCAN VENOSO DE MEMBROS | `us__vascular-duplex-scan-venoso-de-membros` | 6 | 6 |
 | US | Vascular | VASCULAR — MAPEAMENTO VENOSO DE MEMBROS INFERIORES | `us__vascular-mapeamento-venoso-de-membros-inferiores` | 46 | 0 |
-| US | Vascular | VASCULAR — DOPPLER ARTERIAL DE MEMBROS SUPERIORES E INFERIORES | `us__vascular-doppler-arterial-de-membros-superiores-e-inferiores` | 42 | 0 |
+| US | Vascular | VASCULAR — DOPPLER ARTERIAL DE MEMBROS SUPERIORES E INFERIORES | `us__vascular-doppler-arterial-de-membros-superiores-e-inferiores` | 42 | 1 |
 | US | Vascular | VASCULAR — DOPPLER DE ARTÉRIAS CERVICAIS (CARÓTIDAS E VERTEBRAIS) | `us__vascular-doppler-de-arterias-cervicais-carotidas-e-vertebrais__1` a `__2` | 81 | 1 |
 | US | Vascular | VASCULAR — DOPPLER DO ABDOME SUPERIOR (PORTAL, HEPÁTICO, ESPLÊNICO, MESENTÉRICO) | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 47 | 0 |
 | US | Vascular | VASCULAR — AORTA ABDOMINAL | `us__vascular-aorta-abdominal` | 22 | 1 |
 | US | Gerais / Diversos | FRASES AUXILIARES / CURINGAS (USO TRANSVERSAL) | `us__frases-auxiliares-curingas-uso-transversal` | 5 | 0 |
-| US | Templates completos | templates de us.yml | `us__templates` | 58 | 58 |
+| US | Templates completos | templates de us.yml | `us__templates` | 61 | 61 |

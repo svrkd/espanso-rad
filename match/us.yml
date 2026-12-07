@@ -633,6 +633,41 @@ matches:
       Obs.: Cálculos renais menores que 4 mm podem não ser identificados devido à limitação inerente do método ecográfico.
     word: true
 
+  - trigger: "usrvres"
+    label: Rins e vias urinárias — normal, com volume pré-miccional e resíduo pós-miccional em ml
+    replace: |-
+      ULTRASSONOGRAFIA DOS RINS E VIAS URINÁRIAS
+
+      Técnica:
+      Exame realizado com transdutor convexo multifrequencial, dirigido para a região dos rins e das vias urinárias.
+
+      Análise:
+      Rim direito:
+      Morfologia, contornos e topografia habituais.
+      Dimensões: _ cm. Espessura do parênquima: _ cm.
+      Parênquima com espessura e diferenciação corticomedular preservadas.
+      Sistema pielocalicinal compacto.
+      Não visibilizadas imagens compatíveis com cálculos no sistema pielocalicinal.
+
+      Rim esquerdo:
+      Morfologia, contornos e topografia habituais.
+      Dimensões: _ cm. Espessura do parênquima: _ cm.
+      Parênquima com espessura e diferenciação corticomedular preservadas.
+      Sistema pielocalicinal compacto.
+      Não visibilizadas imagens compatíveis com cálculos no sistema pielocalicinal.
+
+      Bexiga urinária:
+      Normodistendida, com conteúdo anecoico e não apresentando cálculos.
+      Parede vesical regular e de espessura normal.
+      Volume vesical pré-miccional de _ ml.
+      Resíduo pós-miccional de _ ml (normal abaixo de 50 ml).
+
+      Conclusão:
+      Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+
+      Obs.: Cálculos renais menores que 4 mm podem não ser identificados devido à limitação inerente do método ecográfico.
+    word: true
+
   - trigger: "usrvrn"
     label: Aparelho urinário neonatal — normal
     replace: |-
@@ -770,6 +805,16 @@ matches:
     replace: Nefrolitíase não obstrutiva _.
     word: true
 
+  - trigger: "rv3p"
+    label: "Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — cálculos no mesmo grupamento, medindo até"
+    replace: Imagens ecogênicas formadoras de sombra acústica posterior e artefato luminescente no grupamento calicinal inferior/ médio/ superior, compatíveis com cálculos não obstrutivos, medindo até _ cm.
+    word: true
+
+  - trigger: "rv3pc"
+    label: "Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente — cálculos no mesmo grupamento (conclusão)"
+    replace: Nefrolitíase não obstrutiva _.
+    word: true
+
   - trigger: "rv4"
     label: "Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — múltiplos cálculos"
     replace: |-
@@ -806,6 +851,16 @@ matches:
   - trigger: "usjuv2"
     label: "Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção..."
     replace: Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção ureterovesical à esquerda, medindo até _ cm.
+    word: true
+
+  - trigger: "rvjuv"
+    label: "Ureter: Cálculo na junção ureterovesical direita/ esquerda (achado descritivo) — sem qualificar obstrução"
+    replace: Imagem ecogênica formadora de sombra acústica posterior e artefato luminescente, compatível com cálculo, localizada na junção ureterovesical direita/ esquerda, medindo _ cm.
+    word: true
+
+  - trigger: "rvjuvc"
+    label: "Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão)"
+    replace: Cálculo na junção ureterovesical direita/ esquerda.
     word: true
 
   - trigger: "prostn"
@@ -2599,6 +2654,21 @@ matches:
       Classificação BI-RADS®: Categoria 1.
     word: true
 
+  - trigger: "usbr3"
+    label: "Mama (US): classificação final BI-RADS 3 com conduta"
+    replace: "Classificação BI-RADS®: Categoria 3. Sugere-se controle ultrassonográfico em 6 meses."
+    word: true
+
+  - trigger: "usbr4"
+    label: "Mama (US): classificação final BI-RADS 4 com conduta"
+    replace: "Classificação BI-RADS®: Categoria 4/ 4A/ 4B/ 4C. Conveniente estudo histopatológico."
+    word: true
+
+  - trigger: "usbr5"
+    label: "Mama (US): classificação final BI-RADS 5 com conduta"
+    replace: "Classificação BI-RADS®: Categoria 5. Conveniente estudo histopatológico."
+    word: true
+
   - trigger: "axlb"
     label: "Mama (linfonodos axilares): Linfonodos de aspecto habitual nos prolongamentos axilares"
     replace: Linfonodos de aspecto habitual nos prolongamentos axilares.
@@ -2881,7 +2951,7 @@ matches:
 
   - trigger: "ma37"
     label: "Mama (US): nódulo parametrizado (descritores v2025)"
-    replace: Nódulo sólido de forma [oval/lobulada/irregular], margens [circunscritas/indistintas/microlobuladas/angulares/espiculadas], orientação [paralela/não paralela] à pele e ecogenicidade [hipoecogênica/isoecogênica/hiperecogênica/heterogênea], medindo _ x _ x _ cm, às _ horas da mama _, a _ cm da papila e _ cm da pele.
+    replace: Nódulo sólido de forma [oval/lobulada/irregular], margens [circunscritas/não circunscritas/indistintas/microlobuladas/angulares/espiculadas], orientação [paralela/não paralela] à pele e ecogenicidade [hipoecogênica/isoecogênica/hiperecogênica/heterogênea], [sem características acústicas posteriores/com reforço acústico posterior/com sombra acústica posterior], localizado às _ horas da mama _, medindo _ x _ x _ cm, a _ cm da papila e _ cm da pele.
     word: true
 
   - trigger: "ma37c"
@@ -3328,7 +3398,7 @@ matches:
 
   - trigger: "maparam"
     label: "Mama (US): nódulo parametrizado (descritores v2025)"
-    replace: Nódulo sólido de forma [oval/lobulada/irregular], margens [circunscritas/indistintas/microlobuladas/angulares/espiculadas], orientação [paralela/não paralela] à pele e ecogenicidade [hipoecogênica/isoecogênica/hiperecogênica/heterogênea], medindo _ x _ x _ cm, às _ horas da mama _, a _ cm da papila e _ cm da pele.
+    replace: Nódulo sólido de forma [oval/lobulada/irregular], margens [circunscritas/não circunscritas/indistintas/microlobuladas/angulares/espiculadas], orientação [paralela/não paralela] à pele e ecogenicidade [hipoecogênica/isoecogênica/hiperecogênica/heterogênea], [sem características acústicas posteriores/com reforço acústico posterior/com sombra acústica posterior], localizado às _ horas da mama _, medindo _ x _ x _ cm, a _ cm da papila e _ cm da pele.
     word: true
 
   - trigger: "mamassac"
@@ -8162,6 +8232,30 @@ matches:
       Exame ecográfico sem alterações significativas. 
     word: true
 
+  - trigger: "ustireoiden"
+    label: Tireoide — com nódulo (ecotextura homogênea exceto pelo nódulo, nódulo em linha própria)
+    replace: |-
+      ULTRASSONOGRAFIA DA TIREOIDE
+
+      Técnica:
+      Exame realizado com transdutor linear multifrequencial de alta resolução.
+
+      Análise:
+      Tireoide tópica, dimensões normais, contornos nítidos e ecotextura homogênea, exceto por formação nodular assim descrita:
+      - Nódulo sólido/misto/espongiforme/cístico, anecoico/hiperecogênico/isoecogênico/hipoecogênico/acentuadamente hipoecogênico, mais largo que alto/mais alto que largo, de margens regulares/mal definidas/lobuladas/irregulares/com extensão extratireoidiana, sem focos ecogênicos/com macrocalcificações/com calcificações periféricas/com focos ecogênicos puntiformes, localizado no terço _ do lobo _, medindo _ x _ x _ cm (ACR TI-RADS TR_).
+
+      Medidas:
+      Lobo direito: _ cm, com volume de _ cm³.
+      Lobo esquerdo: _ cm, com volume de _ cm³.
+      Istmo: _ cm.
+      Volume glandular total: _ cm³ (normal até 18 cm³ em mulheres e 25 cm³ em homens).
+
+      Não há evidências de adenomegalias ou linfonodos atípicos nas cadeias paracarotídeas.
+
+      Conclusão:
+      Nódulo tireoidiano no lobo _, classificado como ACR TI-RADS TR_.
+    word: true
+
   - trigger: "ustireoided"
     label: Tireoide com Doppler — normal
     replace: |-
@@ -9221,6 +9315,22 @@ matches:
   # Jager/Strandness, razão de velocidades > 2,0 (≥ 50%) e > 4,0 (≥ 80%), válido
   # para os segmentos ilíaco e femoropoplíteo; tibiais e fibulares não têm limiar
   # de velocidade validado (descrever por morfologia da onda: art7, art11, art13).
+
+  - trigger: "usartmmii"
+    label: Doppler arterial de membro inferior direito/ esquerdo — normal
+    replace: |-
+      ULTRASSONOGRAFIA COM DOPPLER ARTERIAL DO MEMBRO INFERIOR DIREITO/ ESQUERDO
+
+      Técnica:
+      Exame realizado com transdutores linear e convexo multifrequenciais, com estudo Doppler colorido e espectral.
+
+      Análise:
+      Artérias ilíaca externa, femoral comum, femoral profunda, femoral superficial e poplítea pérvias, de trajeto e calibre preservados, com fluxo presente e de padrão trifásico ao estudo Doppler espectral.
+      Artérias tibial anterior, tibial posterior e fibular pérvias, de trajeto e calibre preservados, com fluxo presente e de padrão trifásico ao estudo Doppler espectral.
+
+      Conclusão:
+      Estudo Doppler arterial do membro inferior direito/ esquerdo dentro dos padrões da normalidade.
+    word: true
 
   - trigger: "art3"
     label: "Doppler arterial de membros: Ateromatose difusa, sem estenose significativa (achado descritivo)"

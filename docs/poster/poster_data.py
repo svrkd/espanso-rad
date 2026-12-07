@@ -63,7 +63,7 @@ BLOCOS = [
     ("RINS · BEXIGA", [
         ("escada", "rv", "rins/vias urinárias", [
             ("1", "nefropatia crônica"), ("2", "nefropatia dim. preservadas"),
-            ("3", "nefrolitíase"), ("4", "nefrolitíase"), ("5", "dilatação s/ causa"),
+            ("3", "nefrolitíase", ["rv3p"]), ("4", "nefrolitíase"), ("5", "dilatação s/ causa"),
             ("6", "cálculo obstrutivo"), ("7", "cisto simples"), ("8", "cistos múltiplos"),
             ("9", "cisto complexo"), ("10", "AML?"), ("11", "policística"),
             ("12", "parapiélico"), ("13", "nefrocalcinose"), ("14", "nódulo indeterminado"),
@@ -75,6 +75,7 @@ BLOCOS = [
             ("7", "ecos em suspensão"), ("8", "balão de sonda"), ("9", "focos gasosos"),
         ]),
         ("escada", "usjuv", "cálculo em JUV", [("1", "direita"), ("2", "esquerda")]),
+        ("triggers", ["rvjuv"], "cálculo em JUV", "sem qualificar obstrução, D/E"),
         ("triggers", ["prostn"], "próstata", "impressão vesical"),
     ]),
 
@@ -253,11 +254,11 @@ BLOCOS = [
 # D/E não são mais uma string tipo "usinguinald/e" para quebrar por "/".
 MODELOS = [
     (("usabdtotal", "usabdtotal2"), "abdome total"), (("usabdsup", "usabdsup2"), "abdome superior"),
-    (("usrv", "usrv2"), "rins e vias urinárias"), (("usprostata",), "próstata"),
+    (("usrv", "usrv2", "usrvres"), "rins e vias urinárias"), (("usprostata",), "próstata"),
     (("uspelvica", "uspelvica2"), "pélvica"), (("ustv", "ustv2"), "transvaginal"),
     (("usbolsa",), "bolsa escrotal"), (("usbolsad", "usbolsad2"), "bolsa escrotal c/ Doppler"),
     (("usob", "usob2"), "obstétrica"), (("usobd", "usobd2"), "obstétrica c/ Doppler"), (("usob1t",), "obstétrica 1ºT"),
-    (("usmamas",), "mamas"), (("ustireoide",), "tireoide"), (("ustireoided",), "tireoide c/ Doppler"),
+    (("usmamas",), "mamas"), (("ustireoide", "ustireoiden"), "tireoide"), (("ustireoided",), "tireoide c/ Doppler"),
     (("uscervical",), "cervical"), (("ustorax",), "tórax"), (("usestsup",), "partes moles"),
     (("usparede",), "parede abdominal"),
     (("usinguinald", "usinguinale"), "inguinal D/E"),
@@ -265,6 +266,7 @@ MODELOS = [
     (("ustvpmid", "ustvpmie"), "venoso MI completo"),
     (("ustvpmsd", "ustvpmse"), "venoso MS completo"),
     (("uscv",), "carótidas e vertebrais c/ Doppler"),
+    (("usartmmii",), "arterial MI D/E"),
     (("ustransfontanela",), "transfontanela"), (("usquadrilinfantil",), "quadril infantil (Graf)"),
     (("usrvrn",), "urinário neonatal"),
     (("uscotovelod", "uscotoveloe"), "cotovelo D/E — normal"),
@@ -312,6 +314,7 @@ EXCLUSOES = [
     (r'^orads[2-5]$', 'ginecologia — categoria O-RADS US, frase acessória à conclusão do achado anexial'),
     (r'^orads[a-z]+$|^orads[01][deb]?$', 'ginecologia — série O-RADS US v2022 por descritor do léxico, consulta por Alt+Space'),
     (r'^ut14$', 'endométrio na pós-menopausa — achado específico, consulta por Alt+Space'),
+    (r'^usbr[3-5]$', 'mamas — frase final de classificação BI-RADS US com conduta, usada junto às conclusões ma*c'),
     (r'^(tipaaf|ticontrole)$', 'tireoide — frases de conduta ACR TI-RADS, usadas junto às conclusões tr*c'),
 ]
 
