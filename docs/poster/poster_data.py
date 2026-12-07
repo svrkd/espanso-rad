@@ -314,6 +314,7 @@ EXCLUSOES = [
     (r'^orads[2-5]$', 'ginecologia — categoria O-RADS US, frase acessória à conclusão do achado anexial'),
     (r'^orads[a-z]+$|^orads[01][deb]?$', 'ginecologia — série O-RADS US v2022 por descritor do léxico, consulta por Alt+Space'),
     (r'^ut14$', 'endométrio na pós-menopausa — achado específico, consulta por Alt+Space'),
+    (r'^(esteatose[1-3]|interfacevb|tensupra|fhptsap|fshspstsap)$', 'frases avulsas de US vindas do rm.yml (importação do Texter); eh1-eh3, vb, rv e om cobrem esses achados no pôster'),
     (r'^usbr[3-5]$', 'mamas — frase final de classificação BI-RADS US com conduta, usada junto às conclusões ma*c'),
     (r'^(tipaaf|ticontrole)$', 'tireoide — frases de conduta ACR TI-RADS, usadas junto às conclusões tr*c'),
 ]
