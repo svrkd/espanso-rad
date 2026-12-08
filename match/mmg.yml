@@ -64,8 +64,8 @@ matches:
 
       Obs.:
       - Em relação ao exame anterior, não foram observadas alterações radiológicas significativas.
-      - Conveniente controle com mamografia periódica no espaço de 01 (um) ano.
-      - Conveniente controle com mamografia periódica no espaço de 06 (seis) meses.
+      - Conveniente controle com mamografia periódica em 1 ano.
+      - Conveniente controle com mamografia periódica em 6 meses.
       - A critério clínico, o estudo ecográfico poderá fornecer maiores subsídios diagnósticos.
       - Conveniente estudo histopatológico. 
       - O exame ultrassonográfico complementar poderá fornecer maiores subsídios diagnósticos.
@@ -125,7 +125,7 @@ matches:
 
   - trigger: "mgn2c"
     label: "Mama (massa): massa provavelmente benigna"
-    replace: Massa provavelmente benigna na mama [direita/esquerda], para o qual se sugere controle mamográfico em intervalo reduzido.
+    replace: Massa provavelmente benigna na mama [direita/esquerda], para a qual se sugere controle mamográfico em intervalo reduzido.
     word: true
 
   - trigger: "mgn3"
@@ -379,17 +379,17 @@ matches:
 
   - trigger: "mgb6"
     label: "BI-RADS 6: malignidade comprovada por biópsia"
-    replace: "Categoria 6 (malignidade já confirmada por biópsia): exame realizado para acompanhamento de lesão com diagnóstico histopatológico prévio de malignidade."
+    replace: "Categoria 6 (malignidade comprovada por biópsia)."
     word: true
 
   - trigger: "mgcond1"
     label: "Mama (conduta): controle periódico de rotina"
-    replace: Conveniente controle com mamografia periódica no espaço de 01 (um) ano.
+    replace: Conveniente controle com mamografia periódica em 1 ano.
     word: true
 
   - trigger: "mgcond2"
     label: "Mama (conduta): controle em intervalo reduzido"
-    replace: Conveniente controle com mamografia periódica no espaço de 06 (seis) meses.
+    replace: Conveniente controle com mamografia periódica em 6 meses.
     word: true
 
   - trigger: "mgcond3"
