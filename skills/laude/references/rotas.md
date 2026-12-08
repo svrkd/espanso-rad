@@ -75,7 +75,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US/TC/RM (não MSK) | Gerais / Diversos | NÃO-MSK | `malu__nao-msk` | 17 | 5 |
 | RM/TC MSK | Gerais / Diversos | GERAIS / OBSERVAÇÕES | `malu__gerais-observacoes` | 22 | 0 |
 | RM/TC MSK | Templates completos | templates de malu.yml | `malu__templates__1` a `__3` | 179 | 179 |
-| MMG | Mama | COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d) | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 4 | 0 |
+| MMG | Mama | COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d) | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 5 | 0 |
 | MMG | Mama | MASSAS | `mmg__massas` | 10 | 0 |
 | MMG | Mama | CALCIFICAÇÕES | `mmg__calcificacoes` | 15 | 0 |
 | MMG | Mama | ASSIMETRIAS | `mmg__assimetrias` | 6 | 0 |
@@ -87,17 +87,17 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 103 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 140 | 2 |
-| RM | Tórax | TÓRAX | `rm__torax` | 8 | 0 |
-| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve` | 125 | 1 |
-| RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 42 | 0 |
+| RM | Tórax | TÓRAX | `rm__torax` | 7 | 0 |
+| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve` | 119 | 1 |
+| RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 41 | 0 |
 | RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores` | 116 | 0 |
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
-| RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 89 | 0 |
+| RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 86 | 0 |
 | RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 154 | 154 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |
 | RX | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `rx__coluna-cervical-toracica-lombar-sacrococcigea` | 48 | 2 |
 | RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 88 | 0 |
-| RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 23 | 6 |
+| RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 22 | 6 |
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 27 | 3 |
 | RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 76 | 0 |
 | RX | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `rx__templates-completos-cabecalhos-de-exame-assinaturas` | 11 | 100 |
@@ -134,8 +134,8 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__osso-partes-moles` | 13 | 0 |
 | TC | Abdome / Pelve | HÉRNIAS | `tc_abd__hernias` | 22 | 0 |
 | TC | Abdome / Pelve | OUTROS | `tc_abd__outros` | 28 | 0 |
-| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice` | 76 | 4 |
-| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 58 | 5 |
+| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 81 | 4 |
+| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 63 | 5 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 147 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 10 | 5 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica-snc-fetal` | 44 | 0 |
@@ -145,7 +145,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Mama | MAMAS E LINFONODOS AXILARES | `us__mamas-e-linfonodos-axilares` | 118 | 1 |
 | US | Mama | ALIASES DESCRITIVOS DE MA13–MA86 | `us__aliases-descritivos-de-ma13ma86` | 78 | 0 |
 | US | Musculoesquelético (geral) | MÚSCULO-ESQUELÉTICO — PARTES MOLES E MÚSCULOS (GERAL) | `us__musculo-esqueletico-partes-moles-e-musculos-geral` | 97 | 1 |
-| US | Membros superiores | MÚSCULO-ESQUELÉTICO — OMBRO | `us__musculo-esqueletico-ombro__1` a `__2` | 149 | 2 |
+| US | Membros superiores | MÚSCULO-ESQUELÉTICO — OMBRO | `us__musculo-esqueletico-ombro__1` a `__2` | 150 | 2 |
 | US | Membros superiores | MÚSCULO-ESQUELÉTICO — COTOVELO | `us__musculo-esqueletico-cotovelo` | 77 | 2 |
 | US | Membros superiores | MÚSCULO-ESQUELÉTICO — PUNHO E MÃO | `us__musculo-esqueletico-punho-e-mao__1` a `__2` | 135 | 4 |
 | US | Membros inferiores | MÚSCULO-ESQUELÉTICO — QUADRIL | `us__musculo-esqueletico-quadril` | 46 | 2 |

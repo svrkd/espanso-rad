@@ -36,12 +36,16 @@ eh2	Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática m
 eh2c	Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito moderada (grau II)	conclusão	eh2	0	não	
 eh3	Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática acentuada (grau III) (achado descritivo)	achado	eh3c	0	não	
 eh3c	Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito acentuada (grau III)	conclusão	eh3	0	não	
+esteatose1	Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada	achado		0	não	
+esteatose2	Fígado com forma, dimensões e contornos normais — com atenuação do feixe	achado		0	não	
+esteatose3	Fígado com forma, dimensões e contornos normais — com atenuação, vasos e vias biliares não visualizados	achado		0	não	
 fh1	Fígado (lesão focal): Cisto hepático simples (achado descritivo)	achado	fh1c	2	não	
 fh1c	Fígado (lesão focal): Cisto hepático simples	conclusão	fh1	0	não	
 fh2	Fígado (lesão focal): Cistos hepáticos com características simples (achado descritivo)	achado	fh2c	2	sim	
 fh2c	Fígado (lesão focal): Cistos hepáticos com características simples	conclusão	fh2	0	não	
 fh3	Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma (achado descritivo)	achado	fh3c	2	não	
 fh3c	Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma	conclusão	fh3	0	não	
+chems	Hemangiomas hepáticos — nódulos hiperecogênicos	achado		0	não	
 fh4	Fígado (lesão focal): Nódulo hepático com as características acima descritas (achado descritivo)	achado	fh4c	2	sim	
 fh4c	Fígado (lesão focal): Nódulo hepático com as características acima descritas	conclusão	fh4	0	sim	
 fh5	Fígado (lesão focal): Múltiplos nódulos hepáticos com as características acima descritas (achado descritivo)	achado	fh5c	2	sim	
@@ -53,6 +57,7 @@ vb0	Vesícula biliar: Colecistectomia (achado descritivo)	achado	vb0c	0	não
 vb0c	Vesícula biliar: Colecistectomia	conclusão	vb0	0	não	
 vb1	Vesícula biliar: Colecistolitíase (achado descritivo)	achado	vb1c	1	não	
 vb1c	Vesícula biliar: Colecistolitíase	conclusão	vb1	0	não	
+interfacevb	Interface ecogênica na topografia da vesícula biliar	achado		0	não	
 vb10	Vesícula biliar: Vesícula biliar hipodistendida (ausência de jejum?)	achado		0	não	
 vb2	Vesícula biliar: Sinais compatíveis com colecistite aguda (achado descritivo)	achado	vb2c	4	não	
 vb2c	Vesícula biliar: colecistite aguda | Sinal de Murphy positivo	conclusão	vb2	0	não	
@@ -73,5 +78,3 @@ vb9	Vesícula biliar: Vesícula biliar normodistendida, com paredes difusamente 
 vbcole	Vesícula biliar: colecistolitíase com hidropsia | Vias biliares: dilatação sem fator obstrutivo definido	achado		2	não	
 vb11	Vesícula biliar: colecistolitíase com hidropsia | Vias biliares: dilatação sem fator obstrutivo definido	achado		2	não	
 ab1	Aorta abdominal: trajeto e calibre preservados (normal)	achado		0	não	
-ab2	Aorta abdominal: trajeto e calibre preservados, com calcificações parietais (achado descritivo)	achado	ab2c	0	não	
-ab2c	Aorta abdominal: ateromatose aórtica (conclusão)	conclusão	ab2	0	não	

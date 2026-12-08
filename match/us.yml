@@ -362,6 +362,21 @@ matches:
     replace: Sinais ecográficos de hepatopatia de depósito acentuada (grau III), sugerindo esteatose hepática.
     word: true
 
+  - trigger: "esteatose1"
+    label: "Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada"
+    replace: "Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade."
+    word: true
+
+  - trigger: "esteatose2"
+    label: "Fígado com forma, dimensões e contornos normais — com atenuação do feixe"
+    replace: "Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que atenua o feixe acústico posterior, dificultando a caracterização de eventuais lesões focais."
+    word: true
+
+  - trigger: "esteatose3"
+    label: "Fígado com forma, dimensões e contornos normais — com atenuação, vasos e vias biliares não visualizados"
+    replace: "Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que atenua o feixe acústico posterior, dificultando a caracterização de eventuais lesões focais e impedindo a adequada visualização dos vasos hepáticos e das vias biliares."
+    word: true
+
   - trigger: "fh1"
     label: "Fígado (lesão focal): Cisto hepático simples (achado descritivo)"
     replace: Imagem cística no segmento _, de paredes finas e regulares, conteúdo anecoico e reforço acústico posterior, medindo _ cm.
@@ -390,6 +405,11 @@ matches:
   - trigger: "fh3c"
     label: "Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma"
     replace: Nódulo hiperecogênico hepático, mais comumente associado a hemangioma.
+    word: true
+
+  - trigger: "chems"
+    label: "Hemangiomas hepáticos — nódulos hiperecogênicos"
+    replace: Nódulos hiperecogênicos hepáticos compatíveis com hemangiomas.
     word: true
 
   - trigger: "fh4"
@@ -445,6 +465,11 @@ matches:
   - trigger: "vb1c"
     label: "Vesícula biliar: Colecistolitíase"
     replace: "Colecistolitíase."
+    word: true
+
+  - trigger: "interfacevb"
+    label: "Interface ecogênica na topografia da vesícula biliar"
+    replace: Interface ecogênica na topografia da vesícula biliar. Considerar as hipóteses de vesícula repleta de cálculos.
     word: true
 
   - trigger: "vb10"
@@ -861,6 +886,31 @@ matches:
   - trigger: "rvjuvc"
     label: "Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão)"
     replace: Cálculo na junção ureterovesical direita/ esquerda.
+    word: true
+
+  - trigger: "fhptsap"
+    label: "Foco hiperrefringente produtor de tênue sombra acústica"
+    replace: Foco hiperrefringente produtor de tênue sombra acústica posterior
+    word: true
+
+  - trigger: "fshspstsap"
+    label: "Focos hiperrefringentes produtores de tênue sombra acústica"
+    replace: Focos hiperrefringentes produtores de tênue sombra acústica posterior
+    word: true
+
+  - trigger: "foca"
+    label: "Cálculo ou interface vascular"
+    replace: Foco hiperrefringente no rim esquerdo sugerindo representar cálculo ou interface vascular.
+    word: true
+
+  - trigger: "focas"
+    label: "Microcálculos ou interface vascular — rim esquerdo"
+    replace: "Focos hiperrefringentes no rim esquerdo, menores que _ cm, sugerindo representar microcálculos ou interface vascular."
+    word: true
+
+  - trigger: "focoss"
+    label: "Microcálculos ou interface vascular — ambos os rins"
+    replace: "Focos hiperrefringentes menores que _ cm nos rins, podendo corresponder a microcálculos ou interface vascular."
     word: true
 
   - trigger: "prostn"
@@ -4271,6 +4321,11 @@ matches:
 
       Conclusão:
       Exame ecográfico dentro dos padrões da normalidade.
+    word: true
+
+  - trigger: "tensupra"
+    label: "Hipoecogenicidade difusa"
+    replace: "Tendinopatia do supraespinhal, caracterizada por hipoecogenicidade difusa, sem roturas."
     word: true
 
   # --- Ombro: técnica ---

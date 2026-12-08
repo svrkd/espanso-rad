@@ -49,12 +49,16 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | eh2c | Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito moderada (grau II) |
 | eh3 | Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática acentuada (grau III) (achado descritivo) |
 | eh3c | Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito acentuada (grau III) |
+| esteatose1 | Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada |
+| esteatose2 | Fígado com forma, dimensões e contornos normais — com atenuação do feixe |
+| esteatose3 | Fígado com forma, dimensões e contornos normais — com atenuação, vasos e vias biliares não visualizados |
 | fh1 | Fígado (lesão focal): Cisto hepático simples (achado descritivo) |
 | fh1c | Fígado (lesão focal): Cisto hepático simples |
 | fh2 | Fígado (lesão focal): Cistos hepáticos com características simples (achado descritivo) |
 | fh2c | Fígado (lesão focal): Cistos hepáticos com características simples |
 | fh3 | Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma (achado descritivo) |
 | fh3c | Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma |
+| chems | Hemangiomas hepáticos — nódulos hiperecogênicos |
 | fh4 | Fígado (lesão focal): Nódulo hepático com as características acima descritas (achado descritivo) |
 | fh4c | Fígado (lesão focal): Nódulo hepático com as características acima descritas |
 | fh5 | Fígado (lesão focal): Múltiplos nódulos hepáticos com as características acima descritas (achado descritivo) |
@@ -66,6 +70,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | vb0c | Vesícula biliar: Colecistectomia |
 | vb1 | Vesícula biliar: Colecistolitíase (achado descritivo) |
 | vb1c | Vesícula biliar: Colecistolitíase |
+| interfacevb | Interface ecogênica na topografia da vesícula biliar |
 | vb10 | Vesícula biliar: Vesícula biliar hipodistendida (ausência de jejum?) |
 | vb2 | Vesícula biliar: Sinais compatíveis com colecistite aguda (achado descritivo) |
 | vb2c | Vesícula biliar: colecistite aguda \| Sinal de Murphy positivo |
@@ -126,6 +131,11 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usjuv2 | Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção... |
 | rvjuv | Ureter: Cálculo na junção ureterovesical direita/ esquerda (achado descritivo) — sem qualificar obstrução |
 | rvjuvc | Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão) |
+| fhptsap | Foco hiperrefringente produtor de tênue sombra acústica |
+| fshspstsap | Focos hiperrefringentes produtores de tênue sombra acústica |
+| foca | Cálculo ou interface vascular |
+| focas | Microcálculos ou interface vascular — rim esquerdo |
+| focoss | Microcálculos ou interface vascular — ambos os rins |
 | prostn | Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com... |
 | rv1 | Rim: Sinais de nefropatia parenquimatosa crônica (achado descritivo) |
 | rv1c | Rim: Sinais de nefropatia parenquimatosa crônica |
@@ -759,6 +769,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 |---|---|
 | usombrod | Ombro direito — normal |
 | usombroe | Ombro esquerdo — normal |
+| tensupra | Hipoecogenicidade difusa |
 | omt1 | Ombro: Técnica prejudicada — mobilidade articular |
 | omt2 | Ombro: Técnica — redução da mobilidade |
 | omt3 | Ombro: Técnica — redução de frequência |
