@@ -47,7 +47,7 @@ matches:
       Não se visibilizam massas e/ou microcalcificações patológicas agrupadas.   
       Calcificações redondas isoladas difusas por ambas as mamas. 
       Papilas e regiões retroareolares sem alterações evidentes.
-      Tecido adiposo subcutâneo e espaço retromamário bem conservados.
+      Espaço retromamário bem conservado.
       Pele e tecido celular subcutâneo sem alterações.
       Vasos mamários com distribuição e morfologia normais.
 
@@ -140,7 +140,7 @@ matches:
 
   - trigger: "mgn4"
     label: "Mama (massa): massa contendo gordura (hamartoma/linfonodo/cisto oleoso)"
-    replace: Massa circunscrita contendo densidade de gordura de permeio, medindo _ cm, localizada no quadrante _ da mama [direita/esquerda], de aspecto benigno.
+    replace: Massa circunscrita contendo gordura, medindo _ cm, localizada no quadrante _ da mama [direita/esquerda], de aspecto benigno.
     word: true
 
   - trigger: "mgns"
@@ -335,7 +335,7 @@ matches:
 
   - trigger: "mges1"
     label: "Mama (caso especial): esteatonecrose / cisto oleoso"
-    replace: Massa circunscrita com densidade de gordura e halo calcificado periférico no quadrante _ da mama [direita/esquerda], compatível com cisto oleoso / esteatonecrose.
+    replace: Massa circunscrita com densidade de gordura e halo calcificado no quadrante _ da mama [direita/esquerda], compatível com cisto oleoso / esteatonecrose.
     word: true
 
   - trigger: "mges2"
