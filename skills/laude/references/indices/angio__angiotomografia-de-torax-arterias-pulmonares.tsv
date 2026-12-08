@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — ARTÉRIAS PULMONARES
 tepcentro	TEP agudo central (artéria pulmonar principal/direita/esquerda)	achado	tepcentroc	2	não	
 tepcentroc	Conclusão — TEP agudo central (PE-RADS 4)	conclusão	tepcentro	1	não	
 teplobo	TEP agudo lobar	achado	teploboc	1	não	
@@ -27,3 +28,78 @@ pseudopulmonarc	Conclusão — pseudoaneurisma de artéria pulmonar	conclusão	p
 pulmonarausente	Interrupção proximal da artéria pulmonar	achado	pulmonarausentec	1	não	
 pulmonarausentec	Conclusão — interrupção proximal da artéria pulmonar	conclusão	pulmonarausente	1	não	
 slingpulmonar	Sling da artéria pulmonar	achado		0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — AORTA TORÁCICA
+aneuascendente	Aneurisma da aorta ascendente	achado	aneuascendentec	2	não	
+aneuascendentec	Conclusão — aneurisma da aorta ascendente	conclusão	aneuascendente	0	não	
+aneudescendente	Aneurisma da aorta torácica descendente	achado	aneudescendentec	4	não	
+aneudescendentec	Conclusão — aneurisma da aorta descendente	conclusão	aneudescendente	0	não	
+aortaulcera	Úlcera aterosclerótica penetrante	achado	aortaulcerac	3	não	
+aortaulcerac	Conclusão — úlcera aterosclerótica penetrante	conclusão	aortaulcera	1	não	
+flapb	Dissecção aórtica Stanford B	achado	flapbc	4	não	
+flapbc	Conclusão — dissecção aórtica Stanford B	conclusão	flapb	2	não	
+flapa	Dissecção aórtica Stanford A	achado	flapac	3	não	
+flapac	Conclusão — dissecção aórtica Stanford A	conclusão	flapa	1	não	
+hematomural	Hematoma intramural da aorta — segmento e medidas a preencher	achado	hematomuralc	3	não	
+hematomuralc	Conclusão — hematoma intramural da aorta	conclusão	hematomural	2	não	
+endopervia	Endoprótese aórtica torácica sem endoleak	achado	endoperviac	4	não	
+endoperviac	Conclusão — endoprótese torácica sem endoleak	conclusão	endopervia	0	não	
+endovaza	Endoleak de endoprótese torácica	achado	endovazac	4	não	
+endovazac	Conclusão — endoleak de endoprótese torácica	conclusão	endovaza	1	não	
+tuboaorta	Enxerto tubular da aorta ascendente	achado		0	não	
+aortatrauma	Lesão aórtica traumática (pseudoaneurisma do istmo)	achado	aortatraumac	1	não	
+aortatraumac	Conclusão — lesão aórtica traumática	conclusão	aortatrauma	0	não	
+coarctacao	Coarctação da aorta	achado	coarctacaoc	2	não	
+coarctacaoc	Conclusão — coarctação da aorta	conclusão	coarctacao	0	não	
+aortitetorax	Aortite (espessamento parietal circunferencial)	achado	aortitetoraxc	2	não	
+aortitetoraxc	Conclusão — aortite	conclusão	aortitetorax	1	não	
+adamkiewicz	Artéria de Adamkiewicz identificada (origem, lado e nível)	achado	adamkiewiczc	3	não	
+adamkiewiczc	Conclusão — artéria de Adamkiewicz identificada	conclusão	adamkiewicz	3	não	
+adamkiewicz2	Artéria de Adamkiewicz não identificada	achado		0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — RAIZ AÓRTICA E VALVA AÓRTICA
+anelaortico	Anel aórtico e via de saída do VE (medidas pré-TAVI, SCCT 2019)	achado		12	não	
+raizaortica	Raiz aórtica e alturas coronarianas (medidas pré-TAVI, SCCT 2019)	achado		9	não	
+coronariabaixa	Óstio coronariano baixo (< 12 mm do anel, risco de oclusão no TAVI)	achado	coronariabaixac	2	não	
+coronariabaixac	Conclusão — óstio coronariano baixo	conclusão	coronariabaixa	1	não	
+calcioaortico	Escore de cálcio da valva aórtica (Agatston, ESC/EACTS 2025)	achado	calcioaorticoc	1	sim	
+calcioaorticoc	Conclusão — escore de cálcio da valva aórtica	conclusão	calcioaortico	1	não	
+calcioanel	Calcificação do anel aórtico e da via de saída do VE	achado	calcioanelc	4	não	
+calcioanelc	Conclusão — calcificação do anel aórtico e da via de saída do VE	conclusão	calcioanel	2	não	
+bicuspide1	Valva aórtica bicúspide tipo fusionado (consenso 2021)	achado	bicuspide1c	3	não	
+bicuspide1c	Conclusão — valva aórtica bicúspide tipo fusionado	conclusão	bicuspide1	1	não	
+bicuspide2	Valva aórtica bicúspide tipo dois seios (consenso 2021)	achado	bicuspide2c	2	não	
+bicuspide2c	Conclusão — valva aórtica bicúspide tipo dois seios	conclusão	bicuspide2	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — ARCO AÓRTICO E VARIANTES
+troncocomum	Tronco comum braquiocefálico-carotídeo	achado		0	não	
+diverticuloductal	Divertículo ductal	achado		0	não	
+lusoriadiverticulo	Subclávia direita aberrante com divertículo de Kommerell	achado	lusoriadiverticuloc	1	não	
+lusoriadiverticuloc	Conclusão — subclávia aberrante com Kommerell	conclusão	lusoriadiverticulo	0	não	
+arcodireito	Arco à direita com subclávia esquerda aberrante	achado	arcodireitoc	1	não	
+arcodireitoc	Conclusão — arco à direita com subclávia esquerda aberrante	conclusão	arcodireito	0	não	
+arcoespelho	Arco à direita com ramificação em espelho	achado	arcoespelhoc	0	não	
+arcoespelhoc	Conclusão — arco à direita em espelho	conclusão	arcoespelho	0	não	
+duploarco	Duplo arco aórtico	achado	duploarcoc	3	não	
+duploarcoc	Conclusão — duplo arco aórtico	conclusão	duploarco	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — VEIAS SISTÊMICAS
+misturacava	Artefato de mistura na veia cava superior	achado		0	não	
+trombocateter	Trombo relacionado a cateter venoso central	achado	trombocateterc	2	não	
+trombocateterc	Conclusão — trombo relacionado a cateter	conclusão	trombocateter	1	não	
+cavaocluida	Obstrução da veia cava superior com colaterais	achado	cavaocluidac	2	sim	
+cavaocluidac	Conclusão — obstrução da veia cava superior	conclusão	cavaocluida	1	não	
+loboazigos	Lobo ázigos	achado		0	não	
+retroaortica	Veia braquiocefálica esquerda retroaórtica	achado		0	não	
+continuacaoazigos	Continuação ázigos da veia cava inferior	achado	continuacaoazigosc	1	não	
+continuacaoazigosc	Conclusão — continuação ázigos da veia cava inferior	conclusão	continuacaoazigos	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — VEIAS PULMONARES
+veiaspulmonares1	Veias pulmonares normais, com diâmetros ostiais (pré-ablação)	achado	veiaspulmonares1c	8	não	
+veiaspulmonares1c	Conclusão — veias pulmonares sem variações	conclusão	veiaspulmonares1	0	não	
+troncovenoso	Tronco comum das veias pulmonares esquerdas	achado		0	não	
+veiamedia	Veia pulmonar média direita acessória	achado		0	não	
+drenagemesquerda	Drenagem venosa anômala parcial esquerda (veia vertical)	achado	drenagemesquerdac	0	não	
+drenagemesquerdac	Conclusão — drenagem venosa anômala parcial esquerda	conclusão	drenagemesquerda	0	não	
+drenagemdireita	Drenagem venosa anômala parcial direita (VCS)	achado	drenagemdireitac	0	não	
+drenagemdireitac	Conclusão — drenagem venosa anômala parcial direita	conclusão	drenagemdireita	0	não	
+cimitarra	Síndrome da cimitarra	achado	cimitarrac	0	não	
+cimitarrac	Conclusão — síndrome da cimitarra	conclusão	cimitarra	0	não	
+estenoseveia	Estenose de veia pulmonar	achado	estenoseveiac	4	não	
+estenoseveiac	Conclusão — estenose de veia pulmonar	conclusão	estenoseveia	2	não	
+troncodireito	Tronco comum das veias pulmonares direitas	achado		0	não	

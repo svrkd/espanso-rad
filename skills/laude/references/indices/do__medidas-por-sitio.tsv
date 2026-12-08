@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: MEDIDAS POR SÍTIO
 dolombar	Densitometria — coluna lombar L1-L4, T-score e Z-score	achado		3	sim	
 doseg	Densitometria — coluna lombar, segmento após exclusão, T-score e Z-score	achado		5	sim	
 docolo	Densitometria — colo femoral, T-score e Z-score	achado		3	sim	
@@ -9,3 +10,28 @@ dosegz	Densitometria — coluna lombar, segmento após exclusão, só Z-score	ac
 docoloz	Densitometria — colo femoral, só Z-score	achado		2	sim	
 doquadrilz	Densitometria — quadril total, só Z-score	achado		2	sim	
 doradioz	Densitometria — rádio 33%, só Z-score	achado		2	sim	
+# SEÇÃO: CLASSIFICAÇÃO (CONCLUSÃO)
+donormal	Densitometria — densidade mineral óssea normal (OMS)	achado		0	não	
+dopenia	Densitometria — baixa massa óssea / osteopenia (OMS)	achado		0	não	
+doporose	Densitometria — osteoporose (OMS)	achado		0	não	
+dograve	Densitometria — osteoporose grave/estabelecida, com fratura por fragilidade (OMS)	achado		0	não	
+doznormal	Densitometria — Z-score dentro da faixa esperada para a idade (ISCD)	achado		0	não	
+dozbaixa	Densitometria — Z-score abaixo da faixa esperada para a idade (ISCD)	achado		0	não	
+# SEÇÃO: EXCLUSÕES E SÍTIOS ALTERNATIVOS
+dofratura	Densitometria — vértebra excluída, possível fratura	achado		1	não	
+dodegen	Densitometria — vértebra excluída, alterações degenerativas	achado		1	não	
+dosequela	Densitometria — vértebra excluída, alterações sequelares	achado		1	sim	
+dometal	Densitometria — vértebra excluída, material de síntese metálico	achado		1	não	
+doartefato	Densitometria — vértebra excluída, artefato de sobreposição	achado		1	sim	
+dodif	Densitometria — vértebra excluída, diferença de T-score > 1,0 (ISCD)	achado		1	não	
+dosemcoluna	Densitometria — coluna lombar desconsiderada, menos de duas vértebras (ISCD)	achado		0	não	
+doprotese	Densitometria — quadril não analisado, prótese/material metálico	achado		0	sim	
+doantebraco	Densitometria — indicação do rádio 33%	achado		0	sim	
+# SEÇÃO: COMPARAÇÃO COM EXAME ANTERIOR
+doaumento	Densitometria — aumento significativo da DMO	achado	doaumentoc	4	sim	
+doaumentoc	Densitometria — aumento significativo da DMO (conclusão)	conclusão	doaumento	0	sim	
+doreducao	Densitometria — redução significativa da DMO	achado	doreducaoc	4	sim	
+doreducaoc	Densitometria — redução significativa da DMO (conclusão)	conclusão	doreducao	0	sim	
+doestavel	Densitometria — DMO sem variação significativa	achado	doestavelc	2	sim	
+doestavelc	Densitometria — DMO sem variação significativa (conclusão)	conclusão	doestavel	0	não	
+docalib	Densitometria — exame anterior sem calibração cruzada	achado		0	não	

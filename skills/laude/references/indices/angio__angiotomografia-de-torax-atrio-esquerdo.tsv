@@ -1,7 +1,89 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — ÁTRIO ESQUERDO
 auriculanl	Apêndice atrial esquerdo sem falhas de enchimento	achado		0	não	
 auriculafluxo	Falha de enchimento do apêndice atrial esquerdo que some na fase tardia (estase)	achado	auriculafluxoc	0	não	
 auriculafluxoc	Conclusão — estase de fluxo no apêndice atrial esquerdo	conclusão	auriculafluxo	0	não	
 auriculatrombo	Trombo no apêndice atrial esquerdo (persiste na fase tardia)	achado	auriculatromboc	2	não	
 auriculatromboc	Conclusão — trombo no apêndice atrial esquerdo	conclusão	auriculatrombo	0	não	
 esofagoatrio	Relação do esôfago com a parede posterior do átrio esquerdo (pré-ablação)	achado		1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — CIRCULAÇÃO SISTÊMICA PULMONAR
+bronquicas	Hipertrofia das artérias brônquicas	achado	bronquicasc	3	não	
+bronquicasc	Conclusão — hipertrofia das artérias brônquicas	conclusão	bronquicas	0	não	
+sequestropulmonar	Sequestro pulmonar	achado	sequestropulmonarc	5	não	
+sequestropulmonarc	Conclusão — sequestro pulmonar	conclusão	sequestropulmonar	3	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — ASPECTO NORMAL
+angioarterialnl	Artérias intracranianas normais (angio-TC)	achado	angioarterialnlc	0	não	
+angioarterialnlc	Conclusão — angio-TC arterial encefálica normal	conclusão	angioarterialnl	0	não	
+angiovenosanl	Seios durais e veias encefálicas normais (angio-TC venosa)	achado	angiovenosanlc	0	não	
+angiovenosanlc	Conclusão — angio-TC venosa encefálica normal	conclusão	angiovenosanl	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — ANEURISMAS
+aneusacular	Aneurisma sacular intracraniano (não roto)	achado	aneusacularc	6	não	
+aneusacularc	Conclusão — aneurisma sacular intracraniano	conclusão	aneusacular	1	não	
+aneuroto	Aneurisma sacular lobulado com HSA (provável fonte)	achado	aneurotoc	6	não	
+aneurotoc	Conclusão — aneurisma como provável fonte da HSA	conclusão	aneuroto	1	não	
+aneugigante	Aneurisma gigante parcialmente trombosado (≥ 2,5 cm)	achado	aneugigantec	5	não	
+aneugigantec	Conclusão — aneurisma gigante parcialmente trombosado	conclusão	aneugigante	1	não	
+dolicobasilar	Dolicoectasia vertebrobasilar (critérios de Smoker)	achado	dolicobasilarc	3	não	
+dolicobasilarc	Conclusão — dolicoectasia vertebrobasilar	conclusão	dolicobasilar	0	não	
+aneumicotico	Aneurisma infeccioso (micótico) de ramo distal	achado	aneumicoticoc	3	não	
+aneumicoticoc	Conclusão — aneurisma infeccioso (micótico)	conclusão	aneumicotico	1	não	
+clipeaneurisma	Aneurisma clipado (artefato limitando o colo)	achado	clipeaneurismac	1	não	
+clipeaneurismac	Conclusão — aneurisma clipado	conclusão	clipeaneurisma	1	não	
+aneuembolizado	Aneurisma embolizado com molas (artefato)	achado	aneuembolizadoc	1	não	
+aneuembolizadoc	Conclusão — aneurisma embolizado	conclusão	aneuembolizado	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — OCLUSÃO E ESTENOSE ARTERIAL
+oclusaom1	Oclusão do segmento M1 com colaterais (escore de Tan)	achado	oclusaom1c	4	não	
+oclusaom1c	Conclusão — oclusão de M1 (escore de colaterais de Tan)	conclusão	oclusaom1	2	não	
+oclusaom2	Oclusão de ramo M2	achado	oclusaom2c	2	não	
+oclusaom2c	Conclusão — oclusão de ramo M2	conclusão	oclusaom2	2	não	
+carotidat	Oclusão em T da carótida interna terminal	achado	carotidatc	1	não	
+carotidatc	Conclusão — oclusão em T da carótida interna	conclusão	carotidat	1	não	
+oclusaobasilar	Oclusão da artéria basilar	achado	oclusaobasilarc	2	não	
+oclusaobasilarc	Conclusão — oclusão da artéria basilar	conclusão	oclusaobasilar	1	não	
+estenosewasid	Estenose aterosclerótica intracraniana (método WASID)	achado	estenosewasidc	5	não	
+estenosewasidc	Conclusão — estenose aterosclerótica intracraniana	conclusão	estenosewasid	3	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — VASCULOPATIAS
+espasmohsa	Vasoespasmo após hemorragia subaracnoide	achado	espasmohsac	5	não	
+espasmohsac	Conclusão — vasoespasmo	conclusão	espasmohsa	1	não	
+vasoconstricao	Síndrome de vasoconstrição cerebral reversível (SVCR)	achado	vasoconstricaoc	1	não	
+vasoconstricaoc	Conclusão — SVCR	conclusão	vasoconstricao	0	não	
+fumaca	Padrão moyamoya	achado	fumacac	1	não	
+fumacac	Conclusão — padrão moyamoya	conclusão	fumaca	1	não	
+flapintra	Dissecção arterial intracraniana	achado	flapintrac	3	não	
+flapintrac	Conclusão — dissecção arterial intracraniana	conclusão	flapintra	2	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — VARIANTES ANATÔMICAS
+cerebralfetal	Origem fetal da artéria cerebral posterior	achado		1	não	
+a1hipo	Hipoplasia do segmento A1	achado		1	não	
+infundibulo	Infundíbulo da artéria comunicante posterior	achado		2	não	
+trigeminalpersistente	Artéria trigeminal persistente (Saltzman I)	achado	trigeminalpersistentec	2	não	
+trigeminalpersistentec	Conclusão — artéria trigeminal persistente	conclusão	trigeminalpersistente	1	não	
+basilarfenestrada	Fenestração da artéria basilar	achado		0	não	
+vertebralfina	Hipoplasia da artéria vertebral intracraniana	achado		2	não	
+vertebralpica	Artéria vertebral terminando na PICA	achado		1	não	
+anteriorazigos	Artéria cerebral anterior ázigos	achado		0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — MALFORMAÇÕES E FÍSTULAS
+mavcerebro	Malformação arteriovenosa encefálica (Spetzler-Martin)	achado	mavcerebroc	5	não	
+mavcerebroc	Conclusão — MAV encefálica (Spetzler-Martin)	conclusão	mavcerebro	2	não	
+fistuladural	Fístula arteriovenosa dural	achado	fistuladuralc	2	não	
+fistuladuralc	Conclusão — fístula arteriovenosa dural	conclusão	fistuladural	1	não	
+carotidocavernosa	Fístula carótido-cavernosa	achado	carotidocavernosac	3	não	
+carotidocavernosac	Conclusão — fístula carótido-cavernosa	conclusão	carotidocavernosa	1	não	
+caputmedusa	Anomalia venosa do desenvolvimento (cabeça de medusa)	achado		2	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — VEIAS E SEIOS DURAIS
+seiotrombosado	Trombose de seio dural	achado	seiotrombosadoc	2	não	
+seiotrombosadoc	Conclusão — trombose de seio dural	conclusão	seiotrombosado	2	não	
+veiacortical	Trombose de veia cortical	achado	veiacorticalc	1	não	
+veiacorticalc	Conclusão — trombose de veia cortical	conclusão	veiacortical	1	não	
+venosaprofunda	Trombose do sistema venoso profundo	achado	venosaprofundac	0	não	
+venosaprofundac	Conclusão — trombose do sistema venoso profundo	conclusão	venosaprofunda	0	não	
+transversofino	Hipoplasia do seio transverso (variante)	achado		1	não	
+seiosestreitos	Estenose bilateral dos seios transversos	achado	seiosestreitosc	0	não	
+seiosestreitosc	Conclusão — estenose bilateral dos seios transversos	conclusão	seiosestreitos	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA ENCEFÁLICA — HEMORRAGIA
+spotsign	Sinal do ponto (spot sign) no hematoma	achado	spotsignc	1	não	
+spotsignc	Conclusão — sinal do ponto (spot sign)	conclusão	spotsign	1	não	
+perimesencefalica	HSA perimesencefálica sem aneurisma à angio-TC	achado	perimesencefalicac	0	não	
+perimesencefalicac	Conclusão — HSA perimesencefálica sem aneurisma	conclusão	perimesencefalica	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE ABDOME — ASPECTO NORMAL
+angioabd1	Aorta abdominal e ramos normais (angio-TC)	achado	angioabd1c	0	não	
+angioabd1c	Conclusão — angio-TC de aorta abdominal normal	conclusão	angioabd1	0	não	

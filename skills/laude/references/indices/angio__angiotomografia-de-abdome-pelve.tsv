@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: ANGIOTOMOGRAFIA DE ABDOME — PELVE
 uterinas1	Artéria uterina: origem e trajeto (planejamento de embolização)	achado		4	não	
 ovarianamioma	Artéria ovariana hipertrófica nutrindo leiomioma (colateral à uterina)	achado	ovarianamiomac	3	não	
 ovarianamiomac	Conclusão — artéria ovariana nutrindo leiomioma	conclusão	ovarianamioma	1	não	
@@ -11,3 +12,85 @@ sangramentopelvicoc	Conclusão — sangramento arterial ativo na pelve	conclusã
 pseudopelvico	Pseudoaneurisma de ramo da artéria ilíaca interna	achado	pseudopelvicoc	3	não	
 pseudopelvicoc	Conclusão — pseudoaneurisma de ramo da ilíaca interna	conclusão	pseudopelvico	2	não	
 coronamortis	Corona mortis (artéria obturatória da epigástrica inferior ou ilíaca externa)	achado		2	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE ABDOME — PAREDE ABDOMINAL
+perfurantes1	Artérias epigástricas inferiores profundas: ramificação (Moon e Taylor I a III)	achado		2	não	
+perfurantes2	Perfurante dominante da epigástrica inferior profunda (mapeamento DIEP)	achado	perfurantes2c	7	não	
+perfurantes2c	Conclusão — perfurante dominante (mapeamento DIEP)	conclusão	perfurantes2	2	não	
+epigastricasuperficial	Artéria e veia epigástricas superficiais inferiores	achado		3	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ASPECTO NORMAL
+angiommii1	Artérias dos membros inferiores normais (angio-TC)	achado	angiommii1c	0	não	
+angiommii1c	Conclusão — angio-TC de membros inferiores normal	conclusão	angiommii1	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ESTENOSE E OCLUSÃO
+placasdifusas	Ateromatose difusa sem estenose significativa	achado	placasdifusasc	1	não	
+placasdifusasc	Conclusão — ateromatose difusa sem estenose significativa	conclusão	placasdifusas	1	não	
+estenoseleve	Estenose não significativa (redução luminal < 50%)	achado	estenoselevec	4	não	
+estenoselevec	Conclusão — estenose não significativa	conclusão	estenoseleve	1	não	
+estenosesignificativa	Estenose significativa (redução luminal ≥ 50%)	achado	estenosesignificativac	5	não	
+estenosesignificativac	Conclusão — estenose significativa	conclusão	estenosesignificativa	1	não	
+oclusaosegmentar	Oclusão arterial segmentar com reenchimento distal	achado	oclusaosegmentarc	5	não	
+oclusaosegmentarc	Conclusão — oclusão arterial segmentar	conclusão	oclusaosegmentar	1	não	
+oclusaofemoral	Oclusão da femoral superficial com reenchimento da poplítea	achado	oclusaofemoralc	4	não	
+oclusaofemoralc	Conclusão — oclusão da femoral superficial	conclusão	oclusaofemoral	1	não	
+vasounico	Escoamento distal por vaso único	achado	vasounicoc	3	não	
+vasounicoc	Conclusão — escoamento distal por vaso único	conclusão	vasounico	2	não	
+calciolimita	Calcificação parietal extensa limitando a graduação de estenose	achado		1	não	
+emboloarterial	Oclusão embólica aguda	achado	emboloarterialc	3	não	
+emboloarterialc	Conclusão — oclusão embólica aguda	conclusão	emboloarterial	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ANEURISMAS
+aneupopliteo	Aneurisma da artéria poplítea pérvio (SVS 2021: reparo se ≥ 2,0 cm)	achado	aneupopliteoc	8	não	
+aneupopliteoc	Conclusão — aneurisma da artéria poplítea	conclusão	aneupopliteo	2	não	
+aneupopliteo2	Aneurisma da artéria poplítea trombosado, com oclusões distais	achado	aneupopliteo2c	4	não	
+aneupopliteo2c	Conclusão — aneurisma da artéria poplítea trombosado	conclusão	aneupopliteo2	2	não	
+aneufemoral	Aneurisma da artéria femoral comum (Cutler I, II)	achado	aneufemoralc	8	não	
+aneufemoralc	Conclusão — aneurisma da femoral comum (Cutler)	conclusão	aneufemoral	2	não	
+pseudofemoral	Pseudoaneurisma da artéria femoral (pós-punção)	achado	pseudofemoralc	5	não	
+pseudofemoralc	Conclusão — pseudoaneurisma da artéria femoral	conclusão	pseudofemoral	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ENXERTO E STENT
+pontepervia	Enxerto de derivação (ponte) pérvio	achado	ponteperviac	4	não	
+ponteperviac	Conclusão — enxerto de derivação pérvio	conclusão	pontepervia	1	não	
+ponteestenose	Estenose de enxerto de derivação (ponte)	achado	ponteestenosec	4	não	
+ponteestenosec	Conclusão — estenose de enxerto de derivação	conclusão	ponteestenose	2	não	
+ponteocluida	Oclusão de enxerto de derivação (ponte)	achado	ponteocluidac	2	não	
+ponteocluidac	Conclusão — oclusão de enxerto de derivação	conclusão	ponteocluida	1	não	
+pontepseudo	Pseudoaneurisma anastomótico de enxerto	achado	pontepseudoc	4	não	
+pontepseudoc	Conclusão — pseudoaneurisma anastomótico	conclusão	pontepseudo	2	não	
+ponteinfectada	Infecção de enxerto de derivação periférico	achado	ponteinfectadac	2	não	
+ponteinfectadac	Conclusão — infecção de enxerto de derivação	conclusão	ponteinfectada	1	não	
+stentpervio	Stent arterial pérvio	achado		3	não	
+stentperviac	Conclusão — stent arterial pérvio	achado		1	não	
+stentestenose	Reestenose intra-stent	achado	stentestenosec	3	não	
+stentestenosec	Conclusão — reestenose intra-stent	conclusão	stentestenose	1	não	
+stentocluido	Oclusão de stent arterial	achado	stentocluidoc	2	não	
+stentocluidoc	Conclusão — oclusão de stent arterial	conclusão	stentocluido	1	não	
+stentfratura	Fratura de stent arterial	achado	stentfraturac	4	não	
+stentfraturac	Conclusão — fratura de stent arterial	conclusão	stentfratura	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — DISSECÇÃO E TRAUMA
+flapiliaca	Dissecção das artérias ilíacas e femorais	achado	flapiliacac	6	não	
+flapiliacac	Conclusão — dissecção ilíaca e femoral	conclusão	flapiliaca	1	não	
+traumaoclusao	Lesão arterial traumática com oclusão	achado	traumaoclusaoc	5	não	
+traumaoclusaoc	Conclusão — lesão arterial traumática com oclusão	conclusão	traumaoclusao	1	não	
+traumaflap	Lesão intimal traumática sem oclusão	achado	traumaflapc	3	não	
+traumaflapc	Conclusão — lesão intimal traumática	conclusão	traumaflap	1	não	
+espasmoarterial	Afilamento arterial difuso, podendo corresponder a vasoespasmo	achado	espasmoarterialc	3	não	
+espasmoarterialc	Conclusão — afilamento arterial, provável vasoespasmo	conclusão	espasmoarterial	1	não	
+fistulaav	Fístula arteriovenosa (traumática ou iatrogênica)	achado	fistulaavc	3	não	
+fistulaavc	Conclusão — fístula arteriovenosa	conclusão	fistulaav	2	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — COMPRESSÃO E VASCULOPATIAS
+aprisionapoplitea	Aprisionamento da artéria poplítea (tipo I, desvio medial)	achado	aprisionapopliteac	2	não	
+aprisionapopliteac	Conclusão — aprisionamento da artéria poplítea (tipos I a VI)	conclusão	aprisionapoplitea	2	não	
+cisticaadventicial	Doença cística adventicial da artéria poplítea	achado	cisticaadventicialc	5	não	
+cisticaadventicialc	Conclusão — doença cística adventicial	conclusão	cisticaadventicial	1	não	
+sacarolhas	Colaterais em saca-rolhas (padrão de Buerger)	achado	sacarolhasc	1	não	
+sacarolhasc	Conclusão — padrão sugestivo de tromboangeíte obliterante	conclusão	sacarolhas	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — VARIANTES ANATÔMICAS
+ciaticapersistente	Artéria isquiática persistente (Pillet-Gauffre 1 a 5)	achado	ciaticapersistentec	3	não	
+ciaticapersistentec	Conclusão — artéria isquiática persistente (Pillet-Gauffre)	conclusão	ciaticapersistente	2	não	
+tibialalta	Origem alta da tibial anterior (Kim IIA1, IIA2)	achado		3	não	
+trifurcacao	Trifurcação verdadeira da poplítea (Kim IB)	achado		1	não	
+fibularmagna	Artéria fibular dominante (Kim IIIA, IIIB, IIIC)	achado		3	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — VEIAS
+tvpmembro	Trombose venosa profunda aguda (fase venosa)	achado	tvpmembroc	3	não	
+tvpmembroc	Conclusão — trombose venosa profunda aguda	conclusão	tvpmembro	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ASPECTO NORMAL
+angiommss1	Artérias do membro superior normais (angio-TC)	achado	angiommss1c	1	não	
+angiommss1c	Conclusão — angio-TC de membro superior normal	conclusão	angiommss1	1	não	

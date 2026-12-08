@@ -1,6 +1,68 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d)
 mgcompa	Mama (composição a): predominantemente adiposas	achado		0	não	
 mgcompb	Mama (composição b): densidades fibroglandulares esparsas	achado		0	não	
 mgcompc	Mama (composição c): heterogeneamente densas	achado		0	não	
 mgcompd	Mama (composição d): extremamente densas	achado		0	não	
 fibro	As mamas apresentam densidades fibroglandulares difusas	achado		0	não	
+# SEÇÃO: MASSAS
+mgn1	Mama (massa): massa de aspecto benigno (oval, circunscrita, isodensa) (achado descritivo)	achado	mgn1c	3	sim	
+mgn1c	Mama (massa): massa de aspecto benigno	conclusão	mgn1	0	sim	
+mgn2	Mama (massa): massa provavelmente benigna (oval/redonda, circunscrita) (achado descritivo)	achado	mgn2c	3	sim	
+mgn2c	Mama (massa): massa provavelmente benigna	conclusão	mgn2	0	sim	
+mgn3	Mama (massa): massa suspeita (irregular, espiculada, alta densidade) (achado descritivo)	achado	mgn3c	3	sim	
+mgn3c	Mama (massa): massa de características suspeitas	conclusão	mgn3	0	sim	
+mgn4	Mama (massa): massa contendo gordura (hamartoma/linfonodo/cisto oleoso)	achado		2	sim	
+mgns	Mama (massas): múltiplas massas circunscritas bilaterais (padrão benigno) (achado descritivo)	achado	mgnsc	0	não	
+mgnsc	Mama (massas): múltiplas massas circunscritas bilaterais (padrão benigno)	conclusão	mgns	0	não	
+mgnt	Mama (massa): template parametrizado de massa (forma/margem/densidade)	achado		3	sim	
+# SEÇÃO: CALCIFICAÇÕES
+mgk1	Mama (calcificações): redondas isoladas difusas (benignas)	achado		0	não	
+mgk2	Mama (calcificações): vasculares (benignas)	achado		0	não	
+mgk3	Mama (calcificações): grosseiras em pipoca (fibroadenoma)	achado		1	sim	
+mgk4	Mama (calcificações): em bastão/secretórias (benignas)	achado		0	não	
+mgk5	Mama (calcificações): distróficas (benignas)	achado		1	sim	
+mgk6	Mama (calcificações): leite de cálcio (benignas)	achado		0	não	
+mgk7	Mama (calcificações): cutâneas (benignas)	achado		0	não	
+mgk8	Mama (calcificações): finas pleomórficas agrupadas (suspeitas) (achado descritivo)	achado	mgk8c	2	sim	
+mgk8c	Mama (calcificações): finas pleomórficas agrupadas (suspeitas)	conclusão	mgk8	0	sim	
+mgk9	Mama (calcificações): finas lineares/ramificadas segmentares (suspeitas) (achado descritivo)	achado	mgk9c	1	sim	
+mgk9c	Mama (calcificações): finas lineares/ramificadas segmentares (suspeitas)	conclusão	mgk9	0	sim	
+mgk10	Mama (calcificações): amorfas agrupadas (suspeitas) (achado descritivo)	achado	mgk10c	2	sim	
+mgk10c	Mama (calcificações): amorfas agrupadas (suspeitas)	conclusão	mgk10	0	sim	
+mgk11	Mama (calcificações): grosseiras heterogêneas (achado descritivo)	achado		1	sim	
+mgkt	Mama (calcificações): template parametrizado (morfologia/distribuição)	achado		1	sim	
+# SEÇÃO: ASSIMETRIAS
+mga1	Mama (assimetria): assimetria (uma única incidência)	achado		1	sim	
+mga2	Mama (assimetria): assimetria global	achado		0	sim	
+mga3	Mama (assimetria): assimetria focal (achado descritivo)	achado	mga3c	1	sim	
+mga3c	Mama (assimetria): assimetria focal	conclusão	mga3	0	sim	
+mga4	Mama (assimetria): assimetria em desenvolvimento (suspeita) (achado descritivo)	achado	mga4c	1	sim	
+mga4c	Mama (assimetria): assimetria em desenvolvimento (suspeita)	conclusão	mga4	0	sim	
+# SEÇÃO: DISTORÇÃO ARQUITETURAL
+mgda1	Mama (distorção arquitetural): (achado descritivo)	achado	mgda1c	1	sim	
+mgda1c	Mama (distorção arquitetural): achado suspeito	conclusão	mgda1	0	sim	
+# SEÇÃO: ACHADOS ASSOCIADOS
+mgaf1	Mama (achado associado): retração cutânea	achado		1	sim	
+mgaf2	Mama (achado associado): retração papilar	achado		0	sim	
+mgaf3	Mama (achado associado): espessamento cutâneo	achado		1	sim	
+mgaf4	Mama (achado associado): espessamento trabecular	achado		0	sim	
+mgaf5	Mama (achado associado): linfonodo axilar de aspecto suspeito (achado descritivo)	achado	mgaf5c	0	sim	
+mgaf5c	Mama (achado associado): linfonodo axilar de aspecto suspeito	conclusão	mgaf5	0	sim	
+mgaf6	Mama (achado associado): ducto solitário dilatado	achado		0	sim	
+# SEÇÃO: CASOS ESPECIAIS
+mgli	Mama (caso especial): linfonodo intramamário	achado		1	sim	
+mges1	Mama (caso especial): esteatonecrose / cisto oleoso	achado		1	sim	
+mges2	Mama (caso especial): correlato mamográfico de cisto	achado		1	sim	
+# SEÇÃO: CATEGORIAS BI-RADS E CONDUTA
+mgb0	BI-RADS 0: avaliação incompleta	achado		0	não	
+mgb1	BI-RADS 1: negativo	achado		0	não	
+mgb2	BI-RADS 2: achado benigno	achado		0	não	
+mgb3	BI-RADS 3: provavelmente benigno	achado		0	não	
+mgb4	BI-RADS 4: suspeito	achado		0	não	
+mgb5	BI-RADS 5: altamente sugestivo de malignidade	achado		0	não	
+mgb6	BI-RADS 6: malignidade comprovada por biópsia	achado		0	não	
+mgcond1	Mama (conduta): controle periódico de rotina	achado		0	não	
+mgcond2	Mama (conduta): controle em intervalo reduzido	achado		0	não	
+mgcond3	Mama (conduta): complementação ecográfica	achado		0	não	
+mgcond4	Mama (conduta): estudo histopatológico	achado		0	não	

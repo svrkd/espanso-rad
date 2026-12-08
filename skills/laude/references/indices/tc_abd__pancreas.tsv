@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: PÂNCREAS
 pancreatitesulco1	Pancreatite crônica agudizada do sulco duodenopancreático	achado		2	sim	
 pancreatiteenfisematosa1	Pancreatite enfisematosa	achado		0	sim	
 pancreatitecronica1	Pancreatite crônica reagudizada com IPMN e dilatação do colédoco	achado		0	sim	
@@ -63,3 +64,23 @@ pseudocisto1	Pseudocisto pancreático, mais de 4 semanas (Atlanta revisada)	acha
 colecaonecrotica	Coleção necrótica aguda, menos de 4 semanas (Atlanta revisada)	achado		2	não	
 necroseencapsulada2	Necrose encapsulada, mais de 4 semanas (Atlanta revisada)	achado		2	não	
 necroseinfectada	Necrose pancreática infectada, gás na coleção (Atlanta revisada)	achado		2	não	
+# SEÇÃO: ADRENAIS
+massaadrenal1	Massa adrenal esquerda com nódulos adrenais bilaterais	achado	massaadrenal1c	4	não	
+massaadrenal1c	Conclusão — massa e nódulos adrenais (doença metastática?)	conclusão	massaadrenal1	0	não	
+massaadrenal2	Massa adrenal direita com protocolo de washout	achado	massaadrenal2c	6	sim	
+massaadrenal2c	Conclusão — massa adrenal indeterminada estável	conclusão	massaadrenal2	0	não	
+massaadrenal3	Massa adrenal rota com hematoma retroperitoneal	achado		3	não	
+massaadrenal4	Massas adrenais bilaterais com linfonodomegalias	achado		3	não	
+adenomaadrenal	Adenoma adrenal com washout característico	achado		6	não	
+# SEÇÃO: BAÇO
+infartoesplenico1	Infarto esplênico do polo inferior	achado		0	sim	
+infartoesplenico2	Infartos esplênico e renais cuneiformes	achado	infartoesplenico2c	0	sim	
+infartoesplenico2c	Conclusão — áreas de isquemia/infarto esplênico e renal	conclusão	infartoesplenico2	0	sim	
+traumaesplenico5	Trauma esplênico AAST grau V	achado		0	não	
+infartoesplenico3	Infarto esplênico com esplenomegalia	achado		1	não	
+traumaesplenico1	Hematoma subcapsular esplênico AAST grau I	achado		0	sim	
+linfangiomaesplenico	Linfangioma esplênico	achado		1	não	
+infartoesplenico4	Infarto esplênico com esplenomegalia (polo inferior)	achado		0	não	
+traumaesplenico4	Laceração esplênica AAST grau IV com sangramento ativo	achado		0	sim	
+esplenomegaliahomogenea	Esplenomegalia homogênea — sem medida	achado		0	não	
+abscessoesplenico	Abscesso esplênico	achado		0	não	

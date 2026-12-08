@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — DESFILADEIRO TORÁCICO
 desfiladeiro1	Desfiladeiro torácico sem compressão vascular (adução e abdução)	achado	desfiladeiro1c	1	não	
 desfiladeiro1c	Conclusão — desfiladeiro torácico sem compressão vascular	conclusão	desfiladeiro1	1	não	
 desfiladeiro2	Compressão arterial dinâmica na abdução, sem lesão arterial	achado	desfiladeiro2c	4	não	
@@ -11,3 +12,83 @@ tvpesforco	Trombose venosa axilossubclávia de esforço (Paget-Schroetter)	achad
 tvpesforcoc	Conclusão — trombose venosa axilossubclávia de esforço	conclusão	tvpesforco	1	não	
 costelacervical	Costela cervical em relação com a artéria subclávia	achado	costelacervicalc	3	não	
 costelacervicalc	Conclusão — costela cervical	conclusão	costelacervical	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ESTENOSE E OCLUSÃO
+roubosubclavio	Estenose proximal da subclávia (roubo a confirmar ao Doppler)	achado	roubosubclavioc	3	não	
+roubosubclavioc	Conclusão — estenose proximal da subclávia	conclusão	roubosubclavio	1	não	
+roubosubclavio2	Oclusão proximal da subclávia (roubo a confirmar ao Doppler)	achado	roubosubclavio2c	2	não	
+roubosubclavio2c	Conclusão — oclusão proximal da subclávia	conclusão	roubosubclavio2	1	não	
+oclusaodigital	Oclusões de artérias digitais da mão	achado	oclusaodigitalc	3	não	
+oclusaodigitalc	Conclusão — oclusões de artérias digitais	conclusão	oclusaodigital	2	não	
+martelohipotenar	Síndrome do martelo hipotenar (artéria ulnar junto ao hâmulo do hamato)	achado	martelohipotenarc	4	não	
+martelohipotenarc	Conclusão — síndrome do martelo hipotenar	conclusão	martelohipotenar	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ANEURISMAS
+aneusubclavia	Aneurisma da artéria subclávia ou axilar	achado	aneusubclaviac	7	não	
+aneusubclaviac	Conclusão — aneurisma da artéria subclávia ou axilar	conclusão	aneusubclavia	2	não	
+pseudobraquial	Pseudoaneurisma da artéria braquial ou radial (pós-punção)	achado	pseudobraquialc	5	não	
+pseudobraquialc	Conclusão — pseudoaneurisma da artéria braquial ou radial	conclusão	pseudobraquial	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — VASCULITE
+arteritesubclavia	Arterite de grandes vasos (ACR/EULAR 2022: Takayasu ≤ 60 anos, células gigantes ≥ 50 anos)	achado	arteritesubclaviac	4	não	
+arteritesubclaviac	Conclusão — arterite de grandes vasos	conclusão	arteritesubclavia	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ACESSO PARA HEMODIÁLISE
+dialisepervia	Fístula arteriovenosa para hemodiálise pérvia	achado	dialiseperviac	4	não	
+dialiseperviac	Conclusão — fístula arteriovenosa pérvia	conclusão	dialisepervia	1	não	
+dialiseestenose	Estenose de fístula arteriovenosa (KDOQI 2019: tratar só com ≥ 50% e alteração clínica)	achado	dialiseestenosec	6	não	
+dialiseestenosec	Conclusão — estenose de fístula arteriovenosa	conclusão	dialiseestenose	2	não	
+dialisetrombosada	Trombose de fístula arteriovenosa	achado	dialisetrombosadac	2	não	
+dialisetrombosadac	Conclusão — trombose de fístula arteriovenosa	conclusão	dialisetrombosada	1	não	
+dialiseaneurisma	Dilatação aneurismática da veia de drenagem da fístula	achado	dialiseaneurismac	4	não	
+dialiseaneurismac	Conclusão — aneurisma da veia de drenagem da fístula	conclusão	dialiseaneurisma	1	não	
+dialisepseudo	Pseudoaneurisma de fístula arteriovenosa (sítio de punção)	achado	dialisepseudoc	4	não	
+dialisepseudoc	Conclusão — pseudoaneurisma de fístula arteriovenosa	conclusão	dialisepseudo	1	não	
+veiacentral	Estenose venosa central	achado	veiacentralc	4	não	
+veiacentralc	Conclusão — estenose venosa central	conclusão	veiacentral	1	não	
+veiacentral2	Oclusão venosa central	achado	veiacentral2c	3	não	
+veiacentral2c	Conclusão — oclusão venosa central	conclusão	veiacentral2	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — VARIANTES ANATÔMICAS
+radialalta	Origem alta da artéria radial	achado		3	não	
+medianapersistente	Artéria mediana persistente	achado		2	não	
+arcoincompleto	Arco palmar superficial incompleto (Coleman e Anson, grupo II)	achado		1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA CERVICAL — ASPECTO NORMAL
+angiocervical1	Artérias cervicais normais (angio-TC)	achado	angiocervical1c	0	não	
+angiocervical1c	Conclusão — angio-TC cervical normal	conclusão	angiocervical1	0	não	
+# SEÇÃO: ANGIOTOMOGRAFIA CERVICAL — ESTENOSE E OCLUSÃO CAROTÍDEA
+nascet1	Placa carotídea com estenose inferior a 50% (NASCET)	achado	nascet1c	6	não	
+nascet1c	Conclusão — estenose carotídea inferior a 50%	conclusão	nascet1	1	não	
+nascet2	Estenose carotídea moderada (redução luminal de 50 a 69%, NASCET)	achado	nascet2c	6	não	
+nascet2c	Conclusão — estenose carotídea moderada	conclusão	nascet2	1	não	
+nascet3	Estenose carotídea acentuada (redução luminal de 70 a 99%, NASCET), sem quase oclusão	achado	nascet3c	6	não	
+nascet3c	Conclusão — estenose carotídea acentuada	conclusão	nascet3	1	não	
+quaseoclusao1	Quase oclusão carotídea sem colapso completo (NASCET não se aplica)	achado	quaseoclusao1c	5	não	
+quaseoclusao1c	Conclusão — quase oclusão carotídea sem colapso completo	conclusão	quaseoclusao1	1	não	
+quaseoclusao2	Quase oclusão carotídea com colapso completo (sinal do barbante)	achado	quaseoclusao2c	3	não	
+quaseoclusao2c	Conclusão — quase oclusão carotídea com colapso completo	conclusão	quaseoclusao2	1	não	
+oclusaocarotida	Oclusão da artéria carótida interna cervical	achado	oclusaocarotidac	3	não	
+oclusaocarotidac	Conclusão — oclusão da artéria carótida interna	conclusão	oclusaocarotida	1	não	
+ostiovertebral	Estenose ateromatosa na origem da artéria vertebral	achado	ostiovertebralc	2	não	
+ostiovertebralc	Conclusão — estenose na origem da artéria vertebral	conclusão	ostiovertebral	1	não	
+oclusaovertebral	Oclusão da artéria vertebral cervical	achado	oclusaovertebralc	3	não	
+oclusaovertebralc	Conclusão — oclusão da artéria vertebral	conclusão	oclusaovertebral	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA CERVICAL — CARACTERÍSTICAS DA PLACA CAROTÍDEA
+placaespessa	Placa carotídea com espessura ≥ 0,3 cm (Carotid Plaque-RADS 3)	achado	placaespessac	3	não	
+placaespessac	Conclusão — placa carotídea espessa (Plaque-RADS 3)	conclusão	placaespessa	1	não	
+placaulcerada	Placa carotídea ulcerada (Carotid Plaque-RADS 3c)	achado	placaulceradac	3	não	
+placaulceradac	Conclusão — placa carotídea ulcerada (Plaque-RADS 3c)	conclusão	placaulcerada	1	não	
+trombocarotida	Trombo intraluminal carotídeo (Carotid Plaque-RADS 4c)	achado	trombocarotidac	2	não	
+trombocarotidac	Conclusão — trombo intraluminal carotídeo (Plaque-RADS 4c)	conclusão	trombocarotida	1	não	
+webcarotida	Web carotídeo (septo intimal no bulbo)	achado	webcarotidac	2	não	
+webcarotidac	Conclusão — web carotídeo	conclusão	webcarotida	1	não	
+# SEÇÃO: ANGIOTOMOGRAFIA CERVICAL — DISSECÇÃO, DISPLASIA E ANEURISMA
+flapcarotida	Dissecção da artéria carótida interna cervical (estenose)	achado	flapcarotidac	4	não	
+flapcarotidac	Conclusão — dissecção da carótida interna cervical	conclusão	flapcarotida	1	não	
+flapcarotida2	Dissecção da artéria carótida interna cervical (oclusão afilada)	achado	flapcarotida2c	2	não	
+flapcarotida2c	Conclusão — dissecção da carótida interna com oclusão	conclusão	flapcarotida2	1	não	
+flapvertebral	Dissecção da artéria vertebral cervical (estenose)	achado	flapvertebralc	4	não	
+flapvertebralc	Conclusão — dissecção da artéria vertebral	conclusão	flapvertebral	2	não	
+flapvertebral2	Dissecção da artéria vertebral cervical (oclusão)	achado	flapvertebral2c	3	não	
+flapvertebral2c	Conclusão — dissecção da artéria vertebral com oclusão	conclusão	flapvertebral2	2	não	
+colarcarotida	Displasia fibromuscular multifocal da carótida interna (colar de contas)	achado	colarcarotidac	1	não	
+colarcarotidac	Conclusão — displasia fibromuscular carotídea	conclusão	colarcarotida	1	não	
+pseudocarotida	Pseudoaneurisma cervical (carótida ou vertebral)	achado	pseudocarotidac	5	não	
+pseudocarotidac	Conclusão — pseudoaneurisma cervical	conclusão	pseudocarotida	1	não	
+aneucarotida	Aneurisma da artéria carótida extracraniana	achado	aneucarotidac	8	não	
+aneucarotidac	Conclusão — aneurisma da artéria carótida extracraniana	conclusão	aneucarotida	2	não	
