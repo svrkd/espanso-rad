@@ -94,7 +94,7 @@ matches:
       Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
       Baço de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
       Rins de topografia, contornos e dimensões normais.
-      Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima bilateralmente.
+      Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima.
       Ausência de dilatações dos sistemas pielocalicinais.
       Não se observam imagens de litíases.
       Bexiga com capacidade e distensibilidade normais, contornos regulares, paredes lisas e normoespessas.
@@ -123,7 +123,7 @@ matches:
       Rins de topografia, contornos e dimensões normais.
       Rim direito medindo _ cm no eixo bipolar (normal entre 10 e 12 cm), com espessura do parênquima de _ cm (normal acima de 1,5 cm).
       Rim esquerdo medindo _ cm no eixo bipolar (normal entre 10 e 12 cm), com espessura do parênquima de _ cm (normal acima de 1,5 cm).
-      Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima bilateralmente.
+      Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima.
       Ausência de dilatações dos sistemas pielocalicinais.
       Não se observam imagens de litíases.
       Bexiga com capacidade e distensibilidade normais, contornos regulares, paredes lisas e normoespessas.
@@ -239,20 +239,20 @@ matches:
     word: true
 
   - trigger: "ca2"
-    label: "Vias biliares/colédoco: Cálculo no interior do colédoco, promovendo dilatação a montante (achado descritivo)"
+    label: "Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante (achado descritivo)"
     replace: "Imagem ecogênica formadora de sombra acústica posterior, compatível com cálculo no terço proximal/médio/distal do colédoco, promovendo dilatação das vias biliares intra e extra-hepáticas a montante. (calibre do colédoco de _ cm; normal < 0,6 cm)."
     word: true
 
   - trigger: "ca2c"
-    label: "Vias biliares/colédoco: Cálculo no interior do colédoco, promovendo dilatação a montante"
-    replace: Cálculo no interior do colédoco, promovendo dilatação a montante.
+    label: "Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante"
+    replace: Cálculo no colédoco, promovendo dilatação a montante.
     word: true
 
   - trigger: "ca3"
     label: "Vias biliares/colédoco: Massa em topografia periampular, promovendo dilatação das vias biliares a montante (achado descritivo)"
     replace: |-
-      Massa hipo/hiperecogênica, localizada em íntimo contato com a cabeça do pâncreas, com/sem fluxo vascular ao estudo Doppler colorido, medindo _ cm. Essa massa promove dilatação das vias biliares intra e extra-hepáticas a montante. (calibre do colédoco de _ cm; normal menor que 0,6 cm).
-      Vesícula biliar hiperdistendida, com paredes finas e regulares, sem imagem compatível com cálculos no seu interior.
+      Massa hipo/hiperecogênica, em íntimo contato com a cabeça do pâncreas, com/sem fluxo vascular ao estudo Doppler colorido, medindo _ cm. Essa massa promove dilatação das vias biliares intra e extra-hepáticas a montante. (calibre do colédoco de _ cm; normal menor que 0,6 cm).
+      Vesícula biliar hiperdistendida, com paredes finas e regulares, sem imagem compatível com cálculos.
     word: true
 
   - trigger: "ca3c"
@@ -469,7 +469,7 @@ matches:
 
   - trigger: "interfacevb"
     label: "Interface ecogênica na topografia da vesícula biliar"
-    replace: Interface ecogênica na topografia da vesícula biliar. Considerar as hipóteses de vesícula repleta de cálculos.
+    replace: Interface ecogênica na topografia da vesícula biliar. Considerar a hipótese de vesícula repleta de cálculos.
     word: true
 
   - trigger: "vb10"
@@ -504,7 +504,7 @@ matches:
 
   - trigger: "vb3"
     label: "Vesícula biliar: Achados sugestivos de barro biliar (achado descritivo)"
-    replace: Ecos em suspensão e conteúdo hipoecogênico no seu interior, formando nível líquido com o conteúdo anecoico, sem fluxo detectável ao estudo Doppler, compatíveis com barro biliar.
+    replace: Ecos em suspensão e conteúdo hipoecogênico, formando nível líquido com o conteúdo anecoico, sem fluxo detectável ao estudo Doppler, compatíveis com barro biliar.
     word: true
 
   - trigger: "vb3c"
@@ -514,7 +514,7 @@ matches:
 
   - trigger: "vb5"
     label: "Vesícula biliar: Sinais sugestivos de colesterolose/adenomiomatose da vesícula biliar (achado descritivo)"
-    replace: "Imagens ecogênicas aderidas à parede da vesícula biliar, promovendo reverberação do feixe acústico posterior (artefato em \"cauda de cometa\"). Esse achado é encontrado de forma difusa/ segmentar/ focal."
+    replace: "Imagens ecogênicas aderidas à parede da vesícula biliar, promovendo reverberação do feixe acústico posterior (artefato em \"cauda de cometa\"). Distribuição difusa/ segmentar/ focal."
     word: true
 
   - trigger: "vb5c"
@@ -524,7 +524,7 @@ matches:
 
   - trigger: "vb6"
     label: "Vesícula biliar: Sinais de colecistopatia calculosa crônica (achado descritivo)"
-    replace: "Vesícula biliar hipodistendida, a despeito do preparo adequado, apresentando espessamento difuso de suas paredes, apresentando múltiplas imagens ecogênicas, formadoras de sombra acústica posterior, compatíveis com cálculos, medindo até _ cm no seu interior."
+    replace: "Vesícula biliar hipodistendida, a despeito do preparo adequado, com espessamento difuso de suas paredes e múltiplas imagens ecogênicas no seu interior, formadoras de sombra acústica posterior, compatíveis com cálculos, medindo até _ cm."
     word: true
 
   - trigger: "vb6c"
@@ -544,7 +544,7 @@ matches:
 
   - trigger: "vb8"
     label: "Vesícula biliar: Paredes da vesícula biliar hiperecogênicas (achado descritivo)"
-    replace: Vesícula biliar normodistendida, com paredes difusamente hiperecogênicas, sem imagem compatível com cálculos no seu interior.
+    replace: Vesícula biliar normodistendida, com paredes difusamente hiperecogênicas, sem imagem compatível com cálculos.
     word: true
 
   - trigger: "vb8c"
@@ -554,7 +554,7 @@ matches:
 
   - trigger: "vb9"
     label: "Vesícula biliar: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente..."
-    replace: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente relacionado à ascite do paciente), sem imagem compatível com cálculos no seu interior.
+    replace: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente relacionado à ascite do paciente), sem imagem compatível com cálculos.
     word: true
 
   - trigger: "vbcole"
@@ -618,7 +618,7 @@ matches:
       Parede vesical regular e de espessura normal.
 
       Conclusão:
-      Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      Estudo ultrassonográfico sem anormalidades ao método.
 
       Obs.: Cálculos renais menores que 4 mm podem não ser identificados devido à limitação inerente do método ecográfico.
     word: true
@@ -653,7 +653,7 @@ matches:
       Resíduo pós-miccional de _ cm³ (normal abaixo de 50 cm³).
 
       Conclusão:
-      Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      Estudo ultrassonográfico sem anormalidades ao método.
 
       Obs.: Cálculos renais menores que 4 mm podem não ser identificados devido à limitação inerente do método ecográfico.
     word: true
@@ -688,7 +688,7 @@ matches:
       Resíduo pós-miccional de _ ml (normal abaixo de 50 ml).
 
       Conclusão:
-      Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      Estudo ultrassonográfico sem anormalidades ao método.
 
       Obs.: Cálculos renais menores que 4 mm podem não ser identificados devido à limitação inerente do método ecográfico.
     word: true
@@ -720,9 +720,9 @@ matches:
       Exame realizado com transdutor convexo multifrequencial, por via transabdominal.
 
       Análise:
-      Bexiga urinária com repleção hídrica adequada, contornos regulares, paredes normoespessadas, sem ecos em seu interior.
-      Resíduos pré-miccional em torno de _ ml.
-      Resíduos pós-miccional em torno de _ ml.
+      Bexiga urinária com repleção hídrica adequada, contornos regulares, paredes normoespessadas, com conteúdo anecoico.
+      Resíduo pré-miccional em torno de _ ml.
+      Resíduo pós-miccional em torno de _ ml.
       Próstata com situação, dimensões e contornos normais, medindo _ cm em seus maiores eixos, com volume de _ cm³ (normal até 30,0 cm³).
       Próstata de dimensões aumentadas, contornos lobulados, determinando impressão no assoalho vesical, medindo _ cm em seus maiores eixos, com volume de _ cm³ (normal até 30,0 cm³).
       Índice de protrusão prostática intravesical (IPP): _ cm.
@@ -802,7 +802,7 @@ matches:
 
   - trigger: "bx7"
     label: "Bexiga: com ecos em suspensão no seu interior"
-    replace: com ecos em suspensão no seu interior.
+    replace: com ecos em suspensão.
     word: true
 
   - trigger: "bx8"
@@ -900,12 +900,12 @@ matches:
 
   - trigger: "foca"
     label: "Cálculo ou interface vascular"
-    replace: Foco hiperrefringente no rim esquerdo sugerindo representar cálculo ou interface vascular.
+    replace: Foco hiperrefringente no rim esquerdo, podendo corresponder a cálculo ou interface vascular.
     word: true
 
   - trigger: "focas"
     label: "Microcálculos ou interface vascular — rim esquerdo"
-    replace: "Focos hiperrefringentes no rim esquerdo, menores que _ cm, sugerindo representar microcálculos ou interface vascular."
+    replace: "Focos hiperrefringentes no rim esquerdo, menores que _ cm, podendo corresponder a microcálculos ou interface vascular."
     word: true
 
   - trigger: "focoss"
@@ -1035,7 +1035,7 @@ matches:
 
   - trigger: "rv13"
     label: "Rim: Sinais de nefrocalcinose medular à direita/ esquerda/ bilateralmente (achado descritivo)"
-    replace: Aumento da ecogenicidade das pirâmides renais, sem efeito sonoro sobre o feixe acústico posterior.
+    replace: Aumento da ecogenicidade das pirâmides renais, sem sombra acústica posterior.
     word: true
 
   - trigger: "rv13c"
@@ -1045,7 +1045,7 @@ matches:
 
   - trigger: "rv14"
     label: "Rim: Nódulo renal à direita/ esquerda (achado descritivo)"
-    replace: Imagem nodular heterogênea/ homogênea, cortical, predominantemente hipoecogênica, de contornos bem definidos, com fluxo vascular ao estudo Doppler, localizado no terço superior/ médio/ inferior do rim.
+    replace: Imagem nodular heterogênea/ homogênea, cortical, predominantemente hipoecogênica, de contornos bem definidos, com fluxo vascular ao estudo Doppler, localizada no terço superior/ médio/ inferior do rim.
     word: true
 
   - trigger: "rv14c"
@@ -1219,7 +1219,7 @@ matches:
 
   - trigger: "diu1"
     label: "DIU: Dispositivo intrauterino (DIU) em topografia habitual (achado descritivo)"
-    replace: Cavidade uterina virtual, apresentando em seu interior dispositivo intrauterino (DIU) normoposicionado.
+    replace: Cavidade uterina virtual, com dispositivo intrauterino (DIU) normoposicionado.
     word: true
 
   - trigger: "diu1c"
@@ -1228,13 +1228,13 @@ matches:
     word: true
 
   - trigger: "diu2"
-    label: "DIU: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o... (achado descritivo)"
-    replace: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
+    label: "DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... (achado descritivo)"
+    replace: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
     word: true
 
   - trigger: "diu2c"
-    label: "DIU: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o..."
-    replace: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
+    label: "DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o..."
+    replace: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
     word: true
 
   - trigger: "mm1"
@@ -1272,7 +1272,7 @@ matches:
 
   - trigger: "ov1"
     label: "Ovário: Cisto de conteúdo espesso no ovário _ (achado descritivo)"
-    replace: imagem cística de paredes finas e regulares, com conteúdo espesso no seu interior, sem fluxo vascular interno, medindo _ cm.
+    replace: imagem cística de paredes finas e regulares, com conteúdo espesso, sem fluxo vascular interno, medindo _ cm.
     word: true
 
   - trigger: "ov1c"
@@ -1285,7 +1285,7 @@ matches:
 
   - trigger: "ov2"
     label: "Ovário: Cisto simples no ovário _ (achado descritivo)"
-    replace: imagem cística no seu interior, de paredes finas e regulares e conteúdo anecoico, avascular ao estudo Doppler, medindo _ cm.
+    replace: imagem cística de paredes finas e regulares e conteúdo anecoico, avascular ao estudo Doppler, medindo _ cm.
     word: true
 
   - trigger: "ov2c"
@@ -1772,7 +1772,7 @@ matches:
 
   - trigger: "diu3"
     label: "DIU: DIU deslocado (achado descritivo)"
-    replace: "Cavidade uterina virtual, apresentando em seu interior dispositivo intrauterino (DIU), distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm)."
+    replace: "Cavidade uterina virtual, com dispositivo intrauterino (DIU), distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm)."
     word: true
 
   - trigger: "diu3c"
@@ -1782,7 +1782,7 @@ matches:
 
   - trigger: "diu4"
     label: "DIU: DIU de inserção baixa (achado descritivo)"
-    replace: Cavidade uterina virtual, apresentando no seu interior dispositivo intrauterino (DIU) em topografia baixa, próximo ao colo, distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm), alocado em região anticonceptiva desfavorável.
+    replace: Cavidade uterina virtual, com dispositivo intrauterino (DIU) em topografia baixa, próximo ao colo, distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm), alocado em região anticonceptiva desfavorável.
     word: true
 
   - trigger: "diu4c"
@@ -1857,7 +1857,7 @@ matches:
 
   - trigger: "ut2c"
     label: "Útero/endométrio: Nódulo endometrial que pode estar associado a pólipo endometrial"
-    replace: Nódulo endometrial que pode estar associado a pólipo endometrial.
+    replace: Nódulo endometrial, podendo corresponder a pólipo.
     word: true
 
   - trigger: "ut3"
@@ -1872,7 +1872,7 @@ matches:
 
   - trigger: "ut4"
     label: "Útero/endométrio: Ectasia de vasos venosos uterinos"
-    replace: Ectasia de vasos venosos uterinos.
+    replace: Ectasia de veias uterinas.
     word: true
 
   - trigger: "ut5"
@@ -1973,7 +1973,7 @@ matches:
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
-      O feto apresenta sinais vitais presentes, representados por movimentação ativa e batimentos cardíacos presentes. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
+      O feto apresenta movimentação ativa e batimentos cardíacos. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
 
       Biometria fetal:
       Diâmetro biparietal medindo _ cm.
@@ -2017,7 +2017,7 @@ matches:
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
-      O feto apresenta sinais vitais presentes, representados por movimentação ativa e batimentos cardíacos presentes. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
+      O feto apresenta movimentação ativa e batimentos cardíacos. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
 
       Biometria fetal:
       Diâmetro biparietal medindo _ cm.
@@ -2062,7 +2062,7 @@ matches:
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
-      O feto apresenta sinais vitais presentes, representados por movimentação ativa e batimentos cardíacos presentes. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
+      O feto apresenta movimentação ativa e batimentos cardíacos. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
 
       Biometria fetal:
       Diâmetro biparietal medindo _ cm.
@@ -2071,7 +2071,7 @@ matches:
       Comprimento femoral fetal medindo _ cm.
       Peso fetal estimado (Hadlock): _ gramas (variação de +/- 15%). Percentil _ para a idade gestacional.
 
-      Cordão umbilical com inserção fetal e placentária preservadas. Presença de 2 artérias e uma veia.
+      Cordão umbilical com inserção fetal e placentária preservadas, contendo duas artérias e uma veia.
 
       Placenta de inserção _, não se estendendo até o segmento inferior do útero. Grau _ de maturidade (Grannum).
 
@@ -2114,7 +2114,7 @@ matches:
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
-      O feto apresenta sinais vitais presentes, representados por movimentação ativa e batimentos cardíacos presentes. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
+      O feto apresenta movimentação ativa e batimentos cardíacos. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
 
       Biometria fetal:
       Diâmetro biparietal medindo _ cm.
@@ -2124,7 +2124,7 @@ matches:
       Comprimento umeral fetal medindo _ cm.
       Peso fetal estimado (Hadlock): _ gramas (variação de +/- 15%). Percentil _ para a idade gestacional.
 
-      Cordão umbilical com inserção fetal e placentária preservadas. Presença de 2 artérias e uma veia.
+      Cordão umbilical com inserção fetal e placentária preservadas, contendo duas artérias e uma veia.
 
       Placenta de inserção _, não se estendendo até o segmento inferior do útero. Grau _ de maturidade (Grannum).
 
@@ -2224,7 +2224,7 @@ matches:
 
   - trigger: "ob4"
     label: "Obstétrica — SNC: hidranencefalia (achado descritivo)"
-    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Presença de imagem cística ocupando a loja dos hemisférios cerebrais, não sendo caracterizado córtex cerebral ao presente exame. Foice cerebral localizada na linha média. Tálamos e estruturas da fossa posterior aparentemente de aspecto habitual.
+    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Imagem cística ocupando a loja dos hemisférios cerebrais, não sendo caracterizado córtex cerebral ao presente exame. Foice cerebral localizada na linha média. Tálamos e estruturas da fossa posterior aparentemente de aspecto habitual.
     word: true
 
   - trigger: "ob4c"
@@ -2234,7 +2234,7 @@ matches:
 
   - trigger: "ob5"
     label: "Obstétrica — SNC: teratoma intracraniano (achado descritivo)"
-    replace: A calota craniana foi visibilizada com forma e dimensões normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Presença de massa heterogênea de composição sólido-cística, deslocando e distorcendo a arquitetura cerebral normal, com fluxo vascular de permeio ao Doppler colorido.
+    replace: A calota craniana foi visibilizada com forma e dimensões normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Massa heterogênea de composição sólido-cística, deslocando e distorcendo a arquitetura cerebral normal, com fluxo vascular de permeio ao Doppler colorido.
     word: true
 
   - trigger: "ob5c"
@@ -2244,7 +2244,7 @@ matches:
 
   - trigger: "ob6"
     label: "Obstétrica — SNC: cisto aracnoide (linha média) (achado descritivo)"
-    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Presença de imagem cística de contornos regulares, localizada na linha média inter-hemisférica, sem fluxo interno ao Doppler colorido, medindo _ x _ mm.
+    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Imagem cística de contornos regulares, localizada na linha média inter-hemisférica, sem fluxo interno ao Doppler colorido, medindo _ x _ mm.
     word: true
 
   - trigger: "ob6c"
@@ -2275,7 +2275,7 @@ matches:
 
   - trigger: "ob9"
     label: "Obstétrica — SNC: aneurisma da veia de Galeno (achado descritivo)"
-    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Estrutura anecoica alongada na linha média supratentorial, com fluxo vascular turbulento, de alta velocidade e baixa impedância acústica, deslocando estruturas adjacentes, medindo cerca de _ x _ mm na varredura axial.
+    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Estrutura anecoica alongada na linha média supratentorial, com fluxo vascular turbulento, de alta velocidade e baixa resistência, deslocando estruturas adjacentes, medindo cerca de _ x _ mm na varredura axial.
     word: true
 
   - trigger: "ob9c"
@@ -2315,7 +2315,7 @@ matches:
 
   - trigger: "ob13"
     label: "Obstétrica — SNC: holoprosencefalia alobar (achado descritivo)"
-    replace: "A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Ventrículo cerebral único, sem hemisférios cerebrais identificáveis. Os tálamos têm aspecto pouco típico, aparentemente com fusão parcial. Fossa posterior, pedúnculos cerebrais, ponte, bulbo e cerebelo têm aspectos normais. Alterações da face (podem estar presentes ou não): globo ocular único (ciclopia), narina única (probóscide) e descontinuidade mediana (ou bilateral) labiopalatina."
+    replace: "A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Ventrículo cerebral único, sem hemisférios cerebrais identificáveis. Os tálamos têm aspecto pouco típico, aparentemente com fusão parcial. Fossa posterior, pedúnculos cerebrais, ponte, bulbo e cerebelo têm aspectos normais. Alterações da face: globo ocular único (ciclopia), narina única (probóscide) e descontinuidade mediana (ou bilateral) labiopalatina."
     word: true
 
   - trigger: "ob13c"
@@ -2335,7 +2335,7 @@ matches:
 
   - trigger: "ob15"
     label: "Obstétrica — SNC: megacisterna magna (achado descritivo)"
-    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Estruturas intracranianas normais, não sendo evidenciadas dilatações significativas dos ventrículos laterais. Em corte sagital mediano do cérebro, tronco cerebral íntegro, quarto ventrículo de aspecto ultrassonográfico normal e vérmis cerebelar com aspecto e dimensões normais. Cisterna magna de dimensões aumentadas na fossa posterior (_ mm).
+    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Estruturas intracranianas normais, não sendo evidenciadas dilatações significativas dos ventrículos laterais. Em corte sagital mediano do cérebro, tronco cerebral íntegro, quarto ventrículo de aspecto ultrassonográfico normal e vérmis cerebelar com aspecto e dimensões normais. Cisterna magna de dimensões aumentadas (_ mm).
     word: true
 
   - trigger: "ob15c"
@@ -2365,7 +2365,7 @@ matches:
 
   - trigger: "ob18"
     label: "Obstétrica — SNC: agenesia do corpo caloso (achado descritivo) — com colpocefalia e cisto inter-hemisférico"
-    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Cavum do septo pelúcido e corpo caloso não visibilizados, observando-se expansão dorsal do 3º ventrículo, formando pequeno cisto inter-hemisférico, e fissura inter-hemisférica alargada. Há leve dilatação dos ventrículos laterais, mais proeminente nos cornos posteriores (colpocefalia), com átrios medindo _ mm à direita e _ mm à esquerda. Em corte sagital mediano do encéfalo, o corpo caloso não é visibilizado.
+    replace: A calota craniana foi visibilizada com dimensões e forma normais e sem solução de continuidade aparente. Sua ecogenicidade é própria para a atual idade gestacional. Cavum do septo pelúcido e corpo caloso não visibilizados, observando-se expansão dorsal do 3º ventrículo, formando pequeno cisto inter-hemisférico, e fissura inter-hemisférica alargada. Há leve dilatação dos ventrículos laterais, mais proeminente nos cornos posteriores (colpocefalia), com átrios medindo _ mm à direita e _ mm à esquerda.
     word: true
 
   - trigger: "ob18c"
@@ -2385,7 +2385,7 @@ matches:
 
   - trigger: "ob20"
     label: "Obstétrica — SNC: anencefalia (achado descritivo)"
-    replace: A calota craniana e o encéfalo não são observados. Parênquima cerebral restrito à base do crânio, com completa desorganização estrutural.
+    replace: A calota craniana não é observada. Parênquima cerebral restrito à base do crânio, com completa desorganização estrutural.
     word: true
 
   - trigger: "ob20c"
@@ -2396,7 +2396,7 @@ matches:
   - trigger: "ob21"
     label: "Obstétrica — SNC: Chiari tipo II (achado descritivo)"
     replace: |-
-      A calota craniana foi visibilizada com dimensões normais e sem solução de continuidade aparente. Apresenta forma atípica, com depressão em topografia correspondente à sutura coronal ("crânio em forma de limão"). Sua ecogenicidade é própria para a atual idade gestacional. Dilatação simétrica dos ventrículos laterais, com átrio medindo aproximadamente _ mm. Obliteração da cisterna magna na fossa posterior, com o cerebelo rechaçado em direção ao forame magno ("cerebelo em forma de banana").
+      A calota craniana foi visibilizada com dimensões normais e sem solução de continuidade aparente. Apresenta forma atípica, com depressão em topografia correspondente à sutura coronal ("crânio em forma de limão"). Sua ecogenicidade é própria para a atual idade gestacional. Dilatação simétrica dos ventrículos laterais, com átrio medindo aproximadamente _ mm. Obliteração da cisterna magna, com o cerebelo rechaçado em direção ao forame magno ("cerebelo em forma de banana").
     word: true
 
   - trigger: "ob21c"
@@ -2528,7 +2528,7 @@ matches:
 
   - trigger: "ob33"
     label: "Obstétrica — 1º trimestre: gestação inviável (saco gestacional vazio, diâmetro médio ≥ 25 mm) (achado descritivo)"
-    replace: Saco gestacional localizado em cavidade uterina, com contornos regulares e paredes bem formadas, medindo _ x _ x _ mm, com diâmetro médio de _ mm. Não se observam áreas de descolamento ovular ou hematomas subcoriais. Embrião não caracterizado ao presente exame. Presença de imagem cística anecoica no interior do saco gestacional, que pode representar vesícula vitelínica hidrópica ou âmnio vazio.
+    replace: Saco gestacional localizado em cavidade uterina, com contornos regulares e paredes bem formadas, medindo _ x _ x _ mm, com diâmetro médio de _ mm. Não se observam áreas de descolamento ovular ou hematomas subcoriais. Embrião não caracterizado ao presente exame. Imagem cística anecoica no saco gestacional, que pode representar vesícula vitelínica hidrópica ou âmnio vazio.
     word: true
 
   - trigger: "ob33c"
@@ -2558,7 +2558,7 @@ matches:
 
   - trigger: "ob36"
     label: "Obstétrica — 1º trimestre: restos ovulares (produtos retidos da concepção) (achado descritivo)"
-    replace: Presença de material heterogêneo em cavidade uterina, predominantemente ecogênico, com espessura de até _ cm, que ao Doppler complementar apresenta fluxo vascular de permeio de alta velocidade e baixa impedância.
+    replace: Material heterogêneo em cavidade uterina, predominantemente ecogênico, com espessura de até _ cm, que ao Doppler complementar apresenta fluxo vascular de permeio de alta velocidade e baixa impedância.
     word: true
 
   - trigger: "ob36c"
@@ -2568,7 +2568,7 @@ matches:
 
   - trigger: "ob37"
     label: "Obstétrica — 1º trimestre: restos ovulares vs doença trofoblástica gestacional (achado descritivo)"
-    replace: Presença de material heterogêneo e amorfo em cavidade uterina, apresentando áreas císticas de permeio, com espessura de até _ cm, que ao Doppler complementar apresenta importante fluxo vascular de alta velocidade e baixa impedância.
+    replace: Material heterogêneo e amorfo em cavidade uterina, apresentando áreas císticas de permeio, com espessura de até _ cm, que ao Doppler complementar apresenta importante fluxo vascular de alta velocidade e baixa impedância.
     word: true
 
   - trigger: "ob37c"
@@ -2598,7 +2598,7 @@ matches:
 
   - trigger: "ob40"
     label: "Obstétrica — 1º trimestre: gestação ectópica tubária rota (achado descritivo)"
-    replace: "Massa heterogênea em região anexial à _, medindo cerca de _ x _ x _ cm, que ao estudo com Doppler complementar apresenta fluxo vascular com baixa impedância (IR: _). Presença de moderada quantidade de líquido livre, com conteúdo espesso caracterizado por ecos de baixa amplitude em seu interior."
+    replace: "Massa heterogênea em região anexial à _, medindo cerca de _ x _ x _ cm, que ao estudo com Doppler complementar apresenta fluxo vascular com baixa impedância (IR: _). Moderada quantidade de líquido livre espesso, com ecos de baixa amplitude."
     word: true
 
   - trigger: "ob40c"
@@ -2638,7 +2638,7 @@ matches:
 
   - trigger: "ob44"
     label: "Obstétrica — 1º trimestre: mola hidatiforme completa (achado descritivo)"
-    replace: Massa intrauterina complexa, medindo _ x _ x _ cm, formada por múltiplas pequenas imagens císticas de permeio.
+    replace: Massa intrauterina complexa, medindo _ x _ x _ cm, formada por múltiplas pequenas imagens císticas.
     word: true
 
   - trigger: "ob44c"
@@ -3750,7 +3750,7 @@ matches:
       Pele e subcutâneo sem alterações significativas.
       Musculatura com morfologia habitual e arquitetura fibrilar preservada.
       Superfícies ósseas sem alterações ao método.
-      Não se observa presença de coleções ou lesões expansivas na região examinada.
+      Ausência de coleções ou lesões expansivas na região examinada.
 
       Conclusão:
       Exame ecográfico sem alterações significativas.
@@ -3760,27 +3760,27 @@ matches:
 
   - trigger: "mskd1"
     label: "MSK: Sem derrame articular"
-    replace: Ausência de derrame articular na articulação _.
+    replace: Ausência de derrame na articulação _.
     word: true
 
   - trigger: "mskd2"
     label: "MSK: Pequeno derrame articular"
-    replace: Pequena quantidade de líquido no recesso articular da articulação _, configurando pequeno derrame articular.
+    replace: Pequena quantidade de líquido no recesso da articulação _, configurando pequeno derrame articular.
     word: true
 
   - trigger: "mskd2c"
     label: "MSK: Pequeno derrame articular (conclusão)"
-    replace: Pequeno derrame articular na articulação _.
+    replace: Pequeno derrame na articulação _.
     word: true
 
   - trigger: "mskd3"
     label: "MSK: Moderado / acentuado derrame articular"
-    replace: Moderado / acentuado derrame articular na articulação _.
+    replace: Moderado / acentuado derrame na articulação _.
     word: true
 
   - trigger: "mskd3c"
     label: "MSK: Moderado / acentuado derrame articular (conclusão)"
-    replace: Moderado / acentuado derrame articular na articulação _.
+    replace: Moderado / acentuado derrame na articulação _.
     word: true
 
   - trigger: "mskd4"
@@ -3849,7 +3849,7 @@ matches:
 
   - trigger: "mskb3c"
     label: "MSK: Bursopatia (conclusão)"
-    replace: Bursopatia da bursa _.
+    replace: Bursopatia _.
     word: true
 
   - trigger: "mskb4"
@@ -3859,7 +3859,7 @@ matches:
 
   - trigger: "mskb4c"
     label: "MSK: Bursite (conclusão)"
-    replace: Bursite da bursa _.
+    replace: Bursite _.
     word: true
 
   - trigger: "mskb5"
@@ -3869,7 +3869,7 @@ matches:
 
   - trigger: "mskb5c"
     label: "MSK: Bursite com sinovite (conclusão)"
-    replace: Bursite da bursa _ com sinovite.
+    replace: Bursite _ com sinovite.
     word: true
 
   # --- MSK: tendão (genérico) ---
@@ -3881,32 +3881,32 @@ matches:
 
   - trigger: "mskt2"
     label: "MSK: Tendinopatia"
-    replace: Tendinopatia do tendão _, caracterizada por espessamento e perda do padrão fibrilar, sem roturas.
+    replace: Tendinopatia do _, caracterizada por espessamento e perda do padrão fibrilar, sem roturas.
     word: true
 
   - trigger: "mskt2c"
     label: "MSK: Tendinopatia (conclusão)"
-    replace: Tendinopatia do tendão _.
+    replace: Tendinopatia do _.
     word: true
 
   - trigger: "mskt3"
     label: "MSK: Tenossinovite"
-    replace: Tenossinovite do tendão _, caracterizada por distensão líquida / espessamento de sua bainha tendínea.
+    replace: Tenossinovite do _, caracterizada por distensão líquida / espessamento de sua bainha tendínea.
     word: true
 
   - trigger: "mskt3c"
     label: "MSK: Tenossinovite (conclusão)"
-    replace: Tenossinovite do tendão _.
+    replace: Tenossinovite do _.
     word: true
 
   - trigger: "mskt4"
     label: "MSK: Tenossinovite e tendinopatia"
-    replace: Tenossinovite e tendinopatia do tendão _.
+    replace: Tenossinovite e tendinopatia do _.
     word: true
 
   - trigger: "mskt4c"
     label: "MSK: Tenossinovite e tendinopatia (conclusão)"
-    replace: Tenossinovite e tendinopatia do tendão _.
+    replace: Tenossinovite e tendinopatia do _.
     word: true
 
   - trigger: "mskt5"
@@ -4229,12 +4229,12 @@ matches:
 
   - trigger: "lmpm4"
     label: "Lesão muscular: Rotura completa do peitoral maior"
-    replace: Rotura completa com desinserção do tendão peitoral maior, estando o coto tendíneo localizado a cerca de _ cm da inserção umeral, com lâmina líquida / hemática na área de rotura.
+    replace: Rotura completa com desinserção do tendão do peitoral maior, estando o coto tendíneo localizado a cerca de _ cm da inserção umeral, com lâmina líquida / hemática na área de rotura.
     word: true
 
   - trigger: "lmpm4c"
-    label: "Lesão muscular: Rotura completa do tendão peitoral maior (conclusão)"
-    replace: Rotura completa do tendão peitoral maior.
+    label: "Lesão muscular: Rotura completa do tendão do peitoral maior (conclusão)"
+    replace: Rotura completa do tendão do peitoral maior.
     word: true
 
   # --- Lesões musculares: controle ---
@@ -4287,14 +4287,14 @@ matches:
 
       Análise:
       Superfície superior da articulação acromioclavicular de contornos regulares.
-      Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado anatomicamente no sulco intertuberositário, sem sinais de luxação, mesmo com a manobra de rotação externa.
+      Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado no sulco intertuberositário, sem sinais de luxação, mesmo com a manobra de rotação externa.
       Tendão supraespinhal apresentando espessura e padrão fibrilar preservados.
       Tendão infraespinhal apresentando espessura e padrão fibrilar preservados.
       Tendão subescapular apresentando espessura e padrão fibrilar preservados.
       Tendão redondo menor apresentando espessura e padrão fibrilar preservados.
       Ausência de bursite subacromial-subdeltoidea.
       Ventres musculares do supraespinhal, infraespinhal, redondo menor e deltoide sem particularidades ao método.
-      Não foi observado derrame articular significativo nos recessos articulares visibilizados pelo método.
+      Ausência de derrame articular significativo nos recessos visibilizados.
 
       Conclusão:
       Exame ecográfico dentro dos padrões da normalidade.
@@ -4310,14 +4310,14 @@ matches:
 
       Análise:
       Superfície superior da articulação acromioclavicular de contornos regulares.
-      Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado anatomicamente no sulco intertuberositário, sem sinais de luxação, mesmo com a manobra de rotação externa.
+      Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado no sulco intertuberositário, sem sinais de luxação, mesmo com a manobra de rotação externa.
       Tendão supraespinhal apresentando espessura e padrão fibrilar preservados.
       Tendão infraespinhal apresentando espessura e padrão fibrilar preservados.
       Tendão subescapular apresentando espessura e padrão fibrilar preservados.
       Tendão redondo menor apresentando espessura e padrão fibrilar preservados.
       Ausência de bursite subacromial-subdeltoidea.
       Ventres musculares do supraespinhal, infraespinhal, redondo menor e deltoide sem particularidades ao método.
-      Não foi observado derrame articular significativo nos recessos articulares visibilizados pelo método.
+      Ausência de derrame articular significativo nos recessos visibilizados.
 
       Conclusão:
       Exame ecográfico dentro dos padrões da normalidade.
@@ -4473,7 +4473,7 @@ matches:
 
   - trigger: "ombi1"
     label: "Ombro: Cabo longo do bíceps normal"
-    replace: Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado anatomicamente no sulco intertuberositário, sem sinais de luxação, mesmo às manobras dinâmicas.
+    replace: Tendão do cabo longo do bíceps de calibre e ecotextura habituais, localizado no sulco intertuberositário, sem sinais de luxação, mesmo às manobras dinâmicas.
     word: true
 
   - trigger: "ombi2"
@@ -4518,7 +4518,7 @@ matches:
 
   - trigger: "ombi6"
     label: "Ombro: Bíceps não caracterizado (rotura?)"
-    replace: Tendão do cabo longo do bíceps não caracterizado em seu trajeto articular e no interior do sulco intertuberositário, podendo estar relacionado à rotura.
+    replace: Tendão do cabo longo do bíceps não caracterizado em seu trajeto articular e no sulco intertuberositário, podendo estar relacionado à rotura.
     word: true
 
   - trigger: "ombi6c"
@@ -4528,7 +4528,7 @@ matches:
 
   - trigger: "ombi7"
     label: "Ombro: Bíceps mal definido (afilamento / rotura)"
-    replace: Má definição do tendão do cabo longo do bíceps, podendo estar relacionado a acentuado afilamento ou rotura.
+    replace: Má definição do tendão do cabo longo do bíceps, podendo estar relacionada a acentuado afilamento ou rotura.
     word: true
 
   - trigger: "ombi7c"
@@ -4538,7 +4538,7 @@ matches:
 
   - trigger: "ombi8"
     label: "Ombro: Bíceps pós-operatório (rotura / tenotomia)"
-    replace: "Caso pós-operatório: tendão do cabo longo do bíceps não caracterizado em seu trajeto articular e no interior do sulco intertuberositário, podendo estar relacionado à rotura ou tenotomia."
+    replace: "Caso pós-operatório: tendão do cabo longo do bíceps não caracterizado em seu trajeto articular e no sulco intertuberositário, podendo estar relacionado à rotura ou tenotomia."
     word: true
 
   - trigger: "ombi8c"
@@ -4744,7 +4744,7 @@ matches:
 
   - trigger: "omk4"
     label: "Ombro: Tendinopatia calcária em reabsorção (sem sombra)"
-    replace: Tendinopatia calcária do infraespinhal caracterizada por depósito cálcico, sem sombra acústica posterior, localizada nas fibras bursais e posteriores, medindo cerca de _ x _ cm. Achado que pode corresponder à tendinopatia calcária em fase de reabsorção.
+    replace: Tendinopatia calcária do infraespinhal caracterizada por depósito cálcico, sem sombra acústica posterior, localizada nas fibras bursais e posteriores, medindo cerca de _ x _ cm. Achado que pode corresponder à fase de reabsorção.
     word: true
 
   - trigger: "omk4c"
@@ -5181,7 +5181,7 @@ matches:
 
   - trigger: "cod4"
     label: "Cotovelo: Derrame acentuado com sinovite"
-    replace: Acentuado derrame articular com hipertrofia sinovial. Hipertrofia dos revestimentos sinoviais com vascularização ao Doppler indicando sinovite.
+    replace: Acentuado derrame articular com hipertrofia sinovial e vascularização ao Doppler, indicando sinovite.
     word: true
 
   - trigger: "cod4c"
@@ -5268,7 +5268,7 @@ matches:
 
   - trigger: "coe9"
     label: "Cotovelo: Tendinopatia calcária dos extensores"
-    replace: Tendinopatia calcária da origem comum dos extensores com focos de depósito cálcico, medindo _ cm.
+    replace: Tendinopatia calcária da origem comum dos extensores com depósito de _ cm.
     word: true
 
   - trigger: "coe9c"
@@ -5284,13 +5284,13 @@ matches:
     word: true
 
   - trigger: "cotr2"
-    label: "Cotovelo: Entesopatia insercional do tríceps"
-    replace: Entesopatia insercional do tríceps, sem tendinopatias relevantes ou roturas.
+    label: "Cotovelo: Entesopatia do tríceps"
+    replace: Entesopatia do tríceps, sem tendinopatias relevantes ou roturas.
     word: true
 
   - trigger: "cotr2c"
-    label: "Cotovelo: Entesopatia insercional do tríceps (conclusão)"
-    replace: Entesopatia insercional do tríceps.
+    label: "Cotovelo: Entesopatia do tríceps (conclusão)"
+    replace: Entesopatia do tríceps.
     word: true
 
   - trigger: "cotr3"
@@ -5498,7 +5498,7 @@ matches:
 
   - trigger: "codi3"
     label: "Cotovelo: Lipoma"
-    replace: Imagem nodular alongada na face medial / lateral / anterior / posterior do cotovelo, na região nodular referida pelo paciente, de contornos bem definidos e ecogenicidade semelhante à da gordura, com cápsula periférica e estrias ecogênicas de permeio. Os achados são compatíveis com nódulo de linhagem lipomatosa; aspecto de lipoma.
+    replace: Imagem nodular alongada na face medial / lateral / anterior / posterior do cotovelo, na região nodular referida pelo paciente, de contornos bem definidos e ecogenicidade semelhante à da gordura, com cápsula periférica e estrias ecogênicas de permeio. Achados compatíveis com lipoma.
     word: true
 
   - trigger: "codi3c"
@@ -5628,7 +5628,7 @@ matches:
 
   - trigger: "moc1"
     label: "Mão: Cisto gangliônico junto à polia A2"
-    replace: Imagem arredondada / ovalada de contornos bem definidos, conteúdo anecoico e reforço acústico posterior, sem vascularização ao Doppler, com paredes finas e lisas, compatível com cisto gangliônico, medindo _ cm, localizada adjacente à polia A2 do _ dedo.
+    replace: Imagem arredondada / ovalada de contornos bem definidos, conteúdo anecoico e reforço acústico posterior, sem vascularização ao Doppler, com paredes finas e lisas, compatível com cisto gangliônico, medindo _ cm, adjacente à polia A2 do _ dedo.
     word: true
 
   - trigger: "moc1c"
@@ -5820,7 +5820,7 @@ matches:
 
   - trigger: "mop3"
     label: "Mão: Dedo em gatilho com tenossinovite estenosante"
-    replace: Sinais de tenossinovite estenosante dos flexores do segundo dedo caracterizada por espessamento da polia A1 (metacarpofalângica), associado a tendinopatia e tenossinovite dos flexores, com sinais de ressalto durante as manobras dinâmicas de flexão-extensão.
+    replace: Sinais de tenossinovite estenosante dos flexores do segundo dedo caracterizada por espessamento da polia A1 (metacarpofalângica), associado a tendinopatia dos flexores, com sinais de ressalto durante as manobras dinâmicas de flexão-extensão.
     word: true
 
   - trigger: "mop3c"
@@ -6007,7 +6007,7 @@ matches:
 
   - trigger: "pue4"
     label: "Punho: Tenossinovite do extensor curto do polegar (subcompartimentalização)"
-    replace: Tenossinovite isolada do extensor curto do polegar com espessamento da bainha tendínea e espessamento do retináculo sugerindo septação com subcompartimentalização do primeiro compartimento extensor.
+    replace: Tenossinovite isolada do extensor curto do polegar com espessamento da bainha tendínea e do retináculo sugerindo septação com subcompartimentalização do primeiro compartimento extensor.
     word: true
 
   - trigger: "pue4c"
@@ -6106,12 +6106,12 @@ matches:
 
   - trigger: "pun4"
     label: "Punho: Túnel do carpo sem lesões / variações"
-    replace: Não foram caracterizadas lesões expansivas ou variações anatômicas no interior do túnel do carpo.
+    replace: Não foram caracterizadas lesões expansivas ou variações anatômicas no túnel do carpo.
     word: true
 
   - trigger: "pun5"
     label: "Punho: Mediano bífido com artéria mediana persistente"
-    replace: Nervo mediano bífido no interior do túnel do carpo com persistência da artéria mediana (variante anatômica).
+    replace: Nervo mediano bífido no túnel do carpo com persistência da artéria mediana (variante anatômica).
     word: true
 
   - trigger: "pun5c"
@@ -6121,7 +6121,7 @@ matches:
 
   - trigger: "pun6"
     label: "Punho: Nervo mediano bífido (variante)"
-    replace: Nervo mediano bífido no interior do túnel do carpo (variante anatômica).
+    replace: Nervo mediano bífido no túnel do carpo (variante anatômica).
     word: true
 
   - trigger: "pun6c"
@@ -6131,7 +6131,7 @@ matches:
 
   - trigger: "pun7"
     label: "Punho: Persistência da artéria mediana (variante)"
-    replace: Persistência da artéria mediana no interior do túnel do carpo (variante anatômica).
+    replace: Persistência da artéria mediana no túnel do carpo (variante anatômica).
     word: true
 
   - trigger: "pun7c"
@@ -6195,7 +6195,7 @@ matches:
 
   - trigger: "pug2"
     label: "Punho: Cisto gangliônico dorsal (detalhado)"
-    replace: Imagem com características císticas de contornos bem definidos e lobulados, com conteúdo anecoico e finas septações em seu interior, apresentando reforço acústico posterior e ausência de vascularização ao estudo Doppler, localizada na região dorsal do punho, profundamente ao quarto compartimento extensor e adjacente aos ossos do carpo, com fino colo de comunicação com as estruturas capsuloligamentares das articulações escafossemilunar / radiocarpal, medindo _ x _ x _ cm.
+    replace: Imagem com características císticas de contornos bem definidos e lobulados, com conteúdo anecoico e finas septações, apresentando reforço acústico posterior e ausência de vascularização ao estudo Doppler, localizada na região dorsal do punho, profundamente ao quarto compartimento extensor e adjacente aos ossos do carpo, com fino colo de comunicação com as estruturas capsuloligamentares das articulações escafossemilunar / radiocarpal, medindo _ x _ x _ cm.
     word: true
 
   - trigger: "pug2c"
@@ -6215,7 +6215,7 @@ matches:
 
   - trigger: "pug4"
     label: "Punho: Cisto gangliônico volar (detalhado)"
-    replace: Imagem com características císticas de contornos bem definidos e lobulados, com conteúdo anecoico e finas septações em seu interior, apresentando reforço acústico posterior e ausência de vascularização ao estudo Doppler, localizada na região radial e volar do punho, superficialmente e com fino colo de comunicação com as estruturas capsuloligamentares das articulações radiocarpal / intercarpal, medindo _ x _ x _ cm.
+    replace: Imagem com características císticas de contornos bem definidos e lobulados, com conteúdo anecoico e finas septações, apresentando reforço acústico posterior e ausência de vascularização ao estudo Doppler, localizada na região radial e volar do punho, superficialmente e com fino colo de comunicação com as estruturas capsuloligamentares das articulações radiocarpal / intercarpal, medindo _ x _ x _ cm.
     word: true
 
   - trigger: "pug4c"
@@ -6624,7 +6624,7 @@ matches:
 
   - trigger: "qdml1"
     label: "Quadril: Morel-Lavallée"
-    replace: Coleção líquida / hemática localizada entre a camada profunda do tecido celular subcutâneo e a fáscia muscular, na região peritrocantérica, medindo cerca de _ x _ x _ cm (longitudinal x transverso x espessura), que, associada aos dados clínicos, é compatível com coleção hemática pós-traumática (Morel-Lavallée).
+    replace: Coleção líquida / hemática localizada entre a camada profunda do tecido celular subcutâneo e a fáscia muscular, na região peritrocantérica, medindo cerca de _ x _ x _ cm (longitudinal x transverso x espessura), que, associada aos dados clínicos, é compatível com lesão de Morel-Lavallée.
     word: true
 
   # ==============================================================================
@@ -6751,12 +6751,12 @@ matches:
 
   - trigger: "joa3"
     label: "Joelho: Entesopatia do quadríceps e patelar"
-    replace: Entesopatia insercional do quadríceps e junto à origem do patelar, sem tendinopatias relevantes.
+    replace: Entesopatia do quadríceps e da origem do patelar, sem tendinopatias relevantes.
     word: true
 
   - trigger: "joa3c"
-    label: "Joelho: Entesopatia insercional do quadríceps e do patelar (conclusão)"
-    replace: Entesopatia insercional do quadríceps e do patelar.
+    label: "Joelho: Entesopatia do quadríceps e do patelar (conclusão)"
+    replace: Entesopatia do quadríceps e do patelar.
     word: true
 
   - trigger: "joa4"
@@ -6878,7 +6878,7 @@ matches:
 
   - trigger: "jom6"
     label: "Joelho: Provável rotura do menisco medial"
-    replace: Traço anecoico no interior do corpo do menisco medial, provavelmente relacionado à rotura, sendo a relevância desse achado dependente de correlação com os dados clínicos.
+    replace: Traço anecoico no corpo do menisco medial, provavelmente relacionado à rotura, sendo a relevância desse achado dependente de correlação com os dados clínicos.
     word: true
 
   - trigger: "jom6c"
@@ -7009,7 +7009,7 @@ matches:
 
   - trigger: "jopo6"
     label: "Joelho: Rotura de cisto poplíteo com extravasamento"
-    replace: Rotura de cisto poplíteo com lâmina líquida na bursa do gastrocnêmio medial / semimembranoso, associado a extravasamento de líquido para os planos mioadiposos adjacentes, que se estende para o terço superior da perna.
+    replace: Rotura de cisto poplíteo com lâmina líquida na bursa do gastrocnêmio medial / semimembranoso, associada a extravasamento de líquido para os planos mioadiposos adjacentes, que se estende para o terço superior da perna.
     word: true
 
   - trigger: "jopo6c"
@@ -7170,17 +7170,17 @@ matches:
 
   - trigger: "tzc1"
     label: "Tornozelo: Tendão calcâneo normal"
-    replace: Tendão calcâneo com espessura e ecotextura dentro dos padrões da normalidade.
+    replace: Tendão calcâneo com espessura e ecotextura preservadas.
     word: true
 
   - trigger: "tzc2"
-    label: "Tornozelo: Entesopatia insercional do calcâneo"
-    replace: Entesopatia insercional do calcâneo, sem tendinopatias relevantes ou roturas.
+    label: "Tornozelo: Entesopatia do tendão calcâneo"
+    replace: Entesopatia do tendão calcâneo, sem tendinopatias relevantes ou roturas.
     word: true
 
   - trigger: "tzc2c"
-    label: "Tornozelo: Entesopatia insercional do calcâneo (conclusão)"
-    replace: Entesopatia insercional do calcâneo.
+    label: "Tornozelo: Entesopatia do tendão calcâneo (conclusão)"
+    replace: Entesopatia do tendão calcâneo.
     word: true
 
   - trigger: "tzc3"
@@ -7270,7 +7270,7 @@ matches:
 
   - trigger: "tzc12"
     label: "Tornozelo: Rotura completa do calcâneo (com equino)"
-    replace: Tendão calcâneo apresentando descontinuidade total a aproximadamente _ mm de sua inserção no calcâneo, com distância entre os cotos tendíneos de cerca de _ mm em repouso e _ mm na posição em equino (_ graus) e preenchimento da área rota por efusão líquida hemorrágica. Contato entre os cotos tendíneos na flexão plantar de 15 graus.
+    replace: Tendão calcâneo apresentando descontinuidade total a aproximadamente _ mm de sua inserção no calcâneo, com distância entre os cotos tendíneos de cerca de _ mm em repouso e _ mm na posição em equino (_ graus) e preenchimento da área rota por líquido hemorrágico. Contato entre os cotos tendíneos na flexão plantar de 15 graus.
     word: true
 
   - trigger: "tzc12c"
@@ -7361,7 +7361,7 @@ matches:
 
   - trigger: "tztp1"
     label: "Tornozelo: Tibial posterior normal"
-    replace: Tendão tibial posterior com espessura e ecotextura dentro dos padrões da normalidade.
+    replace: Tendão tibial posterior com espessura e ecotextura preservadas.
     word: true
 
   - trigger: "tztp2"
@@ -7940,7 +7940,7 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 12 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Ausência de dilatação venosa dos plexos pampiniformes.
 
       Hemibolsa esquerda:
@@ -7949,11 +7949,11 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 11 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Ausência de dilatação venosa dos plexos pampiniformes.
 
       Conclusão:
-      - Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      - Estudo ultrassonográfico sem anormalidades ao método.
     word: true
 
   - trigger: "usbolsad"
@@ -7971,7 +7971,7 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 12 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Ausência de dilatação venosa dos plexos pampiniformes.
       Fluxo vascular presente no testículo ao estudo Doppler.
       Artéria testicular com fluxo de amplitude e velocidade normais, apresentando índice de resistência de _ (VR 0,45-0,78).
@@ -7982,13 +7982,13 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 11 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Ausência de dilatação venosa dos plexos pampiniformes.
       Fluxo vascular presente no testículo ao estudo Doppler.
       Artéria testicular com fluxo de amplitude e velocidade normais, apresentando índice de resistência de _ (VR 0,45-0,78).
 
       Conclusão:
-      - Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      - Estudo ultrassonográfico sem anormalidades ao método.
     word: true
 
   - trigger: "usbolsad2"
@@ -8006,7 +8006,7 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 12 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Veias do plexo pampiniforme de calibre normal, medindo até _ cm à manobra de Valsalva (varicocele a partir de 0,3 cm).
       Fluxo vascular presente no testículo ao estudo Doppler.
       Artéria testicular com fluxo de amplitude e velocidade normais, apresentando índice de resistência de _ (VR 0,45-0,78).
@@ -8017,13 +8017,13 @@ matches:
       Testículo em topografia, morfologia e contornos normais.
       Dimensões testiculares normais, medindo: _ x _ x _ cm e volume de _ cm³ (normal a partir de 11 cm³).
       Parênquima testicular com ecotextura homogênea e sem alterações.
-      Não foi evidenciado aumento anômalo de líquido entre as camadas dos envoltórios testiculares.
+      Ausência de aumento de líquido entre as camadas dos envoltórios testiculares.
       Veias do plexo pampiniforme de calibre normal, medindo até _ cm à manobra de Valsalva (varicocele a partir de 0,3 cm).
       Fluxo vascular presente no testículo ao estudo Doppler.
       Artéria testicular com fluxo de amplitude e velocidade normais, apresentando índice de resistência de _ (VR 0,45-0,78).
 
       Conclusão:
-      - Estudo ultrassonográfico sem evidentes anormalidades apreciáveis ao método.
+      - Estudo ultrassonográfico sem anormalidades ao método.
     word: true
 
   - trigger: "te7"
@@ -8466,7 +8466,7 @@ matches:
 
   - trigger: "tx3"
     label: "Tórax (consolidação): Consolidação com broncograma aéreo dinâmico (achado descritivo)"
-    replace: Consolidação subpleural hipoecogênica, com aspecto hepatizado, associada a broncogramas aéreos dinâmicos (móveis à respiração) em seu interior.
+    replace: Consolidação subpleural hipoecogênica, com aspecto hepatizado, associada a broncogramas aéreos dinâmicos (móveis à respiração).
     word: true
 
   - trigger: "tx3c"
@@ -8476,7 +8476,7 @@ matches:
 
   - trigger: "tx4"
     label: "Tórax (consolidação): Consolidação com broncograma aéreo estático (achado descritivo)"
-    replace: Consolidação subpleural hipoecogênica, com aspecto hepatizado, associada a broncogramas aéreos estáticos (imóveis à respiração) em seu interior.
+    replace: Consolidação subpleural hipoecogênica, com aspecto hepatizado, associada a broncogramas aéreos estáticos (imóveis à respiração).
     word: true
 
   - trigger: "tx4c"
@@ -8486,7 +8486,7 @@ matches:
 
   - trigger: "tx5"
     label: "Tórax (consolidação): Consolidação sem broncograma aéreo (achado descritivo)"
-    replace: Consolidação subpleural hipoecogênica, com bordas irregulares e fragmentadas, sem broncogramas aéreos identificáveis em seu interior.
+    replace: Consolidação subpleural hipoecogênica, com bordas irregulares e fragmentadas, sem broncogramas aéreos identificáveis.
     word: true
 
   - trigger: "tx5c"
@@ -8506,7 +8506,7 @@ matches:
 
   - trigger: "tx8"
     label: "Tórax (massa pleuropulmonar): Massa sólida com contato pleural (achado descritivo)"
-    replace: Massa/nódulo sólido de contornos irregulares, com amplo contato pleural, hipoecogênico, sem broncograma aéreo em seu interior, medindo _ x _ cm.
+    replace: Massa/nódulo sólido de contornos irregulares, com amplo contato pleural, hipoecogênico, sem broncograma aéreo, medindo _ x _ cm.
     word: true
 
   - trigger: "tx8c"
@@ -8608,17 +8608,17 @@ matches:
 
   - trigger: "tf1"
     label: "Crânio (transfontanela): Cavum do septo pelúcido"
-    replace: Presença de cavum do septo pelúcido, variante anatômica normal sem repercussão clínica.
+    replace: Cavum do septo pelúcido, variante anatômica normal sem repercussão clínica.
     word: true
 
   - trigger: "tf2"
     label: "Crânio (transfontanela): Cavum vergae"
-    replace: Presença de cavum vergae, extensão posterior do cavum do septo pelúcido, variante anatômica normal.
+    replace: Cavum vergae, extensão posterior do cavum do septo pelúcido, variante anatômica normal.
     word: true
 
   - trigger: "tf3"
     label: "Crânio (transfontanela): Cavum septo pelúcido e vergae"
-    replace: Presença de cavum do septo pelúcido em continuidade com cavum vergae, variantes anatômicas normais, sem repercussão clínica.
+    replace: Cavum do septo pelúcido em continuidade com cavum vergae, variantes anatômicas normais, sem repercussão clínica.
     word: true
 
   - trigger: "tf4"
@@ -8643,7 +8643,7 @@ matches:
 
   - trigger: "tfp2"
     label: "Crânio (transfontanela): HPIV grau II (Papile) — achado"
-    replace: Conteúdo ecogênico no interior do ventrículo lateral _, sem dilatação ventricular associada.
+    replace: Conteúdo ecogênico no ventrículo lateral _, sem dilatação ventricular associada.
     word: true
 
   - trigger: "tfp2c"
@@ -8653,7 +8653,7 @@ matches:
 
   - trigger: "tfp3"
     label: "Crânio (transfontanela): HPIV grau III (Papile) — achado"
-    replace: Conteúdo ecogênico no interior do ventrículo lateral _, associado a dilatação ventricular.
+    replace: Conteúdo ecogênico no ventrículo lateral _, associado a dilatação ventricular.
     word: true
 
   - trigger: "tfp3c"
@@ -8998,7 +8998,7 @@ matches:
       Realizada avaliação do sistema venoso superficial e profundo do membro inferior direito, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral.
 
       Análise:
-      Veias compressíveis em toda sua extensão, sem trombos no seu interior.
+      Veias compressíveis em toda sua extensão, sem trombos.
 
       Conclusão:
       Duplex Scan venoso superficial e profundo do membro inferior direito dentro dos padrões da normalidade.
@@ -9013,7 +9013,7 @@ matches:
       Realizada avaliação do sistema venoso superficial e profundo do membro inferior esquerdo, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral.
 
       Análise:
-      Veias compressíveis em toda sua extensão, sem trombos no seu interior.
+      Veias compressíveis em toda sua extensão, sem trombos.
 
       Conclusão:
       Duplex Scan venoso superficial e profundo do membro inferior esquerdo dentro dos padrões da normalidade.
@@ -9060,7 +9060,7 @@ matches:
       Realizada avaliação do sistema venoso profundo e superficial do membro superior direito, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
 
       Análise:
-      Veias axilar, braquiais, radiais e ulnares compressíveis em toda sua extensão, sem trombos no seu interior. Veia subclávia pérvia, com fluxo fásico e variação respiratória preservados ao Doppler.
+      Veias axilar, braquiais, radiais e ulnares compressíveis em toda sua extensão, sem trombos. Veia subclávia pérvia, com fluxo fásico e variação respiratória preservados ao Doppler.
       Veias cefálica e basílica se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
@@ -9076,7 +9076,7 @@ matches:
       Realizada avaliação do sistema venoso profundo e superficial do membro superior esquerdo, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
 
       Análise:
-      Veias axilar, braquiais, radiais e ulnares compressíveis em toda sua extensão, sem trombos no seu interior. Veia subclávia pérvia, com fluxo fásico e variação respiratória preservados ao Doppler.
+      Veias axilar, braquiais, radiais e ulnares compressíveis em toda sua extensão, sem trombos. Veia subclávia pérvia, com fluxo fásico e variação respiratória preservados ao Doppler.
       Veias cefálica e basílica se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
@@ -9085,7 +9085,7 @@ matches:
 
   - trigger: "tvp1"
     label: "TVP (trombo agudo): Sinais de trombose venosa de origem recente (achado descritivo)"
-    replace: Veia _ de calibre aumentado, com material hipoecogênico no seu interior, sugestivo de trombo, incompressível à manobra de estudo, avascular ao estudo Doppler.
+    replace: Veia _ de calibre aumentado, com material hipoecogênico, sugestivo de trombo, incompressível à manobra de estudo, avascular ao estudo Doppler.
     word: true
 
   - trigger: "ustvpc"
@@ -9107,7 +9107,7 @@ matches:
 
   - trigger: "tvp2"
     label: "TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica (achado descritivo)"
-    replace: Veia _ de calibre reduzido, com espessamento parietal e áreas com material ecogênico suboclusivo no seu interior, mantendo-se fluxo vascular ao estudo Doppler.
+    replace: Veia _ de calibre reduzido, com espessamento parietal e áreas com material ecogênico suboclusivo, mantendo-se fluxo vascular ao estudo Doppler.
     word: true
 
   - trigger: "tvp2c"
@@ -9236,7 +9236,7 @@ matches:
 
   - trigger: "mapa13"
     label: "Mapeamento venoso: safena parva com extensão cranial, sem crossa (achado descritivo)"
-    replace: Veia safena parva pérvia, compressível, apresentando calibre preservado, sem sinais de refluxos significativos durante a realização das manobras de Valsalva e compressão muscular, apresentando extensão cranial, sem crossa definida.
+    replace: Veia safena parva pérvia, compressível, apresentando calibre preservado, sem sinais de refluxos significativos às manobras de Valsalva e compressão muscular, apresentando extensão cranial, sem crossa definida.
     word: true
 
   - trigger: "mapa13c"
@@ -9380,8 +9380,8 @@ matches:
       Exame realizado com transdutores linear e convexo multifrequenciais, com estudo Doppler colorido e espectral.
 
       Análise:
-      Artérias ilíaca externa, femoral comum, femoral profunda, femoral superficial e poplítea pérvias, de trajeto e calibre preservados, com fluxo presente e de padrão trifásico ao estudo Doppler espectral.
-      Artérias tibial anterior, tibial posterior e fibular pérvias, de trajeto e calibre preservados, com fluxo presente e de padrão trifásico ao estudo Doppler espectral.
+      Artérias ilíaca externa, femoral comum, femoral profunda, femoral superficial e poplítea pérvias, de trajeto e calibre preservados, com fluxo de padrão trifásico ao estudo Doppler espectral.
+      Artérias tibial anterior, tibial posterior e fibular pérvias, de trajeto e calibre preservados, com fluxo de padrão trifásico ao estudo Doppler espectral.
 
       Conclusão:
       Estudo Doppler arterial do membro inferior direito/ esquerdo dentro dos padrões da normalidade.
@@ -9499,7 +9499,7 @@ matches:
 
   - trigger: "art17"
     label: "Doppler arterial de membros: Pseudoaneurisma (achado descritivo)"
-    replace: Formação sacular adjacente à artéria _, medindo _ cm, com fluxo turbilhonado em padrão "yin-yang" no seu interior e colo comunicante de _ cm, com fluxo de vaivém ("to-and-fro") ao Doppler espectral, achados compatíveis com pseudoaneurisma.
+    replace: Formação sacular adjacente à artéria _, medindo _ cm, com fluxo turbilhonado em padrão "yin-yang" e colo comunicante de _ cm, com fluxo de vaivém ("to-and-fro") ao Doppler espectral, achados compatíveis com pseudoaneurisma.
     word: true
 
   - trigger: "art17c"
@@ -9509,7 +9509,7 @@ matches:
 
   - trigger: "art10"
     label: "Doppler arterial de membros: Stent/prótese endovascular pérvio (achado descritivo)"
-    replace: Stent/prótese endovascular em topografia da artéria _, com boa expansão e aposição às paredes vasculares, fluxo laminar preservado em seu interior e ausência de coleções perienxerto.
+    replace: Stent/prótese endovascular em topografia da artéria _, com boa expansão e aposição às paredes vasculares, fluxo laminar preservado e ausência de coleções perienxerto.
     word: true
 
   - trigger: "art10c"
@@ -9529,7 +9529,7 @@ matches:
 
   - trigger: "art14"
     label: "Doppler arterial de membros: Aneurisma arterial periférico (achado descritivo)"
-    replace: Dilatação fusiforme da artéria _, medindo _ cm no maior diâmetro (> 50% do diâmetro esperado para o segmento), com fluxo turbilhonado em seu interior, sem trombo mural significativo.
+    replace: Dilatação fusiforme da artéria _, medindo _ cm no maior diâmetro (> 50% do diâmetro esperado para o segmento), com fluxo turbilhonado, sem trombo mural significativo.
     word: true
 
   - trigger: "art14c"
@@ -9549,7 +9549,7 @@ matches:
 
   - trigger: "art16"
     label: "Doppler arterial de membros: Aneurisma trombosado (achado descritivo)"
-    replace: Dilatação fusiforme da artéria _, medindo _ cm no maior diâmetro, com trombo mural ocupando totalmente a luz vascular e ausência de fluxo ao Doppler colorido e espectral em seu interior, compatível com aneurisma totalmente trombosado.
+    replace: Dilatação fusiforme da artéria _, medindo _ cm no maior diâmetro, com trombo ocupando totalmente a luz vascular e ausência de fluxo ao Doppler colorido e espectral, compatível com aneurisma totalmente trombosado.
     word: true
 
   - trigger: "art16c"
@@ -9579,7 +9579,7 @@ matches:
 
   - trigger: "art21"
     label: "Doppler arterial de membros: Síndrome do desfiladeiro torácico arterial à _ (achado descritivo)"
-    replace: Padrão de fluxo pós-estenótico com posterior ausência de fluxo na artéria subclávia à _ durante a realização de manobras ativas de redução do espaço costoclavicular (abdução e extensão posterior do braço).
+    replace: Padrão de fluxo pós-estenótico com posterior ausência de fluxo na artéria subclávia à _ durante manobras ativas de redução do espaço costoclavicular (abdução e extensão posterior do braço).
     word: true
 
   - trigger: "art21c"
@@ -9611,7 +9611,7 @@ matches:
 
       Análise:
       Artérias carótidas comuns, internas e externas de calibre e trajeto conservados.
-      Artérias carótidas comuns apresentando espessura mediointimal parietal à direita de _ mm e à esquerda de _ mm.
+      Artérias carótidas comuns apresentando espessura mediointimal à direita de _ mm e à esquerda de _ mm.
       Ausência de placas ateromatosas.
       A análise espectral revelou fluxo de velocidade normal e janela sistólica preservada em artérias carótidas internas.
       Artérias vertebrais com fluxo anterógrado e de velocidades normais.
@@ -9732,7 +9732,7 @@ matches:
   - trigger: "carot10"
     label: "Artéria carótida: Estenose intrastent do stent carotídeo à _ (achado descritivo)"
     replace: |-
-      Stent carotídeo em segmento distal da artéria carótida comum e proximal da artéria carótida interna à _, com morfologia preservada e sinais de hiperplasia neointimal (_ mm). Ao Doppler, fluxo turbulento em seu interior, com velocidade de pico sistólico intra-stent de _ cm/s e razão entre as velocidades de pico sistólico intra-stent e da artéria carótida comum de _, compatível com reestenose entre 50 e 79%/igual ou superior a 80%.
+      Stent carotídeo em segmento distal da artéria carótida comum e proximal da artéria carótida interna à _, com morfologia preservada e sinais de hiperplasia neointimal (_ mm). Ao Doppler, fluxo turbulento, com velocidade de pico sistólico intra-stent de _ cm/s e razão entre as velocidades de pico sistólico intra-stent e da artéria carótida comum de _, compatível com reestenose entre 50 e 79%/igual ou superior a 80%.
 
       Obs.: A avaliação dopplerfluxométrica para pesquisa de reestenose intra-stent seguiu os critérios do Quadro 5 da Atualização da Recomendação para Avaliação da Doença das Artérias Carótidas e Vertebrais pela Ultrassonografia Vascular: DIC, CBR, SBACV – 2023 (Arq Bras Cardiol. 2023;120(10):e20230695), derivados de Lal BK et al. Duplex ultrasound velocity criteria for the stented carotid artery. J Vasc Surg. 2008;47(1):63-73.
     word: true
@@ -9917,7 +9917,7 @@ matches:
 
   - trigger: "vert1"
     label: "Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _ (achado descritivo) — diâmetro ≤ 0,2 cm em V2, índice de resistência > 0,75, vertebral contralateral > 0,4 cm"
-    replace: Artérias vertebrais visualizadas em suas porções proximal (V1) e interapofisária (V2), destacando-se dominância à _ e hipoplasia à _, esta com diâmetro difusamente reduzido, medindo _ cm, e fluxo anterógrado de direção cefálica com padrão de alta resistência (IR de _). Ao Doppler, ausência de turbulência espectral e velocidades normais.
+    replace: Artérias vertebrais visualizadas em suas porções proximal (V1) e interapofisária (V2), destacando-se dominância à _ e hipoplasia à _, esta com diâmetro difusamente reduzido, medindo _ cm, e fluxo anterógrado com padrão de alta resistência (IR de _). Ao Doppler, ausência de turbulência espectral e velocidades normais.
     word: true
 
   - trigger: "vert1c"
@@ -9927,7 +9927,7 @@ matches:
 
   - trigger: "vert2"
     label: "Artéria vertebral: Fluxo retrógrado na artéria vertebral à _, roubo da subclávia completo (achado descritivo)"
-    replace: "Artéria vertebral à _ com fluxo retrógrado, de direção caudal, com inversão sistodiastólica ao Doppler espectral, relacionado a estenose acentuada ou oclusão do segmento proximal da artéria subclávia ipsilateral (roubo da subclávia completo)."
+    replace: "Artéria vertebral à _ com fluxo retrógrado, com inversão sistodiastólica ao Doppler espectral, relacionado a estenose acentuada ou oclusão do segmento proximal da artéria subclávia ipsilateral (roubo da subclávia completo)."
     word: true
 
   - trigger: "vert2c"
@@ -9947,7 +9947,7 @@ matches:
 
   - trigger: "vert4"
     label: "Artéria vertebral: Artérias vertebrais normais, com fluxo anterógrado conservado"
-    replace: Artérias vertebrais visualizadas em suas porções proximal (V1) e interapofisária (V2), com fluxo anterógrado de direção cefálica conservado bilateralmente. Ao Doppler, ausência de turbulência espectral e velocidades normais.
+    replace: Artérias vertebrais visualizadas em suas porções proximal (V1) e interapofisária (V2), com fluxo anterógrado conservado bilateralmente. Ao Doppler, ausência de turbulência espectral e velocidades normais.
     word: true
 
   - trigger: "vert5"
@@ -10313,7 +10313,7 @@ matches:
 
   - trigger: "aorta3"
     label: "Aorta abdominal: ateromatose, sem dilatação (achado descritivo)"
-    replace: "Placas ateromatosas parietais esparsas, calcificadas e não calcificadas, na aorta abdominal, sem dilatação, trombo mural ou estenose hemodinamicamente significativa."
+    replace: "Placas ateromatosas esparsas, calcificadas e não calcificadas, na aorta abdominal, sem dilatação, trombo mural ou estenose hemodinamicamente significativa."
     word: true
 
   - trigger: "aorta3c"
