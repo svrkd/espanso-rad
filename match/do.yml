@@ -1,0 +1,225 @@
+matches:
+
+  # ==============================================================================
+  # DENSITOMETRIA ÓSSEA (DXA)
+  # Prefixo "do" + palavra do achado; sufixo "z" = só Z-score; sufixo "c" = conclusão.
+  # Critérios: OMS (T-score) e ISCD Adult Official Positions 2023.
+  # ==============================================================================
+
+  # ==========================================================================
+  # TEMPLATES COMPLETOS
+  # ==========================================================================
+
+  - trigger: "donl"
+    label: "Densitometria óssea — normal, T-score (pós-menopausa / homem ≥ 50 anos)"
+    replace: |-
+      DENSITOMETRIA ÓSSEA
+
+      Técnica:
+      Exame realizado em densitômetro _ (fabricante e modelo), por absorciometria de raios X de dupla energia (DXA), com avaliação da coluna lombar e do quadril (direito/esquerdo).
+
+      Análise:
+      Coluna lombar (L1-L4): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _.
+      Colo femoral (direito/esquerdo): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _.
+      Quadril total (direito/esquerdo): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _.
+
+      Conclusão:
+      Densidade mineral óssea normal, segundo critérios da OMS.
+
+      Referência (OMS; mulheres na pós-menopausa e homens com 50 anos ou mais; menor T-score entre coluna lombar, colo femoral e quadril total): normal, T-score ≥ -1,0; baixa massa óssea (osteopenia), T-score abaixo de -1,0 e acima de -2,5; osteoporose, T-score ≤ -2,5.
+    word: true
+
+  - trigger: "donlz"
+    label: "Densitometria óssea — normal, Z-score (pré-menopausa / homem < 50 anos)"
+    replace: |-
+      DENSITOMETRIA ÓSSEA
+
+      Técnica:
+      Exame realizado em densitômetro _ (fabricante e modelo), por absorciometria de raios X de dupla energia (DXA), com avaliação da coluna lombar e do quadril (direito/esquerdo).
+
+      Análise:
+      Coluna lombar (L1-L4): densidade mineral óssea de _ g/cm² e Z-score de _.
+      Colo femoral (direito/esquerdo): densidade mineral óssea de _ g/cm² e Z-score de _.
+      Quadril total (direito/esquerdo): densidade mineral óssea de _ g/cm² e Z-score de _.
+
+      Conclusão:
+      Densidade mineral óssea dentro da faixa esperada para a idade, segundo critérios da ISCD.
+
+      Referência (ISCD; mulheres na pré-menopausa e homens com menos de 50 anos): Z-score acima de -2,0, dentro da faixa esperada para a idade; Z-score ≤ -2,0, abaixo da faixa esperada para a idade.
+    word: true
+
+  # ==========================================================================
+  # MEDIDAS POR SÍTIO
+  # ==========================================================================
+
+  - trigger: "dolombar"
+    label: "Densitometria — coluna lombar L1-L4, T-score e Z-score"
+    replace: "Coluna lombar (L1-L4): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _."
+    word: true
+
+  - trigger: "doseg"
+    label: "Densitometria — coluna lombar, segmento após exclusão, T-score e Z-score"
+    replace: "Coluna lombar (L_-L_): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _."
+    word: true
+
+  - trigger: "docolo"
+    label: "Densitometria — colo femoral, T-score e Z-score"
+    replace: "Colo femoral (direito/esquerdo): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _."
+    word: true
+
+  - trigger: "doquadril"
+    label: "Densitometria — quadril total, T-score e Z-score"
+    replace: "Quadril total (direito/esquerdo): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _."
+    word: true
+
+  - trigger: "doradio"
+    label: "Densitometria — rádio 33%, T-score e Z-score"
+    replace: "Rádio 33% do antebraço não dominante (direito/esquerdo): densidade mineral óssea de _ g/cm², T-score de _ e Z-score de _."
+    word: true
+
+  - trigger: "dolombarz"
+    label: "Densitometria — coluna lombar L1-L4, só Z-score"
+    replace: "Coluna lombar (L1-L4): densidade mineral óssea de _ g/cm² e Z-score de _."
+    word: true
+
+  - trigger: "dosegz"
+    label: "Densitometria — coluna lombar, segmento após exclusão, só Z-score"
+    replace: "Coluna lombar (L_-L_): densidade mineral óssea de _ g/cm² e Z-score de _."
+    word: true
+
+  - trigger: "docoloz"
+    label: "Densitometria — colo femoral, só Z-score"
+    replace: "Colo femoral (direito/esquerdo): densidade mineral óssea de _ g/cm² e Z-score de _."
+    word: true
+
+  - trigger: "doquadrilz"
+    label: "Densitometria — quadril total, só Z-score"
+    replace: "Quadril total (direito/esquerdo): densidade mineral óssea de _ g/cm² e Z-score de _."
+    word: true
+
+  - trigger: "doradioz"
+    label: "Densitometria — rádio 33%, só Z-score"
+    replace: "Rádio 33% do antebraço não dominante (direito/esquerdo): densidade mineral óssea de _ g/cm² e Z-score de _."
+    word: true
+
+  # ==========================================================================
+  # CLASSIFICAÇÃO (CONCLUSÃO)
+  # ==========================================================================
+
+  - trigger: "donormal"
+    label: "Densitometria — densidade mineral óssea normal (OMS)"
+    replace: "Densidade mineral óssea normal, segundo critérios da OMS."
+    word: true
+
+  - trigger: "dopenia"
+    label: "Densitometria — baixa massa óssea / osteopenia (OMS)"
+    replace: "Baixa massa óssea (osteopenia), segundo critérios da OMS."
+    word: true
+
+  - trigger: "doporose"
+    label: "Densitometria — osteoporose (OMS)"
+    replace: "Osteoporose, segundo critérios da OMS."
+    word: true
+
+  - trigger: "dograve"
+    label: "Densitometria — osteoporose grave/estabelecida, com fratura por fragilidade (OMS)"
+    replace: "Osteoporose grave (estabelecida), pela associação com fratura por fragilidade, segundo critérios da OMS."
+    word: true
+
+  - trigger: "doznormal"
+    label: "Densitometria — Z-score dentro da faixa esperada para a idade (ISCD)"
+    replace: "Densidade mineral óssea dentro da faixa esperada para a idade, segundo critérios da ISCD."
+    word: true
+
+  - trigger: "dozbaixa"
+    label: "Densitometria — Z-score abaixo da faixa esperada para a idade (ISCD)"
+    replace: "Densidade mineral óssea abaixo da faixa esperada para a idade, segundo critérios da ISCD."
+    word: true
+
+  # ==========================================================================
+  # EXCLUSÕES E SÍTIOS ALTERNATIVOS
+  # ==========================================================================
+
+  - trigger: "dofratura"
+    label: "Densitometria — vértebra excluída, possível fratura"
+    replace: "Vértebra L_ excluída da análise por redução da altura do corpo vertebral, podendo corresponder a fratura."
+    word: true
+
+  - trigger: "dodegen"
+    label: "Densitometria — vértebra excluída, alterações degenerativas"
+    replace: "Vértebra L_ excluída da análise por alterações degenerativas."
+    word: true
+
+  - trigger: "dosequela"
+    label: "Densitometria — vértebra excluída, alterações sequelares"
+    replace: "Vértebra L_ excluída da análise por alterações sequelares (pós-traumáticas / pós-operatórias)."
+    word: true
+
+  - trigger: "dometal"
+    label: "Densitometria — vértebra excluída, material de síntese metálico"
+    replace: "Vértebra L_ excluída da análise por material de síntese metálico."
+    word: true
+
+  - trigger: "doartefato"
+    label: "Densitometria — vértebra excluída, artefato de sobreposição"
+    replace: "Vértebra L_ excluída da análise por artefato de sobreposição (objeto externo / meio de contraste)."
+    word: true
+
+  - trigger: "dodif"
+    label: "Densitometria — vértebra excluída, diferença de T-score > 1,0 (ISCD)"
+    replace: "Vértebra L_ excluída da análise por diferença de T-score superior a 1,0 em relação às vértebras adjacentes, segundo critérios da ISCD."
+    word: true
+
+  - trigger: "dosemcoluna"
+    label: "Densitometria — coluna lombar desconsiderada, menos de duas vértebras (ISCD)"
+    replace: "Coluna lombar desconsiderada para a classificação diagnóstica, por restarem menos de duas vértebras avaliáveis, segundo critérios da ISCD."
+    word: true
+
+  - trigger: "doprotese"
+    label: "Densitometria — quadril não analisado, prótese/material metálico"
+    replace: "Quadril (direito/esquerdo) não analisado por (artroplastia / material de síntese metálico), sendo avaliado o quadril contralateral."
+    word: true
+
+  - trigger: "doantebraco"
+    label: "Densitometria — indicação do rádio 33%"
+    replace: "Avaliação complementar do rádio 33% do antebraço não dominante, por (impossibilidade de avaliação da coluna lombar ou do quadril / hiperparatireoidismo / peso acima do limite da mesa do equipamento)."
+    word: true
+
+  # ==========================================================================
+  # COMPARAÇÃO COM EXAME ANTERIOR
+  # ==========================================================================
+
+  - trigger: "doaumento"
+    label: "Densitometria — aumento significativo da DMO"
+    replace: "Aumento de _ g/cm² (_%) da densidade mineral óssea da (coluna lombar / quadril total) em relação ao exame de _ (data), superior à mínima variação significativa (MVS) do serviço, de _%."
+    word: true
+
+  - trigger: "doaumentoc"
+    label: "Densitometria — aumento significativo da DMO (conclusão)"
+    replace: "Aumento significativo da densidade mineral óssea da (coluna lombar / quadril total) em relação ao exame anterior."
+    word: true
+
+  - trigger: "doreducao"
+    label: "Densitometria — redução significativa da DMO"
+    replace: "Redução de _ g/cm² (_%) da densidade mineral óssea da (coluna lombar / quadril total) em relação ao exame de _ (data), superior à mínima variação significativa (MVS) do serviço, de _%."
+    word: true
+
+  - trigger: "doreducaoc"
+    label: "Densitometria — redução significativa da DMO (conclusão)"
+    replace: "Redução significativa da densidade mineral óssea da (coluna lombar / quadril total) em relação ao exame anterior."
+    word: true
+
+  - trigger: "doestavel"
+    label: "Densitometria — DMO sem variação significativa"
+    replace: "Densidade mineral óssea da (coluna lombar / quadril total) sem variação significativa em relação ao exame de _ (data), considerando a mínima variação significativa (MVS) do serviço, de _%."
+    word: true
+
+  - trigger: "doestavelc"
+    label: "Densitometria — DMO sem variação significativa (conclusão)"
+    replace: "Estabilidade da densidade mineral óssea em relação ao exame anterior."
+    word: true
+
+  - trigger: "docalib"
+    label: "Densitometria — exame anterior sem calibração cruzada"
+    replace: "Exame anterior realizado em outro equipamento, sem calibração cruzada, o que impede a comparação quantitativa da densidade mineral óssea."
+    word: true
