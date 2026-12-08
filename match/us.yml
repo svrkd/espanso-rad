@@ -586,6 +586,11 @@ matches:
     replace: Ateromatose aórtica.
     word: true
 
+  - trigger: "usfig10"
+    label: "Esteatose hepática com bordas rombas (US)"
+    replace: "Fígado de dimensões normais, contornos regulares e bordas rombas, com aumento difuso da ecogenicidade e atenuação do feixe acústico. Ausência de alterações texturais focais. Veias porta e hepáticas sem alterações."
+    word: true
+
   # ==============================================================================
   # RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA
   # ==============================================================================
@@ -1071,6 +1076,11 @@ matches:
   - trigger: "rvutdc"
     label: "Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão)"
     replace: "Dilatação do trato urinário à _, classificação UTD P_."
+    word: true
+
+  - trigger: "focossbi"
+    label: "Cálculos renais bilaterais com o maior medido"
+    replace: "Focos hiperrefringentes em ambos os rins, sugestivos de cálculos, o maior localizado no cálice médio do rim _ (direito; ou esquerdo), medindo _ cm."
     word: true
 
   # ==============================================================================
@@ -1932,6 +1942,11 @@ matches:
     replace: Cisto de Naboth.
     word: true
 
+  - trigger: "adeno1"
+    label: "Alteração ecotextural miometrial — adenomiose (US)"
+    replace: "Ecotextura heterogênea da parede uterina corporal anterior, devido a imagens hiperecogênicas miometriais, marcadamente na porção submucosa, com indefinição da zona juncional, podendo estar associada a adenomiose."
+    word: true
+
   # ==============================================================================
   # OBSTÉTRICA
   # ==============================================================================
@@ -2206,6 +2221,23 @@ matches:
   - trigger: "ob2c"
     label: "Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma..."
     replace: Imagem adjacente ao saco gestacional, com características sugestivas de hematoma retrocoriônico.
+    word: true
+
+  - trigger: "usobi"
+    label: "US obstétrica inicial — gestação tópica com embrião"
+    replace: |-
+      ULTRASSONOGRAFIA OBSTÉTRICA INICIAL
+
+      Técnica:
+      Exame realizado com transdutor _ (convexo; ou endocavitário) multifrequencial, por via _ (transabdominal; ou transvaginal).
+
+      Análise:
+      Útero gravídico em anteversoflexão (AVF).
+      Saco gestacional na porção fúndica da cavidade uterina, com halo ecogênico, paredes lisas e regulares, medindo _ cm nos seus maiores eixos, com diâmetro médio de _ cm, contendo embrião com comprimento cabeça-nádega de _ cm.
+      Batimentos cardioembrionários rítmicos e regulares. BCF: _ bpm.
+
+      Conclusão:
+      Gestação tópica única, com biometria embrionária correspondente a _ semanas e _ dias (erro de +/- _ dias).
     word: true
 
   # ==============================================================================
@@ -3314,6 +3346,11 @@ matches:
   - trigger: "ma86"
     label: "Mama (US): crescimento em comparação"
     replace: Achado na mama _ com aumento de _ para _ cm em relação ao exame de _.
+    word: true
+
+  - trigger: "gineco"
+    label: "Ginecomastia dendrítica (US)"
+    replace: "Formação nodular hipoecogênica na região subareolar _ (direita; ou esquerda), medindo cerca de _ cm, associada a projeções dendríticas posteriores fibrosas e hiperecogênicas, sugestiva de parênquima mamário, compatível com ginecomastia dendrítica."
     word: true
 
   # ==============================================================================

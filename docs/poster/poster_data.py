@@ -317,6 +317,7 @@ EXCLUSOES = [
     (r'^(esteatose[1-3]|interfacevb|tensupra|fhptsap|fshspstsap|foca|focas|focoss|chems)$', 'frases avulsas de US vindas do rm.yml e do rx.yml (importação do Texter); eh1-eh3, fh, vb, rv e om cobrem esses achados no pôster'),
     (r'^usbr[3-5]$', 'mamas — frase final de classificação BI-RADS US com conduta, usada junto às conclusões ma*c'),
     (r'^(tipaaf|ticontrole)$', 'tireoide — frases de conduta ACR TI-RADS, usadas junto às conclusões tr*c'),
+    (r'^(usfig10|focossbi|adeno1|gineco|usobi)$', 'frases e máscara de US do Texter ANABEL (2026-12); eh, rv, ut, ma e ob cobrem esses achados no pôster'),
 ]
 
 

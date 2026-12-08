@@ -93,6 +93,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ab1 | Aorta abdominal: trajeto e calibre preservados (normal) |
 | ab2 | Aorta abdominal: trajeto e calibre preservados, com calcificações parietais (achado descritivo) |
 | ab2c | Aorta abdominal: ateromatose aórtica (conclusão) |
+| usfig10 | Esteatose hepática com bordas rombas (US) |
 
 ## Rins, Vias Urinárias, Bexiga E Próstata
 
@@ -166,6 +167,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rv15c | Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda |
 | rvutd | Rim (pediatria): dilatação do trato urinário, classificação UTD (achado descritivo) — P1: pelve ≥ 1,0 e < 1,5 cm ou dilatação calicinal central; P2: pelve ≥ 1,5 cm, dilatação calicinal periférica ou ureter dilatado; P3: alteração do parênquima ou da bexiga |
 | rvutdc | Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão) |
+| focossbi | Cálculos renais bilaterais com o maior medido |
 
 ## Pélvica Ginecológica E Transvaginal
 
@@ -322,6 +324,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usnabothc | Colo uterino (cisto de Naboth): Cisto de Naboth |
 | ut13 | Colo uterino (cisto de Naboth): Cisto de Naboth (achado descritivo) |
 | ut13c | Colo uterino (cisto de Naboth): Cisto de Naboth |
+| adeno1 | Alteração ecotextural miometrial — adenomiose (US) |
 
 ## Obstétrica
 
@@ -342,6 +345,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | colocurto | Obstétrica: colo uterino curto, até 2,5 cm no 2º trimestre (SMFM) (achado descritivo) |
 | colocurtoc | Obstétrica: colo uterino curto (SMFM) (conclusão) |
 | ob2c | Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma... |
+| usobi | US obstétrica inicial — gestação tópica com embrião |
 
 ## Obstétrica — Snc Fetal
 
@@ -576,6 +580,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ma84 | Mama (US): estabilidade em comparação |
 | ma85 | Mama (US): achado novo em comparação |
 | ma86 | Mama (US): crescimento em comparação |
+| gineco | Ginecomastia dendrítica (US) |
 
 ## Aliases Descritivos De Ma13–Ma86
 

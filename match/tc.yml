@@ -1467,6 +1467,16 @@ matches:
     replace: Lacunas sequelares isquêmicas nucleocapsulares.
     word: true
 
+  - trigger: "avci1"
+    label: "AVC isquêmico recente em território da ACM direita (TC)"
+    replace: "Lesões hipodensas corticossubcorticais nos lobos frontal, parietal e temporal, bem como na ínsula e na região nucleocapsular à direita, com apagamento dos sulcos corticais regionais, sugerindo alterações isquêmicas de início recente."
+    word: true
+
+  - trigger: "expan"
+    label: "Lesão hipodensa nucleocapsular e insular com efeito de massa (TC)"
+    replace: "Lesão hipodensa localizada nos núcleos da base, ínsula e opérculo frontal à esquerda, promovendo efeito de massa, com apagamento dos sulcos corticais regionais, compressão ventricular e desvio contralateral das estruturas da linha média de _ cm."
+    word: true
+
   # ==========================================================================
   # FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM
   # ==========================================================================
@@ -14053,6 +14063,80 @@ matches:
   - trigger: "supi"
     label: "Superior e inferior C/C (fragmento)"
     replace: SUPERIOR E INFERIOR C/C
+    word: true
+
+  - trigger: "fraturacalcaneo"
+    label: "TC de tornozelo — fratura cominutiva do calcâneo e do processo posterior do tálus"
+    replace: |-
+      TOMOGRAFIA COMPUTADORIZADA DO TORNOZELO ESQUERDO S/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Fratura cominutiva multifragmentar do calcâneo com extensão para as superfícies articulares.
+      Fratura do processo posterior do tálus.
+      Aumento de volume e densificação dos planos mioadiposos adjacentes aos sítios de fratura, sugerindo edema/hematoma.
+      Demais estruturas ósseas de formato habitual, sem sinais de fraturas.
+      Ossículo acessório adjacente ao cuboide.
+      Tendões e ligamentos de avaliação limitada.
+
+      Conclusão:
+      Fratura cominutiva multifragmentar do calcâneo com extensão para as superfícies articulares.
+      Fratura do processo posterior do tálus.
+      Aumento de volume e densificação dos planos mioadiposos adjacentes aos sítios de fratura, sugerindo edema/hematoma.
+    word: true
+
+  - trigger: "fraturaumer"
+    label: "TC de ombro — fratura cominutiva da cabeça e do colo umeral"
+    replace: |-
+      TOMOGRAFIA COMPUTADORIZADA DO OMBRO DIREITO S/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Fratura cominutiva multifragmentar da cabeça e do colo umeral.
+      Derrame articular glenoumeral.
+      Aumento de volume e densificação dos planos mioadiposos adjacentes ao sítio de fratura, sugerindo edema/hematoma.
+      Alterações degenerativas da articulação acromioclavicular.
+      Tendões e ligamentos de avaliação limitada.
+
+      Conclusão:
+      Fratura cominutiva multifragmentar da cabeça e do colo umeral.
+      Derrame articular glenoumeral.
+      Aumento de volume e densificação dos planos mioadiposos adjacentes ao sítio de fratura, sugerindo edema/hematoma.
+      Alterações degenerativas da articulação acromioclavicular.
+    word: true
+
+  - trigger: "tccovid"
+    label: "TC de tórax — pneumonia viral (COVID-19), CO-RADS 5"
+    replace: |-
+      TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+      Contexto clínico: suspeita de pneumonia viral (COVID-19).
+
+      Análise:
+      Opacidades consolidativas e com atenuação em "vidro fosco" associadas a espessamento septal, predominantemente periféricas.
+      Associam-se bronquiectasias.
+      Diminutos nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações (incaracterísticos), outros difusamente calcificados (residuais).
+      Traqueia e brônquios fontes com diâmetros normais.
+      Aumento do calibre dos ramos principais da artéria pulmonar.
+      Ateromatose aortocoronariana. Aorta de topografia e calibre normais.
+      Aumento do número de linfonodos mediastinais, sem linfonodomegalias ou massas.
+      Mediastino centrado.
+      Área cardíaca normal, sem derrame pericárdico.
+      Mínimo espessamento/derrame pleural bilateral.
+      Espondilose torácica.
+      Sinais de esteatose hepática.
+
+      Conclusão:
+      Alterações pulmonares bilaterais de aspecto inflamatório agudo, acometendo de 25% a 50% do parênquima pulmonar. Considerar a possibilidade de pneumonia viral (CO-RADS 5).
+      Demais achados pormenorizados no corpo do laudo.
+
+      Obs.: exames anteriores não disponíveis para comparação.
     word: true
 
   # ==========================================================================
