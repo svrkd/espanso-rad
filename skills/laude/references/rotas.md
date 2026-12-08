@@ -89,16 +89,16 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | MMG | Mama | CASOS ESPECIAIS | `mmg__casos-especiais` | 3 | 0 |
 | MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__categorias-bi-rads-e-conduta` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
-| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 103 | 2 |
+| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 111 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
-| RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 140 | 2 |
-| RM | Tórax | TÓRAX | `rm__torax` | 7 | 0 |
-| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve` | 119 | 1 |
-| RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 41 | 0 |
-| RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores` | 116 | 0 |
+| RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 145 | 2 |
+| RM | Tórax | TÓRAX | `rm__torax` | 9 | 0 |
+| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve` | 137 | 1 |
+| RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 52 | 0 |
+| RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores` | 133 | 0 |
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
-| RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 86 | 0 |
-| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 154 | 154 |
+| RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 93 | 0 |
+| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 160 | 160 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |
 | RX | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `rx__coluna-cervical-toracica-lombar-sacrococcigea` | 48 | 2 |
 | RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 88 | 0 |
