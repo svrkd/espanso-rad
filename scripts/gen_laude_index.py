@@ -68,6 +68,7 @@ MODALIDADE = {
     "geral.yml": "geral",
     "malu.yml": None,  # ver MODALIDADE_MALU
     "mmg.yml": "MMG",
+    "do.yml": "DXA",
     "rm.yml": "RM",
     "rx.yml": "RX",
     "tc.yml": "TC",
@@ -92,7 +93,7 @@ TEC = "Técnica"
 GERAL = "Gerais / Diversos"
 
 # Região por banner. Arquivos inteiros numa região só ficam em REGIAO_POR_ARQUIVO.
-REGIAO_POR_ARQUIVO = {"angio.yml": VASC, "geral.yml": GERAL, "tc_abd.yml": ABDOME, "mmg.yml": MAMA}
+REGIAO_POR_ARQUIVO = {"angio.yml": VASC, "geral.yml": GERAL, "tc_abd.yml": ABDOME, "mmg.yml": MAMA, "do.yml": MSK}
 REGIAO_POR_SECAO = {
     # rx.yml / tc.yml / rm.yml
     "CRÂNIO / ENCÉFALO / SNC": CRANIO,

@@ -595,6 +595,46 @@ matches:
     replace: "Numerosos espaços com intensidade de líquor circulante dispersos pelos hemisférios cerebrais, centros semiovais e núcleos da base bilateralmente, compatíveis com espaços perivasculares de Virchow-Robin (com frequência achado incidental, sem correlação clínica)."
     word: true
 
+  - trigger: "avcirm1"
+    label: "AVC isquêmico recente no tálamo (RM)"
+    replace: "Lesão caracterizada por alto sinal em T2/FLAIR, restrição à difusão e correspondência no mapa ADC, localizada no tálamo à esquerda. A possibilidade de evento vascular isquêmico recente deve ser considerada."
+    word: true
+
+  - trigger: "epv2"
+    label: "Espaços perivasculares alargados nucleocapsulares e talâmicos"
+    replace: "Pequenos e múltiplos espaços perivasculares alargados nas regiões nucleocapsulares e talâmicas bilaterais (marcador de doença de pequenos vasos)."
+    word: true
+
+  - trigger: "erica0"
+    label: "Córtex entorrinal preservado (ERICA 0)"
+    replace: "Volume preservado do córtex entorrinal e do giro para-hipocampal bilateralmente (ERICA 0)."
+    word: true
+
+  - trigger: "erica1"
+    label: "Atrofia entorrinal discreta (ERICA 1)"
+    replace: "Discreta redução volumétrica dos córtices entorrinais e dos giros para-hipocampais bilateralmente, compatível com ERICA 1."
+    word: true
+
+  - trigger: "neurogli"
+    label: "Cisto porencefálico x cisto neuroglial"
+    replace: "Lesão cística no lobo occipital esquerdo, medindo _ cm, com conteúdo de características semelhantes ao líquor e em íntima relação com o corno occipital do ventrículo lateral esquerdo. O aspecto é inespecífico, tendo como principais possibilidades diagnósticas cisto porencefálico e cisto neuroglial."
+    word: true
+
+  - trigger: "rmhpn"
+    label: "Hidrocefalia de pressão normal com índice de Evans e ângulo caloso"
+    replace: "Acentuação dos sulcos e cisternas encefálicas, associada a dilatação desproporcional do sistema ventricular supratentorial, com sinais de transudação ependimária. Fissuras sylvianas alargadas e sulcos corticais apagados na alta convexidade. Índice de Evans de _ e ângulo caloso de _ graus."
+    word: true
+
+  - trigger: "rmmeningioma1"
+    label: "Meningioma frontal inter-hemisférico (RM)"
+    replace: "Lesão nodular extra-axial, com base de implantação dural e realce homogêneo pelo meio de contraste, localizada na região frontal inter-hemisférica à esquerda, medindo _ cm, sugestiva de meningioma."
+    word: true
+
+  - trigger: "rmselavazia"
+    label: "Sela parcialmente vazia com herniação da cisterna suprasselar"
+    replace: "Sela túrcica parcialmente vazia (parênquima hipofisário fino e acomodado no assoalho selar), com insinuação do conteúdo liquórico para o seio esfenoidal e herniação da cisterna suprasselar, por provável insuficiência diafragmática. Sem nodulações."
+    word: true
+
   # ==========================================================================
   # FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM
   # ==========================================================================
@@ -1474,6 +1514,32 @@ matches:
     replace: "Edema do ligamento interespinhoso nos níveis L2-L3, L3-L4 e L4-L5, presumivelmente relacionado a estiramento/sobrecarga mecânica crônica."
     word: true
 
+  - trigger: "fiss1"
+    label: "Fissura concêntrica do ânulo fibroso sem protrusão"
+    replace: "fissura concêntrica do ânulo fibroso, sem protrusões discais significativas."
+    word: true
+
+  - trigger: "esco3"
+    label: "Desvio sinuoso da coluna torácica"
+    replace: "Desvio sinuoso da coluna torácica."
+    word: true
+
+
+  - trigger: "rmfracolu"
+    label: "Colapso parcial crônico de corpo vertebral (> 50%)"
+    replace: "Sequela de colapso parcial do corpo vertebral de _, à custa de fratura/impactação do platô superior, de aspecto crônico, promovendo acunhamento anterior e redução da altura desta vértebra em mais de 50%."
+    word: true
+
+  - trigger: "rmfracolu2"
+    label: "Fratura crônica com colapso vertebral e retropulsão"
+    replace: "Fratura crônica com colapso do corpo vertebral de _, determinando redução de sua altura em cerca de _%, com acunhamento anterior e cifose segmentar, associada a discreta retropulsão do muro posterior para o canal vertebral, tocando levemente o contorno anterior do saco dural."
+    word: true
+
+  - trigger: "rmsacroileite"
+    label: "Sacroileíte bilateral ativa (RM)"
+    replace: "Áreas irregulares de edema da medular óssea subcondral das sacroilíacas, mais evidentes nos terços médio/inferior, sugerindo sacroileíte bilateral."
+    word: true
+
   # ==========================================================================
   # TÓRAX
   # ==========================================================================
@@ -1512,6 +1578,17 @@ matches:
     label: "Achado normal"
     replace: Discretas opacidades subpleurais posteriores nos lobos inferiores revertidas no decúbito ventral (achado normal).
     word: true
+
+  - trigger: "giba"
+    label: "Acúmulo de gordura cervicotorácica posterior (giba)"
+    replace: "Discreta proeminência do tecido adiposo subcutâneo na região cervicotorácica posterior, sem alterações estruturais associadas."
+    word: true
+
+  - trigger: "verruga"
+    label: "Nódulos subcutâneos no couro cabeludo — RM"
+    replace: "Múltiplas formações nodulares subcentimétricas, esparsamente distribuídas no tecido celular subcutâneo do couro cabeludo, de etiologia inespecífica. Recomenda-se correlação com o exame físico e dados clínicos."
+    word: true
+
 
   # ==========================================================================
   # ABDOME / PELVE
@@ -2245,6 +2322,96 @@ matches:
     replace: "Nota: para pesquisa de neoplasia primária da próstata ou recidiva tumoral, a ressonância magnética do abdome inferior com protocolo adequado (multiparamétrica) poderá fornecer maiores subsídios diagnósticos."
     word: true
 
+  - trigger: "adenovb"
+    label: "Adenomiomatose focal da vesícula biliar"
+    replace: "Discreto espessamento parietal focal no fundo vesicular, associado a pequena imagem cística intramural, hiperintensa em T2, sem restrição à difusão ou realce suspeito, compatível com adenomiomatose focal."
+    word: true
+
+  - trigger: "rmcastor"
+    label: "Fígado em cauda de castor (RM)"
+    replace: "Lobo hepático esquerdo alongado, estendendo-se sob o hemidiafragma esquerdo e em íntimo contato com o baço, apresentando sinal e padrão de realce semelhantes ao restante do parênquima hepático. Aspecto compatível com variante anatômica do tipo fígado em “cauda de castor”."
+    word: true
+
+  - trigger: "rmcirros"
+    label: "Hepatopatia crônica com ascite e esplenomegalia (RM)"
+    replace: "Fígado apresentando redução das dimensões do segmento lateral do lobo esquerdo, hipertrofia do lobo caudado, contornos irregulares e serrilhados, bordos rombos, com intensidade de sinal e impregnação heterogêneas do parênquima, notadamente na fase arterial, sugerindo alterações perfusionais. Líquido livre nos espaços peri-hepático e periesplênico, nas goteiras paracólicas, entre alças intestinais e na escavação pélvica (ascite), pequeno derrame pleural bilateral e edema dos planos subcutâneos, compatíveis com sobrecarga hídrica. Baço de dimensões discretamente aumentadas (volume de _ cm³), contornos regulares e intensidade de sinal preservada. Circulação colateral junto ao hilo esplênico."
+    word: true
+
+  - trigger: "rmesteat"
+    label: "Esteatose hepática (RM, out-of-phase)"
+    replace: "Fígado de dimensões normais, contornos regulares e bordos finos, apresentando queda do sinal do parênquima na sequência \"out of phase\", sugerindo infiltração gordurosa."
+    word: true
+
+  - trigger: "rmmetahepa"
+    label: "Metástases hepáticas confluentes"
+    replace: "Múltiplos nódulos hipovasculares, de limites mal definidos, por vezes confluentes, distribuídos difusamente pelo parênquima hepático, de provável etiologia neoplásica secundária."
+    word: true
+
+  - trigger: "rmbacao"
+    label: "Esplenomegalia com índice esplênico (RM)"
+    replace: "Esplenomegalia, com índice esplênico estimado em _ (valor de referência: até 480), mantendo contornos regulares e intensidade de sinal preservada."
+    word: true
+
+  - trigger: "rmanna"
+    label: "Anasarca (RM)"
+    replace: "Alteração difusa do sinal dos planos gordurosos mesentéricos e subcutâneos, associada a ascite, podendo estar relacionada a edema/congestão."
+    word: true
+
+  - trigger: "rmpancreatitecronica"
+    label: "Pancreatite crônica (RM)"
+    replace: "Pâncreas com relativa redução volumétrica e parênquima com sinal heterogêneo, destacando-se múltiplas pequenas formações de aspecto cístico intrapancreáticas, algumas comunicando-se com o ducto pancreático principal, associadas a calcificações parenquimatosas. Há dilatação e tortuosidade do ducto pancreático principal. O conjunto de achados sugere processo inflamatório crônico pancreático."
+    word: true
+
+  - trigger: "rmpancreatitesulco"
+    label: "Pancreatite do sulco (RM)"
+    replace: "Aumento volumétrico heterogêneo, mal definido, envolvendo a região periampular (cabeça do pâncreas e segunda porção duodenal), associando-se alteração do sinal da gordura perivisceral com lâminas líquidas circunjacentes, notadamente no sulco pancreaticoduodenal, estendendo-se para o espaço pararrenal anterior direito. Tais alterações determinam efeito compressivo sobre as vias biliares, com discreta dilatação a montante. Dentre as hipóteses diagnósticas, considerar processo inflamatório (pancreatite do sulco duodenopancreático), não se afastando completamente lesões de outra etiologia. Linfonodos retroperitoneais aumentados em número, subcentimétricos, predominando na região peripancreática (indeterminados)."
+    word: true
+
+  - trigger: "rmneogastrico"
+    label: "Neoplasia gástrica com linfonodomegalias (RM)"
+    replace: "Espessamento parietal irregular acometendo a grande curvatura do corpo gástrico, com extensão aproximada de _ cm, apresentando realce heterogêneo pelo meio de contraste endovenoso, com alteração do sinal dos planos gordurosos periviscerais e mantendo íntimo contato com a cúpula diafragmática e com a aponeurose do músculo reto abdominal à esquerda. Associa-se aumento do número de linfonodos regionais, com linfonodomegalias gástricas, esplênicas e omentais, por vezes confluentes formando massas, medindo até _ cm no menor eixo axial. A possibilidade de neoplasia gástrica primária pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "epiploico"
+    label: "Corpo livre peritoneal (apêndice epiploico autoamputado)"
+    replace: "Imagem nodular, hipovascularizada, medindo _ cm, com baixo sinal em T2, localizada na escavação pélvica posterior, provavelmente relacionada a corpo livre peritoneal (ver nota). Nota: os corpos peritoneais livres são achados incidentais, geralmente relacionados a torção prévia com autoamputação de apêndice epiploico, habitualmente sem repercussão clínica."
+    word: true
+
+  - trigger: "rmneoreto"
+    label: "Neoplasia retal com invasão mesorretal (RM)"
+    replace: "Lesão expansiva vegetante, de aspecto infiltrativo, determinando espessamento parietal excêntrico e subestenosante do reto, distando cerca de _ cm da borda anal, com extensão craniocaudal de aproximadamente _ cm. Há invasão da gordura mesorretal entre _ e _ horas, bem como linfonodomegalias pararretais, pré-sacrais e retais superiores, mais evidentes à esquerda. Neoplasia retal primária acima detalhada."
+    word: true
+
+  - trigger: "retite"
+    label: "Retite"
+    replace: "Espessamento difuso da parede retal, associado a alterações de sinal compatíveis com processo inflamatório, favorecendo o diagnóstico de retite."
+    word: true
+
+  - trigger: "mario1"
+    label: "Endometriose profunda retrocervical com kissing ovaries e mushroom cap"
+    replace: "Lesão de características endometrióticas no espaço retrocervical e na região retrouterina, determinando retroflexão uterina e processo aderencial com ambos os ovários, que se encontram medializados, configurando o aspecto de “kissing ovaries”. A lesão estende-se anteriormente até a serosa do retossigmoide, a aproximadamente _ cm da borda anal, determinando espessamento parietal profundo em segmento do reto médio, com extensão longitudinal de cerca de _ cm e espessura máxima de _ cm, comprometendo a muscular própria e preservando a mucosa, com configuração em “mushroom cap sign”, compatível com endometriose intestinal profunda."
+    word: true
+
+  - trigger: "nuck"
+    label: "Hérnia do canal de Nuck"
+    replace: "Formação cística de contornos regulares, medindo _ cm, localizada na região da fossa ilíaca direita / trajeto do canal inguinal, com características de imagem sugestivas de hérnia do canal de Nuck."
+    word: true
+
+  - trigger: "rmdiu2"
+    label: "DIU extrauterino"
+    replace: "Dispositivo intrauterino (DIU) em posição extrauterina, localizado na cavidade pélvica, superiormente ao útero e anteriormente a segmento de alça cólica, discretamente à esquerda da linha média."
+    word: true
+
+  - trigger: "rmistmocele1"
+    label: "Istmocele com medidas"
+    replace: "Istmocele medindo _ cm, com miométrio residual de _ cm."
+    word: true
+
+  - trigger: "rmov2"
+    label: "Ovário substituído por cisto simples (fragmento)"
+    replace: "apresentando cisto sem sinais de complexidade em substituição ao parênquima."
+    word: true
+
   # ==========================================================================
   # MEMBROS SUPERIORES
   # ==========================================================================
@@ -2456,6 +2623,61 @@ matches:
   - trigger: "tenocabo"
     label: "Tenossinovite do cabo longo do bíceps braquial"
     replace: Tenossinovite do cabo longo do bíceps braquial.
+    word: true
+
+  - trigger: "manguito1"
+    label: "Tendões do manguito rotador (enumeração)"
+    replace: "supraespinhal, infraespinhal, subescapular e redondo menor"
+    word: true
+
+  - trigger: "eleva1"
+    label: "Elevação da cabeça umeral com redução do espaço subacromial"
+    replace: "Elevação da cabeça umeral, com redução do espaço subacromial."
+    word: true
+
+  - trigger: "rotsupra1"
+    label: "Rotura crônica do supraespinhal com retração e gap"
+    replace: "Rotura crônica do tendão supraespinhal, com retração significativa do coto tendíneo e gap estimado de _ cm. Hipotrofia/lipossubstituição do respectivo ventre muscular."
+    word: true
+
+  - trigger: "rottsupra"
+    label: "Rotura transfixante das fibras posteriores do supraespinhal"
+    replace: "Rotura transfixante das fibras posteriores do tendão supraespinhal, com extensão e retração de _ cm, com discreta hipotrofia/lipossubstituição do respectivo ventre muscular."
+    word: true
+
+  - trigger: "supraagudo"
+    label: "Rotura transfixante do supraespinhal com extensão e retração"
+    replace: "Rotura transfixante do tendão supraespinhal, com extensão de _ cm e retração das fibras de _ cm, associada a discreta hipotrofia e lipossubstituição do respectivo ventre muscular."
+    word: true
+
+  - trigger: "tclbafilado"
+    label: "Afilamento do cabo longo do bíceps (lesão crônica)"
+    replace: "Afilamento significativo da porção intra-articular do tendão do cabo longo do bíceps braquial, sugerindo lesão crônica."
+    word: true
+
+  - trigger: "tclbnl"
+    label: "Cabo longo do bíceps normal"
+    replace: "Tendão do cabo longo do bíceps braquial centrado no sulco bicipital, preservado nos trajetos intra e extra-articular."
+    word: true
+
+  - trigger: "rmbankart"
+    label: "Lesão de Bankart labral"
+    replace: "Destacamento do lábio glenoidal anteroinferior, sugestivo de lesão de Bankart."
+    word: true
+
+  - trigger: "rmhill"
+    label: "Lesão de Hill-Sachs com edema (RM)"
+    replace: "Fratura-impactação do aspecto posterolateral do terço superior da cabeça umeral, com extensão de _ cm e afundamento estimado em _ cm, compatível com lesão de Hill-Sachs. Há edema/hemorragia da medular óssea adjacente."
+    word: true
+
+  - trigger: "rmcistosinovial"
+    label: "Cisto artrossinovial do punho (RM)"
+    replace: "Pequeno cisto em partes moles na face flexora do punho, junto ao processo estiloide do rádio, com aparente comunicação com o espaço articular radiocárpico, medindo _ cm, comumente relacionado a cisto artrossinovial."
+    word: true
+
+  - trigger: "tofo"
+    label: "Depósito tofáceo olecraniano (gota)"
+    replace: "Formação expansiva de sinal heterogêneo, localizada no plano subcutâneo da região olecraniana, em íntima relação com o tendão do tríceps braquial, medindo _ cm, com volume estimado em _ cm³. No contexto clínico e laboratorial adequado, o aspecto pode corresponder a depósito tofáceo, tendo gota como principal hipótese diagnóstica."
     word: true
 
   # ==========================================================================
@@ -3076,6 +3298,91 @@ matches:
   - trigger: "hoffite"
     label: "Hoffite lateral do joelho"
     replace: "Sinais de edema do tecido adiposo entre o ligamento patelar e a tróclea femoral lateral, compatível com Hoffite lateral."
+    word: true
+
+  - trigger: "rmcam"
+    label: "Impacto femoroacetabular tipo CAM com lesão labral"
+    replace: "Retificação e abaulamento da transição cabeça-colo femoral, associados a lesão do lábio acetabular anterossuperior, caracterizada por irregularidade e alteração de sinal, achado sugestivo de impacto femoroacetabular do tipo CAM."
+    word: true
+
+  - trigger: "rmlipoma1"
+    label: "Lesão lipomatosa volumosa da coxa (RM)"
+    replace: "Volumosa formação expansiva bem delimitada, com sinal idêntico ao da gordura em todas as sequências, localizada entre os ventres musculares do compartimento anterior e a diáfise femoral, nas porções média e distal da coxa, determinando abaulamento local. Apresenta finos septos internos, com discreto realce após a administração de contraste paramagnético endovenoso, medindo aproximadamente _ cm nos seus maiores eixos, com volume estimado de _ cm³. Mantém planos de clivagem com as estruturas adjacentes, sem componente sólido ou nodular. Os achados são compatíveis com lesão de natureza lipomatosa."
+    word: true
+
+  - trigger: "desmoide"
+    label: "Desmoide cortical (defeito fibroso cortical) — fêmur distal"
+    replace: "Pequena formação de aspecto cortical, localizada na região posteromedial da metáfise distal do fêmur, com hipossinal em T1 e sinal heterogêneo predominantemente hiperintenso em T2, apresentando contornos bem definidos e discreta reação medular adjacente, sem extensão para as partes moles ou características agressivas. Achados típicos de desmoide cortical (defeito fibroso cortical), de natureza benigna."
+    word: true
+
+  - trigger: "discoide"
+    label: "Menisco lateral discoide sem lesão"
+    replace: "Aumento do eixo transverso do menisco lateral, configurando menisco discoide, sem lesão."
+    word: true
+
+  - trigger: "flap"
+    label: "Rotura complexa do menisco lateral com fragmento deslocado (flap)"
+    replace: "Rotura complexa envolvendo toda a extensão do menisco lateral, com fragmento meniscal deslocado (flap) interposto junto ao côndilo femoral lateral."
+    word: true
+
+  - trigger: "rotlcact"
+    label: "Rotura crônica do LCA com translação anterior da tíbia"
+    replace: "Rotura crônica do ligamento cruzado anterior, com translação anterior da tíbia."
+    word: true
+
+  - trigger: "saltador"
+    label: "Tendinopatia patelar proximal (joelho do saltador)"
+    replace: "Tendão patelar espessado, com aumento do sinal em T2, predominando nas fibras profundas e proximais, associado a edema da medular óssea no polo inferior da patela, achados compatíveis com tendinopatia patelar proximal."
+    word: true
+
+  - trigger: "rmosgood1"
+    label: "Osgood-Schlatter sequelar em atividade (RM)"
+    replace: "Fragmentação da tuberosidade anterior da tíbia, associada a edema medular ósseo adjacente, alteração de sinal na inserção do tendão patelar e pequena quantidade de líquido na bolsa infrapatelar profunda, podendo corresponder a alterações sequelares de apofisite da tuberosidade anterior da tíbia, com sinais de atividade inflamatória local."
+    word: true
+
+  - trigger: "fred1"
+    label: "Síndrome do estresse tibial medial (Fredericson grau 1)"
+    replace: "Discreto edema periosteal ao longo da cortical anteromedial da diáfise tibial, caracterizado por hipersinal nas sequências sensíveis a líquido, sem edema medular ósseo associado ou linha de fratura. Achados sugestivos de síndrome do estresse tibial medial (Fredericson grau 1)."
+    word: true
+
+  - trigger: "tendglut1"
+    label: "Tendinopatia do glúteo mínimo com peritendinite"
+    replace: "Tendinopatia do glúteo mínimo em sua inserção no trocânter maior. Associa-se edema dos planos adjacentes, compatível com peritendinite. Tendão glúteo médio com espessura e sinal conservados, sem evidências de lesão."
+    word: true
+
+  - trigger: "tendcal"
+    label: "Tendinopatia do calcâneo com líquido na bolsa retrocalcânea"
+    replace: "Tendão calcâneo espessado, com alteração do sinal intrassubstancial, inferindo tendinopatia. Associa-se líquido na bolsa retrocalcânea."
+    word: true
+
+  - trigger: "galoinflamado"
+    label: "Esporão posterossuperior do calcâneo fragmentado com entesopatia"
+    replace: "Esporão ósseo fragmentado na inserção posterossuperior do calcâneo, associado a acentuado espessamento e heterogeneidade do tendão calcâneo, com áreas de alteração do sinal intrassubstancial, além de edema da medular óssea na tuberosidade posterossuperior do calcâneo. Achados que sugerem entesopatia do tendão calcâneo, com tendinopatia associada e reação inflamatória óssea adjacente."
+    word: true
+
+  - trigger: "rmhaglund"
+    label: "Doença de Haglund (RM)"
+    replace: "Proeminência da tuberosidade posterossuperior do calcâneo, associada a bursite retrocalcânea e tendinopatia distal do calcâneo, caracterizada por espessamento e alteração de sinal do tendão, com fissuras longitudinais intratendíneas. Associa-se edema da gordura de Kager, bem como edema da medular óssea calcânea. O conjunto de achados favorece a possibilidade de doença de Haglund."
+    word: true
+
+  - trigger: "sever"
+    label: "Apofisite calcânea (Sever)"
+    replace: "Discreto edema da medula óssea na apófise do calcâneo, com mínima extensão à tuberosidade calcânea adjacente, associado a edema das partes moles periapofisárias. Achados que podem estar relacionados a apofisite calcânea."
+    word: true
+
+  - trigger: "rmjoanete"
+    label: "Hálux valgo com bursopatia (RM)"
+    replace: "Hálux valgo com lateralização dos sesamoides, associado a alterações degenerativas da primeira articulação metatarsofalângica, hipertrofia capsular e proeminência medial da cabeça do primeiro metatarso, com alterações das partes moles adjacentes compatíveis com bursopatia/lesão por pressão."
+    word: true
+
+  - trigger: "rmmorton"
+    label: "Neuroma de Morton no terceiro espaço (RM)"
+    replace: "Obliteração da gordura subcutânea plantar do terceiro espaço interdigital, com lesão de aspecto nodular, subcentimétrica, sugerindo neuroma de Morton."
+    word: true
+
+  - trigger: "rmpediabetico"
+    label: "Pé diabético com abscesso e osteomielite do hálux (RM)"
+    replace: "Edema dos planos mioadiposos do antepé, notadamente da região plantar, com coleção heterogênea sugestiva de abscesso, centrada no coxim adiposo sob a cabeça do primeiro metatarso, comunicando-se com a primeira bursa intermetatarsal e estendendo-se para a face extensora subcutânea, com trajeto fistuloso drenando para a pele na face medial, junto à falange proximal do primeiro dedo. Associam-se alteração de sinal da medular óssea das falanges proximal e distal, bem como irregularidade cortical no aspecto posterior da falange distal, achados sugestivos de processo inflamatório/infeccioso (osteomielite) relacionado à extensão do processo supracitado. O conjunto de achados, associado ao antecedente de diabetes, é compatível com processo inflamatório/infeccioso de partes moles associado a coleção subcutânea e osteomielite das falanges do hálux."
     word: true
 
   # ==========================================================================
@@ -7163,6 +7470,140 @@ matches:
       Exame dentro dos padrões da normalidade.
     word: true
 
+  - trigger: "venormsc"
+    label: "Veno-RM de encéfalo — sem contraste"
+    replace: |-
+      VENORRESSONÂNCIA MAGNÉTICA DE CRÂNIO S/C
+
+      Técnica:
+      Estudo realizado em aparelho de ressonância magnética, utilizando sequências angiográficas venosas tridimensionais sem administração intravenosa de meio de contraste paramagnético, com reconstruções multiplanares e de projeção de intensidade máxima (MIP).
+
+      Análise:
+      Seios sagital superior, reto, transversos e sigmoides com permeabilidade preservada.
+      Confluência dos seios venosos, veias cerebrais internas, veia de Galeno e veia jugular interna proximal com fluxo habitual.
+      Não se observam falhas de enchimento, interrupções do fluxo ou sinais sugestivos de trombose dos seios venosos intracranianos.
+
+      Conclusão:
+      Venorressonância magnética intracraniana sem evidências de trombose dos seios venosos durais.
+    word: true
+
+
+  - trigger: "primovist"
+    label: "RM de abdome superior — contraste hepatobiliar (gadoxetato), normal"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DO ABDOME SUPERIOR COM CONTRASTE HEPATOESPECÍFICO (GADOXETATO DISSÓDICO – PRIMOVIST)
+
+      Técnica:
+      Aquisições multiplanares e multissequenciais do abdome superior antes e após administração intravenosa de meio de contraste paramagnético hepatobiliar (gadoxetato dissódico – Primovist), incluindo fases dinâmicas arterial, portal, tardia e fase hepatobiliar.
+
+      Análise:
+      Fígado com dimensões, contornos e sinal do parênquima preservados.
+      Não se identificam lesões focais sólidas ou císticas, incluindo áreas com comportamento anômalo nas fases dinâmicas ou na fase hepatobiliar.
+      Realce hepático homogêneo, com adequada captação e excreção do meio de contraste na fase hepatobiliar, sem defeitos de preenchimento focais.
+      Vias biliares intra e extra-hepáticas de calibre preservado, sem dilatações ou sinais de obstrução.
+      Vesícula biliar não caracterizada (status pós-colecistectomia).
+      Veia porta e seus ramos com calibre e permeabilidade preservados. Veias hepáticas pérvias.
+      Pâncreas, baço e adrenais sem alterações estruturais relevantes.
+      Rins tópicos, sem alterações significativas.
+      Ausência de líquido livre ou linfonodomegalias abdominais significativas.
+
+      Conclusão:
+      Status pós-colecistectomia.
+      Exame dentro dos limites da normalidade, sem evidências de lesões hepáticas focais ou alterações biliares, com adequada captação hepatocitária do meio de contraste hepatobiliar.
+    word: true
+
+
+  - trigger: "rmombid"
+    label: "RM de ombro — rotura maciça crônica do manguito com artropatia acromioclavicular"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DO OMBRO ESQUERDO S/C
+
+      Técnica:
+      Exame realizado pela técnica de fast spin echo com imagens obtidas predominantemente em T1, T2 e DP, em aquisições multiplanares.
+
+      Análise:
+      Acentuada artropatia acromioclavicular, caracterizada por redução do espaço articular, osteofitose marginal, espessamento capsulossinovial, pequeno derrame articular e edema das faces articulares em aposição.
+      Elevação da cabeça umeral, com redução do espaço subacromial.
+      Pequenos cistos ósseos na cabeça umeral, notadamente no tubérculo maior, relacionados à tração crônica.
+      Demais estruturas ósseas com morfologia e sinal medular conservados.
+      Rotura maciça crônica dos tendões do manguito rotador, caracterizada por acentuada retração dos cotos tendíneos até o nível da glenoide, associada a lipossubstituição dos respectivos ventres musculares.
+      Tendão redondo menor de espessura e sinal preservados.
+      Afilamento significativo da porção intra-articular do tendão do cabo longo do bíceps braquial, sugerindo rotura crônica.
+      Lábio glenoidal de contornos regulares e sinal preservado, sem lesões definidas.
+      Pequena quantidade de líquido na bursa subacromial/subdeltoidea.
+      Pequeno derrame articular glenoumeral.
+
+      Conclusão:
+    word: true
+
+
+  - trigger: "rmjoe1"
+    label: "RM de joelho — normal, modelo curto"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DO JOELHO DIREITO S/C
+
+      Técnica:
+      Exame realizado pela técnica de fast spin echo com imagens obtidas predominantemente em T1, T2 e DP, em aquisições multiplanares.
+
+      Análise:
+      Estruturas ósseas com morfologia e sinal medular conservados.
+      Superfícies condrais regulares, sem fissuras ou erosões evidentes.
+      Meniscos com forma, contornos e sinal preservados, sem sinais de lesão.
+      Ligamentos cruzados e colaterais com continuidade, espessura e sinal conservados.
+      Tendões quadricipital e patelar sem particularidades.
+      Ausência de derrame articular.
+
+      Conclusão:
+      Exame dentro dos padrões da normalidade.
+    word: true
+
+  - trigger: "rmlipedema"
+    label: "RM de pernas — lipedema"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DAS PERNAS S/C
+
+      Técnica:
+      Realizados cortes multiplanares com sequências ponderadas em T1, T2 e STIR.
+
+      Análise:
+      Aumento bilateral e simétrico da espessura do tecido adiposo subcutâneo das pernas, de predomínio circunferencial, apresentando sinal e comportamento de supressão compatíveis com tecido adiposo, sem componente nodular ou lesão expansiva.
+      O tecido adiposo subcutâneo apresenta discreta heterogeneidade e finas trabeculações/septações, sem aumento significativo do conteúdo líquido intersticial.
+      Estruturas ósseas com morfologia e alinhamento dentro da normalidade.
+      Estruturas musculares com morfologia preservada.
+      Feixes neurovasculares sem alterações.
+
+      Conclusão:
+      Aumento bilateral e simétrico do tecido adiposo subcutâneo das pernas, com predomínio circunferencial e sem edema intersticial significativo, padrão que, no contexto clínico apropriado, pode estar relacionado a lipedema.
+    word: true
+
+  - trigger: "rmpeplano"
+    label: "RM de tornozelo — pé plano adquirido com disfunção do tibial posterior"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DO TORNOZELO ESQUERDO S/C
+
+      Técnica:
+      Exame realizado pela técnica de fast spin echo com imagens obtidas predominantemente em T1, T2 e DP, em aquisições multiplanares.
+
+      Análise:
+      Retificação do arco plantar medial, configurando deformidade em pé plano.
+      Hipertrofia osteocapsular dorsal da articulação talonavicular, compatível com sobrecarga mecânica crônica.
+      Esporões ósseos plantar e posterior do calcâneo.
+      Artropatia degenerativa em atividade inflamatória predominando nas articulações do mediopé, especialmente tarsometatarsais, caracterizada por redução dos espaços articulares, osteofitose marginal, acentuadas erosões e cistos subcondrais, fissuras condrais profundas, edema ósseo subcondral e pequeno derrame articular.
+      Sindesmose tibiofibular preservada, com ligamentos tibiofibulares íntegros.
+      Sequela de lesão crônica do ligamento talofibular anterior.
+      Demais componentes dos complexos ligamentares medial e lateral preservados.
+      Discreta tendinopatia insercional do tendão calcâneo, sem evidências de rotura.
+      Tenossinovite dos tendões fibulares, tibial posterior, flexor longo dos dedos e flexor longo do hálux, destacando-se o acometimento do tendão tibial posterior, que, em conjunto com os demais achados, sugere disfunção/insuficiência crônica do tendão tibial posterior associada ao pé plano adquirido.
+      Tendões tibial anterior e extensores sem particularidades.
+      Fáscia plantar discretamente espessada.
+      Alteração do sinal da gordura do seio do tarso, por processo inflamatório crônico.
+      Planos musculares anatômicos, sem evidências de lesão.
+
+      Conclusão:
+      Deformidade em pé plano adquirido, associada a achados sugestivos de disfunção/insuficiência crônica do tendão tibial posterior, com sobrecarga mecânica do mediopé e artropatia degenerativa em atividade inflamatória.
+    word: true
+
+
   # ==========================================================================
   # GERAIS / DIVERSOS
   # ==========================================================================
@@ -7604,4 +8045,39 @@ matches:
   - trigger: "tt90"
     label: "Em comparação com o exame de _/201_"
     replace: "Em comparação com o exame de _/201_ não se observam alterações significativas. Persistem:"
+    word: true
+
+  - trigger: "rmartrm"
+    label: "Artefato de susceptibilidade por material de síntese"
+    replace: "Artefatos metálicos de susceptibilidade magnética _ (local), promovidos por material de síntese, degradando a análise das imagens."
+    word: true
+
+  - trigger: "rmpinfe2"
+    label: "Doença metastática x processo inflamatório/infeccioso"
+    replace: "Embora inespecíficos, os achados acima descritos admitem inicialmente as possibilidades de doença metastática ou processo inflamatório/infeccioso. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "cibosd"
+    label: "Cistos corticais no rim direito"
+    replace: "Cistos corticais no rim direito."
+    word: true
+
+  - trigger: "cibose"
+    label: "Cistos corticais no rim esquerdo"
+    replace: "Cistos corticais no rim esquerdo."
+    word: true
+
+  - trigger: "ovd"
+    label: "Ovário direito (fragmento)"
+    replace: "Ovário direito"
+    word: true
+
+  - trigger: "ove"
+    label: "Ovário esquerdo (fragmento)"
+    replace: "Ovário esquerdo"
+    word: true
+
+  - trigger: "pinfec"
+    label: "processo inflamatório crônico (fragmento)"
+    replace: "processo inflamatório crônico"
     word: true
