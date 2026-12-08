@@ -83,7 +83,7 @@ Exame dentro dos parâmetros da normalidade.
 TOMOGRAFIA COMPUTADORIZADA DA COLUNA CERVICAL S/C
 
 Técnica:
-Foram obtidas imagens por aquisição volumétrica multislice, sem a administração endovenosa de contraste, com reformatações multiplanares.
+Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
 
 Análise:
 Transição crânio-vertebral sem alterações.
@@ -109,7 +109,7 @@ Demais achados pormenorizados no corpo do laudo.
 TOMOGRAFIA COMPUTADORIZADA DA COLUNA TORÁCICA S/C
 
 Técnica:
-Foram obtidas imagens por aquisição volumétrica multislice, sem a administração endovenosa de contraste, com reformatações multiplanares.
+Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
 
 Análise:
 Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
@@ -152,7 +152,7 @@ Demais achados pormenorizados no corpo do laudo.
 ANGIOTOMOGRAFIA ARTERIAL CERVICAL E INTRACRANIANA C/C
 
 Técnica:
-Realizada aquisição axial por técnica helicoidal "multislice" durante a injeção do meio de contraste endovenoso, com reconstruções tridimensionais.
+Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
 
 Análise:
 Arco aórtico, tronco braquiocefálico e porções proximais das artérias subclávias com trajeto e calibre preservados.
@@ -172,7 +172,7 @@ Exame sem alterações significativas.
 ANGIOTOMOGRAFIA ARTERIAL INTRACRANIANA C/C
 
 Técnica:
-Realizada aquisição axial por técnica helicoidal multislice durante a injeção do meio de contraste endovenoso.
+Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
 
 Análise:
 Segmentos intracranianos das artérias carótidas internas, artérias cerebrais anteriores, médias e posteriores de calibre, trajeto e contornos preservados.
@@ -212,7 +212,7 @@ Ordem da Análise: dispositivo (tala gessada) → fratura, com as partes moles a
 TOMOGRAFIA COMPUTADORIZADA DO PUNHO DIREITO S/C
 
 Técnica:
-Foram obtidas imagens por aquisição volumétrica multislice, sem a administração endovenosa de contraste, com reformatações multiplanares.
+Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
 
 Análise:
 Tala gessada.
