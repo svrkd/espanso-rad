@@ -217,7 +217,7 @@ matches:
 
   - trigger: "endovaza"
     label: "Endoleak de endoprótese torácica"
-    replace: "Opacificação pelo meio de contraste no interior do saco aneurismático, externamente à endoprótese, junto à _, compatível com vazamento (endoleak) tipo _. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
+    replace: "Opacificação pelo meio de contraste no saco aneurismático, externamente à endoprótese, junto à _, compatível com vazamento (endoleak) tipo _. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
     word: true
 
   - trigger: "endovazac"
@@ -656,7 +656,7 @@ matches:
 
   - trigger: "aneuembolizado"
     label: "Aneurisma embolizado com molas (artefato)"
-    replace: "Molas metálicas de embolização no interior de aneurisma da artéria _, determinando artefatos de endurecimento do feixe que impedem a avaliação de remanescente ou recanalização.."
+    replace: "Molas metálicas de embolização em aneurisma da artéria _, determinando artefatos de endurecimento do feixe que impedem a avaliação de remanescente ou recanalização.."
     word: true
 
   - trigger: "aneuembolizadoc"
@@ -899,7 +899,7 @@ matches:
   # ==========================================================================
   - trigger: "spotsign"
     label: "Sinal do ponto (spot sign) no hematoma"
-    replace: "Foco puntiforme de realce pelo meio de contraste no interior do hematoma _, sem continuidade com vasos adjacentes e sem correspondente hiperatenuante na fase sem contraste, compatível com sinal do ponto (spot sign)."
+    replace: "Foco puntiforme de realce pelo meio de contraste no hematoma _, sem continuidade com vasos adjacentes e sem correspondente hiperatenuante na fase sem contraste, compatível com sinal do ponto (spot sign)."
     word: true
 
   - trigger: "spotsignc"
@@ -995,7 +995,7 @@ matches:
 
   - trigger: "aortainstavel"
     label: "Aneurisma com sinal do crescente hiperatenuante (rotura iminente)"
-    replace: "Área em crescente espontaneamente hiperatenuante na fase sem contraste, na periferia do trombo mural do aneurisma da aorta abdominal, sugerindo sangramento intramural agudo (sinal do crescente hiperatenuante). Associa-se descontinuidade focal da calcificação parietal circunferencial na parede _ do aneurisma."
+    replace: "Área em crescente espontaneamente hiperatenuante na fase sem contraste, na periferia do trombo mural do aneurisma da aorta abdominal, sugerindo sangramento intramural agudo (sinal do crescente hiperatenuante). Associa-se descontinuidade focal da calcificação circunferencial na parede _ do aneurisma."
     word: true
 
   - trigger: "aortainstavelc"
@@ -1065,7 +1065,7 @@ matches:
 
   - trigger: "obstrucaoestatica"
     label: "Dissecção com obstrução estática de ramo visceral"
-    replace: "Extensão do retalho intimal ao interior da artéria _, determinando estreitamento luminal a partir de sua origem (obstrução estática). Associa-se hipoperfusão de _."
+    replace: "Extensão do retalho intimal para a artéria _, determinando estreitamento luminal a partir de sua origem (obstrução estática). Associa-se hipoperfusão de _."
     word: true
 
   - trigger: "obstrucaoestaticac"
@@ -1108,7 +1108,7 @@ matches:
 
   - trigger: "evar1"
     label: "Endoleak tipo I (zona de ancoragem: Ia proximal, Ib distal)"
-    replace: "Opacificação pelo meio de contraste no interior do saco aneurismático já na fase arterial, em continuidade com a extremidade _ da endoprótese, junto à zona de ancoragem _, compatível com vazamento (endoleak) tipo I_. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
+    replace: "Opacificação pelo meio de contraste no saco aneurismático já na fase arterial, em continuidade com a extremidade _ da endoprótese, junto à zona de ancoragem _, compatível com vazamento (endoleak) tipo I_. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
     word: true
 
   - trigger: "evar1c"
@@ -1118,7 +1118,7 @@ matches:
 
   - trigger: "evar2"
     label: "Endoleak tipo II (IIa um ramo, IIb dois ou mais)"
-    replace: "Opacificação pelo meio de contraste no interior do saco aneurismático, mais evidente na fase tardia, sem continuidade com as zonas de ancoragem ou com as junções da endoprótese, em contiguidade com _ pérvia(s), compatível com vazamento (endoleak) tipo II_. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
+    replace: "Opacificação pelo meio de contraste no saco aneurismático, mais evidente na fase tardia, sem continuidade com as zonas de ancoragem ou com as junções da endoprótese, em contiguidade com _ pérvia(s), compatível com vazamento (endoleak) tipo II_. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
     word: true
 
   - trigger: "evar2c"
@@ -1128,7 +1128,7 @@ matches:
 
   - trigger: "evar3"
     label: "Endoleak tipo IIIa (desconexão modular)"
-    replace: "Opacificação pelo meio de contraste no interior do saco aneurismático junto à junção entre o corpo principal e o ramo _ da endoprótese, com perda da sobreposição dos componentes modulares, compatível com vazamento (endoleak) tipo IIIa. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
+    replace: "Opacificação pelo meio de contraste no saco aneurismático junto à junção entre o corpo principal e o ramo _ da endoprótese, com perda da sobreposição dos componentes modulares, compatível com vazamento (endoleak) tipo IIIa. Saco aneurismático medindo _ cm (no exame anterior: _ cm)."
     word: true
 
   - trigger: "evar3c"
@@ -1535,7 +1535,7 @@ matches:
 
   - trigger: "emboloarterial"
     label: "Oclusão embólica aguda"
-    replace: "Interrupção abrupta da opacificação da artéria _, junto a _, com falha de enchimento intraluminal, sem circulação colateral desenvolvida e sem placas ateromatosas significativas no segmento, sugerindo oclusão embólica aguda. Associa-se ausência de opacificação das artérias _ a jusante."
+    replace: "Interrupção abrupta da opacificação da artéria _, junto a _, com falha de enchimento, sem circulação colateral desenvolvida e sem placas ateromatosas significativas no segmento, sugerindo oclusão embólica aguda. Associa-se ausência de opacificação das artérias _ a jusante."
     word: true
 
   - trigger: "emboloarterialc"
