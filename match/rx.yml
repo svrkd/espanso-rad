@@ -307,7 +307,7 @@ matches:
 
   - trigger: "invagivert"
     label: "Invaginação basilar (linha de Chamberlain)"
-    replace: "Ápice do processo odontoide encontra-se cerca de xx mm acima da linha de Chamberlain, sugerindo invaginação basilar."
+    replace: "Ápice do processo odontoide encontra-se cerca de _ mm acima da linha de Chamberlain, sugerindo invaginação basilar."
     word: true
 
   - trigger: "mretrolis"
@@ -925,12 +925,12 @@ matches:
 
   - trigger: "pedra"
     label: "Cálculo renal"
-    replace: "Imagem radiopaca em topografia renal XX, medindo cerca de XX cm, podendo representar cálculo renal."
+    replace: "Imagem radiopaca em topografia renal _, medindo cerca de _ cm, podendo representar cálculo renal."
     word: true
 
   - trigger: "pedras"
     label: "Cálculos renais"
-    replace: "Imagens radiopacas em topografia renal XX, a maior medindo cerca de XX cm, podendo representar cálculos renais."
+    replace: "Imagens radiopacas em topografia renal _, a maior medindo cerca de _ cm, podendo representar cálculos renais."
     word: true
 
   - trigger: "pneumomigue"
@@ -940,7 +940,7 @@ matches:
 
   - trigger: "retardo"
     label: "Retardo na eliminação do contraste renal"
-    replace: Retardo na eliminação de contraste pelo sistema coletor renal XXX.
+    replace: Retardo na eliminação de contraste pelo sistema coletor renal _.
     word: true
 
   - trigger: "rinzim"
@@ -1170,7 +1170,7 @@ matches:
 
   - trigger: "nodulop"
     label: "Nódulo radiopaco inespecífico"
-    replace: "Imagem radiopaca de aspecto nodular localizada no X, medindo X cm, inespecífica."
+    replace: "Imagem radiopaca de aspecto nodular localizada no _, medindo _ cm, inespecífica."
     word: true
 
   - trigger: "oculta"
@@ -1293,7 +1293,7 @@ matches:
 
   - trigger: "traco"
     label: "Traço radiolucente sugestivo de fratura"
-    replace: Traço radiolucente XX podendo corresponder a fratura em contexto de trauma.
+    replace: Traço radiolucente _ podendo corresponder a fratura em contexto de trauma.
     word: true
 
   # ==========================================================================
@@ -1387,7 +1387,7 @@ matches:
 
   - trigger: "dhs"
     label: "Parafuso DHS em fêmur proximal"
-    replace: "Parafuso DHS determinando osteossíntese da região proximal do fêmur, normoposicionado e sem sinais de solturas."
+    replace: "Parafuso DHS determinando osteossíntese da região proximal do fêmur, normoposicionado e sem sinais de soltura."
     word: true
 
   - trigger: "displasiaq"
@@ -1397,7 +1397,7 @@ matches:
 
   - trigger: "esca"
     label: "Discrepância de comprimento dos membros inferiores"
-    replace: O membro inferior direito/esquerdo é XX cm menor que o membro inferior contralateral (encurtamento à custa das diferenças femorais/tibiais).
+    replace: O membro inferior direito/esquerdo é _ cm menor que o membro inferior contralateral (encurtamento à custa das diferenças femorais/tibiais).
     word: true
 
   - trigger: "esporaof"
@@ -1434,7 +1434,7 @@ matches:
 
   - trigger: "rxhaste"
     label: "Haste cefalomedular em fêmur"
-    replace: "Haste cefalomedular bloqueada em fêmur XX, sem sinais de soltura."
+    replace: "Haste cefalomedular bloqueada em fêmur _, sem sinais de soltura."
     word: true
 
   - trigger: "hastei"
@@ -1565,7 +1565,7 @@ matches:
   - trigger: "pfemur"
     label: "Parafusos canulados em fêmur proximal"
     replace: |
-      Parafusos canulados determinando osteossíntese da região proximal do fêmur, normoposicionados e sem sinais de solturas.
+      Parafusos canulados determinando osteossíntese da região proximal do fêmur, normoposicionados e sem sinais de soltura.
     word: true
 
   - trigger: "pincer"
@@ -1998,12 +1998,12 @@ matches:
       Partes moles sem alterações.
       Textura e morfologia óssea preservada.
       - Espondilopatia degenerativa lombar.
-      - Desvio lateral da coluna lombar para xxx.
+      - Desvio lateral da coluna lombar para _.
       Visualização parcial das vísceras abdominais por interposição gasosa.
       Ausência de sinais de visceromegalia.
       Distribuição gasosa de aspecto habitual.
       Não há evidência de calcificações patológicas.
-      - Imagem calculosa medindo cerca de xx mm, em projeção da sombra renal.
+      - Imagem calculosa medindo cerca de _ mm, em projeção da sombra renal.
       - Flebólitos em topografia pélvica.
     word: true
 
@@ -2284,7 +2284,7 @@ matches:
       Bom alinhamento dos corpos vertebrais cervicais.
       - Acentuação da lordose cervical.
       - Inversão da curvatura cervical.
-      - Desvio lateral da coluna cervical com convexidade para xx
+      - Desvio lateral da coluna cervical com convexidade para _
       - Anterolistese grau I de
       - Retrolistese de
       Corpos vertebrais com morfologia normal.
@@ -2293,9 +2293,9 @@ matches:
       - Uncoartrose cervical bilateral.
       Articulações interapofisárias e uncovertebrais sem alterações significativas.
       Espaços discais preservados.
-      - Redução dos espaços discais xx
+      - Redução dos espaços discais _
       - Demais espaços discais preservados.
-      - Ápice do processo odontoide encontra-se cerca de xx mm acima da linha de Chamberlain, sugerindo invaginação basilar.
+      - Ápice do processo odontoide encontra-se cerca de _ mm acima da linha de Chamberlain, sugerindo invaginação basilar.
       Ausência de costela cervical acessória.
     word: true
 
@@ -2414,7 +2414,7 @@ matches:
   - trigger: "rxdedo0"
     label: "Radiografia de dedo da mão — normal"
     replace: |
-      RADIOGRAFIA DO X DEDO DA MÃO DIREITA / ESQUERDA
+      RADIOGRAFIA DO _ DEDO DA MÃO DIREITA / ESQUERDA
 
       Textura óssea preservada.
       Estruturas ósseas preservadas.
@@ -2542,8 +2542,8 @@ matches:
       Bom alinhamento dos corpos vertebrais torácicos.
       - Acentuação da cifose torácica.
       - Desvio lateral da coluna torácica com convexidade para
-      - Anterolistese grau I de xx
-      - Retrolistese de xx
+      - Anterolistese grau I de _
+      - Retrolistese de _
       Corpos vertebrais com morfologia normal.
       Pedículos, lâminas e processos transversos preservados.
       Articulações interapofisárias sem alterações significativas.
@@ -2669,15 +2669,15 @@ matches:
       Bom alinhamento dos corpos vertebrais lombares.
       - Acentuação da lordose lombar.
       - Desvio lateral da coluna lombar com convexidade para
-      - Anterolistese grau I de xx
-      - Retrolistese de xx
+      - Anterolistese grau I de _
+      - Retrolistese de _
       Corpos vertebrais com morfologia normal.
       Pedículos, lâminas e processos transversos preservados.
       Articulações interapofisárias sem alterações significativas.
       - Osteofitose marginal nos corpos vertebrais lombares.
-      - Sinais de artrose interfacetária em xxx
+      - Sinais de artrose interfacetária em _
       Espaços discais preservados.
-      - Redução dos espaços discais xx.
+      - Redução dos espaços discais _.
       - Demais espaços discais preservados.
     word: true
 
@@ -3082,7 +3082,7 @@ matches:
       Textura e morfologia óssea preservada.
       - Espondilopatia degenerativa torácica.
       - Osteofitose marginal nos corpos vertebrais torácicos.
-      - Desvio lateral da coluna torácica para xx
+      - Desvio lateral da coluna torácica para _
       Parênquima pulmonar com densidade preservada.
       Seios costofrênicos livres.
       - Apagamento e elevação do seio costofrênico, devendo corresponder a derrame pleural.
@@ -3112,7 +3112,7 @@ matches:
 
       Textura e morfologia óssea preservada.
       Espaços articulares preservados.
-      - Redução do espaço articular xx
+      - Redução do espaço articular _
       - Esporão do calcâneo.
       - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
       Ausência de calcificações de partes moles periarticulares.
@@ -3193,12 +3193,12 @@ matches:
 
   - trigger: "ancora"
     label: "Âncoras metálicas de reparo/reconstrução"
-    replace: Âncoras metálicas subcorticais no ..... para provável reparo/reconstrução do
+    replace: Âncoras metálicas subcorticais no _ para provável reparo/reconstrução do
     word: true
 
   - trigger: "apma"
     label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles, adjacentes ao sítio de lesão."
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
     word: true
 
   - trigger: "apmm"
@@ -3509,7 +3509,7 @@ matches:
 
   - trigger: "rxosteomielite"
     label: "Sinais de osteomielite"
-    replace: "Irregularidades corticais nas XXX associadas a aumento e densificação de partes moles adjacentes. Os achados sugerem processo inflamatório/infeccioso. Correlacionar com dados clínicos e laboratoriais."
+    replace: "Irregularidades corticais nas _ associadas a aumento e densificação de partes moles adjacentes. Os achados sugerem processo inflamatório/infeccioso. Correlacionar com dados clínicos e laboratoriais."
     word: true
 
   - trigger: "ostri"
@@ -3732,7 +3732,7 @@ matches:
 
   - trigger: "partesmoles"
     label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles, adjacentes ao sítio de lesão."
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
     word: true
 
   - trigger: "ppa"
