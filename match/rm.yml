@@ -452,7 +452,7 @@ matches:
 
   - trigger: "necrosecortical"
     label: "Necrose cortical laminar"
-    replace: "Hipoatenuação acometendo a substância branca profunda e corticossubcortical frontotemporoparietal direita, bem como ínsula e região nucleocapsular ipsilateral. Observa-se redução do edema de padrão citotóxico, inferindo lesão isquêmica subaguda tardia/crônica. Notam-se ainda formações hiperintensas na ponderação T1 acompanhando giros corticais nessa região sugerindo necrose cortical laminar."
+    replace: "Área de hipersinal em T2/FLAIR acometendo a substância branca profunda e a região corticossubcortical frontotemporoparietal direita, bem como a ínsula e a região nucleocapsular ipsilateral, com redução da restrição à difusão (edema citotóxico em regressão), inferindo lesão isquêmica subaguda tardia/crônica. Associa-se hipersinal em T1 de padrão giriforme, acompanhando os giros corticais dessa região, sugerindo necrose cortical laminar."
     word: true
 
   - trigger: "neomenin"
@@ -1483,11 +1483,6 @@ matches:
     replace: Área cardíaca de avaliação limitada (pulmões hipoexpandidos).
     word: true
 
-  - trigger: "fibro"
-    label: "As mamas apresentam densidades fibroglandulares difusas"
-    replace: As mamas apresentam densidades fibroglandulares difusas.
-    word: true
-
   - trigger: "fibroade"
     label: "Nódulo ovalado, circunscrito, com maior eixo paralelo"
     replace: "Nódulo ovalado, circunscrito, com maior eixo paralelo à pele, medindo _ cm, localizado no quadrante inferior medial da mama direita, distando _ cm da pele."
@@ -1772,16 +1767,6 @@ matches:
 
       Conclusão:
       Fístula transesfincteriana com formação de trajeto secundário na fossa isquioanal direita (tipo 4 na classificação do St. James’s University Hospital).
-    word: true
-
-  - trigger: "foca"
-    label: "Cálculo ou interface vascular"
-    replace: Foco hiperrefringente no rim esquerdo sugerindo representar cálculo ou interface vascular.
-    word: true
-
-  - trigger: "focas"
-    label: "Microcálculos ou interface vascular — rim esquerdo"
-    replace: "Focos hiperrefringentes no rim esquerdo, menores que _ cm, sugerindo representar microcálculos ou interface vascular."
     word: true
 
   - trigger: "gist"
@@ -7321,11 +7306,6 @@ matches:
       (Índice de Evans normal 0,20 a 0,25).
 
       (Ângulo calosal normal 100º a 120º).
-    word: true
-
-  - trigger: "focoss"
-    label: "Microcálculos ou interface vascular — ambos os rins"
-    replace: "Focos hiperrefringentes menores que _ cm nos rins, podendo corresponder a microcálculos ou interface vascular."
     word: true
 
   - trigger: "foss"

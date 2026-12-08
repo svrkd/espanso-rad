@@ -407,6 +407,11 @@ matches:
     replace: Nódulo hiperecogênico hepático, mais comumente associado a hemangioma.
     word: true
 
+  - trigger: "chems"
+    label: "Hemangiomas hepáticos — nódulos hiperecogênicos"
+    replace: Nódulos hiperecogênicos hepáticos compatíveis com hemangiomas.
+    word: true
+
   - trigger: "fh4"
     label: "Fígado (lesão focal): Nódulo hepático com as características acima descritas (achado descritivo)"
     replace: Imagem nodular no segmento _, heterogênea, predominantemente hipoecogênica/isoecogênica, de limites parcialmente definidos e contornos irregulares, sem/com fluxo vascular ao estudo Doppler colorido, medindo cerca de _ cm.
@@ -891,6 +896,21 @@ matches:
   - trigger: "fshspstsap"
     label: "Focos hiperrefringentes produtores de tênue sombra acústica"
     replace: Focos hiperrefringentes produtores de tênue sombra acústica posterior
+    word: true
+
+  - trigger: "foca"
+    label: "Cálculo ou interface vascular"
+    replace: Foco hiperrefringente no rim esquerdo sugerindo representar cálculo ou interface vascular.
+    word: true
+
+  - trigger: "focas"
+    label: "Microcálculos ou interface vascular — rim esquerdo"
+    replace: "Focos hiperrefringentes no rim esquerdo, menores que _ cm, sugerindo representar microcálculos ou interface vascular."
+    word: true
+
+  - trigger: "focoss"
+    label: "Microcálculos ou interface vascular — ambos os rins"
+    replace: "Focos hiperrefringentes menores que _ cm nos rins, podendo corresponder a microcálculos ou interface vascular."
     word: true
 
   - trigger: "prostn"

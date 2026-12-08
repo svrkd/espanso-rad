@@ -58,6 +58,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | fh2c | Fígado (lesão focal): Cistos hepáticos com características simples |
 | fh3 | Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma (achado descritivo) |
 | fh3c | Fígado (lesão focal): Nódulo hiperecogênico hepático, mais comumente associado a hemangioma |
+| chems | Hemangiomas hepáticos — nódulos hiperecogênicos |
 | fh4 | Fígado (lesão focal): Nódulo hepático com as características acima descritas (achado descritivo) |
 | fh4c | Fígado (lesão focal): Nódulo hepático com as características acima descritas |
 | fh5 | Fígado (lesão focal): Múltiplos nódulos hepáticos com as características acima descritas (achado descritivo) |
@@ -132,6 +133,9 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rvjuvc | Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão) |
 | fhptsap | Foco hiperrefringente produtor de tênue sombra acústica |
 | fshspstsap | Focos hiperrefringentes produtores de tênue sombra acústica |
+| foca | Cálculo ou interface vascular |
+| focas | Microcálculos ou interface vascular — rim esquerdo |
+| focoss | Microcálculos ou interface vascular — ambos os rins |
 | prostn | Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com... |
 | rv1 | Rim: Sinais de nefropatia parenquimatosa crônica (achado descritivo) |
 | rv1c | Rim: Sinais de nefropatia parenquimatosa crônica |
