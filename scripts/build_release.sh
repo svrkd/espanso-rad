@@ -359,7 +359,7 @@ espanso-rad ${VERSION} — pacote portátil BeefText (beeftext ${BEEFTEXT_VERSIO
 2. Rode o executável do BeefText dentro da pasta extraída.
 3. O comboList.json já vem pré-carregado com todos os combos de match/*.yml,
    organizados em grupos por arquivo de origem (geral, us, tc, tc_abd, angio, rx,
-   rm, mmg, malu, legado).
+   rm, mmg, do, malu, legado).
 
 ATENÇÃO — diferença em relação ao espanso: o BeefText não tem equivalente do
 "word: true", e a conversão descarta esse campo. No espanso o gatilho só

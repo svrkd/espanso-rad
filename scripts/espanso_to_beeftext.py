@@ -42,7 +42,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # algum arquivo de match/ ficar de fora.
 MATCH_FILES = [
     'geral.yml', 'us.yml', 'tc.yml', 'tc_abd.yml', 'angio.yml', 'rx.yml',
-    'rm.yml', 'mmg.yml', 'malu.yml', 'legado.yml',
+    'rm.yml', 'mmg.yml', 'do.yml', 'malu.yml', 'legado.yml',
 ]
 
 DEFAULT_OUTPUT = os.path.join(REPO_ROOT, 'beeftext', 'comboList.json')

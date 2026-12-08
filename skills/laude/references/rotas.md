@@ -56,6 +56,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — PARAGANGLIOMAS | `angio__angiotomografia-cervical-paragangliomas` | 4 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — VARIANTES ANATÔMICAS | `angio__angiotomografia-cervical-variantes-anatomicas` | 3 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — VEIAS JUGULARES | `angio__angiotomografia-cervical-veias-jugulares` | 4 | 0 |
+| DXA | Musculoesquelético (geral) | MEDIDAS POR SÍTIO | `do__medidas-por-sitio` | 10 | 0 |
+| DXA | Musculoesquelético (geral) | CLASSIFICAÇÃO (CONCLUSÃO) | `do__classificacao-conclusao` | 6 | 0 |
+| DXA | Musculoesquelético (geral) | EXCLUSÕES E SÍTIOS ALTERNATIVOS | `do__exclusoes-e-sitios-alternativos` | 9 | 0 |
+| DXA | Musculoesquelético (geral) | COMPARAÇÃO COM EXAME ANTERIOR | `do__comparacao-com-exame-anterior` | 7 | 0 |
+| DXA | Templates completos | templates de do.yml | `do__templates` | 2 | 2 |
 | geral | Gerais / Diversos | (sem seção) | `geral__sem-secao` | 19 | 0 |
 | RM/TC MSK | Membros superiores | OMBRO | `malu__ombro__1` a `__2` | 148 | 21 |
 | RM/TC MSK | Membros superiores | COTOVELO | `malu__cotovelo` | 71 | 5 |
