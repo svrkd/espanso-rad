@@ -1,4 +1,5 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+# SEÇÃO: PERITÔNIO / RETROPERITÔNIO / MESENTÉRIO
 pseudomixomaperitoneal2	Pseudomixoma e carcinomatose peritoneal de origem indeterminada	achado		1	sim	
 metastasehipovascular3	Nódulos hepáticos secundários hipovasculares	achado		2	sim	
 hemorretroperitonio1	Hemorretroperitônio volumoso	achado		2	não	
@@ -34,3 +35,69 @@ alteracaoreacional	Alterações reacionais da vesícula, alças e região peripo
 aderenciafibrosa	Aderências fibrosas lineares retráteis	achado		0	sim	
 sanduichelinfoma	Sinal do sanduíche (linfoma mesentérico)	achado		0	não	
 paniculitecoulier	Paniculite mesentérica (critérios de Coulier)	achado		0	não	
+# SEÇÃO: OSSO / PARTES MOLES
+ulceratrocanter	Úlceras de pressão trocantérica e sacral com acometimento ósseo	achado		0	não	
+osteomieliteisquiatica1	Osteomielite sacrococcígea e isquiática (sem contraste)	achado		0	não	
+osteomieliteisquiatica2	Osteomielite da tuberosidade isquiática com fístula cutânea	achado		0	sim	
+fossetasinovial	Fossetas de herniação sinovial dos colos femorais	achado		0	não	
+colecaoiliopsoas	Coleção retroperitoneal com extensão ao iliopsoas em controle	achado		4	não	
+abscessoparavertebral	Abscesso paravertebral com osteomielite e fístula cutânea	achado		5	sim	
+sarcomalombar1	Sarcoma de partes moles da região lombar	achado		2	sim	
+sarcomalombar2	Massa glútea de provável natureza sarcomatosa	achado		1	não	
+armabranca	Lesão por arma branca em partes moles toracoabdominais	achado		0	sim	
+ferimentocortocontuso	Ferimentos cortocontusos com sangramento ativo (spot sign)	achado		0	não	
+armafogo	Ferimento por arma de fogo na região glútea	achado		0	sim	
+abscessosubcutaneo	Abscesso subcutâneo volumoso da parede abdominal	achado		2	sim	
+colecaoinguinal	Coleções inflamatórias inguinal, perianal e sacrococcígea	achado		6	não	
+# SEÇÃO: HÉRNIAS
+herniaobturatoria	Abdome agudo obstrutivo por hérnia obturatória	achado		0	não	
+herniafemoralobstrutiva	Abdome agudo obstrutivo por hérnia femoral	achado		0	não	
+herniainguinal1	Hérnia inguinal indireta volumosa sem complicações	achado		0	não	
+poslaparotomia	Status pós-laparotomias múltiplas	achado		0	não	
+herniaincisional1	Hérnias incisionais supraumbilicais com aderências	achado		1	não	
+retodenervado	Denervação do reto abdominal pós-cirúrgica	achado		0	não	
+herniaincisional2	Hérnias incisionais bilaterais sem complicações	achado		2	não	
+paredeafilada	Afilamento da parede abdominal com insinuação contida de alças	achado		0	não	
+herniaepigastrica1	Hérnia epigástrica com abdome agudo obstrutivo	achado		1	não	
+herniainterna4	Hérnia interna paraduodenal direita com má rotação	achado	herniainterna4c	0	sim	
+herniainterna4c	Conclusão — hérnia interna paraduodenal direita	conclusão	herniainterna4	0	sim	
+herniaincisional3	Hérnias incisionais ventrais múltiplas complicadas	achado		3	não	
+herniaincisional4	Hérnias incisionais ventrais múltiplas, uma com sinais obstrutivos	achado		3	não	
+herniainguinal2	Hérnia inguinal com obstrução (estudo sem contraste)	achado		0	não	
+herniolombar1	Hérnia lombar do triângulo lombar superior	achado		1	não	
+herniadespiegel	Hérnia de Spiegel	achado		1	não	
+herniaincisional5	Hérnia incisional do flanco direito	achado		1	não	
+herniaumbilical	Volumosa hérnia umbilical sem alteração à manobra de esforço	achado		3	não	
+herniolombar2	Hérnia de Grynfeltt-Lesshaft pós-nefrectomia	achado		0	não	
+herniaepigastrica2	Hérnia epigástrica com conteúdo adiposo	achado		1	não	
+herniainguinal3	Hérnia inguinal com segmento ileal	achado		0	não	
+herniadiafragmatica	Hérnia diafragmática paravertebral	achado		1	não	
+# SEÇÃO: OUTROS
+subendocardico	Hipocontrastação subendocárdica do ventrículo esquerdo	achado		0	não	
+sindromecockett	Síndrome de May-Thurner/Cockett (estudo sem contraste)	achado		0	sim	
+laringocele	Laringocele mista	achado		1	sim	
+criptorquidiamassa1	Criptorquidia com massa retroperitoneal indeterminada	achado	criptorquidiamassa1c	2	sim	
+criptorquidiamassa1c	Conclusão — criptorquidia com massa retroperitoneal indeterminada	conclusão	criptorquidiamassa1	0	sim	
+artrodesetoracolombar1	Artrodese toracolombar com parafusos transcorticais	achado		0	não	
+sangramentomesenterico	Sangramento ativo mesentérico nas fases arterial e portal	achado		0	não	
+hemoperitoniopancreas	Aumento do hemoperitônio na fase excretora	achado		0	não	
+artrodesetoracolombar2	Artrodese lombar com coleção paravertebral	achado		2	não	
+fraturaexplosiva12	Fratura explosiva de T12 com retrolistese	achado		0	não	
+trajetoprojetil1	Trajetos de projétil com hematoma retroperitoneal e sangramento ativo	achado		2	sim	
+visceradistribuicao	Alteração na distribuição das vísceras intra-abdominais	achado		0	não	
+hematomaparede	Hematoma de parede abdominal com sangramento ativo	achado		2	sim	
+hematomareto	Coleção hemática dos retos abdominais com infecção sobreposta	achado		2	sim	
+sangramentoadutor	Sangramento ativo na musculatura adutora	achado		0	não	
+ferimentosubxifoide	Ferimento subxifóideo com pneumoperitônio mínimo	achado		0	não	
+corpoestranhocolon	Corpo estranho transfixando o íleo terminal	achado		0	não	
+corpoestranhocirurgico2	Gossipiboma vesicouterino com processo inflamatório reacional	achado		1	não	
+seiouracal1	Seio umbilical-uracal	achado		1	não	
+seiouracal2	Divertículo vesicouracal	achado		0	não	
+linfonodoretrocrural	Múltiplas linfonodomegalias retrocrurais e retroperitoneais	achado		1	não	
+diverticulozenker	Divertículo de Zenker	achado		0	não	
+drenohilo1	Dreno com extremidade no hilo hepático	achado		0	não	
+drenohilo2	Dreno com extremidade no hipocôndrio esquerdo	achado		0	não	
+sondapertuito	Sonda com pertuito no hemiabdome anterior esquerdo	achado		1	não	
+trajetoprojetil2	Fraturas costais com fragmentos de projétil de arma de fogo	achado		0	não	
+trajetoprojetil3	Fragmentos de projétil periesplênicos e intraesplênicos	achado		0	não	
+cistospulmonares	Nota — cistos pulmonares sugestivos de linfangioleiomiomatose	achado		0	não	

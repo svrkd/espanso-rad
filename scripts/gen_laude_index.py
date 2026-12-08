@@ -4,7 +4,7 @@ Gera a base de referência da skill /laude a partir de match/*.yml.
 
 Saída em skills/laude/references/ (não altera nenhum match/*.yml):
   rotas.md            tabela modalidade | região | seção | índice | nº de entradas | nº de templates
-  indices/*.tsv       um índice por (arquivo, banner `# ===`), mais um índice de templates por arquivo
+  indices/*.tsv       um índice por (arquivo, banner `# ===`; banners vizinhos da mesma região juntos), mais um índice de templates por arquivo
   textos.json         trigger -> replace, todas as entradas
   busca.py            (estático, não gerado) imprime o replace de um ou mais triggers
 
@@ -44,6 +44,9 @@ ORGANIZAÇÃO
 -----------
 - Templates saem dos índices de seção e vão para `<arquivo>__templates.tsv`, um por arquivo.
 - Índice acima de LIMITE caracteres é partido na ordem do arquivo em `__1`, `__2`...
+- Seções vizinhas do mesmo arquivo, com a mesma modalidade e região, dividem um índice
+  enquanto ele couber em LIMITE; cada uma abre com `# SEÇÃO: <banner>`. Motivo: o upload
+  da skill no claude.ai recusa pacote com mais de 200 arquivos.
 - Região: REGIAO_POR_SECAO mapeia cada banner para a taxonomia do CONVENTIONS.md, mais
   Mama, Musculoesquelético (geral) e Técnica. A modalidade vem do arquivo (MODALIDADE),
   e no malu.yml vem do banner (MODALIDADE_MALU).
@@ -308,8 +311,12 @@ def linha_tsv(e, fname):
     ])
 
 
-def montar_indice(nome, fname, entradas):
-    """Devolve [(nome_do_arquivo, conteúdo, nº de linhas)], partido em LIMITE caracteres."""
+def montar_indice(nome, fname, entradas, secoes_de=None):
+    """Devolve [(nome_do_arquivo, conteúdo, nº de linhas)], partido em LIMITE caracteres.
+
+    secoes_de: trigger -> seção, quando o índice junta seções vizinhas; cada seção abre
+    com uma linha `# SEÇÃO: ...` (busca.py ignora linhas com `#`).
+    """
     def texto(bloco):
         avisos = [e["trigger"] for e in bloco if e["nao_conclusao"]]
         topo = []
@@ -318,7 +325,13 @@ def montar_indice(nome, fname, entradas):
             nao_sao = "NÃO é conclusão" if len(avisos) == 1 else "NÃO são conclusões"
             topo.append(f'# ATENÇÃO: {", ".join(avisos)} {verbo} em "c" mas {nao_sao} (sem par).')
         topo.append(CABECALHO_TSV)
-        return "\n".join(topo + [linha_tsv(e, fname) for e in bloco]) + "\n"
+        corpo, atual = [], None
+        for e in bloco:
+            if secoes_de and secoes_de[e["trigger"]] != atual:
+                atual = secoes_de[e["trigger"]]
+                corpo.append(f"# SEÇÃO: {atual}")
+            corpo.append(linha_tsv(e, fname))
+        return "\n".join(topo + corpo) + "\n"
 
     if len(texto(entradas)) <= LIMITE:
         return [(f"{nome}.tsv", texto(entradas), len(entradas))]
@@ -332,6 +345,28 @@ def montar_indice(nome, fname, entradas):
     return [(f"{nome}__{i}.tsv", texto(p), len(p)) for i, p in enumerate(partes, 1)]
 
 
+def agrupar_secoes(fname, base, grupos):
+    """Junta seções vizinhas do mesmo arquivo, mesma modalidade e mesma região num só índice,
+    enquanto o índice junto couber em LIMITE (o pacote da skill tem teto de arquivos).
+    grupos: [(secao, entradas)] na ordem do arquivo. Devolve [(nome, [(secao, entradas)])]."""
+    def chave(secao):
+        return (modalidade(fname, secao), regiao(fname, secao))
+
+    def cabe(lote):
+        todas = [e for _, ent in lote for e in ent]
+        sec = {e["trigger"]: s for s, ent in lote for e in ent} if len(lote) > 1 else None
+        partes = montar_indice("x", fname, todas, sec)
+        return len(partes) == 1
+
+    lotes = []
+    for secao, ent in grupos:
+        if lotes and chave(lotes[-1][0][0]) == chave(secao) and cabe(lotes[-1] + [(secao, ent)]):
+            lotes[-1].append((secao, ent))
+        else:
+            lotes.append([(secao, ent)])
+    return [(f"{base}__{slug(lote[0][0])}", lote) for lote in lotes]
+
+
 def celula_indice(nome, partes):
     if len(partes) == 1:
         return f"`{nome}`"
@@ -342,7 +377,7 @@ ROTAS_TOPO = """# Rotas da base de referência do /laude
 
 Gerado por `scripts/gen_laude_index.py` a partir de `match/*.yml` (sem `legado.yml`). Não edite à mão.
 
-Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: trigger, label, tipo, par, lacunas, alternativas, titulo) e rode `python3 busca.py <trigger> [...]` para ler o texto, com a conclusão do par logo abaixo. Tipos: template, achado, conclusão, fragmento (regras no topo do gerador). Os templates de cada arquivo ficam em `<arquivo>__templates`; nas linhas de seção, "templates" conta os templates daquele banner que estão lá. "`x__1` a `__3`" é um índice só, partido em até 9.000 caracteres por arquivo; os nomes não levam `.tsv`.
+Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: trigger, label, tipo, par, lacunas, alternativas, titulo) e rode `python3 busca.py <trigger> [...]` para ler o texto, com a conclusão do par logo abaixo. Tipos: template, achado, conclusão, fragmento (regras no topo do gerador). Os templates de cada arquivo ficam em `<arquivo>__templates`; nas linhas de seção, "templates" conta os templates daquele banner que estão lá. "`x__1` a `__3`" é um índice só, partido em até 9.000 caracteres por arquivo; os nomes não levam `.tsv`. Seções vizinhas da mesma região podem dividir um índice: dentro dele, cada uma abre com a linha `# SEÇÃO: <nome>`.
 
 | modalidade | região | seção | índice | entradas | templates |
 |---|---|---|---|---|---|
@@ -368,17 +403,20 @@ def gerar():
             textos[e["trigger"]] = e["replace"]
         templates = [e for e in entradas if e["tipo"] == "template"]
         secoes = list(dict.fromkeys(e["secao"] for e in entradas))
+        grupos = []
         for secao in secoes:
-            da_secao = [e for e in entradas if e["secao"] == secao]
-            n_tpl = sum(1 for e in da_secao if e["tipo"] == "template")
-            resto = [e for e in da_secao if e["tipo"] != "template"]
-            if not resto:
-                continue
-            nome = f"{base}__{slug(secao)}"
-            partes = montar_indice(nome, fname, resto)
+            resto = [e for e in entradas if e["secao"] == secao and e["tipo"] != "template"]
+            if resto:
+                grupos.append((secao, resto))
+        for nome, lote in agrupar_secoes(fname, base, grupos):
+            todas = [e for _, ent in lote for e in ent]
+            sec = {e["trigger"]: s for s, ent in lote for e in ent} if len(lote) > 1 else None
+            partes = montar_indice(nome, fname, todas, sec)
             arquivos.update({n: c for n, c, _ in partes})
-            rotas.append((modalidade(fname, secao), regiao(fname, secao), secao,
-                          celula_indice(nome, partes), len(resto), n_tpl))
+            for secao, ent in lote:
+                n_tpl = sum(1 for e in entradas if e["secao"] == secao and e["tipo"] == "template")
+                rotas.append((modalidade(fname, secao), regiao(fname, secao), secao,
+                              celula_indice(nome, partes), len(ent), n_tpl))
         if templates:
             mod = MODALIDADE_MALU_PADRAO if fname == "malu.yml" else MODALIDADE[fname]
             nome = f"{base}__templates"
