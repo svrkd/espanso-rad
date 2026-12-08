@@ -25,8 +25,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ba4c | Baço acessório (conclusão) |
 | ca1 | Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (achado descritivo) |
 | ca1c | Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (conclusão) |
-| ca2 | Vias biliares/colédoco: Cálculo no interior do colédoco, promovendo dilatação a montante (achado descritivo) |
-| ca2c | Vias biliares/colédoco: Cálculo no interior do colédoco, promovendo dilatação a montante |
+| ca2 | Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante (achado descritivo) |
+| ca2c | Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante |
 | ca3 | Vias biliares/colédoco: Massa em topografia periampular, promovendo dilatação das vias biliares a montante (achado descritivo) |
 | ca3c | Vias biliares: massa periampular \| Dilatação biliar a montante |
 | ca4 | Vias biliares/colédoco: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia (achado descritivo) |
@@ -183,8 +183,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | an3c | Anexos/região anexial: Imagem na região anexial _ compatível com hidrossalpinge |
 | diu1 | DIU: Dispositivo intrauterino (DIU) em topografia habitual (achado descritivo) |
 | diu1c | DIU: Dispositivo intrauterino (DIU) em topografia habitual |
-| diu2 | DIU: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o... (achado descritivo) |
-| diu2c | DIU: Dispositivo intrauterino (DIU) localizado no interior da cavidade uterina, atravessando o... |
+| diu2 | DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... (achado descritivo) |
+| diu2c | DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... |
 | mm1 | Miométrio (mioma): Nódulo miometrial mais comumente associado a leiomioma (achado descritivo) — FIGO: 0 pediculado intracavitário; 1 submucoso < 50% intramural; 2 submucoso ≥ 50% intramural; 3 intramural em contato com o endométrio; 4 intramural; 5 subseroso ≥ 50% intramural; 6 subseroso < 50% intramural; 7 subseroso pediculado; 8 outros |
 | mm1c | Miométrio (mioma): Nódulo miometrial mais comumente associado a leiomioma |
 | mm2 | Miométrio (mioma): Nódulos miometriais mais comumente associados a leiomiomas (achado descritivo) — FIGO: 0 pediculado intracavitário; 1 submucoso < 50% intramural; 2 submucoso ≥ 50% intramural; 3 intramural em contato com o endométrio; 4 intramural; 5 subseroso ≥ 50% intramural; 6 subseroso < 50% intramural; 7 subseroso pediculado; 8 outros |
@@ -755,7 +755,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | lmpm3 | Lesão muscular: Rotura de alto grau do peitoral maior |
 | lmpm3c | Lesão muscular: Rotura de alto grau do peitoral maior (conclusão) |
 | lmpm4 | Lesão muscular: Rotura completa do peitoral maior |
-| lmpm4c | Lesão muscular: Rotura completa do tendão peitoral maior (conclusão) |
+| lmpm4c | Lesão muscular: Rotura completa do tendão do peitoral maior (conclusão) |
 | lmc1 | Lesão muscular: Controle com redução da lesão |
 | lmc2 | Lesão muscular: Controle com tecido reparativo organizado |
 | lmo1 | Lesão muscular: Miosite ossificante |
@@ -952,8 +952,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | coe9 | Cotovelo: Tendinopatia calcária dos extensores |
 | coe9c | Cotovelo: Tendinopatia calcária da origem comum dos extensores (conclusão) |
 | cotr1 | Cotovelo: Tríceps normal |
-| cotr2 | Cotovelo: Entesopatia insercional do tríceps |
-| cotr2c | Cotovelo: Entesopatia insercional do tríceps (conclusão) |
+| cotr2 | Cotovelo: Entesopatia do tríceps |
+| cotr2c | Cotovelo: Entesopatia do tríceps (conclusão) |
 | cotr3 | Cotovelo: Tendinopatia e entesopatia do tríceps |
 | cotr3c | Cotovelo: Tendinopatia e entesopatia insercional do tríceps (conclusão) |
 | cob1 | Cotovelo: Bíceps distal normal |
@@ -1222,7 +1222,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | joa2 | Joelho: Entesopatia do quadríceps |
 | joa2c | Joelho: Entesopatia do quadríceps (conclusão) |
 | joa3 | Joelho: Entesopatia do quadríceps e patelar |
-| joa3c | Joelho: Entesopatia insercional do quadríceps e do patelar (conclusão) |
+| joa3c | Joelho: Entesopatia do quadríceps e do patelar (conclusão) |
 | joa4 | Joelho: Tendinopatia patelar |
 | joa4c | Joelho: Tendinopatia patelar (conclusão) |
 | joa5 | Joelho: Tendinopatia patelar com fissuras |
@@ -1296,8 +1296,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | tzd5 | Tornozelo: Derrame talonavicular (configuração cística) |
 | tzd5c | Tornozelo: Derrame talonavicular com configuração cística (conclusão) |
 | tzc1 | Tornozelo: Tendão calcâneo normal |
-| tzc2 | Tornozelo: Entesopatia insercional do calcâneo |
-| tzc2c | Tornozelo: Entesopatia insercional do calcâneo (conclusão) |
+| tzc2 | Tornozelo: Entesopatia do tendão calcâneo |
+| tzc2c | Tornozelo: Entesopatia do tendão calcâneo (conclusão) |
 | tzc3 | Tornozelo: Peritendinite do calcâneo |
 | tzc3c | Tornozelo: Peritendinite do calcâneo (conclusão) |
 | tzc4 | Tornozelo: Tendinopatia insercional do calcâneo |
