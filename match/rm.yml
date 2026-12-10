@@ -622,7 +622,10 @@ matches:
 
   - trigger: "rmhpn"
     label: "Hidrocefalia de pressão normal com índice de Evans e ângulo caloso"
-    replace: "Acentuação dos sulcos e cisternas encefálicas, associada a dilatação desproporcional do sistema ventricular supratentorial, com sinais de transudação ependimária. Fissuras sylvianas alargadas e sulcos corticais apagados na alta convexidade. Índice de Evans de _ e ângulo caloso de _ graus."
+    replace: |-
+      Acentuação dos sulcos e cisternas encefálicas, associada a dilatação desproporcional do sistema ventricular supratentorial, com sinais de transudação ependimária.
+      Fissuras sylvianas alargadas e sulcos corticais apagados na alta convexidade.
+      Índice de Evans de _ e ângulo caloso de _ graus.
     word: true
 
   - trigger: "rmmeningioma1"
@@ -2334,7 +2337,11 @@ matches:
 
   - trigger: "rmcirros"
     label: "Hepatopatia crônica com ascite e esplenomegalia (RM)"
-    replace: "Fígado apresentando redução das dimensões do segmento lateral do lobo esquerdo, hipertrofia do lobo caudado, contornos irregulares e serrilhados, bordos rombos, com intensidade de sinal e impregnação heterogêneas do parênquima, notadamente na fase arterial, sugerindo alterações perfusionais. Líquido livre nos espaços peri-hepático e periesplênico, nas goteiras paracólicas, entre alças intestinais e na escavação pélvica (ascite), pequeno derrame pleural bilateral e edema dos planos subcutâneos, compatíveis com sobrecarga hídrica. Baço de dimensões discretamente aumentadas (volume de _ cm³), contornos regulares e intensidade de sinal preservada. Circulação colateral junto ao hilo esplênico."
+    replace: |-
+      Fígado apresentando redução das dimensões do segmento lateral do lobo esquerdo, hipertrofia do lobo caudado, contornos irregulares e serrilhados, bordos rombos, com intensidade de sinal e impregnação heterogêneas do parênquima, notadamente na fase arterial, sugerindo alterações perfusionais.
+      Líquido livre nos espaços peri-hepático e periesplênico, nas goteiras paracólicas, entre alças intestinais e na escavação pélvica (ascite), pequeno derrame pleural bilateral e edema dos planos subcutâneos, compatíveis com sobrecarga hídrica.
+      Baço de dimensões discretamente aumentadas (volume de _ cm³), contornos regulares e intensidade de sinal preservada.
+      Circulação colateral junto ao hilo esplênico.
     word: true
 
   - trigger: "rmesteat"
@@ -2364,7 +2371,9 @@ matches:
 
   - trigger: "rmpancreatitesulco"
     label: "Pancreatite do sulco (RM)"
-    replace: "Aumento volumétrico heterogêneo, mal definido, envolvendo a região periampular (cabeça do pâncreas e segunda porção duodenal), associando-se alteração do sinal da gordura perivisceral com lâminas líquidas circunjacentes, notadamente no sulco pancreaticoduodenal, estendendo-se para o espaço pararrenal anterior direito. Tais alterações determinam efeito compressivo sobre as vias biliares, com discreta dilatação a montante. Dentre as hipóteses diagnósticas, considerar processo inflamatório (pancreatite do sulco duodenopancreático), não se afastando completamente lesões de outra etiologia. Linfonodos retroperitoneais aumentados em número, subcentimétricos, predominando na região peripancreática (indeterminados)."
+    replace: |-
+      Aumento volumétrico heterogêneo, mal definido, envolvendo a região periampular (cabeça do pâncreas e segunda porção duodenal), associando-se alteração do sinal da gordura perivisceral com lâminas líquidas circunjacentes, notadamente no sulco pancreaticoduodenal, estendendo-se para o espaço pararrenal anterior direito. Tais alterações determinam efeito compressivo sobre as vias biliares, com discreta dilatação a montante. Dentre as hipóteses diagnósticas, considerar processo inflamatório (pancreatite do sulco duodenopancreático), não se afastando completamente lesões de outra etiologia.
+      Linfonodos retroperitoneais aumentados em número, subcentimétricos, predominando na região peripancreática (indeterminados).
     word: true
 
   - trigger: "rmneogastrico"
@@ -2374,7 +2383,9 @@ matches:
 
   - trigger: "epiploico"
     label: "Corpo livre peritoneal (apêndice epiploico autoamputado)"
-    replace: "Imagem nodular, hipovascularizada, medindo _ cm, com baixo sinal em T2, localizada na escavação pélvica posterior, provavelmente relacionada a corpo livre peritoneal (ver nota). Nota: os corpos peritoneais livres são achados incidentais, geralmente relacionados a torção prévia com autoamputação de apêndice epiploico, habitualmente sem repercussão clínica."
+    replace: |-
+      Imagem nodular, hipovascularizada, medindo _ cm, com baixo sinal em T2, localizada na escavação pélvica posterior, provavelmente relacionada a corpo livre peritoneal (ver nota).
+      Nota: os corpos peritoneais livres são achados incidentais, geralmente relacionados a torção prévia com autoamputação de apêndice epiploico, habitualmente sem repercussão clínica.
     word: true
 
   - trigger: "rmneoreto"
@@ -2637,7 +2648,9 @@ matches:
 
   - trigger: "rotsupra1"
     label: "Rotura crônica do supraespinhal com retração e gap"
-    replace: "Rotura crônica do tendão supraespinhal, com retração significativa do coto tendíneo e gap estimado de _ cm. Hipotrofia/lipossubstituição do respectivo ventre muscular."
+    replace: |-
+      Rotura crônica do tendão supraespinhal, com retração significativa do coto tendíneo e gap estimado de _ cm.
+      Hipotrofia/lipossubstituição do respectivo ventre muscular.
     word: true
 
   - trigger: "rottsupra"
@@ -3347,7 +3360,9 @@ matches:
 
   - trigger: "tendglut1"
     label: "Tendinopatia do glúteo mínimo com peritendinite"
-    replace: "Tendinopatia do glúteo mínimo em sua inserção no trocânter maior. Associa-se edema dos planos adjacentes, compatível com peritendinite. Tendão glúteo médio com espessura e sinal conservados, sem evidências de lesão."
+    replace: |-
+      Tendinopatia do glúteo mínimo em sua inserção no trocânter maior. Associa-se edema dos planos adjacentes, compatível com peritendinite.
+      Tendão glúteo médio com espessura e sinal conservados, sem evidências de lesão.
     word: true
 
   - trigger: "tendcal"
