@@ -78,6 +78,8 @@ A classificação é heurística (por palavras-chave no trigger/replace) e revis
 
 O `tc.yml` tem duas seções além dessas dez. `TÉCNICA`, no topo do arquivo, reúne as frases de técnica e condição do exame (sem contraste, após o contraste, artefatos, condições subótimas). `MUSCULOESQUELÉTICO (GERAL)`, logo depois de `MEMBROS INFERIORES`, reúne as frases musculoesqueléticas que valem para qualquer osso, articulação ou músculo ("_ (osso, com o lado)"): padrões de lesão óssea, infecção, partes moles, fraturas, próteses e artropatias. Desde 2026-11-26, "Gerais / Diversos" do `tc.yml` guarda só o residual sem região: lateralidade, conectores e fragmentos, raciocínio diagnóstico, recomendações, comparação com exame anterior e correlação clínica. A pelve óssea (bacia, ilíacos, sínfise) fica em `MEMBROS INFERIORES`.
 
+O `rx.yml` também tem `TÉCNICA` no topo do arquivo (2026-12-10): técnica do exame (`rxtec1`, `rxtec2`) e limitações técnicas do exame como um todo (uma incidência só, avaliação limitada pela técnica, exame subótimo). Limitação que nomeia a estrutura prejudicada (pulmões hipoexpandidos, silhueta cardíaca, sobreposição na cabeça do rádio, radiografia para cateter ou sonda) fica na seção da região.
+
 ## Cabeçalhos de seção nos templates de laudo
 
 Todo template multi-linha que representa um laudo completo usa os mesmos três cabeçalhos, em Title Case e nesta ordem:
