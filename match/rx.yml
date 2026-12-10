@@ -1,6 +1,54 @@
 matches:
 
   # ==========================================================================
+  # TÉCNICA
+  # ==========================================================================
+
+  - trigger: "rxtec1"
+    label: "Técnica RX digital (sem segmento)"
+    replace: |-
+      Técnica:
+      Realizada radiografia em aparelho digital.
+    word: true
+
+  - trigger: "rxtec2"
+    label: "Técnica RX digital (com segmento)"
+    replace: |-
+      Técnica:
+      Realizada radiografia _ em aparelho digital.
+    word: true
+
+  - trigger: "apenasuma"
+    label: "Exame em apenas uma incidência"
+    replace: Exame realizado em apenas uma incidência.
+    word: true
+
+  - trigger: "l1"
+    label: "Exame em uma incidência (avaliação limitada)"
+    replace: "Exame realizado em apenas uma incidência, limitando a avaliação."
+    word: true
+
+  - trigger: "l2"
+    label: "Exame de avaliação limitada (técnica)"
+    replace: Exame de avaliação limitada devido à técnica empregada.
+    word: true
+
+  - trigger: "limit"
+    label: "Avaliação limitada por técnica"
+    replace: Exame de avaliação limitada devido à técnica empregada.
+    word: true
+
+  - trigger: "limituma"
+    label: "Exame em apenas uma incidência (limitado)"
+    replace: "Exame realizado em apenas uma incidência, limitando a avaliação."
+    word: true
+
+  - trigger: "subotimo"
+    label: "Exame de características subótimas"
+    replace: "* Exame de características subótimas para laudo"
+    word: true
+
+  # ==========================================================================
   # CRÂNIO / ENCÉFALO / SNC
   # ==========================================================================
 
@@ -3622,11 +3670,6 @@ matches:
     replace: Ausência de gás no reto.
     word: true
 
-  - trigger: "apenasuma"
-    label: "Exame em apenas uma incidência"
-    replace: Exame realizado em apenas uma incidência.
-    word: true
-
   - trigger: "ausenciade"
     label: "Ausência de calcificações periarticulares"
     replace: Ausência de calcificações de partes moles periarticulares.
@@ -3695,26 +3738,6 @@ matches:
     replace: fratura
     word: true
 
-  - trigger: "l1"
-    label: "Exame em uma incidência (avaliação limitada)"
-    replace: "Exame realizado em apenas uma incidência, limitando a avaliação."
-    word: true
-
-  - trigger: "l2"
-    label: "Exame de avaliação limitada (técnica)"
-    replace: Exame de avaliação limitada devido à técnica empregada.
-    word: true
-
-  - trigger: "limit"
-    label: "Avaliação limitada por técnica"
-    replace: Exame de avaliação limitada devido à técnica empregada.
-    word: true
-
-  - trigger: "limituma"
-    label: "Exame em apenas uma incidência (limitado)"
-    replace: "Exame realizado em apenas uma incidência, limitando a avaliação."
-    word: true
-
   - trigger: "mmos"
     label: "Materiais metálicos de osteossíntese"
     replace: Materiais metálicos de osteossíntese fixados
@@ -3774,11 +3797,6 @@ matches:
       Exame realizado em caráter de urgência em apenas uma incidência.
 
       Ausência de imagem sugestiva de fratura na incidência realizada.
-    word: true
-
-  - trigger: "subotimo"
-    label: "Exame de características subótimas"
-    replace: "* Exame de características subótimas para laudo"
     word: true
 
   - trigger: "urgen"

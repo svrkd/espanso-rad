@@ -99,6 +99,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
 | RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 93 | 0 |
 | RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 160 | 160 |
+| RX | Técnica | TÉCNICA | `rx__tecnica` | 8 | 0 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |
 | RX | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `rx__coluna-cervical-toracica-lombar-sacrococcigea` | 48 | 2 |
 | RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 88 | 0 |
@@ -106,7 +107,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 27 | 3 |
 | RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 76 | 0 |
 | RX | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `rx__templates-completos-cabecalhos-de-exame-assinaturas` | 11 | 100 |
-| RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 121 | 0 |
+| RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 115 | 0 |
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 267 | 0 |
