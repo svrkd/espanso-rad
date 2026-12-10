@@ -3814,3 +3814,17 @@ matches:
       Estruturas ósseas visualizadas íntegras.
       Espaços articulares conservados.
     word: true
+
+  - trigger: "rxtec1"
+    label: "Técnica RX digital (sem segmento)"
+    replace: |-
+      Técnica:
+      Realizada radiografia em aparelho digital.
+    word: true
+
+  - trigger: "rxtec2"
+    label: "Técnica RX digital (com segmento)"
+    replace: |-
+      Técnica:
+      Realizada radiografia _ em aparelho digital.
+    word: true

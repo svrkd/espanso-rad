@@ -106,7 +106,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 27 | 3 |
 | RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 76 | 0 |
 | RX | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `rx__templates-completos-cabecalhos-de-exame-assinaturas` | 11 | 100 |
-| RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 121 | 0 |
+| RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 123 | 0 |
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 267 | 0 |
