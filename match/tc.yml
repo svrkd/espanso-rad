@@ -5322,6 +5322,16 @@ matches:
     replace: "Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais)."
     word: true
 
+  - trigger: "tt5004"
+    label: "Nódulos pulmonares incaracterísticos esparsos — Lung-RADS 2"
+    replace: "Raros nódulos pulmonares sem calcificações evidentes (incaracterísticos), menores que 0,5 cm, esparsos, _ (no exame inicial; ou estáveis em relação ao exame anterior), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "tt5009"
+    label: "Nódulos pulmonares bilaterais mistos — Lung-RADS 2"
+    replace: "Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais), _ (no exame inicial; ou estáveis em relação ao exame anterior), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
   - trigger: "tt513"
     label: "Cistos pulmonares múltiplos (padrão cístico)"
     replace: Múltiplos cistos pulmonares de paredes finas predominando nos campos superiores e poupando relativamente a região basal.
@@ -5472,34 +5482,264 @@ matches:
     replace: "Discretas opacidades reticulares subpleurais, bilaterais, em regiões não pendentes, associadas a bronquiolectasias de tração, acometendo ao menos 5% de uma zona pulmonar. Achados compatíveis com anormalidades intersticiais pulmonares subpleurais fibróticas, segundo a Fleischner Society."
     word: true
 
+  - trigger: "lungrads0"
+    label: "Lung-RADS 0 — exame anterior pendente para comparação"
+    replace: "Tomografia de tórax anterior pendente para comparação, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0limitado"
+    label: "Lung-RADS 0 — pulmões não avaliáveis em parte ou no todo"
+    replace: "Pulmões _ (parcialmente; ou totalmente) não avaliáveis por _ (artefato de movimento respiratório; ou cobertura incompleta), categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0consolidacao"
+    label: "Lung-RADS 0 — consolidação segmentar ou lobar"
+    replace: "Consolidação _ (segmentar; ou lobar) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), de provável natureza infecciosa ou inflamatória, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0nodulo"
+    label: "Lung-RADS 0 — nódulo sólido ≥ 8 mm de aspecto infeccioso/inflamatório"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, de aspecto sugestivo de processo infeccioso ou inflamatório, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
   - trigger: "lungrads1"
-    label: "Lung-RADS v2022 categoria 1 (sem nódulos ou só calcificação benigna)"
-    replace: "Ausência de nódulos pulmonares ou presença apenas de nódulos com calcificação de padrão benigno, Lung-RADS v2022 categoria 1."
+    label: "Lung-RADS 1 — sem nódulos ou só calcificação benigna"
+    replace: "Ausência de nódulos pulmonares ou presença apenas de nódulos com calcificação de padrão benigno, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradscalcificado"
+    label: "Lung-RADS 1 — nódulo com calcificação de padrão benigno"
+    replace: "Nódulo pulmonar com calcificação _ (completa; central; em pipoca; ou em anéis concêntricos) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsgordura"
+    label: "Lung-RADS 1 — nódulo sólido com gordura"
+    replace: "Nódulo pulmonar sólido contendo gordura no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradspleural"
+    label: "Lung-RADS 1 — nódulo sólido justapleural < 10 mm"
+    replace: "Nódulo pulmonar sólido justapleural no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), de contornos regulares e formato _ (oval; lentiforme; ou triangular), sem retração pleural, medindo _ mm de diâmetro médio, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvidro1"
+    label: "Lung-RADS 1 — nódulo em vidro fosco < 6 mm"
+    replace: 'Nódulo pulmonar com atenuação em "vidro fosco" no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; ou novo em relação ao exame anterior), categoria Lung-RADS 1 (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradsresolvido"
+    label: "Lung-RADS 1 — resolução de nódulo previamente descrito"
+    replace: "Resolução do nódulo pulmonar previamente descrito no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), categoria Lung-RADS 1 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads2"
-    label: "Lung-RADS v2022 categoria 2 (nódulo sólido < 6 mm inicial; < 4 mm novo)"
-    replace: "Nódulo pulmonar sólido no _ (lobo), medindo _ mm de diâmetro médio, _ (no exame inicial; ou novo em relação ao exame anterior), Lung-RADS v2022 categoria 2."
+    label: "Lung-RADS 2 — nódulo sólido < 6 mm inicial ou estável; < 4 mm novo"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; estável; ou novo em relação ao exame anterior), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradslento"
+    label: "Lung-RADS 2 — nódulo sólido < 8 mm de crescimento lento"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, com crescimento lento ao longo dos exames de rastreamento, sem aumento do diâmetro médio ≥ 2 mm em nenhum intervalo de 12 meses, categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsmisto2"
+    label: "Lung-RADS 2 — nódulo parcialmente sólido < 6 mm"
+    replace: "Nódulo pulmonar parcialmente sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio total, _ (no exame inicial; ou estável), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvidro2"
+    label: "Lung-RADS 2 — nódulo em vidro fosco 6 a < 30 mm (≥ 30 mm estável)"
+    replace: 'Nódulo pulmonar com atenuação em "vidro fosco" no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; estável; ou em crescimento), categoria Lung-RADS 2 (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradsvia2"
+    label: "Lung-RADS 2 — nódulo endobrônquico subsegmentar"
+    replace: "Nódulo endobrônquico em brônquio subsegmentar no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), _ (no exame inicial; novo em relação ao exame anterior; ou estável), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsestavel"
+    label: "Lung-RADS 2 — nódulo categoria 3 estável no controle de 6 meses"
+    replace: "Nódulo pulmonar _ (sólido; ou parcialmente sólido) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (estável; ou reduzido) no controle de 6 meses, categoria Lung-RADS 2 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads3"
-    label: "Lung-RADS v2022 categoria 3 (nódulo sólido 6 a < 8 mm inicial; 4 a < 6 mm novo)"
-    replace: "Nódulo pulmonar sólido no _ (lobo), medindo _ mm de diâmetro médio, _ (no exame inicial; ou novo em relação ao exame anterior), Lung-RADS v2022 categoria 3."
+    label: "Lung-RADS 3 — nódulo sólido 6 a < 8 mm inicial; 4 a < 6 mm novo"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; ou novo em relação ao exame anterior), categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsmisto3"
+    label: "Lung-RADS 3 — parcialmente sólido ≥ 6 mm, componente sólido < 6 mm"
+    replace: "Nódulo pulmonar parcialmente sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio total, com componente sólido de _ mm de diâmetro médio, no exame inicial, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsmisto3novo"
+    label: "Lung-RADS 3 — parcialmente sólido novo < 6 mm"
+    replace: "Nódulo pulmonar parcialmente sólido novo em relação ao exame anterior no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio total, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvidro3"
+    label: "Lung-RADS 3 — nódulo em vidro fosco ≥ 30 mm inicial ou novo"
+    replace: 'Nódulo pulmonar com atenuação em "vidro fosco" no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; ou novo em relação ao exame anterior), categoria Lung-RADS 3 (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradscisto3"
+    label: "Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição"
+    replace: "Cisto pulmonar _ (de paredes espessas, com aumento do componente cístico; multiloculado, sem componente sólido; ou que se tornou multiloculado) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsestavel3"
+    label: "Lung-RADS 3 — nódulo categoria 4A estável no controle de 3 meses"
+    replace: "Nódulo pulmonar _ (sólido; ou parcialmente sólido) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (estável; ou reduzido) no controle de 3 meses, categoria Lung-RADS 3 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4a"
-    label: "Lung-RADS v2022 categoria 4A (sólido 8 a < 15 mm inicial; 6 a < 8 mm novo; < 8 mm em crescimento)"
-    replace: "Nódulo pulmonar sólido no _ (lobo), medindo _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; ou em crescimento), Lung-RADS v2022 categoria 4A."
+    label: "Lung-RADS 4A — nódulo sólido 8 a < 15 mm inicial; 6 a < 8 mm novo; < 8 mm em crescimento"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; ou em crescimento), categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsmisto4a"
+    label: "Lung-RADS 4A — parcialmente sólido, componente sólido 6 a < 8 mm; novo ou crescente < 4 mm"
+    replace: "Nódulo pulmonar parcialmente sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio total, com componente sólido de _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; ou com componente sólido em crescimento), categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvia4a"
+    label: "Lung-RADS 4A — nódulo endobrônquico segmentar ou mais proximal"
+    replace: "Nódulo endobrônquico no brônquio _ (segmentar; lobar; ou principal) _ (direito; ou esquerdo), sem gás de permeio, _ (no exame inicial; ou novo em relação ao exame anterior), categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradscisto4a"
+    label: "Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição"
+    replace: 'Cisto pulmonar _ (de paredes espessas; multiloculado, com componente em "vidro fosco" novo ou em crescimento; ou multiloculado, em crescimento) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, categoria Lung-RADS 4A (ACR, v2026).'
     word: true
 
   - trigger: "lungrads4b"
-    label: "Lung-RADS v2022 categoria 4B (sólido ≥ 15 mm inicial; ≥ 8 mm novo ou em crescimento)"
-    replace: "Nódulo pulmonar sólido no _ (lobo), medindo _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; ou em crescimento), Lung-RADS v2022 categoria 4B."
+    label: "Lung-RADS 4B — nódulo sólido ≥ 15 mm inicial; ≥ 8 mm novo, de crescimento lento ou em crescimento"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; com crescimento lento ao longo dos exames de rastreamento; ou em crescimento), categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsmisto4b"
+    label: "Lung-RADS 4B — parcialmente sólido, componente sólido ≥ 8 mm; novo ou crescente ≥ 4 mm"
+    replace: "Nódulo pulmonar parcialmente sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio total, com componente sólido de _ mm de diâmetro médio, _ (no exame inicial; novo em relação ao exame anterior; com crescimento lento do componente sólido; ou com componente sólido em crescimento), categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvia4b"
+    label: "Lung-RADS 4B — nódulo endobrônquico persistente no controle de 3 meses"
+    replace: "Persistência do nódulo endobrônquico no brônquio _ (segmentar; lobar; ou principal) _ (direito; ou esquerdo) no controle de 3 meses, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvia4bsub"
+    label: "Lung-RADS 4B — nódulo endobrônquico subsegmentar em crescimento"
+    replace: "Nódulo endobrônquico em brônquio subsegmentar no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), em crescimento, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvidro4b"
+    label: "Lung-RADS 4B — nódulo em vidro fosco ≥ 30 mm em crescimento"
+    replace: 'Nódulo pulmonar com atenuação em "vidro fosco" no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, em crescimento, categoria Lung-RADS 4B (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradscisto4b"
+    label: "Lung-RADS 4B — cisto pulmonar atípico de alta suspeição"
+    replace: "Cisto pulmonar _ (de paredes espessas, com aumento da espessura ou da nodularidade parietal; ou multiloculado, com componente sólido) no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, categoria Lung-RADS 4B (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4x"
-    label: "Lung-RADS v2022 categoria 4X (categoria 3 ou 4 com característica suspeita)"
-    replace: "Nódulo pulmonar sólido no _ (lobo), medindo _ mm de diâmetro médio, com _ (contornos espiculados; ou linfonodomegalia associada), Lung-RADS v2022 categoria 4X."
+    label: "Lung-RADS 4X — nódulo sólido com achado adicional suspeito"
+    replace: "Nódulo pulmonar sólido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, com _ (contornos espiculados; linfonodomegalia associada; ou sinais de doença metastática), categoria Lung-RADS 4X (ACR, v2026)."
+    word: true
+
+  - trigger: "lungradsvidro4x"
+    label: "Lung-RADS 4X — nódulo em vidro fosco que dobrou de tamanho em 1 ano"
+    replace: 'Nódulo pulmonar com atenuação em "vidro fosco" no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ mm de diâmetro médio, com duplicação do tamanho em intervalo de até 12 meses, categoria Lung-RADS 4X (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradss"
+    label: "Lung-RADS — modificador S (achado significativo não relacionado a câncer)"
+    replace: "Modificador S do Lung-RADS (ACR, v2026): _ (achado clinicamente significativo não relacionado a câncer de pulmão)."
+    word: true
+
+  - trigger: "lungrads0c"
+    label: "Lung-RADS 0 — inconclusivo, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0cs"
+    label: "Lung-RADS 0 — inconclusivo, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0comparacaoc"
+    label: "Lung-RADS 0 — exame anterior pendente (conclusão)"
+    replace: "Exame inconclusivo por pendência de tomografia de tórax anterior para comparação, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0limitadoc"
+    label: "Lung-RADS 0 — pulmões não avaliáveis (conclusão)"
+    replace: "Avaliação pulmonar _ (parcialmente; ou totalmente) prejudicada, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0consolidacaoc"
+    label: "Lung-RADS 0 — consolidação segmentar ou lobar (conclusão)"
+    replace: "Consolidação pulmonar de provável natureza infecciosa ou inflamatória, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads1c"
+    label: "Lung-RADS 1 — negativo, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads1cs"
+    label: "Lung-RADS 1 — negativo, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads2c"
+    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads2cs"
+    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads3c"
+    label: "Lung-RADS 3 — baixa suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads3cs"
+    label: "Lung-RADS 3 — baixa suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4ac"
+    label: "Lung-RADS 4A — moderada suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4acs"
+    label: "Lung-RADS 4A — moderada suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4bc"
+    label: "Lung-RADS 4B — alta suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4bcs"
+    label: "Lung-RADS 4B — alta suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4xc"
+    label: "Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4X (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4xcs"
+    label: "Lung-RADS 4X — muito alta suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4X (ACR, v2026)."
     word: true
 
   - trigger: "coronaria0"

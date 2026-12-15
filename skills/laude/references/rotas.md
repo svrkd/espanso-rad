@@ -113,7 +113,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 267 | 0 |
 | TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__2` | 267 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
-| TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__3` | 375 | 0 |
+| TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__4` | 423 | 0 |
 | TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 427 | 0 |
 | TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 30 | 0 |
 | TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores` | 107 | 0 |
