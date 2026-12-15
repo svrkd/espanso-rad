@@ -503,6 +503,40 @@ matches:
       Demais achados pormenorizados no corpo do laudo.
     word: true
 
+  - trigger: "rmapoplexia"
+    label: "Apoplexia hipofisária — RM, fase subaguda"
+    replace: |-
+      Lesão expansiva selar com extensão suprasselar, medindo _ cm no maior eixo, com áreas de hipersinal em T1, sugerindo hemorragia subaguda, apresentando nível líquido-líquido e realce periférico pelo meio de contraste paramagnético, determinando compressão do quiasma óptico.
+      Associa-se espessamento mucoso do seio esfenoidal.
+    word: true
+
+  - trigger: "rmapoplexiac"
+    label: "Apoplexia hipofisária — RM, fase subaguda (conclusão)"
+    replace: "Lesão expansiva selar com componente hemorrágico, sugerindo macroadenoma hipofisário com apoplexia."
+    word: true
+
+  - trigger: "rmapoplexiaaguda"
+    label: "Apoplexia hipofisária — RM, fase aguda"
+    replace: |-
+      Lesão expansiva selar com extensão suprasselar, medindo _ cm no maior eixo, com isossinal em T1 e áreas de hipossinal em T2, sugerindo hemorragia aguda, determinando compressão do quiasma óptico. Associam-se áreas de restrição à difusão e de hipossinal na sequência de suscetibilidade magnética (SWI), bem como realce periférico pelo meio de contraste paramagnético.
+      Associa-se espessamento mucoso do seio esfenoidal.
+    word: true
+
+  - trigger: "rmapoplexiaagudac"
+    label: "Apoplexia hipofisária — RM, fase aguda (conclusão)"
+    replace: "Lesão expansiva selar com componente hemorrágico agudo, sugerindo macroadenoma hipofisário com apoplexia."
+    word: true
+
+  - trigger: "rmapoplexiacronica"
+    label: "Apoplexia hipofisária — RM, fase crônica"
+    replace: "Lesão selar medindo _ cm no maior eixo, com hipossinal em T1 e T2 e acentuado hipossinal na sequência de suscetibilidade magnética (SWI), sugerindo depósito de hemossiderina."
+    word: true
+
+  - trigger: "rmapoplexiacronicac"
+    label: "Apoplexia hipofisária — RM, fase crônica (conclusão)"
+    replace: "Lesão selar com produtos de degradação da hemoglobina, sugerindo apoplexia hipofisária em fase crônica."
+    word: true
+
   - trigger: "rmavci"
     label: "AVC isquêmico de fossa posterior"
     replace: "Lesões de alto sinal em T2/FLAIR com restrição à difusão e correspondência no mapa ADC, localizadas no aspecto posterossuperior do hemisfério cerebelar, ponte e pedúnculo cerebelar à esquerda, associadas a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais. Considerar a possibilidade de lesões de natureza isquêmica recente. Após a administração do meio de contraste endovenoso foi observado discreto realce por quebra da barreira hematoencefálica."

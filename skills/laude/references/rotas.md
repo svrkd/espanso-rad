@@ -90,7 +90,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | MMG | Mama | CASOS ESPECIAIS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 3 | 0 |
 | MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
-| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 111 | 2 |
+| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 117 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 145 | 2 |
 | RM | Tórax | TÓRAX | `rm__torax` | 9 | 0 |
@@ -111,7 +111,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 115 | 0 |
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
-| TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 267 | 0 |
+| TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 269 | 0 |
 | TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__3` | 274 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
 | TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__4` | 423 | 0 |
