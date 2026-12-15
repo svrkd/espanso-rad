@@ -1,0 +1,19 @@
+# Regras do /laude: abdome e pelve (TC, RM, US) e esteatose em qualquer exame
+
+Carregado pela chamada de abertura (`--regras`), conforme a tabela ROTEAMENTO DE REGRAS do SKILL.md. Vale junto com o SKILL.md e, onde trata do mesmo ponto, prevalece sobre ele. Nomes de seção em maiúsculas remetem ao SKILL.md ou a outro arquivo de regras.
+
+MONTAGEM
+- Exceção 2, parede abdominal em TC/RM de abdome e pelve: achados da parede abdominal (hérnias de parede, diástase dos retos, coleções e demais alterações parietais) não abrem a Análise. Eles entram depois dos achados intra-abdominais e pélvicos (depois de bexiga e próstata/útero) e antes dos achados ósseos. A ordem final do abdome é: estruturas do template e achados intracavitários → parede abdominal → achados ósseos (espondilose, fraturas) → osteossíntese fora do foco. A Conclusão segue a mesma ordem.
+- Título da TC de abdome: segue o que o usuário disse. "Abdome total" → título "TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL S/C" (ou C/C), no lugar de "ABDOME SUPERIOR E INFERIOR" do template; "abdome superior" ou "abdome inferior" → título correspondente. Nunca trocar a região dita pela do template.
+
+REDAÇÃO SOBRE A BASE (abdome)
+- Esteatose hepática, por método. Em TC e RM, a Análise descreve o achado dentro da linha do fígado, sem o termo diagnóstico e sem linha separada, e o termo diagnóstico fica só na Conclusão: "Esteatose hepática." ou "Esteatose hepática leve." (`esteat1c`).
+  - TC: "Fígado com dimensões normais e contornos regulares, apresentando redução da densidade de seu parênquima." ("discreta redução" quando ditada leve). Vale no lugar da frase do `esteat`.
+  - RM: a RM não mede densidade, mede sinal. "Fígado com dimensões normais e contornos regulares, apresentando queda do sinal do parênquima na sequência out of phase." ("discreta queda" quando ditada leve), com a redação do `estrm` sem o "inferindo esteatose". Nunca a frase de densidade da TC nem frase de ecogenicidade do US.
+  - US: frases da base de US pelo grau ditado: `eh1`/`eh1c` (grau I), `eh2`/`eh2c` (grau II), `eh3`/`eh3c` (grau III), que trocam a linha do fígado e têm a sua própria conclusão. As regras de TC e RM acima não valem no US. Esteatose ditada sem grau: perguntar o grau.
+- Ateromatose aórtica no US de abdome (total ou superior), sem Doppler pedido: frase do `ab2` ("Aorta abdominal com trajeto e calibre preservados, apresentando calcificações parietais.") na Análise e `ab2c` ("Ateromatose aórtica.") na Conclusão, nunca o `aorta3` (base do Doppler, com negativa de estenose que o US sem Doppler não avalia).
+- Bexiga com repleção parcial (TC/RM de abdome ou pelve, qualquer máscara): a linha da bexiga fica "Bexiga com repleção parcial e conteúdo homogêneo.", sem "paredes finas e regulares". Ditado "repressão parcial" é erro de reconhecimento de voz e significa repleção parcial.
+- Vias biliares na TC de abdome (superior, total, superior e inferior), em qualquer template, da base ou próprio:
+  - Sem contraste: a frase "Ausência de dilatação das vias biliares." sai, mesmo quando o template a traz (`tcabd`, `tcabdsup`, `tcabdssc`); sai também "Veias porta e hepáticas pérvias.". Template C/C adaptado para S/C: técnica "sem a administração intravenosa de meio de contraste iodado" e as duas linhas saem.
+  - Com contraste: a frase "Ausência de dilatação das vias biliares." tem de estar no laudo. Template C/C sem ela ([M-ABD-TOTAL-CC], por exemplo): acrescentar logo depois da linha do fígado (e das veias porta e hepáticas, quando houver). Achado de vias biliares informado segue CONTRADIÇÃO ENTRE ACHADO E FRASE NORMAL.
+- TC de abdome sem contraste em contexto de trauma (só abdome; nunca em ombro, joelho, coluna, extremidades ou outra região, mesmo com fratura): acrescentar ao final, em "Nota:", "A ausência de contraste endovenoso reduz a sensibilidade na caracterização de eventuais lesões de órgãos parenquimatosos."
