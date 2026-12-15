@@ -7160,11 +7160,6 @@ matches:
     replace: "Ovários na topografia habitual, de dimensões aumentadas (VR: até 10 cm³), apresentando múltiplas formações císticas, menores que 0,9 cm, de localização predominantemente periférica, assumindo aspecto policístico."
     word: true
 
-  - trigger: "ovn3"
-    label: "Ovários não visualizados (interposição gasosa)"
-    replace: Ovários não visualizados por interposição gasosa intestinal.
-    word: true
-
   - trigger: "pancreasmaico"
     label: "Pancreatite aguda focal vs neoplasia"
     replace: "Aumento volumétrico focal da cabeça e processo uncinado do pâncreas, evidenciando-se nessa região área de realce heterogêneo, com aspecto nodular, medindo cerca de _ cm. Associa-se densificação da gordura perivisceral e do sulco pancreatoduodenal com aumento do número de linfonodos regionais e ingurgitamento da arcada vascular mesentérica. A possibilidade de pancreatite aguda focal (Balthazar C) pode ser considerada como principal hipótese diagnóstica diante do contexto clínico e laboratorial, todavia, não podendo ser afastada de forma inequívoca a possibilidade de processo neoplásico. Logo, a critério clínico, recomenda-se controle do estudo após a terapêutica estabelecida."
@@ -7198,11 +7193,6 @@ matches:
   - trigger: "pbe"
     label: "Peritonite bacteriana espontânea com coleções"
     replace: "Espessamento peritoneal liso e difuso, com realce pelo meio de contraste, associado a espessamento omental, densificação difusa da gordura mesentérica e linfonodos peritoneais proeminentes. Destacam-se ainda áreas liquefeitas organizadas (coleções) periantral e no omento maior, medindo _ e _ cm. O conjunto de achados, no contexto de hepatopatia e ascite descritos, é compatível com processo inflamatório/infeccioso peritônio-omental (peritonite bacteriana espontânea) com coleções inflamatórias associadas."
-    word: true
-
-  - trigger: "pcnv"
-    label: "Pâncreas não visualizado (gás intestinal)"
-    replace: Pâncreas não visualizado por interposição gasosa intestinal.
     word: true
 
   - trigger: "peb"
@@ -7270,11 +7260,6 @@ matches:
     replace: Pequena quantidade de líquido livre na cavidade pélvica.
     word: true
 
-  - trigger: "pnv"
-    label: "Pâncreas não visualizado (gás intestinal)"
-    replace: Pâncreas não visualizado por interposição gasosa intestinal.
-    word: true
-
   - trigger: "pqp"
     label: "Pequena quantidade de líquido livre pélvico"
     replace: Pequena quantidade de líquido livre na cavidade pélvica.
@@ -7303,16 +7288,6 @@ matches:
   - trigger: "pseudolipoma"
     label: "Pseudolipoma da cápsula de Glisson"
     replace: "Lesão com densidade de gordura, medindo _ cm, em localização subcapsular junto ao segmento hepático VII, sugerindo pseudolipoma da cápsula de Glisson."
-    word: true
-
-  - trigger: "pv"
-    label: "Parcialmente visualizado (gás intestinal)"
-    replace: parcialmente visualizado por interposição gasosa intestinal.
-    word: true
-
-  - trigger: "pvs"
-    label: "Parcialmente visualizados (gás intestinal)"
-    replace: parcialmente visualizados por interposição gasosa intestinal.
     word: true
 
   - trigger: "radiver"
@@ -9611,21 +9586,6 @@ matches:
       Densificação do tecido adiposo em região perirretal, inespecífica.
     word: true
 
-  - trigger: "anv"
-    label: "Aorta não visualizada (gás intestinal)"
-    replace: Aorta não visualizada por interposição gasosa intestinal.
-    word: true
-
-  - trigger: "aortanv"
-    label: "Aorta abdominal não visualizada (gás intestinal)"
-    replace: Aorta abdominal não visualizada por interposição gasosa intestinal.
-    word: true
-
-  - trigger: "aortanv1"
-    label: "Aorta e pâncreas não visualizados (gás intestinal)"
-    replace: Aorta abdominal e pâncreas não visualizados por interposição gasosa intestinal.
-    word: true
-
   - trigger: "aortao"
     label: "Aumento do calibre da aorta ascendente"
     replace: "Aumento do calibre da aorta ascendente (_ cm)."
@@ -9812,11 +9772,6 @@ matches:
       Trombos murais ocluindo parte do segmento aórtico compreendido entre a emergência do tronco celíaco e a artéria mesentérica superior, bem como a emergência da artéria renal direita.
       Material hipoatenuante ocluindo a aorta abdominal infrarrenal e as artérias ilíacas comuns e externas, sendo que as artérias femorais e ilíacas internas são irrigadas por colaterais provenientes das artérias epigástricas inferiores. Artéria mesentérica inferior irrigada por colateral proveniente da artéria mesentérica superior.
       Tronco celíaco e artérias mesentérica superior e renal esquerda com calibre preservado.
-    word: true
-
-  - trigger: "panv"
-    label: "Pâncreas e aorta não visualizados (gás intestinal)"
-    replace: Pâncreas e aorta não visualizados por interposição gasosa intestinal.
     word: true
 
   - trigger: "pequenoaneu"
