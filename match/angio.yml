@@ -2,6 +2,27 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE TÓRAX — ARTÉRIAS PULMONARES
   # ==========================================================================
+  - trigger: "angiotep"
+    label: "Angio-TC das artérias pulmonares C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA COMPUTADORIZADA DAS ARTÉRIAS PULMONARES C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Tronco e artérias pulmonares com calibre preservado e opacificação adequada pelo meio de contraste, sem falhas de enchimento nos ramos principais, lobares, segmentares e subsegmentares.
+      Câmaras cardíacas direitas com dimensões preservadas, sem sinais de sobrecarga do ventrículo direito.
+      Aorta torácica com trajeto, calibre e contornos preservados.
+      Traqueia e brônquios centrais pérvios, de calibre normal.
+      Parênquima pulmonar com coeficientes de atenuação preservados.
+      Espaço pleural livre.
+      Não há linfonodomegalias.
+
+      Conclusão:
+      Angiotomografia negativa para tromboembolismo pulmonar agudo.
+    word: true
+
   - trigger: "tepcentro"
     label: "TEP agudo central (artéria pulmonar principal/direita/esquerda)"
     replace: "Falhas de enchimento intraluminais bem delimitadas, formando ângulo agudo com a parede vascular, na artéria pulmonar _, estendendo-se aos ramos lobares, segmentares e subsegmentares _, compatíveis com tromboembolismo pulmonar agudo."
@@ -145,9 +166,85 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE TÓRAX — AORTA TORÁCICA
   # ==========================================================================
+  - trigger: "angioaortatorax"
+    label: "Angio-TC da aorta torácica C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA COMPUTADORIZADA DA AORTA TORÁCICA C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Aorta torácica com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal, hematoma intramural ou úlceras penetrantes.
+      Diâmetros máximos, medidos perpendicularmente ao eixo longo da aorta, de borda interna a borda interna na raiz e na aorta ascendente e de borda externa a borda externa nos demais segmentos:
+      - seios de Valsalva (de seio a seio): _ cm;
+      - junção sinotubular: _ cm;
+      - aorta ascendente: _ cm;
+      - arco aórtico: _ cm;
+      - aorta descendente: _ cm;
+      - aorta no hiato diafragmático: _ cm.
+      Origem habitual dos troncos supra-aórticos, pérvios, com calibre preservado.
+      Tronco pulmonar com calibre preservado.
+      Sem derrame pericárdico ou hematoma mediastinal.
+
+      Conclusão:
+      Angiotomografia da aorta torácica sem alterações significativas.
+    word: true
+
+  - trigger: "angioaortatotal"
+    label: "Angio-TC da aorta torácica e abdominal C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA COMPUTADORIZADA DA AORTA TORÁCICA E ABDOMINAL C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Aorta torácica com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal, hematoma intramural ou úlceras penetrantes.
+      Aorta abdominal com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal ou estenoses.
+      Diâmetros máximos, medidos perpendicularmente ao eixo longo da aorta, de borda interna a borda interna na raiz e na aorta ascendente e de borda externa a borda externa nos demais segmentos:
+      - seios de Valsalva (de seio a seio): _ cm;
+      - junção sinotubular: _ cm;
+      - aorta ascendente: _ cm;
+      - arco aórtico: _ cm;
+      - aorta descendente: _ cm;
+      - aorta no hiato diafragmático: _ cm;
+      - aorta no nível das artérias renais: _ cm;
+      - aorta infrarrenal: _ cm;
+      - artéria ilíaca comum direita: _ cm;
+      - artéria ilíaca comum esquerda: _ cm.
+      Origem habitual dos troncos supra-aórticos, pérvios, com calibre preservado.
+      Tronco celíaco e artérias mesentéricas superior e inferior pérvios, com trajeto e calibre preservados, sem estenoses.
+      Artérias renais únicas, pérvias, sem estenoses.
+      Artérias ilíacas comuns, internas e externas pérvias, com trajeto e calibre preservados, sem estenoses.
+
+      Conclusão:
+      Angiotomografia da aorta torácica e abdominal sem alterações significativas.
+    word: true
+
+  - trigger: "aortatoraxnl"
+    label: "Aorta torácica normal (angio-TC)"
+    replace: "Aorta torácica com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal, hematoma intramural ou úlceras penetrantes."
+    word: true
+
+  - trigger: "aortatoraxnlc"
+    label: "Conclusão — angio-TC da aorta torácica normal"
+    replace: "Angiotomografia da aorta torácica sem alterações significativas."
+    word: true
+
+  - trigger: "ectasiaascendente"
+    label: "Dilatação da aorta ascendente (4,0 a 4,4 cm)"
+    replace: "Aumento do calibre da aorta ascendente, com diâmetro máximo de _ cm (4,0 a 4,4 cm, medido perpendicularmente ao eixo longo da aorta, de borda interna a borda interna), sem atingir dimensão aneurismática."
+    word: true
+
+  - trigger: "ectasiaascendentec"
+    label: "Conclusão — dilatação da aorta ascendente"
+    replace: "Dilatação da aorta ascendente."
+    word: true
+
   - trigger: "aneuascendente"
-    label: "Aneurisma da aorta ascendente"
-    replace: "Dilatação aneurismática fusiforme da aorta ascendente, com diâmetro máximo de _ cm (medido perpendicularmente ao eixo do fluxo), estendendo-se por cerca de _ cm, sem comprometimento da raiz aórtica."
+    label: "Aneurisma da aorta ascendente (≥ 4,5 cm)"
+    replace: "Dilatação aneurismática fusiforme da aorta ascendente, com diâmetro máximo de _ cm (≥ 4,5 cm, medido perpendicularmente ao eixo longo da aorta, de borda interna a borda interna), estendendo-se por cerca de _ cm, sem comprometimento da raiz aórtica."
     word: true
 
   - trigger: "aneuascendentec"
@@ -156,13 +253,33 @@ matches:
     word: true
 
   - trigger: "aneudescendente"
-    label: "Aneurisma da aorta torácica descendente"
-    replace: "Dilatação aneurismática fusiforme da aorta torácica descendente, com diâmetro máximo de _ cm (medido perpendicularmente ao eixo do fluxo, de borda externa a borda externa), estendendo-se do nível de _ até _, com trombo mural excêntrico de até _ cm de espessura."
+    label: "Aneurisma da aorta torácica descendente (≥ 4,0 cm)"
+    replace: "Dilatação aneurismática fusiforme da aorta torácica descendente, com diâmetro máximo de _ cm (≥ 4,0 cm, medido perpendicularmente ao eixo longo da aorta, de borda externa a borda externa), estendendo-se do nível de _ até _, com trombo mural excêntrico de até _ cm de espessura."
     word: true
 
   - trigger: "aneudescendentec"
     label: "Conclusão — aneurisma da aorta descendente"
     replace: "Aneurisma fusiforme da aorta torácica descendente, com trombo mural."
+    word: true
+
+  - trigger: "aneuarco"
+    label: "Aneurisma do arco aórtico"
+    replace: "Dilatação aneurismática fusiforme do arco aórtico, entre as origens do tronco braquiocefálico e da artéria subclávia esquerda, com diâmetro máximo de _ cm (medido perpendicularmente ao eixo longo da aorta, de borda externa a borda externa), estendendo-se por cerca de _ cm."
+    word: true
+
+  - trigger: "aneuarcoc"
+    label: "Conclusão — aneurisma do arco aórtico"
+    replace: "Aneurisma fusiforme do arco aórtico."
+    word: true
+
+  - trigger: "aneutoracoabd"
+    label: "Aneurisma toracoabdominal da aorta (≥ 4,0 cm)"
+    replace: "Dilatação aneurismática fusiforme da aorta toracoabdominal, estendendo-se de _ a _, com diâmetro máximo de _ cm (≥ 4,0 cm, medido perpendicularmente ao eixo longo da aorta, de borda externa a borda externa) no nível de _, envolvendo as origens de _."
+    word: true
+
+  - trigger: "aneutoracoabdc"
+    label: "Conclusão — aneurisma toracoabdominal da aorta (Crawford)"
+    replace: "Aneurisma toracoabdominal da aorta (Crawford tipo _)."
     word: true
 
   - trigger: "aortaulcera"
@@ -278,6 +395,16 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE TÓRAX — RAIZ AÓRTICA E VALVA AÓRTICA
   # ==========================================================================
+  - trigger: "aneuraiz"
+    label: "Aneurisma da raiz aórtica (seios de Valsalva)"
+    replace: "Dilatação aneurismática da raiz aórtica, com diâmetro máximo de _ cm nos seios de Valsalva (medido de seio a seio, perpendicularmente ao eixo longo da aorta, de borda interna a borda interna), junção sinotubular de _ cm e aorta ascendente de _ cm."
+    word: true
+
+  - trigger: "aneuraizc"
+    label: "Conclusão — aneurisma da raiz aórtica"
+    replace: "Aneurisma da raiz aórtica."
+    word: true
+
   - trigger: "anelaortico"
     label: "Anel aórtico e via de saída do VE (medidas pré-TAVI, SCCT 2019)"
     replace: "Anel aórtico, medido na fase sistólica, com área de _ mm², perímetro de _ mm e diâmetros mínimo e máximo de _ mm e _ mm (diâmetro derivado da área: _ mm; diâmetro derivado do perímetro: _ mm). Via de saída do ventrículo esquerdo com área de _ mm² e perímetro de _ mm. Projeção coplanar ao plano do anel: _ (OAE; ou OAD) _° e _ (cranial; ou caudal) _°."
@@ -300,7 +427,7 @@ matches:
 
   - trigger: "calcioaortico"
     label: "Escore de cálcio da valva aórtica (Agatston, ESC/EACTS 2025)"
-    replace: |-
+    replace: |
       Escore de cálcio da valva aórtica de _ unidades Agatston.
 
       Referência (ESC/EACTS 2025; SCCT 2019), escore de cálcio da valva aórtica para estenose aórtica grave:
@@ -571,6 +698,27 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA ENCEFÁLICA — ASPECTO NORMAL
   # ==========================================================================
+  - trigger: "angiocranio"
+    label: "Angio-TC arterial encefálica C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA ARTERIAL ENCEFÁLICA C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Segmentos intracranianos das artérias carótidas internas com trajeto, calibre e contornos preservados.
+      Artérias cerebrais anteriores com trajeto, calibre e contornos preservados.
+      Artérias cerebrais médias com trajeto, calibre e contornos preservados.
+      Artérias cerebrais posteriores com trajeto, calibre e contornos preservados.
+      Segmentos intracranianos das artérias vertebrais com trajeto, calibre e contornos preservados.
+      Artéria basilar com trajeto, calibre e contornos preservados.
+      Não há estenoses, oclusões ou dilatações aneurismáticas.
+
+      Conclusão:
+      Angiotomografia arterial encefálica sem alterações significativas.
+    word: true
+
   - trigger: "angioarterialnl"
     label: "Artérias intracranianas normais (angio-TC)"
     replace: "Segmentos intracranianos das artérias carótidas internas e vertebrais, artéria basilar e artérias cerebrais anteriores, médias e posteriores com trajeto, calibre e contornos preservados, sem estenoses, oclusões ou dilatações aneurismáticas."
@@ -920,6 +1068,30 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE ABDOME — ASPECTO NORMAL
   # ==========================================================================
+  - trigger: "angioaortaabd"
+    label: "Angio-TC da aorta abdominal C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA COMPUTADORIZADA DA AORTA ABDOMINAL C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Aorta abdominal com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal ou estenoses.
+      Diâmetros máximos, medidos perpendicularmente ao eixo longo da aorta, de borda externa a borda externa:
+      - aorta no hiato diafragmático: _ cm;
+      - aorta no nível das artérias renais: _ cm;
+      - aorta infrarrenal: _ cm;
+      - artéria ilíaca comum direita: _ cm;
+      - artéria ilíaca comum esquerda: _ cm.
+      Tronco celíaco e artérias mesentéricas superior e inferior pérvios, com trajeto e calibre preservados, sem estenoses.
+      Artérias renais únicas, pérvias, sem estenoses.
+      Artérias ilíacas comuns, internas e externas pérvias, com trajeto e calibre preservados, sem estenoses.
+
+      Conclusão:
+      Angiotomografia de aorta abdominal e ramos sem alterações significativas.
+    word: true
+
   - trigger: "angioabd1"
     label: "Aorta abdominal e ramos normais (angio-TC)"
     replace: "Aorta abdominal com trajeto, calibre e contornos preservados, sem dilatações aneurismáticas, retalho intimal ou estenoses. Tronco celíaco, artérias mesentéricas superior e inferior, artérias renais e artérias ilíacas comuns, internas e externas pérvias, com trajeto e calibre preservados, sem estenoses."
@@ -935,7 +1107,7 @@ matches:
   # ==========================================================================
   - trigger: "aneuabd"
     label: "Aneurisma da aorta abdominal infrarrenal (≥ 3,0 cm)"
-    replace: "Dilatação aneurismática fusiforme da aorta abdominal infrarrenal, com diâmetro máximo de _ cm (≥ 3,0 cm, medido perpendicularmente ao eixo do fluxo, de borda externa a borda externa), estendendo-se por cerca de _ cm até _, com colo proximal de _ cm de extensão a partir da artéria renal mais baixa, _ cm de diâmetro e angulação de _°. Associa-se trombo mural excêntrico de até _ cm de espessura."
+    replace: "Dilatação aneurismática fusiforme da aorta abdominal infrarrenal, com diâmetro máximo de _ cm (≥ 3,0 cm, medido perpendicularmente ao eixo longo da aorta, de borda externa a borda externa), estendendo-se por cerca de _ cm até _, com colo proximal de _ cm de extensão a partir da artéria renal mais baixa, _ cm de diâmetro e angulação de _°. Associa-se trombo mural excêntrico de até _ cm de espessura."
     word: true
 
   - trigger: "aneuabdc"
@@ -945,7 +1117,7 @@ matches:
 
   - trigger: "aneujustarrenal"
     label: "Aneurisma justarrenal da aorta abdominal"
-    replace: "Dilatação aneurismática da aorta abdominal iniciando-se imediatamente abaixo das artérias renais, sem acometer suas origens, com colo infrarrenal curto (_ cm) ou ausente, diâmetro máximo de _ cm (medido perpendicularmente ao eixo do fluxo, de borda externa a borda externa) e extensão até _."
+    replace: "Dilatação aneurismática da aorta abdominal iniciando-se imediatamente abaixo das artérias renais, sem acometer suas origens, com colo infrarrenal curto (_ cm) ou ausente, diâmetro máximo de _ cm (medido perpendicularmente ao eixo longo da aorta, de borda externa a borda externa) e extensão até _."
     word: true
 
   - trigger: "aneujustarrenalc"
@@ -1455,6 +1627,34 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ASPECTO NORMAL
   # ==========================================================================
+  - trigger: "angiomembrosinf"
+    label: "Angio-TC arterial dos membros inferiores C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA ARTERIAL DOS MEMBROS INFERIORES C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Aorta abdominal infrarrenal pérvia, com trajeto e calibre preservados.
+      Artérias ilíacas comuns pérvias, com trajeto e calibre preservados.
+      Artérias ilíacas internas pérvias, com trajeto e calibre preservados.
+      Artérias ilíacas externas pérvias, com trajeto e calibre preservados.
+      Artérias femorais comuns pérvias, com trajeto e calibre preservados.
+      Artérias femorais profundas pérvias, com trajeto e calibre preservados.
+      Artérias femorais superficiais pérvias, com trajeto e calibre preservados.
+      Artérias poplíteas pérvias, com trajeto e calibre preservados.
+      Troncos tibiofibulares pérvios, com trajeto e calibre preservados.
+      Artérias tibiais anteriores pérvias até o tornozelo, com trajeto e calibre preservados.
+      Artérias tibiais posteriores pérvias até o tornozelo, com trajeto e calibre preservados.
+      Artérias fibulares pérvias até o tornozelo, com trajeto e calibre preservados.
+      Artérias dorsais do pé e plantares opacificadas.
+      Não há placas ateromatosas, estenoses ou dilatações aneurismáticas.
+
+      Conclusão:
+      Angiotomografia de aorta abdominal infrarrenal, artérias ilíacas e artérias dos membros inferiores sem alterações significativas.
+    word: true
+
   - trigger: "angiommii1"
     label: "Artérias dos membros inferiores normais (angio-TC)"
     replace: "Aorta abdominal infrarrenal, artérias ilíacas comuns, internas e externas, femorais comuns, femorais profundas, femorais superficiais e poplíteas pérvias, com trajeto e calibre preservados, sem placas ateromatosas, estenoses ou dilatações aneurismáticas. Troncos tibiofibulares, artérias tibiais anteriores, tibiais posteriores e fibulares pérvios até o tornozelo, com opacificação das artérias dorsais do pé e plantares."
@@ -1809,6 +2009,28 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ASPECTO NORMAL
   # ==========================================================================
+  - trigger: "angiomembrossup"
+    label: "Angio-TC arterial do membro superior C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA ARTERIAL DO MEMBRO SUPERIOR DIREITO / ESQUERDO C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Artéria subclávia pérvia, com trajeto e calibre preservados.
+      Artéria axilar pérvia, com trajeto e calibre preservados.
+      Artéria braquial pérvia, com trajeto e calibre preservados.
+      Artéria radial pérvia até o punho, com trajeto e calibre preservados.
+      Artéria ulnar pérvia até o punho, com trajeto e calibre preservados.
+      Artérias interósseas pérvias, com trajeto e calibre preservados.
+      Arcos palmares superficial e profundo e artérias digitais opacificados.
+      Não há placas ateromatosas, estenoses ou dilatações aneurismáticas.
+
+      Conclusão:
+      Angiotomografia arterial do membro superior _ sem alterações significativas.
+    word: true
+
   - trigger: "angiommss1"
     label: "Artérias do membro superior normais (angio-TC)"
     replace: "Artéria subclávia _, artérias axilar e braquial pérvias, com trajeto e calibre preservados, sem placas ateromatosas, estenoses ou dilatações aneurismáticas. Artérias radial, ulnar e interósseas pérvias até o punho, com opacificação dos arcos palmares superficial e profundo e das artérias digitais."
@@ -2055,6 +2277,23 @@ matches:
   # ==========================================================================
   # ANGIOTOMOGRAFIA CERVICAL — ASPECTO NORMAL
   # ==========================================================================
+  - trigger: "angiopescoco"
+    label: "Angio-TC arterial cervical C/C — normal (máscara)"
+    replace: |
+      ANGIOTOMOGRAFIA ARTERIAL CERVICAL C/C
+
+      Técnica:
+      Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+
+      Análise:
+      Arco aórtico com origem habitual dos troncos supra-aórticos.
+      Artérias carótidas comuns, bifurcações carotídeas e segmentos cervicais das artérias carótidas internas e externas com trajeto, calibre e contornos preservados, sem placas ateromatosas, estenoses, oclusões ou dilatações aneurismáticas.
+      Artérias vertebrais pérvias desde a origem até a entrada no crânio, com trajeto e calibre preservados.
+
+      Conclusão:
+      Angiotomografia arterial cervical sem alterações significativas.
+    word: true
+
   - trigger: "angiocervical1"
     label: "Artérias cervicais normais (angio-TC)"
     replace: "Arco aórtico com origem habitual dos troncos supra-aórticos. Artérias carótidas comuns, bifurcações carotídeas e segmentos cervicais das artérias carótidas internas e externas com trajeto, calibre e contornos preservados, sem placas ateromatosas, estenoses, oclusões ou dilatações aneurismáticas. Artérias vertebrais pérvias desde a origem até a entrada no crânio, com trajeto e calibre preservados."
