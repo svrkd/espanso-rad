@@ -5657,6 +5657,21 @@ matches:
     replace: "Nódulos pulmonares, categoria Lung-RADS 0 (ACR, v2026)."
     word: true
 
+  - trigger: "lungrads0comparacaoc"
+    label: "Lung-RADS 0 — exame anterior pendente (conclusão)"
+    replace: "Exame inconclusivo por pendência de tomografia de tórax anterior para comparação, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0limitadoc"
+    label: "Lung-RADS 0 — pulmões não avaliáveis (conclusão)"
+    replace: "Avaliação pulmonar _ (parcialmente; ou totalmente) prejudicada, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0consolidacaoc"
+    label: "Lung-RADS 0 — consolidação segmentar ou lobar (conclusão)"
+    replace: "Consolidação pulmonar de provável natureza infecciosa ou inflamatória, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
   - trigger: "lungrads1c"
     label: "Lung-RADS 1 — negativo, nódulo único (conclusão)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 1 (ACR, v2026)."
