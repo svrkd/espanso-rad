@@ -111,7 +111,8 @@ BLOCOS = [
         ]),
         ("escada", "an", "anexos", [("1", "cisto simples"), ("2", "massa/ectópica?"), ("3", "hidrossalpinge")]),
         ("escada", "diu", "DIU", [
-            ("1", "tópico"), ("2", "atravessa colo"), ("3", "deslocado"), ("4", "inserção baixa"),
+            ("1", "fúndico"), ("2", "atravessa colo"), ("3", "não fúndico"), ("4", "segmento inferior"),
+            ("5", "encravamento"), ("6", "rotacionado"), ("7", "perfuração"), ("8", "não caracterizado"),
         ]),
         ("triggers", ["utnc"], "útero não caracterizado", "não caracterizado no presente estudo (histerectomia prévia)"),
         ("triggers", ["ovdnao", "ovenao", "ovbnao"], "ovário", "não caracterizado (D/E/ambos)"),
