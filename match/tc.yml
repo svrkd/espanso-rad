@@ -2357,14 +2357,29 @@ matches:
     replace: "Proptose à direita, com a superfície anterior do globo ocular a _ cm à frente da linha interzigomática (normal até 2,3 cm) e a superfície posterior a _ cm atrás desta linha (normal a partir de 0,59 cm)."
     word: true
 
+  - trigger: "proptose1c"
+    label: "Proptose à direita — linha interzigomática (conclusão)"
+    replace: "Proptose à direita."
+    word: true
+
   - trigger: "proptose2"
     label: "Proptose à esquerda — linha interzigomática"
     replace: "Proptose à esquerda, com a superfície anterior do globo ocular a _ cm à frente da linha interzigomática (normal até 2,3 cm) e a superfície posterior a _ cm atrás desta linha (normal a partir de 0,59 cm)."
     word: true
 
+  - trigger: "proptose2c"
+    label: "Proptose à esquerda — linha interzigomática (conclusão)"
+    replace: "Proptose à esquerda."
+    word: true
+
   - trigger: "proptose3"
     label: "Proptose bilateral — linha interzigomática"
     replace: "Proptose bilateral, com a superfície anterior dos globos oculares a _ cm à direita e _ cm à esquerda à frente da linha interzigomática (normal até 2,3 cm) e a superfície posterior a _ cm à direita e _ cm à esquerda atrás desta linha (normal a partir de 0,59 cm)."
+    word: true
+
+  - trigger: "proptose3c"
+    label: "Proptose bilateral — linha interzigomática (conclusão)"
+    replace: "Proptose bilateral."
     word: true
 
   - trigger: "pottfrontal"
