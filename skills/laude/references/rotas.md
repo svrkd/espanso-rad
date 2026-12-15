@@ -114,11 +114,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__2` | 267 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
 | TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__3` | 375 | 0 |
-| TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 432 | 0 |
+| TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 427 | 0 |
 | TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 30 | 0 |
 | TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores` | 107 | 0 |
 | TC | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `tc__musculoesqueletico-geral` | 85 | 0 |
-| TC | Vascular | VASCULAR | `tc__vascular` | 81 | 11 |
+| TC | Vascular | VASCULAR | `tc__vascular` | 77 | 11 |
 | TC | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `tc__templates-completos-cabecalhos-de-exame-assinaturas` | 19 | 166 |
 | TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos` | 136 | 0 |
 | TC | Templates completos | templates de tc.yml | `tc__templates__1` a `__3` | 177 | 177 |
@@ -142,7 +142,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | OUTROS | `tc_abd__peritonio-retroperitonio-mesenterio` | 28 | 0 |
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 81 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 63 | 5 |
-| US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 147 | 4 |
+| US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 10 | 5 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica` | 44 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica` | 4 | 0 |
@@ -169,5 +169,5 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Vascular | VASCULAR — DOPPLER DE ARTÉRIAS CERVICAIS (CARÓTIDAS E VERTEBRAIS) | `us__vascular-doppler-de-arterias-cervicais-carotidas-e-vertebrais__1` a `__2` | 81 | 1 |
 | US | Vascular | VASCULAR — DOPPLER DO ABDOME SUPERIOR (PORTAL, HEPÁTICO, ESPLÊNICO, MESENTÉRICO) | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 47 | 0 |
 | US | Vascular | VASCULAR — AORTA ABDOMINAL | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 22 | 1 |
-| US | Gerais / Diversos | FRASES AUXILIARES / CURINGAS (USO TRANSVERSAL) | `us__frases-auxiliares-curingas-uso-transversal` | 5 | 0 |
+| US | Gerais / Diversos | FRASES AUXILIARES / CURINGAS (USO TRANSVERSAL) | `us__frases-auxiliares-curingas-uso-transversal` | 16 | 0 |
 | US | Templates completos | templates de us.yml | `us__templates` | 61 | 61 |
