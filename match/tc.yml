@@ -5648,38 +5648,73 @@ matches:
     word: true
 
   - trigger: "lungrads0c"
-    label: "Lung-RADS 0 — inconclusivo (conclusão)"
-    replace: "Categoria Lung-RADS 0 (ACR, v2026)."
+    label: "Lung-RADS 0 — inconclusivo, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 0 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads0cs"
+    label: "Lung-RADS 0 — inconclusivo, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 0 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads1c"
-    label: "Lung-RADS 1 — negativo (conclusão)"
-    replace: "Categoria Lung-RADS 1 (ACR, v2026)."
+    label: "Lung-RADS 1 — negativo, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 1 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads1cs"
+    label: "Lung-RADS 1 — negativo, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 1 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads2c"
-    label: "Lung-RADS 2 — provavelmente benigno ou indolente (conclusão)"
-    replace: "Categoria Lung-RADS 2 (ACR, v2026)."
+    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads2cs"
+    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 2 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads3c"
-    label: "Lung-RADS 3 — baixa suspeição (conclusão)"
-    replace: "Categoria Lung-RADS 3 (ACR, v2026)."
+    label: "Lung-RADS 3 — baixa suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads3cs"
+    label: "Lung-RADS 3 — baixa suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 3 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4ac"
-    label: "Lung-RADS 4A — moderada suspeição (conclusão)"
-    replace: "Categoria Lung-RADS 4A (ACR, v2026)."
+    label: "Lung-RADS 4A — moderada suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4A (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4acs"
+    label: "Lung-RADS 4A — moderada suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4A (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4bc"
-    label: "Lung-RADS 4B — alta suspeição (conclusão)"
-    replace: "Categoria Lung-RADS 4B (ACR, v2026)."
+    label: "Lung-RADS 4B — alta suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4bcs"
+    label: "Lung-RADS 4B — alta suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4B (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4xc"
-    label: "Lung-RADS 4X — muito alta suspeição (conclusão)"
-    replace: "Categoria Lung-RADS 4X (ACR, v2026)."
+    label: "Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão)"
+    replace: "Nódulo pulmonar, categoria Lung-RADS 4X (ACR, v2026)."
+    word: true
+
+  - trigger: "lungrads4xcs"
+    label: "Lung-RADS 4X — muito alta suspeição, nódulos múltiplos (conclusão)"
+    replace: "Nódulos pulmonares, categoria Lung-RADS 4X (ACR, v2026)."
     word: true
 
   - trigger: "coronaria0"

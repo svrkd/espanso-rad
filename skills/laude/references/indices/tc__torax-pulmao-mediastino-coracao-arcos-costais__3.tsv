@@ -17,13 +17,20 @@ lungradscisto4b	Lung-RADS 4B — cisto pulmonar atípico de alta suspeição	ach
 lungrads4x	Lung-RADS 4X — nódulo sólido com achado adicional suspeito	achado	lungrads4xc	4	não	
 lungradsvidro4x	Lung-RADS 4X — nódulo em vidro fosco que dobrou de tamanho em 1 ano	achado		3	não	
 lungradss	Lung-RADS — modificador S (achado significativo não relacionado a câncer)	achado		1	não	
-lungrads0c	Lung-RADS 0 — inconclusivo (conclusão)	conclusão	lungrads0	0	não	
-lungrads1c	Lung-RADS 1 — negativo (conclusão)	conclusão	lungrads1	0	não	
-lungrads2c	Lung-RADS 2 — provavelmente benigno ou indolente (conclusão)	conclusão	lungrads2	0	não	
-lungrads3c	Lung-RADS 3 — baixa suspeição (conclusão)	conclusão	lungrads3	0	não	
-lungrads4ac	Lung-RADS 4A — moderada suspeição (conclusão)	conclusão	lungrads4a	0	não	
-lungrads4bc	Lung-RADS 4B — alta suspeição (conclusão)	conclusão	lungrads4b	0	não	
-lungrads4xc	Lung-RADS 4X — muito alta suspeição (conclusão)	conclusão	lungrads4x	0	não	
+lungrads0c	Lung-RADS 0 — inconclusivo, nódulo único (conclusão)	conclusão	lungrads0	0	não	
+lungrads0cs	Lung-RADS 0 — inconclusivo, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads1c	Lung-RADS 1 — negativo, nódulo único (conclusão)	conclusão	lungrads1	0	não	
+lungrads1cs	Lung-RADS 1 — negativo, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads2c	Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão)	conclusão	lungrads2	0	não	
+lungrads2cs	Lung-RADS 2 — provavelmente benigno ou indolente, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads3c	Lung-RADS 3 — baixa suspeição, nódulo único (conclusão)	conclusão	lungrads3	0	não	
+lungrads3cs	Lung-RADS 3 — baixa suspeição, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads4ac	Lung-RADS 4A — moderada suspeição, nódulo único (conclusão)	conclusão	lungrads4a	0	não	
+lungrads4acs	Lung-RADS 4A — moderada suspeição, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads4bc	Lung-RADS 4B — alta suspeição, nódulo único (conclusão)	conclusão	lungrads4b	0	não	
+lungrads4bcs	Lung-RADS 4B — alta suspeição, nódulos múltiplos (conclusão)	achado		0	não	
+lungrads4xc	Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão)	conclusão	lungrads4x	0	não	
+lungrads4xcs	Lung-RADS 4X — muito alta suspeição, nódulos múltiplos (conclusão)	achado		0	não	
 coronaria0	Cálcio coronariano ausente, estimativa visual (SCCT/STR)	achado		0	não	
 coronaria1	Cálcio coronariano discreto, estimativa visual (SCCT/STR)	achado		0	não	
 coronaria2	Cálcio coronariano moderado, estimativa visual (SCCT/STR)	achado		0	não	
@@ -122,17 +129,3 @@ tt100	Mastectomia direita	achado		0	não
 tt101	Mastectomia esquerda	achado		0	não	
 tt11	Fratura de costela	achado		2	não	
 tt111	Esôfago dilatado com conteúdo gasoso	achado		0	não	
-tt12	Fraturas múltiplas de costelas	achado		2	não	
-tt121	Marca-passo cardíaco (posição dos eletrodos)	achado		0	não	
-tt122	Elastofibromas subescapulares	achado		0	não	
-tt18	Ilhota óssea em costela	achado		2	não	
-tt31	Linfonodos calcificados residuais	achado		1	não	
-tt32	Linfonodomegalia	achado		1	não	
-tt33	Timo normal para a idade	achado		0	não	
-tt34	Hiperplasia tímica	achado		1	não	
-tt500	Nódulos pulmonares metastáticos (padrão hematogênico)	achado		0	não	
-tt501	Nódulo pulmonar calcificado benigno	achado		3	não	
-tt502	Nódulo pulmonar incaracterístico	achado		3	não	
-tt506	Nódulo pulmonar espiculado	achado		3	não	
-tt507	Nódulo pulmonar semissólido	achado		3	não	
-tt508	Nódulos em árvore em brotamento	achado		2	não	
