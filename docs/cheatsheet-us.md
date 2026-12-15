@@ -1896,3 +1896,14 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | gordoo | Frase auxiliar (atenuação por panículo adiposo): Estudo de avaliação limitada devido à atenuação do feixe acústico em planos superficiais |
 | papv | Frase auxiliar (pâncreas/aorta): Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças... |
 | limitgas | Frase auxiliar (limitação técnica): Estudo de avaliação prejudicada devido à interposição gasosa de alças intestinais |
+| pcnv | Pâncreas não visualizado (gás intestinal) |
+| pnv | Pâncreas não visualizado (gás intestinal) |
+| panv | Pâncreas e aorta não visualizados (gás intestinal) |
+| pv | Parcialmente visualizado (gás intestinal) |
+| pvs | Parcialmente visualizados (gás intestinal) |
+| anv | Aorta não visualizada (gás intestinal) |
+| aortanv | Aorta abdominal não visualizada (gás intestinal) |
+| aortanv1 | Aorta e pâncreas não visualizados (gás intestinal) |
+| ovn3 | Ovários não visualizados (interposição gasosa) |
+| aapv | Aorta abdominal parcialmente visualizada (gás intestinal) |
+| aanv | Aorta abdominal não visualizada (gás intestinal) |
