@@ -1224,7 +1224,7 @@ matches:
 
   - trigger: "diu1c"
     label: "DIU: Dispositivo intrauterino (DIU) em topografia habitual"
-    replace: Dispositivo intrauterino (DIU) em topografia habitual.
+    replace: Dispositivo intrauterino (DIU) fúndico, normoposicionado.
     word: true
 
   - trigger: "diu2"
@@ -1771,23 +1771,63 @@ matches:
     word: true
 
   - trigger: "diu3"
-    label: "DIU: DIU deslocado (achado descritivo)"
-    replace: "Cavidade uterina virtual, com dispositivo intrauterino (DIU), distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm)."
+    label: "DIU não fúndico, acima do orifício interno"
+    replace: "Cavidade uterina virtual, com dispositivo intrauterino (DIU) não fúndico, com a haste situada acima do orifício interno do colo, distando _ cm do fundo da cavidade endometrial (VR: até 0,5 cm) e _ cm da serosa fúndica (VR: até 2,5 cm)."
     word: true
 
   - trigger: "diu3c"
-    label: "DIU: DIU deslocado"
-    replace: DIU deslocado.
+    label: "DIU não fúndico, acima do orifício interno (conclusão)"
+    replace: DIU não fúndico, inteiramente acima do orifício interno do colo.
     word: true
 
   - trigger: "diu4"
-    label: "DIU: DIU de inserção baixa (achado descritivo)"
-    replace: Cavidade uterina virtual, com dispositivo intrauterino (DIU) em topografia baixa, próximo ao colo, distando _ cm do fundo da cavidade endometrial (posição adequada até 2,0 cm), alocado em região anticonceptiva desfavorável.
+    label: "DIU não fúndico no segmento uterino inferior"
+    replace: "Cavidade uterina virtual, com dispositivo intrauterino (DIU) não fúndico, com a haste situada no segmento uterino inferior, acima do orifício interno do colo, distando _ cm do fundo da cavidade endometrial (VR: até 0,5 cm) e _ cm da serosa fúndica (VR: até 2,5 cm)."
     word: true
 
   - trigger: "diu4c"
-    label: "DIU: DIU de inserção baixa"
-    replace: DIU de inserção baixa.
+    label: "DIU não fúndico no segmento uterino inferior (conclusão)"
+    replace: DIU não fúndico, situado no segmento uterino inferior, acima do orifício interno do colo.
+    word: true
+
+  - trigger: "diu5"
+    label: "DIU com encravamento miometrial"
+    replace: Dispositivo intrauterino (DIU) com a extremidade do braço direito / braço esquerdo / da haste penetrando o miométrio, sem ultrapassar a serosa, sugerindo encravamento.
+    word: true
+
+  - trigger: "diu5c"
+    label: "DIU com encravamento miometrial (conclusão)"
+    replace: DIU com sinais de encravamento miometrial.
+    word: true
+
+  - trigger: "diu6"
+    label: "DIU rotacionado ou com braços não abertos"
+    replace: Dispositivo intrauterino (DIU) na cavidade uterina, com o eixo longitudinal rotacionado em relação ao eixo da cavidade endometrial / com os braços não completamente abertos.
+    word: true
+
+  - trigger: "diu6c"
+    label: "DIU rotacionado ou com braços não abertos (conclusão)"
+    replace: DIU rotacionado / com os braços não abertos.
+    word: true
+
+  - trigger: "diu7"
+    label: "DIU com perfuração uterina"
+    replace: Dispositivo intrauterino (DIU) atravessando o miométrio e a serosa uterina, com a extremidade situada além do contorno uterino, sugerindo perfuração.
+    word: true
+
+  - trigger: "diu7c"
+    label: "DIU com perfuração uterina (conclusão)"
+    replace: DIU com sinais de perfuração uterina.
+    word: true
+
+  - trigger: "diu8"
+    label: "DIU não caracterizado na cavidade uterina"
+    replace: Dispositivo intrauterino (DIU) não caracterizado na cavidade uterina.
+    word: true
+
+  - trigger: "diu8c"
+    label: "DIU não caracterizado na cavidade uterina (conclusão)"
+    replace: DIU não caracterizado na cavidade uterina.
     word: true
 
   - trigger: "istmocele1"

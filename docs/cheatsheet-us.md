@@ -290,10 +290,18 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ovdnao | Ovário não caracterizado: Ovário esquerdo em topografia, morfologia, contornos e dimensões normais |
 | ovenao | Ovário não caracterizado: Ovário direito em topografia, morfologia, contornos e dimensões normais |
 | ovbnao | Ovário não caracterizado: Ovários não caracterizados no presente estudo (os ovários podem não ser caracterizados em... |
-| diu3 | DIU: DIU deslocado (achado descritivo) |
-| diu3c | DIU: DIU deslocado |
-| diu4 | DIU: DIU de inserção baixa (achado descritivo) |
-| diu4c | DIU: DIU de inserção baixa |
+| diu3 | DIU não fúndico, acima do orifício interno |
+| diu3c | DIU não fúndico, acima do orifício interno (conclusão) |
+| diu4 | DIU não fúndico no segmento uterino inferior |
+| diu4c | DIU não fúndico no segmento uterino inferior (conclusão) |
+| diu5 | DIU com encravamento miometrial |
+| diu5c | DIU com encravamento miometrial (conclusão) |
+| diu6 | DIU rotacionado ou com braços não abertos |
+| diu6c | DIU rotacionado ou com braços não abertos (conclusão) |
+| diu7 | DIU com perfuração uterina |
+| diu7c | DIU com perfuração uterina (conclusão) |
+| diu8 | DIU não caracterizado na cavidade uterina |
+| diu8c | DIU não caracterizado na cavidade uterina (conclusão) |
 | istmocele1 | Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de... |
 | ut9 | Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de... |
 | uslamina | Cavidade endometrial: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou... |
