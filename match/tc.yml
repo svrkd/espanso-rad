@@ -5322,6 +5322,16 @@ matches:
     replace: "Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais)."
     word: true
 
+  - trigger: "tt5004"
+    label: "Nódulos pulmonares incaracterísticos esparsos — Lung-RADS 2"
+    replace: "Raros nódulos pulmonares sem calcificações evidentes (incaracterísticos), menores que 0,5 cm, esparsos, _ (no exame inicial; ou estáveis em relação ao exame anterior), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
+  - trigger: "tt5009"
+    label: "Nódulos pulmonares bilaterais mistos — Lung-RADS 2"
+    replace: "Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais), _ (no exame inicial; ou estáveis em relação ao exame anterior), categoria Lung-RADS 2 (ACR, v2026)."
+    word: true
+
   - trigger: "tt513"
     label: "Cistos pulmonares múltiplos (padrão cístico)"
     replace: Múltiplos cistos pulmonares de paredes finas predominando nos campos superiores e poupando relativamente a região basal.

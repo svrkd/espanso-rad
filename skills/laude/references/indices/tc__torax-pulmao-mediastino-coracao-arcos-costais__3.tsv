@@ -1,5 +1,7 @@
 # ATENÇÃO: vfc, cvc terminam em "c" mas NÃO são conclusões (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+lungrads3	Lung-RADS 3 — nódulo sólido 6 a < 8 mm inicial; 4 a < 6 mm novo	achado	lungrads3c	4	não	
+lungradsmisto3	Lung-RADS 3 — parcialmente sólido ≥ 6 mm, componente sólido < 6 mm	achado		4	não	
 lungradsmisto3novo	Lung-RADS 3 — parcialmente sólido novo < 6 mm	achado		3	não	
 lungradsvidro3	Lung-RADS 3 — nódulo em vidro fosco ≥ 30 mm inicial ou novo	achado		4	não	
 lungradscisto3	Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição	achado		4	não	
@@ -121,7 +123,3 @@ opacdec	Opacidades em vidro fosco por decúbito	achado		0	não
 ban	Bandas pleuroapicais residuais	achado		0	não	
 car	Cardiomegalia — termo direto	achado		0	não	
 cat	Cateter venoso central (átrio direito)	achado		0	não	
-apris	Aprisionamento aéreo (doença de pequenas vias aéreas)	achado		0	não	
-az	Fissura ázigos (variante anatômica)	achado		0	não	
-lid	Lobo inferior direito	fragmento		0	não	
-lie	Lobo inferior esquerdo	fragmento		0	não	
