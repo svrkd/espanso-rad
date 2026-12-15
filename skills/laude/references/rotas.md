@@ -6,23 +6,23 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 
 | modalidade | região | seção | índice | entradas | templates |
 |---|---|---|---|---|---|
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — ARTÉRIAS PULMONARES | `angio__angiotomografia-de-torax-arterias-pulmonares` | 28 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — AORTA TORÁCICA | `angio__angiotomografia-de-torax-arterias-pulmonares` | 26 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — RAIZ AÓRTICA E VALVA AÓRTICA | `angio__angiotomografia-de-torax-arterias-pulmonares` | 12 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — ARTÉRIAS PULMONARES | `angio__angiotomografia-de-torax-arterias-pulmonares` | 28 | 1 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — AORTA TORÁCICA | `angio__angiotomografia-de-torax-arterias-pulmonares` | 34 | 2 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — RAIZ AÓRTICA E VALVA AÓRTICA | `angio__angiotomografia-de-torax-arterias-pulmonares` | 14 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — ARCO AÓRTICO E VARIANTES | `angio__angiotomografia-de-torax-arterias-pulmonares` | 10 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — VEIAS SISTÊMICAS | `angio__angiotomografia-de-torax-arterias-pulmonares` | 9 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — VEIAS PULMONARES | `angio__angiotomografia-de-torax-arterias-pulmonares` | 13 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — ÁTRIO ESQUERDO | `angio__angiotomografia-de-torax-atrio-esquerdo` | 6 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — CIRCULAÇÃO SISTÊMICA PULMONAR | `angio__angiotomografia-de-torax-atrio-esquerdo` | 4 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — ASPECTO NORMAL | `angio__angiotomografia-de-torax-atrio-esquerdo` | 4 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — ANEURISMAS | `angio__angiotomografia-de-torax-atrio-esquerdo` | 14 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — OCLUSÃO E ESTENOSE ARTERIAL | `angio__angiotomografia-de-torax-atrio-esquerdo` | 10 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VASCULOPATIAS | `angio__angiotomografia-de-torax-atrio-esquerdo` | 8 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VARIANTES ANATÔMICAS | `angio__angiotomografia-de-torax-atrio-esquerdo` | 9 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — MALFORMAÇÕES E FÍSTULAS | `angio__angiotomografia-de-torax-atrio-esquerdo` | 7 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VEIAS E SEIOS DURAIS | `angio__angiotomografia-de-torax-atrio-esquerdo` | 9 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — HEMORRAGIA | `angio__angiotomografia-de-torax-atrio-esquerdo` | 4 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — ASPECTO NORMAL | `angio__angiotomografia-de-torax-atrio-esquerdo` | 2 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — VEIAS PULMONARES | `angio__angiotomografia-de-torax-veias-pulmonares` | 13 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — ÁTRIO ESQUERDO | `angio__angiotomografia-de-torax-veias-pulmonares` | 6 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE TÓRAX — CIRCULAÇÃO SISTÊMICA PULMONAR | `angio__angiotomografia-de-torax-veias-pulmonares` | 4 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — ASPECTO NORMAL | `angio__angiotomografia-de-torax-veias-pulmonares` | 4 | 1 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — ANEURISMAS | `angio__angiotomografia-de-torax-veias-pulmonares` | 14 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — OCLUSÃO E ESTENOSE ARTERIAL | `angio__angiotomografia-de-torax-veias-pulmonares` | 10 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VASCULOPATIAS | `angio__angiotomografia-de-torax-veias-pulmonares` | 8 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VARIANTES ANATÔMICAS | `angio__angiotomografia-de-torax-veias-pulmonares` | 9 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — MALFORMAÇÕES E FÍSTULAS | `angio__angiotomografia-de-torax-veias-pulmonares` | 7 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — VEIAS E SEIOS DURAIS | `angio__angiotomografia-de-torax-veias-pulmonares` | 9 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA ENCEFÁLICA — HEMORRAGIA | `angio__angiotomografia-de-torax-veias-pulmonares` | 4 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — ASPECTO NORMAL | `angio__angiotomografia-de-torax-veias-pulmonares` | 2 | 1 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — AORTA ABDOMINAL E ILÍACAS | `angio__angiotomografia-de-abdome-aorta-abdominal-e-iliacas` | 32 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — ENDOPRÓTESE E ENXERTO | `angio__angiotomografia-de-abdome-aorta-abdominal-e-iliacas` | 12 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — ARTÉRIAS VISCERAIS | `angio__angiotomografia-de-abdome-aorta-abdominal-e-iliacas` | 18 | 0 |
@@ -32,7 +32,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — VEIAS | `angio__angiotomografia-de-abdome-aorta-abdominal-e-iliacas` | 8 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — PELVE | `angio__angiotomografia-de-abdome-pelve` | 12 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE ABDOME — PAREDE ABDOMINAL | `angio__angiotomografia-de-abdome-pelve` | 4 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ASPECTO NORMAL | `angio__angiotomografia-de-abdome-pelve` | 2 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ASPECTO NORMAL | `angio__angiotomografia-de-abdome-pelve` | 2 | 1 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ESTENOSE E OCLUSÃO | `angio__angiotomografia-de-abdome-pelve` | 15 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ANEURISMAS | `angio__angiotomografia-de-abdome-pelve` | 8 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — ENXERTO E STENT | `angio__angiotomografia-de-abdome-pelve` | 18 | 0 |
@@ -40,14 +40,14 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — COMPRESSÃO E VASCULOPATIAS | `angio__angiotomografia-de-abdome-pelve` | 6 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — VARIANTES ANATÔMICAS | `angio__angiotomografia-de-abdome-pelve` | 5 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS INFERIORES — VEIAS | `angio__angiotomografia-de-abdome-pelve` | 2 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ASPECTO NORMAL | `angio__angiotomografia-de-abdome-pelve` | 2 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ASPECTO NORMAL | `angio__angiotomografia-de-abdome-pelve` | 2 | 1 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — DESFILADEIRO TORÁCICO | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 12 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ESTENOSE E OCLUSÃO | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 8 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ANEURISMAS | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 4 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — VASCULITE | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 2 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — ACESSO PARA HEMODIÁLISE | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 14 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA DE MEMBROS SUPERIORES — VARIANTES ANATÔMICAS | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 3 | 0 |
-| TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — ASPECTO NORMAL | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 2 | 0 |
+| TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — ASPECTO NORMAL | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 2 | 1 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — ESTENOSE E OCLUSÃO CAROTÍDEA | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 16 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — CARACTERÍSTICAS DA PLACA CAROTÍDEA | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 8 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — DISSECÇÃO, DISPLASIA E ANEURISMA | `angio__angiotomografia-de-membros-superiores-desfiladeiro-toracico` | 14 | 0 |
@@ -56,6 +56,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — PARAGANGLIOMAS | `angio__angiotomografia-cervical-trauma-escala-de-biffl` | 4 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — VARIANTES ANATÔMICAS | `angio__angiotomografia-cervical-trauma-escala-de-biffl` | 3 | 0 |
 | TC | Vascular | ANGIOTOMOGRAFIA CERVICAL — VEIAS JUGULARES | `angio__angiotomografia-cervical-trauma-escala-de-biffl` | 4 | 0 |
+| TC | Templates completos | templates de angio.yml | `angio__templates` | 8 | 8 |
 | DXA | Musculoesquelético (geral) | MEDIDAS POR SÍTIO | `do__medidas-por-sitio` | 10 | 0 |
 | DXA | Musculoesquelético (geral) | CLASSIFICAÇÃO (CONCLUSÃO) | `do__medidas-por-sitio` | 6 | 0 |
 | DXA | Musculoesquelético (geral) | EXCLUSÕES E SÍTIOS ALTERNATIVOS | `do__medidas-por-sitio` | 9 | 0 |
@@ -111,9 +112,9 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 269 | 0 |
-| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__2` | 267 | 0 |
+| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__3` | 274 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
-| TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__3` | 375 | 0 |
+| TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__4` | 423 | 0 |
 | TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 427 | 0 |
 | TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 30 | 0 |
 | TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores` | 107 | 0 |
@@ -142,7 +143,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | OUTROS | `tc_abd__peritonio-retroperitonio-mesenterio` | 28 | 0 |
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 81 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 63 | 5 |
-| US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 147 | 4 |
+| US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 10 | 5 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica` | 44 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica` | 4 | 0 |

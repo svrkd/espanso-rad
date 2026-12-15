@@ -29,10 +29,18 @@ pulmonarausente	Interrupção proximal da artéria pulmonar	achado	pulmonarausen
 pulmonarausentec	Conclusão — interrupção proximal da artéria pulmonar	conclusão	pulmonarausente	1	não	
 slingpulmonar	Sling da artéria pulmonar	achado		0	não	
 # SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — AORTA TORÁCICA
-aneuascendente	Aneurisma da aorta ascendente	achado	aneuascendentec	2	não	
+aortatoraxnl	Aorta torácica normal (angio-TC)	achado	aortatoraxnlc	0	não	
+aortatoraxnlc	Conclusão — angio-TC da aorta torácica normal	conclusão	aortatoraxnl	0	não	
+ectasiaascendente	Dilatação da aorta ascendente (4,0 a 4,4 cm)	achado	ectasiaascendentec	1	não	
+ectasiaascendentec	Conclusão — dilatação da aorta ascendente	conclusão	ectasiaascendente	0	não	
+aneuascendente	Aneurisma da aorta ascendente (≥ 4,5 cm)	achado	aneuascendentec	2	não	
 aneuascendentec	Conclusão — aneurisma da aorta ascendente	conclusão	aneuascendente	0	não	
-aneudescendente	Aneurisma da aorta torácica descendente	achado	aneudescendentec	4	não	
+aneudescendente	Aneurisma da aorta torácica descendente (≥ 4,0 cm)	achado	aneudescendentec	4	não	
 aneudescendentec	Conclusão — aneurisma da aorta descendente	conclusão	aneudescendente	0	não	
+aneuarco	Aneurisma do arco aórtico	achado	aneuarcoc	2	não	
+aneuarcoc	Conclusão — aneurisma do arco aórtico	conclusão	aneuarco	0	não	
+aneutoracoabd	Aneurisma toracoabdominal da aorta (≥ 4,0 cm)	achado	aneutoracoabdc	5	não	
+aneutoracoabdc	Conclusão — aneurisma toracoabdominal da aorta (Crawford)	conclusão	aneutoracoabd	1	não	
 aortaulcera	Úlcera aterosclerótica penetrante	achado	aortaulcerac	3	não	
 aortaulcerac	Conclusão — úlcera aterosclerótica penetrante	conclusão	aortaulcera	1	não	
 flapb	Dissecção aórtica Stanford B	achado	flapbc	4	não	
@@ -56,6 +64,8 @@ adamkiewicz	Artéria de Adamkiewicz identificada (origem, lado e nível)	achado	
 adamkiewiczc	Conclusão — artéria de Adamkiewicz identificada	conclusão	adamkiewicz	3	não	
 adamkiewicz2	Artéria de Adamkiewicz não identificada	achado		0	não	
 # SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — RAIZ AÓRTICA E VALVA AÓRTICA
+aneuraiz	Aneurisma da raiz aórtica (seios de Valsalva)	achado	aneuraizc	3	não	
+aneuraizc	Conclusão — aneurisma da raiz aórtica	conclusão	aneuraiz	0	não	
 anelaortico	Anel aórtico e via de saída do VE (medidas pré-TAVI, SCCT 2019)	achado		12	não	
 raizaortica	Raiz aórtica e alturas coronarianas (medidas pré-TAVI, SCCT 2019)	achado		9	não	
 coronariabaixa	Óstio coronariano baixo (< 12 mm do anel, risco de oclusão no TAVI)	achado	coronariabaixac	2	não	
@@ -89,17 +99,3 @@ loboazigos	Lobo ázigos	achado		0	não
 retroaortica	Veia braquiocefálica esquerda retroaórtica	achado		0	não	
 continuacaoazigos	Continuação ázigos da veia cava inferior	achado	continuacaoazigosc	1	não	
 continuacaoazigosc	Conclusão — continuação ázigos da veia cava inferior	conclusão	continuacaoazigos	0	não	
-# SEÇÃO: ANGIOTOMOGRAFIA DE TÓRAX — VEIAS PULMONARES
-veiaspulmonares1	Veias pulmonares normais, com diâmetros ostiais (pré-ablação)	achado	veiaspulmonares1c	8	não	
-veiaspulmonares1c	Conclusão — veias pulmonares sem variações	conclusão	veiaspulmonares1	0	não	
-troncovenoso	Tronco comum das veias pulmonares esquerdas	achado		0	não	
-veiamedia	Veia pulmonar média direita acessória	achado		0	não	
-drenagemesquerda	Drenagem venosa anômala parcial esquerda (veia vertical)	achado	drenagemesquerdac	0	não	
-drenagemesquerdac	Conclusão — drenagem venosa anômala parcial esquerda	conclusão	drenagemesquerda	0	não	
-drenagemdireita	Drenagem venosa anômala parcial direita (VCS)	achado	drenagemdireitac	0	não	
-drenagemdireitac	Conclusão — drenagem venosa anômala parcial direita	conclusão	drenagemdireita	0	não	
-cimitarra	Síndrome da cimitarra	achado	cimitarrac	0	não	
-cimitarrac	Conclusão — síndrome da cimitarra	conclusão	cimitarra	0	não	
-estenoseveia	Estenose de veia pulmonar	achado	estenoseveiac	4	não	
-estenoseveiac	Conclusão — estenose de veia pulmonar	conclusão	estenoseveia	2	não	
-troncodireito	Tronco comum das veias pulmonares direitas	achado		0	não	

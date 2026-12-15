@@ -86,6 +86,8 @@ tt503	Diminutos nódulos pulmonares incaracterísticos	achado		0	não
 tt504	Nódulos pulmonares incaracterísticos esparsos	achado		0	não	
 tt505	Bronquiolite respiratória do tabagismo	achado		0	não	
 tt509	Nódulos pulmonares bilaterais mistos	achado		0	não	
+tt5004	Nódulos pulmonares incaracterísticos esparsos — Lung-RADS 2	achado		1	não	
+tt5009	Nódulos pulmonares bilaterais mistos — Lung-RADS 2	achado		1	não	
 tt513	Cistos pulmonares múltiplos (padrão cístico)	achado		0	não	
 tt518	Padrão nodular perilinfático	achado		0	não	
 tt521	Consolidação pulmonar lobar	achado		2	não	
@@ -116,25 +118,19 @@ ttfce	Fibrose pulmonar combinada com enfisema	achado		0	não
 ttfepp	Fibroelastose pleuroparenquimatosa	achado		0	não	
 ttila	Anormalidades intersticiais pulmonares não fibróticas (ILA)	achado		0	não	
 ttilaf	Anormalidades intersticiais pulmonares fibróticas (ILA)	achado		0	não	
-lungrads1	Lung-RADS v2022 categoria 1 (sem nódulos ou só calcificação benigna)	achado		0	não	
-lungrads2	Lung-RADS v2022 categoria 2 (nódulo sólido < 6 mm inicial; < 4 mm novo)	achado		3	não	
-lungrads3	Lung-RADS v2022 categoria 3 (nódulo sólido 6 a < 8 mm inicial; 4 a < 6 mm novo)	achado		3	não	
-lungrads4a	Lung-RADS v2022 categoria 4A (sólido 8 a < 15 mm inicial; 6 a < 8 mm novo; < 8 mm em crescimento)	achado		3	não	
-lungrads4b	Lung-RADS v2022 categoria 4B (sólido ≥ 15 mm inicial; ≥ 8 mm novo ou em crescimento)	achado		3	não	
-lungrads4x	Lung-RADS v2022 categoria 4X (categoria 3 ou 4 com característica suspeita)	achado		3	não	
-coronaria0	Cálcio coronariano ausente, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria1	Cálcio coronariano discreto, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria2	Cálcio coronariano moderado, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria3	Cálcio coronariano acentuado, estimativa visual (SCCT/STR)	achado		0	não	
-ttph	Pneumonite de hipersensibilidade não fibrótica	achado		0	não	
-ttphf	Pneumonite de hipersensibilidade fibrótica	achado		0	não	
-ttpo	Padrão de pneumonia em organização	achado		0	não	
-ttpil	Pneumonia intersticial linfocítica (PIL)	achado		0	não	
-ttpid	Pneumonia intersticial descamativa (PID)	achado		0	não	
-tthalo	Nódulo com sinal do halo	achado		3	não	
-tthaloinv	Sinal do halo invertido	achado		2	não	
-ttcentro	Padrão nodular centrolobular	achado		0	não	
-ttmiliar	Padrão micronodular miliar	achado		0	não	
-ttsarcoide	Sarcoidose pulmonar	achado		0	não	
-ttlinfangite	Linfangite carcinomatosa	achado		0	não	
-ttlam	Linfangioleiomiomatose (LAM)	achado		0	não	
+lungrads0	Lung-RADS 0 — exame anterior pendente para comparação	achado	lungrads0c	0	não	
+lungrads0limitado	Lung-RADS 0 — pulmões não avaliáveis em parte ou no todo	achado	lungrads0limitadoc	2	não	
+lungrads0consolidacao	Lung-RADS 0 — consolidação segmentar ou lobar	achado	lungrads0consolidacaoc	2	não	
+lungrads0nodulo	Lung-RADS 0 — nódulo sólido ≥ 8 mm de aspecto infeccioso/inflamatório	achado		2	não	
+lungrads1	Lung-RADS 1 — sem nódulos ou só calcificação benigna	achado	lungrads1c	0	não	
+lungradscalcificado	Lung-RADS 1 — nódulo com calcificação de padrão benigno	achado		3	não	
+lungradsgordura	Lung-RADS 1 — nódulo sólido com gordura	achado		2	não	
+lungradspleural	Lung-RADS 1 — nódulo sólido justapleural < 10 mm	achado		3	não	
+lungradsvidro1	Lung-RADS 1 — nódulo em vidro fosco < 6 mm	achado		3	não	
+lungradsresolvido	Lung-RADS 1 — resolução de nódulo previamente descrito	achado		1	não	
+lungrads2	Lung-RADS 2 — nódulo sólido < 6 mm inicial ou estável; < 4 mm novo	achado	lungrads2c	3	não	
+lungradslento	Lung-RADS 2 — nódulo sólido < 8 mm de crescimento lento	achado		2	não	
+lungradsmisto2	Lung-RADS 2 — nódulo parcialmente sólido < 6 mm	achado		3	não	
+lungradsvidro2	Lung-RADS 2 — nódulo em vidro fosco 6 a < 30 mm (≥ 30 mm estável)	achado		3	não	
+lungradsvia2	Lung-RADS 2 — nódulo endobrônquico subsegmentar	achado		2	não	
+lungradsestavel	Lung-RADS 2 — nódulo categoria 3 estável no controle de 6 meses	achado		4	não	
