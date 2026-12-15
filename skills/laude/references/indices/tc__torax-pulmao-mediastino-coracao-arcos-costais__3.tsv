@@ -1,5 +1,45 @@
 # ATENÇÃO: vfc, cvc terminam em "c" mas NÃO são conclusões (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+lungradsmisto3novo	Lung-RADS 3 — parcialmente sólido novo < 6 mm	achado		3	não	
+lungradsvidro3	Lung-RADS 3 — nódulo em vidro fosco ≥ 30 mm inicial ou novo	achado		4	não	
+lungradscisto3	Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição	achado		4	não	
+lungradsestavel3	Lung-RADS 3 — nódulo categoria 4A estável no controle de 3 meses	achado		5	não	
+lungrads4a	Lung-RADS 4A — nódulo sólido 8 a < 15 mm inicial; 6 a < 8 mm novo; < 8 mm em crescimento	achado	lungrads4ac	4	não	
+lungradsmisto4a	Lung-RADS 4A — parcialmente sólido, componente sólido 6 a < 8 mm; novo ou crescente < 4 mm	achado		5	não	
+lungradsvia4a	Lung-RADS 4A — nódulo endobrônquico segmentar ou mais proximal	achado		3	não	
+lungradscisto4a	Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição	achado		4	não	
+lungrads4b	Lung-RADS 4B — nódulo sólido ≥ 15 mm inicial; ≥ 8 mm novo, de crescimento lento ou em crescimento	achado	lungrads4bc	4	não	
+lungradsmisto4b	Lung-RADS 4B — parcialmente sólido, componente sólido ≥ 8 mm; novo ou crescente ≥ 4 mm	achado		5	não	
+lungradsvia4b	Lung-RADS 4B — nódulo endobrônquico persistente no controle de 3 meses	achado		2	não	
+lungradsvia4bsub	Lung-RADS 4B — nódulo endobrônquico subsegmentar em crescimento	achado		2	não	
+lungradsvidro4b	Lung-RADS 4B — nódulo em vidro fosco ≥ 30 mm em crescimento	achado		3	não	
+lungradscisto4b	Lung-RADS 4B — cisto pulmonar atípico de alta suspeição	achado		4	não	
+lungrads4x	Lung-RADS 4X — nódulo sólido com achado adicional suspeito	achado	lungrads4xc	4	não	
+lungradsvidro4x	Lung-RADS 4X — nódulo em vidro fosco que dobrou de tamanho em 1 ano	achado		3	não	
+lungradss	Lung-RADS — modificador S (achado significativo não relacionado a câncer)	achado		1	não	
+lungrads0c	Lung-RADS 0 — inconclusivo (conclusão)	conclusão	lungrads0	0	não	
+lungrads1c	Lung-RADS 1 — negativo (conclusão)	conclusão	lungrads1	0	não	
+lungrads2c	Lung-RADS 2 — provavelmente benigno ou indolente (conclusão)	conclusão	lungrads2	0	não	
+lungrads3c	Lung-RADS 3 — baixa suspeição (conclusão)	conclusão	lungrads3	0	não	
+lungrads4ac	Lung-RADS 4A — moderada suspeição (conclusão)	conclusão	lungrads4a	0	não	
+lungrads4bc	Lung-RADS 4B — alta suspeição (conclusão)	conclusão	lungrads4b	0	não	
+lungrads4xc	Lung-RADS 4X — muito alta suspeição (conclusão)	conclusão	lungrads4x	0	não	
+coronaria0	Cálcio coronariano ausente, estimativa visual (SCCT/STR)	achado		0	não	
+coronaria1	Cálcio coronariano discreto, estimativa visual (SCCT/STR)	achado		0	não	
+coronaria2	Cálcio coronariano moderado, estimativa visual (SCCT/STR)	achado		0	não	
+coronaria3	Cálcio coronariano acentuado, estimativa visual (SCCT/STR)	achado		0	não	
+ttph	Pneumonite de hipersensibilidade não fibrótica	achado		0	não	
+ttphf	Pneumonite de hipersensibilidade fibrótica	achado		0	não	
+ttpo	Padrão de pneumonia em organização	achado		0	não	
+ttpil	Pneumonia intersticial linfocítica (PIL)	achado		0	não	
+ttpid	Pneumonia intersticial descamativa (PID)	achado		0	não	
+tthalo	Nódulo com sinal do halo	achado		3	não	
+tthaloinv	Sinal do halo invertido	achado		2	não	
+ttcentro	Padrão nodular centrolobular	achado		0	não	
+ttmiliar	Padrão micronodular miliar	achado		0	não	
+ttsarcoide	Sarcoidose pulmonar	achado		0	não	
+ttlinfangite	Linfangite carcinomatosa	achado		0	não	
+ttlam	Linfangioleiomiomatose (LAM)	achado		0	não	
 tthcl	Histiocitose pulmonar de células de Langerhans	achado		0	não	
 cistosbhd	Cistos pulmonares sugerindo síndrome de Birt-Hogg-Dubé	achado		0	não	
 cistoslam	Cistos pulmonares difusos podendo corresponder a linfangioleiomiomatose (LAM)	achado		0	não	
@@ -96,15 +136,3 @@ tt502	Nódulo pulmonar incaracterístico	achado		3	não
 tt506	Nódulo pulmonar espiculado	achado		3	não	
 tt507	Nódulo pulmonar semissólido	achado		3	não	
 tt508	Nódulos em árvore em brotamento	achado		2	não	
-tt510	Enfisema difuso predominante em campos superiores	achado		0	não	
-tt511	Discreto enfisema centrolobular	achado		0	não	
-tt512	Bolhas apicais bilaterais	achado		1	não	
-tt514	Enfisema centrolobular em campos superiores	achado		0	não	
-tt515	Enfisema centrolobular e parasseptal — campos superiores	achado		0	não	
-tt519	Nódulo em vidro fosco	achado		3	não	
-tt520	Área em vidro fosco	achado		2	não	
-tt525	Vidro fosco dependente de decúbito (achado normal)	achado		0	não	
-tt526	Áreas esparsas em vidro fosco	achado		0	não	
-tt66	Derrame pericárdico discreto	achado		0	não	
-ttedema	Espessamento septal periférico (edema)	achado		1	não	
-valv	Calcificações valvares aórtica e mitral	achado		0	não	
