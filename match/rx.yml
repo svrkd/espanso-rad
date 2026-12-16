@@ -71,7 +71,7 @@ matches:
 
   - trigger: "cranioafundamento"
     label: "RX crânio: fratura com afundamento"
-    replace: "Fratura no osso _ (frontal; parietal; temporal; occipital) à _, com afundamento de fragmento ósseo e área de dupla densidade por sobreposição de fragmentos."
+    replace: "Fratura no osso _ (frontal; parietal; temporal; occipital) à _, com afundamento de fragmento ósseo."
     word: true
 
   - trigger: "craniodiastase"
@@ -111,12 +111,12 @@ matches:
 
   - trigger: "hiperostosefrontal"
     label: "RX crânio: hiperostose frontal interna"
-    replace: "Espessamento da tábua interna do osso frontal, bilateral e simétrico, poupando a linha média, sugerindo hiperostose frontal interna."
+    replace: "Espessamento irregular da tábua interna do osso frontal, bilateral e simétrico, sugerindo hiperostose frontal interna."
     word: true
 
   - trigger: "craniodiploe"
     label: "RX crânio: expansão da díploe com estriações perpendiculares"
-    replace: "Alargamento da díploe com estriações perpendiculares à tábua externa e afilamento desta, sugerindo expansão medular, como nas anemias hemolíticas crônicas."
+    replace: "Alargamento da díploe com estriações perpendiculares à tábua externa e afilamento desta, sugerindo hiperplasia medular por anemia crônica."
     word: true
 
   - trigger: "craniohiperpara"
@@ -987,7 +987,7 @@ matches:
 
   - trigger: "rxpneumoredonda"
     label: "RX tórax (pediatria): opacidade arredondada"
-    replace: "Opacidade arredondada no _, com broncogramas aéreos de permeio, sugerindo pneumonia redonda, não podendo ser afastada lesão de outra natureza."
+    replace: "Opacidade arredondada no _, sugerindo pneumonia redonda; os diagnósticos diferenciais incluem cisto broncogênico e neoplasia."
     word: true
 
   - trigger: "rxaprisionamento"
