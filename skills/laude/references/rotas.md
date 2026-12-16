@@ -81,14 +81,15 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US/TC/RM (não MSK) | Gerais / Diversos | NÃO-MSK | `malu__nao-msk` | 17 | 5 |
 | RM/TC MSK | Gerais / Diversos | GERAIS / OBSERVAÇÕES | `malu__gerais-observacoes` | 22 | 0 |
 | RM/TC MSK | Templates completos | templates de malu.yml | `malu__templates__1` a `__3` | 179 | 179 |
-| MMG | Mama | COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d) | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 5 | 0 |
-| MMG | Mama | MASSAS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 10 | 0 |
-| MMG | Mama | CALCIFICAÇÕES | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 15 | 0 |
-| MMG | Mama | ASSIMETRIAS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 6 | 0 |
-| MMG | Mama | DISTORÇÃO ARQUITETURAL | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 2 | 0 |
-| MMG | Mama | ACHADOS ASSOCIADOS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 7 | 0 |
-| MMG | Mama | CASOS ESPECIAIS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 3 | 0 |
-| MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 11 | 0 |
+| MMG | Mama | DENSIDADE DA MAMA (BI-RADS v2025 a–d) | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 5 | 0 |
+| MMG | Mama | MASSAS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 10 | 0 |
+| MMG | Mama | CALCIFICAÇÕES | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 15 | 0 |
+| MMG | Mama | ASSIMETRIAS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 6 | 0 |
+| MMG | Mama | DISTORÇÃO ARQUITETURAL | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 2 | 0 |
+| MMG | Mama | ACHADOS ASSOCIADOS (BI-RADS v2025: distorção arquitetural, calcificações e | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 4 | 0 |
+| MMG | Mama | LINFONODOS (BI-RADS v2025: achado único, intramamário ou axilar) | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 3 | 0 |
+| MMG | Mama | CASOS ESPECIAIS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 3 | 0 |
+| MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
 | RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 132 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |

@@ -5,12 +5,12 @@ matches:
   # Padrão: <sigla> + número; sufixo "c" = frase-conclusão curta.
   # ==============================================================================
   #   mmg    = template completo de laudo
-  #   mgcomp = composição/densidade da mama (a–d)
+  #   mgcomp = densidade da mama (a–d; BI-RADS v2025, terminologia FDA)
   #   mgn    = massa (mgnt = template parametrizado)
   #   mgk    = calcificações (mgkt = template parametrizado)
   #   mga    = assimetria
   #   mgda   = distorção arquitetural
-  #   mgaf   = achado associado (retração, espessamento, linfonodo axilar, ducto)
+  #   mgaf   = achado associado (retração, espessamento); mgaf5 = linfonodo axilar; mgaf6 = ducto solitário dilatado
   #   mgli   = linfonodo intramamário
   #   mges   = casos especiais (esteatonecrose/cisto oleoso, correlato de cisto)
   #   mgb    = categoria BI-RADS (0–6)
@@ -40,7 +40,7 @@ matches:
       Mamas extremamente densas, limitando a sensibilidade do método em detectar massas.
       Mamas heterogeneamente densas, limitando a sensibilidade do método em detectar massas.
       As mamas apresentam densidades fibroglandulares difusas. 
-      As mamas são predominantemente adiposas.  
+      As mamas são quase inteiramente adiposas.
 
       Massa oval, isodensa, circunscrita, localizada no quadrante superolateral da mama esquerda.
 
@@ -76,26 +76,26 @@ matches:
     word: true
 
   # ==============================================================================
-  # COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d)
+  # DENSIDADE DA MAMA (BI-RADS v2025 a–d)
   # ==============================================================================
 
   - trigger: "mgcompa"
-    label: "Mama (composição a): predominantemente adiposas"
-    replace: As mamas são predominantemente adiposas.
+    label: "Mama (densidade a): quase inteiramente adiposas"
+    replace: As mamas são quase inteiramente adiposas.
     word: true
 
   - trigger: "mgcompb"
-    label: "Mama (composição b): densidades fibroglandulares esparsas"
-    replace: As mamas apresentam densidades fibroglandulares esparsas.
+    label: "Mama (densidade b): áreas esparsas de densidade fibroglandular"
+    replace: As mamas apresentam áreas esparsas de densidade fibroglandular.
     word: true
 
   - trigger: "mgcompc"
-    label: "Mama (composição c): heterogeneamente densas"
+    label: "Mama (densidade c): heterogeneamente densas"
     replace: As mamas são heterogeneamente densas, o que pode obscurecer pequenas massas.
     word: true
 
   - trigger: "mgcompd"
-    label: "Mama (composição d): extremamente densas"
+    label: "Mama (densidade d): extremamente densas"
     replace: As mamas são extremamente densas, o que reduz a sensibilidade do método na detecção de massas.
     word: true
 
@@ -173,8 +173,8 @@ matches:
     word: true
 
   - trigger: "mgk3"
-    label: "Mama (calcificações): grosseiras em pipoca (fibroadenoma)"
-    replace: Calcificações grosseiras, com aspecto em pipoca, no quadrante _ da mama [direita/esquerda], compatíveis com fibroadenoma em involução.
+    label: "Mama (calcificações): grosseiras, sugerindo fibroadenoma em involução (antigas em pipoca)"
+    replace: Calcificações grosseiras no quadrante _ da mama [direita/esquerda], sugerindo fibroadenoma em involução.
     word: true
 
   - trigger: "mgk4"
@@ -183,13 +183,13 @@ matches:
     word: true
 
   - trigger: "mgk5"
-    label: "Mama (calcificações): distróficas (benignas)"
-    replace: Calcificações distróficas grosseiras, de contornos irregulares, no quadrante _ da mama [direita/esquerda], de aspecto benigno.
+    label: "Mama (calcificações): grosseiras irregulares (antigas distróficas) (benignas)"
+    replace: Calcificações grosseiras, de contornos irregulares, no quadrante _ da mama [direita/esquerda], de aspecto benigno.
     word: true
 
   - trigger: "mgk6"
-    label: "Mama (calcificações): leite de cálcio (benignas)"
-    replace: Calcificações com aspecto de leite de cálcio, exibindo sedimentação em nível na incidência em perfil, compatíveis com microcistos, de aspecto benigno.
+    label: "Mama (calcificações): em camadas (antigo leite de cálcio) (benignas)"
+    replace: Calcificações em camadas, exibindo sedimentação em nível na incidência em perfil, compatíveis com microcistos, de aspecto benigno.
     word: true
 
   - trigger: "mgk7"
@@ -262,13 +262,13 @@ matches:
     word: true
 
   - trigger: "mga4"
-    label: "Mama (assimetria): assimetria em desenvolvimento (suspeita) (achado descritivo)"
-    replace: Assimetria focal no quadrante _ da mama [direita/esquerda], nova ou com aumento em relação ao exame anterior, caracterizando assimetria em desenvolvimento.
+    label: "Mama (assimetria): assimetria focal nova ou aumentada (antiga em desenvolvimento) (achado descritivo)"
+    replace: Assimetria focal no quadrante _ da mama [direita/esquerda], _ (nova; com aumento) em relação ao exame anterior.
     word: true
 
   - trigger: "mga4c"
-    label: "Mama (assimetria): assimetria em desenvolvimento (suspeita)"
-    replace: Assimetria em desenvolvimento na mama [direita/esquerda], de caráter suspeito, sendo indicada investigação complementar.
+    label: "Mama (assimetria): assimetria focal nova ou aumentada"
+    replace: Assimetria focal _ (nova; com aumento) na mama [direita/esquerda], sendo indicada investigação complementar.
     word: true
 
   # ==============================================================================
@@ -286,7 +286,8 @@ matches:
     word: true
 
   # ==============================================================================
-  # ACHADOS ASSOCIADOS
+  # ACHADOS ASSOCIADOS (BI-RADS v2025: distorção arquitetural, calcificações e
+  # linfonodo axilar deixaram de ser achados associados; linfonodos em LINFONODOS)
   # ==============================================================================
 
   - trigger: "mgaf1"
@@ -309,28 +310,32 @@ matches:
     replace: Espessamento das traves fibrosas do parênquima da mama [direita/esquerda].
     word: true
 
+  # ==============================================================================
+  # LINFONODOS (BI-RADS v2025: achado único, intramamário ou axilar)
+  # ==============================================================================
+
+  - trigger: "mgli"
+    label: "Mama (linfonodo): linfonodo intramamário"
+    replace: Linfonodo intramamário no quadrante _ da mama [direita/esquerda], com hilo gorduroso, de aspecto habitual.
+    word: true
+
   - trigger: "mgaf5"
-    label: "Mama (achado associado): linfonodo axilar de aspecto suspeito (achado descritivo)"
+    label: "Mama (linfonodo): linfonodo axilar de aspecto suspeito (achado descritivo)"
     replace: Linfonodo no prolongamento axilar [direito/esquerdo] com aumento de dimensões e espessamento cortical, de aspecto suspeito.
     word: true
 
   - trigger: "mgaf5c"
-    label: "Mama (achado associado): linfonodo axilar de aspecto suspeito"
+    label: "Mama (linfonodo): linfonodo axilar de aspecto suspeito"
     replace: Linfonodo axilar [direito/esquerdo] de aspecto suspeito.
-    word: true
-
-  - trigger: "mgaf6"
-    label: "Mama (achado associado): ducto solitário dilatado"
-    replace: Ducto solitário dilatado na região retroareolar da mama [direita/esquerda].
     word: true
 
   # ==============================================================================
   # CASOS ESPECIAIS
   # ==============================================================================
 
-  - trigger: "mgli"
-    label: "Mama (caso especial): linfonodo intramamário"
-    replace: Linfonodo intramamário no quadrante _ da mama [direita/esquerda], com hilo gorduroso, de aspecto habitual.
+  - trigger: "mgaf6"
+    label: "Mama (caso especial): ducto solitário dilatado"
+    replace: Ducto solitário dilatado na região retroareolar da mama [direita/esquerda].
     word: true
 
   - trigger: "mges1"
