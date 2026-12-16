@@ -90,11 +90,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | MMG | Mama | CASOS ESPECIAIS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 3 | 0 |
 | MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
-| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc` | 117 | 2 |
+| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 132 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 145 | 2 |
 | RM | Tórax | TÓRAX | `rm__torax` | 9 | 0 |
-| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve` | 137 | 1 |
+| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve__1` a `__2` | 186 | 1 |
 | RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 52 | 0 |
 | RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores` | 133 | 0 |
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
@@ -144,11 +144,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 81 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 63 | 5 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
-| US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 10 | 5 |
-| US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica` | 44 | 0 |
-| US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica` | 4 | 0 |
-| US | Abdome / Pelve | OBSTÉTRICA — TÓRAX FETAL | `us__obstetrica` | 12 | 0 |
-| US | Abdome / Pelve | OBSTÉTRICA — PRIMEIRO TRIMESTRE | `us__obstetrica-primeiro-trimestre` | 30 | 0 |
+| US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 64 | 5 |
+| US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica-snc-fetal` | 44 | 0 |
+| US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica-snc-fetal` | 4 | 0 |
+| US | Abdome / Pelve | OBSTÉTRICA — TÓRAX FETAL | `us__obstetrica-snc-fetal` | 12 | 0 |
+| US | Abdome / Pelve | OBSTÉTRICA — PRIMEIRO TRIMESTRE | `us__obstetrica-snc-fetal` | 30 | 0 |
 | US | Mama | MAMAS E LINFONODOS AXILARES | `us__mamas-e-linfonodos-axilares` | 118 | 1 |
 | US | Mama | ALIASES DESCRITIVOS DE MA13–MA86 | `us__aliases-descritivos-de-ma13ma86` | 78 | 0 |
 | US | Musculoesquelético (geral) | MÚSCULO-ESQUELÉTICO — PARTES MOLES E MÚSCULOS (GERAL) | `us__musculo-esqueletico-partes-moles-e-musculos-geral` | 97 | 1 |
@@ -158,9 +158,9 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Membros inferiores | MÚSCULO-ESQUELÉTICO — QUADRIL | `us__musculo-esqueletico-quadril` | 46 | 2 |
 | US | Membros inferiores | MÚSCULO-ESQUELÉTICO — JOELHO | `us__musculo-esqueletico-quadril` | 70 | 2 |
 | US | Membros inferiores | MÚSCULO-ESQUELÉTICO — TORNOZELO E PÉ | `us__musculo-esqueletico-tornozelo-e-pe__1` a `__2` | 154 | 4 |
-| US | Abdome / Pelve | BOLSA ESCROTAL | `us__bolsa-escrotal` | 13 | 3 |
+| US | Abdome / Pelve | BOLSA ESCROTAL | `us__bolsa-escrotal` | 33 | 3 |
 | US | Abdome / Pelve | PAREDE ABDOMINAL, PARTES MOLES E REGIÃO INGUINAL | `us__bolsa-escrotal` | 14 | 4 |
-| US | Face / Pescoço | TIREOIDE E REGIÃO CERVICAL | `us__tireoide-e-regiao-cervical` | 17 | 4 |
+| US | Face / Pescoço | TIREOIDE E REGIÃO CERVICAL | `us__tireoide-e-regiao-cervical` | 43 | 4 |
 | US | Tórax | TÓRAX | `us__torax` | 28 | 1 |
 | US | Crânio / Encéfalo / SNC | CRÂNIO / TRANSFONTANELA (NEONATAL) | `us__cranio-transfontanela-neonatal` | 25 | 1 |
 | US | Membros inferiores | QUADRIL INFANTIL (MÉTODO DE GRAF) | `us__quadril-infantil-metodo-de-graf` | 20 | 3 |

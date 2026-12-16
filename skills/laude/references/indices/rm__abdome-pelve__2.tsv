@@ -1,0 +1,50 @@
+trigger	label	tipo	par	lacunas	alternativas	titulo
+densidadepsa	Próstata (RM): volume e densidade do PSA	achado		2	sim	
+piradszp3	Próstata (RM): lesão da zona periférica, PI-RADS 3 (v2.1) — DWI 3 sem realce precoce focal	achado		3	não	
+piradszp4	Próstata (RM): lesão da zona periférica, PI-RADS 4 (v2.1) — DWI 4 (< 1,5 cm) ou DWI 3 com realce precoce focal	achado		4	não	
+piradszp5	Próstata (RM): lesão da zona periférica, PI-RADS 5 (v2.1) — DWI 5	achado		3	não	
+piradszt3	Próstata (RM): lesão da zona de transição, PI-RADS 3 (v2.1) — T2 3, ou T2 2 com DWI ≥ 4	achado		3	não	
+piradszt4	Próstata (RM): lesão da zona de transição, PI-RADS 4 (v2.1) — T2 4 (< 1,5 cm), ou T2 3 com DWI 5	achado		3	não	
+piradszt5	Próstata (RM): lesão da zona de transição, PI-RADS 5 (v2.1) — T2 5	achado		3	não	
+piradsepe	Próstata (RM): sinais de extensão extraprostática (achado descritivo)	achado	piradsepec	2	não	
+piradsepec	Próstata (RM): sinais de extensão extraprostática	conclusão	piradsepe	1	não	
+piradsvs	Próstata (RM): invasão da vesícula seminal (achado descritivo)	achado	piradsvsc	1	não	
+piradsvsc	Próstata (RM): invasão da vesícula seminal	conclusão	piradsvs	1	não	
+pirads1c	Próstata (RM): conclusão PI-RADS 1 (v2.1)	achado		0	não	
+pirads2c	Próstata (RM): conclusão PI-RADS 2 (v2.1)	achado		0	não	
+pirads3c	Próstata (RM): conclusão PI-RADS 3 (v2.1)	achado		0	não	
+pirads4c	Próstata (RM): conclusão PI-RADS 4 (v2.1)	achado		0	não	
+pirads5c	Próstata (RM): conclusão PI-RADS 5 (v2.1)	achado		0	não	
+retot2	Reto (RM): neoplasia retal mrT2, ESGAR (achado descritivo)	achado	retot2c	7	não	
+retot2c	Reto (RM): neoplasia retal mrT2	conclusão	retot2	0	não	
+retot3	Reto (RM): neoplasia retal mrT3a-d, ESGAR (achado descritivo)	achado	retot3c	8	não	
+retot3c	Reto (RM): neoplasia retal mrT3	conclusão	retot3	1	não	
+retot4a	Reto (RM): neoplasia retal mrT4a (achado descritivo)	achado	retot4ac	5	não	
+retot4ac	Reto (RM): neoplasia retal mrT4a	conclusão	retot4a	0	não	
+retot4b	Reto (RM): neoplasia retal mrT4b (achado descritivo) — esfíncter interno = T3; externo sem consenso (71% T4, ESGAR)	achado	retot4bc	6	não	
+retot4bc	Reto (RM): neoplasia retal mrT4b	conclusão	retot4b	0	não	
+retofascia	Reto (RM): distância à fáscia mesorretal, comprometida se ≤ 0,1 cm (achado descritivo)	achado	retofasciac	2	não	
+retofasciac	Reto (RM): comprometimento da fáscia mesorretal	conclusão	retofascia	0	não	
+retoemvi	Reto (RM): invasão venosa extramural (achado descritivo)	achado	retoemvic	1	não	
+retoemvic	Reto (RM): invasão venosa extramural	conclusão	retoemvi	0	não	
+retolinfonodo	Reto (RM): linfonodo mesorretal suspeito, critérios ESGAR (achado descritivo)	achado	retolinfonodoc	4	não	
+retolinfonodoc	Reto (RM): linfonodo mesorretal suspeito	conclusão	retolinfonodo	0	não	
+retolateral	Reto (RM): linfonodo pélvico lateral ≥ 0,7 cm, Ogura 2019 (achado descritivo)	achado	retolateralc	3	não	
+retolateralc	Reto (RM): linfonodo pélvico lateral suspeito	conclusão	retolateral	1	não	
+retocompleta	Reto (RM): resposta completa pós-neoadjuvância (achado descritivo)	achado	retocompletac	0	não	
+retocompletac	Reto (RM): resposta completa pós-neoadjuvância	conclusão	retocompleta	0	não	
+retofibrose	Reto (RM): fibrose pós-tratamento, sem tumor residual (achado descritivo)	achado	retofibrosec	0	não	
+retofibrosec	Reto (RM): fibrose pós-tratamento, sem tumor residual	conclusão	retofibrose	0	não	
+oradsrm2	Ovário (RM): O-RADS MRI 2, cisto unilocular simples ou endometriótico	achado	oradsrm2c	3	não	
+oradsrm2gordura	Ovário (RM): O-RADS MRI 2, lesão com conteúdo lipídico sem tecido sólido	achado		2	não	
+oradsrm2escuro	Ovário (RM): O-RADS MRI 2, tecido sólido com hipossinal em T2 e na difusão	achado		2	não	
+oradsrm3	Ovário (RM): O-RADS MRI 3, cisto uni ou multilocular sem tecido sólido	achado	oradsrm3c	3	não	
+oradsrm3curva	Ovário (RM): O-RADS MRI 3, tecido sólido com curva de baixo risco	achado		2	não	
+oradsrm4	Ovário (RM): O-RADS MRI 4, tecido sólido com curva de risco intermediário	achado	oradsrm4c	2	não	
+oradsrm5	Ovário (RM): O-RADS MRI 5, tecido sólido com curva de alto risco	achado	oradsrm5c	2	não	
+oradsrm5peritonio	Ovário (RM): O-RADS MRI 5, acometimento peritoneal	achado		1	não	
+oradsrm2c	Ovário (RM): conclusão O-RADS MRI 2	conclusão	oradsrm2	1	não	
+oradsrm3c	Ovário (RM): conclusão O-RADS MRI 3	conclusão	oradsrm3	1	não	
+oradsrm4c	Ovário (RM): conclusão O-RADS MRI 4	conclusão	oradsrm4	1	não	
+oradsrm5c	Ovário (RM): conclusão O-RADS MRI 5	conclusão	oradsrm5	1	não	
+liradsauxrm	Fígado (RM): critérios auxiliares LI-RADS exclusivos da RM	achado		1	não	

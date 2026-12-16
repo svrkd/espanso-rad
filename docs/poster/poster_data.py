@@ -87,6 +87,11 @@ BLOCOS = [
             ("4", "hérnia inguinoescrotal encarcerada à _"),
             ("5", "microlitíase testicular à _"),
             ("6", "coleção c/ hematocele pós-traumática à _"),
+            ("8", "hidrocele à _"), ("9", "cisto de epidídimo/espermatocele"),
+            ("10", "nódulo sólido suspeito"), ("11", "cisto testicular simples"),
+            ("12", "ectasia da rede testicular"), ("13", "cisto epidermoide"),
+            ("14", "torção de apêndice"), ("15", "rotura testicular"),
+            ("16", "epididimite"), ("17", "escrotolito"),
         ]),
         ("triggers", ["te7"], "testículo/bolsa escrotal", "testículo ectópico (não visualizado na bolsa)"),
     ]),
@@ -140,6 +145,7 @@ BLOCOS = [
         ("escada", "ti", "tireoide", [
             ("1", "Chammas II"), ("2", "Chammas III/IV"), ("3", "Graves?"),
             ("4", "Hashimoto?"), ("5", "linfonodo suspeito"),
+            ("6", "tireoidite subaguda"),
         ]),
     ]),
 
@@ -324,6 +330,8 @@ EXCLUSOES = [
     (r'^(esteatose[1-3]|interfacevb|tensupra|fhptsap|fshspstsap|foca|focas|focoss|chems)$', 'frases avulsas de US vindas do rm.yml e do rx.yml (importação do Texter); eh1-eh3, fh, vb, rv e om cobrem esses achados no pôster'),
     (r'^usbr[3-5]$', 'mamas — frase final de classificação BI-RADS US com conduta, usada junto às conclusões ma*c'),
     (r'^(tipaaf|ticontrole)$', 'tireoide — frases de conduta ACR TI-RADS, usadas junto às conclusões tr*c'),
+    (r'^(pfebaixo|pfealto|umbilical(ip|zero|reversa)|centralizacao|uterinasalteradas|ductovenoso|anemiafetal|oligoamnio|polidramnio|placentabaixa|placentaprevia|acretismo1|vasaprevia|insercaovelamentosa|arteriaunica|circularcordao|gemelar(dc|mc|mm)|transfusaogemelar|rcfseletiva|tnaumentada|ossonasal|obitofetal)$', 'obstétrica — crescimento, Doppler, líquido, placenta, cordão, gemelaridade e 11–14 semanas (fase 1 de lacunas), consulta por Alt+Space'),
+    (r'^(linfocervical[12]|adenomapara|parotidite1|sialolitiase1|sjogren[1-3]|parotida[12]|ranula1|tireoglosso1|branquial1)$', 'cervical além da tireoide — linfonodos, paratireoide, glândulas salivares e cistos congênitos (fase 1 de lacunas), consulta por Alt+Space'),
 ]
 
 

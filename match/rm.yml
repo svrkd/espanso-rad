@@ -672,6 +672,81 @@ matches:
     replace: "Sela túrcica parcialmente vazia (parênquima hipofisário fino e acomodado no assoalho selar), com insinuação do conteúdo liquórico para o seio esfenoidal e herniação da cisterna suprasselar, por provável insuficiência diafragmática. Sem nodulações."
     word: true
 
+  - trigger: "emperiventricular"
+    label: "Esclerose múltipla (RM): lesões periventriculares típicas (achado descritivo)"
+    replace: "Lesões ovaladas com hipersinal em T2/FLAIR na substância branca periventricular, em contato com a parede dos ventrículos laterais, com maior eixo perpendicular à superfície ependimária, algumas na interface calososseptal."
+    word: true
+
+  - trigger: "emjustacortical"
+    label: "Esclerose múltipla (RM): lesões justacorticais típicas (achado descritivo)"
+    replace: "Lesões com hipersinal em T2/FLAIR na substância branca justacortical dos lobos _, em contato com o córtex e acometendo as fibras em U."
+    word: true
+
+  - trigger: "emcortical"
+    label: "Esclerose múltipla (RM): lesões corticais (achado descritivo)"
+    replace: "Lesões corticais nos lobos _, caracterizadas na sequência _ (DIR; PSIR)."
+    word: true
+
+  - trigger: "eminfratentorial"
+    label: "Esclerose múltipla (RM): lesões infratentoriais típicas (achado descritivo)"
+    replace: "Lesões com hipersinal em T2/FLAIR _ (na periferia da ponte; no assoalho do quarto ventrículo; no pedúnculo cerebelar médio à direita; no pedúnculo cerebelar médio à esquerda; no hemisfério cerebelar à direita; no hemisfério cerebelar à esquerda)."
+    word: true
+
+  - trigger: "emmedular"
+    label: "Esclerose múltipla (RM): lesão medular típica (achado descritivo)"
+    replace: "Lesão com hipersinal em T2/STIR na medula espinhal _ (cervical; torácica), no nível de _, com extensão inferior a três segmentos vertebrais, de localização periférica _ (posterior; lateral), ocupando menos da metade da área de secção transversal da medula."
+    word: true
+
+  - trigger: "emoptico"
+    label: "Esclerose múltipla (RM): neurite óptica (achado descritivo)"
+    replace: "Nervo óptico _ com hipersinal em T2/STIR e espessamento no segmento _ (intraorbitário; intracanalicular), em extensão de _ cm, _ (com; sem) realce pelo meio de contraste, sem acometimento do quiasma óptico."
+    word: true
+
+  - trigger: "emopticoc"
+    label: "Esclerose múltipla (RM): neurite óptica"
+    replace: "Neurite óptica à _."
+    word: true
+
+  - trigger: "emrealce"
+    label: "Esclerose múltipla (RM): lesão com realce (achado descritivo)"
+    replace: "Lesão na substância branca _ com realce _ (nodular; em anel incompleto) pelo meio de contraste."
+    word: true
+
+  - trigger: "emnova"
+    label: "Esclerose múltipla (RM): lesões novas em relação ao exame anterior (achado descritivo)"
+    replace: "Lesões novas com hipersinal em T2/FLAIR em relação ao exame de _, na substância branca _."
+    word: true
+
+  - trigger: "emdisc"
+    label: "Esclerose múltipla (RM): disseminação no espaço, McDonald 2024 (conclusão) — 2 de 5 topografias: periventricular, justacortical/cortical, infratentorial, medular, nervo óptico"
+    replace: "Lesões desmielinizantes com disseminação no espaço, nas topografias _ (periventricular; justacortical/cortical; infratentorial; medular; nervo óptico), segundo os critérios de McDonald 2024."
+    word: true
+
+  - trigger: "emditc"
+    label: "Esclerose múltipla (RM): disseminação no tempo, McDonald 2024 (conclusão)"
+    replace: "Disseminação no tempo caracterizada, segundo os critérios de McDonald 2024."
+    word: true
+
+  - trigger: "emveiacentral"
+    label: "Esclerose múltipla (RM): sinal da veia central (achado descritivo)"
+    replace: "Veia central caracterizada em _ das _ lesões da substância branca avaliadas na sequência de suscetibilidade magnética."
+    word: true
+
+  - trigger: "emveiacentralc"
+    label: "Esclerose múltipla (RM): sinal da veia central, regra das seis lesões"
+    replace: "Sinal da veia central presente em _ lesões, favorecendo doença desmielinizante (critérios de McDonald 2024)."
+    word: true
+
+  - trigger: "emborda"
+    label: "Esclerose múltipla (RM): lesão com borda paramagnética (achado descritivo)"
+    replace: "Lesão na substância branca _ com borda de hipossinal paramagnético na sequência de suscetibilidade magnética, sem realce pelo meio de contraste."
+    word: true
+
+  - trigger: "embordac"
+    label: "Esclerose múltipla (RM): lesão com borda paramagnética"
+    replace: "Lesão com borda paramagnética, favorecendo esclerose múltipla (critérios de McDonald 2024)."
+    word: true
+
   # ==========================================================================
   # FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM
   # ==========================================================================
@@ -2455,6 +2530,251 @@ matches:
   - trigger: "rmov2"
     label: "Ovário substituído por cisto simples (fragmento)"
     replace: "apresentando cisto sem sinais de complexidade em substituição ao parênquima."
+    word: true
+
+  - trigger: "densidadepsa"
+    label: "Próstata (RM): volume e densidade do PSA"
+    replace: "Volume prostático estimado em _ cm³ (fórmula do elipsoide), com densidade do PSA de _ ng/mL/cm³."
+    word: true
+
+  - trigger: "piradszp3"
+    label: "Próstata (RM): lesão da zona periférica, PI-RADS 3 (v2.1) — DWI 3 sem realce precoce focal"
+    replace: "Lesão focal na zona periférica _ (direita; esquerda), no terço _ (basal; médio; apical), com restrição focal leve a moderada à difusão, medindo _ cm, sem realce precoce focal, categoria PI-RADS 3 (v2.1)."
+    word: true
+
+  - trigger: "piradszp4"
+    label: "Próstata (RM): lesão da zona periférica, PI-RADS 4 (v2.1) — DWI 4 (< 1,5 cm) ou DWI 3 com realce precoce focal"
+    replace: "Lesão focal na zona periférica _ (direita; esquerda), no terço _ (basal; médio; apical), com _ (acentuado hipossinal no mapa ADC e acentuado hipersinal em alto valor de b; restrição focal leve a moderada à difusão e realce precoce focal correspondente), medindo _ cm (inferior a 1,5 cm), categoria PI-RADS 4 (v2.1)."
+    word: true
+
+  - trigger: "piradszp5"
+    label: "Próstata (RM): lesão da zona periférica, PI-RADS 5 (v2.1) — DWI 5"
+    replace: "Lesão focal na zona periférica _ (direita; esquerda), no terço _ (basal; médio; apical), com acentuado hipossinal no mapa ADC e acentuado hipersinal em alto valor de b, medindo _ cm (a partir de 1,5 cm ou com extensão extraprostática), categoria PI-RADS 5 (v2.1)."
+    word: true
+
+  - trigger: "piradszt3"
+    label: "Próstata (RM): lesão da zona de transição, PI-RADS 3 (v2.1) — T2 3, ou T2 2 com DWI ≥ 4"
+    replace: "Área de sinal heterogêneo em T2, de margens imprecisas, na zona de transição _ (direita; esquerda), no terço _ (basal; médio; apical), medindo _ cm, categoria PI-RADS 3 (v2.1)."
+    word: true
+
+  - trigger: "piradszt4"
+    label: "Próstata (RM): lesão da zona de transição, PI-RADS 4 (v2.1) — T2 4 (< 1,5 cm), ou T2 3 com DWI 5"
+    replace: "Lesão lenticular, não circunscrita, com hipossinal homogêneo moderado em T2, na zona de transição _ (direita; esquerda), no terço _ (basal; médio; apical), medindo _ cm (inferior a 1,5 cm), categoria PI-RADS 4 (v2.1)."
+    word: true
+
+  - trigger: "piradszt5"
+    label: "Próstata (RM): lesão da zona de transição, PI-RADS 5 (v2.1) — T2 5"
+    replace: "Lesão lenticular, não circunscrita, com hipossinal homogêneo moderado em T2, na zona de transição _ (direita; esquerda), no terço _ (basal; médio; apical), medindo _ cm (a partir de 1,5 cm ou com extensão extraprostática), categoria PI-RADS 5 (v2.1)."
+    word: true
+
+  - trigger: "piradsepe"
+    label: "Próstata (RM): sinais de extensão extraprostática (achado descritivo)"
+    replace: "Lesão em contato com a cápsula prostática em extensão de _ cm, com _ (abaulamento do contorno capsular; irregularidade capsular; obliteração do ângulo retoprostático; assimetria do feixe neurovascular; extensão à gordura periprostática)."
+    word: true
+
+  - trigger: "piradsepec"
+    label: "Próstata (RM): sinais de extensão extraprostática"
+    replace: "Sinais de extensão extraprostática à _."
+    word: true
+
+  - trigger: "piradsvs"
+    label: "Próstata (RM): invasão da vesícula seminal (achado descritivo)"
+    replace: "Hipossinal em T2 e restrição à difusão na vesícula seminal _, em continuidade com a lesão, com perda da arquitetura tubular habitual."
+    word: true
+
+  - trigger: "piradsvsc"
+    label: "Próstata (RM): invasão da vesícula seminal"
+    replace: "Sinais de invasão da vesícula seminal à _."
+    word: true
+
+  - trigger: "pirads1c"
+    label: "Próstata (RM): conclusão PI-RADS 1 (v2.1)"
+    replace: "Muito baixa probabilidade de neoplasia prostática clinicamente significativa, categoria PI-RADS 1 (v2.1)."
+    word: true
+
+  - trigger: "pirads2c"
+    label: "Próstata (RM): conclusão PI-RADS 2 (v2.1)"
+    replace: "Baixa probabilidade de neoplasia prostática clinicamente significativa, categoria PI-RADS 2 (v2.1)."
+    word: true
+
+  - trigger: "pirads3c"
+    label: "Próstata (RM): conclusão PI-RADS 3 (v2.1)"
+    replace: "Probabilidade intermediária de neoplasia prostática clinicamente significativa, categoria PI-RADS 3 (v2.1)."
+    word: true
+
+  - trigger: "pirads4c"
+    label: "Próstata (RM): conclusão PI-RADS 4 (v2.1)"
+    replace: "Alta probabilidade de neoplasia prostática clinicamente significativa, categoria PI-RADS 4 (v2.1)."
+    word: true
+
+  - trigger: "pirads5c"
+    label: "Próstata (RM): conclusão PI-RADS 5 (v2.1)"
+    replace: "Muito alta probabilidade de neoplasia prostática clinicamente significativa, categoria PI-RADS 5 (v2.1)."
+    word: true
+
+  - trigger: "retot2"
+    label: "Reto (RM): neoplasia retal mrT2, ESGAR (achado descritivo)"
+    replace: "Lesão expansiva no reto _ (baixo; médio; alto), entre _ e _ horas, _ (abaixo; ao nível; acima) da reflexão peritoneal anterior, distando _ cm da borda anal e _ cm da junção anorretal, com extensão craniocaudal de _ cm, restrita à camada muscular própria."
+    word: true
+
+  - trigger: "retot2c"
+    label: "Reto (RM): neoplasia retal mrT2"
+    replace: "Neoplasia retal, estadiamento mrT2."
+    word: true
+
+  - trigger: "retot3"
+    label: "Reto (RM): neoplasia retal mrT3a-d, ESGAR (achado descritivo)"
+    replace: "Lesão expansiva no reto _ (baixo; médio; alto), entre _ e _ horas, _ (abaixo; ao nível; acima) da reflexão peritoneal anterior, distando _ cm da borda anal e _ cm da junção anorretal, com extensão craniocaudal de _ cm, estendendo-se _ cm além da camada muscular própria (T3a: menos de 0,1 cm; T3b: 0,1 a 0,5 cm; T3c: 0,5 a 1,5 cm; T3d: mais de 1,5 cm)."
+    word: true
+
+  - trigger: "retot3c"
+    label: "Reto (RM): neoplasia retal mrT3"
+    replace: "Neoplasia retal, estadiamento mrT3_."
+    word: true
+
+  - trigger: "retot4a"
+    label: "Reto (RM): neoplasia retal mrT4a (achado descritivo)"
+    replace: "Lesão expansiva no reto _ (médio; alto), entre _ e _ horas, acima da reflexão peritoneal anterior, distando _ cm da borda anal, com extensão craniocaudal de _ cm, infiltrando o peritônio visceral."
+    word: true
+
+  - trigger: "retot4ac"
+    label: "Reto (RM): neoplasia retal mrT4a"
+    replace: "Neoplasia retal, estadiamento mrT4a."
+    word: true
+
+  - trigger: "retot4b"
+    label: "Reto (RM): neoplasia retal mrT4b (achado descritivo) — esfíncter interno = T3; externo sem consenso (71% T4, ESGAR)"
+    replace: "Lesão expansiva no reto _ (baixo; médio; alto), entre _ e _ horas, distando _ cm da borda anal, com extensão craniocaudal de _ cm, infiltrando _ (próstata; vesículas seminais; bexiga; vagina; útero; parede pélvica; músculo levantador do ânus; esfíncter anal externo)."
+    word: true
+
+  - trigger: "retot4bc"
+    label: "Reto (RM): neoplasia retal mrT4b"
+    replace: "Neoplasia retal, estadiamento mrT4b."
+    word: true
+
+  - trigger: "retofascia"
+    label: "Reto (RM): distância à fáscia mesorretal, comprometida se ≤ 0,1 cm (achado descritivo)"
+    replace: "Menor distância entre a margem tumoral e a fáscia mesorretal de _ cm, às _ horas (fáscia comprometida quando igual ou inferior a 0,1 cm)."
+    word: true
+
+  - trigger: "retofasciac"
+    label: "Reto (RM): comprometimento da fáscia mesorretal"
+    replace: "Comprometimento da fáscia mesorretal."
+    word: true
+
+  - trigger: "retoemvi"
+    label: "Reto (RM): invasão venosa extramural (achado descritivo)"
+    replace: "Vaso extramural adjacente à lesão, às _ horas, com calibre aumentado, contornos irregulares e sinal intermediário em T2, semelhante ao do tumor."
+    word: true
+
+  - trigger: "retoemvic"
+    label: "Reto (RM): invasão venosa extramural"
+    replace: "Invasão venosa extramural (EMVI)."
+    word: true
+
+  - trigger: "retolinfonodo"
+    label: "Reto (RM): linfonodo mesorretal suspeito, critérios ESGAR (achado descritivo)"
+    replace: "Linfonodo mesorretal _ (anterior; posterior; lateral) à _, medindo _ cm no menor eixo, com _ (forma arredondada; contornos irregulares; sinal heterogêneo) (suspeito a partir de 0,9 cm; de 0,5 a 0,8 cm com dois critérios morfológicos; abaixo de 0,5 cm com os três)."
+    word: true
+
+  - trigger: "retolinfonodoc"
+    label: "Reto (RM): linfonodo mesorretal suspeito"
+    replace: "Linfonodo mesorretal suspeito para acometimento secundário."
+    word: true
+
+  - trigger: "retolateral"
+    label: "Reto (RM): linfonodo pélvico lateral ≥ 0,7 cm, Ogura 2019 (achado descritivo)"
+    replace: "Linfonodo na cadeia _ (obturatória; ilíaca interna) à _, medindo _ cm no menor eixo (suspeito a partir de 0,7 cm)."
+    word: true
+
+  - trigger: "retolateralc"
+    label: "Reto (RM): linfonodo pélvico lateral suspeito"
+    replace: "Linfonodo pélvico lateral suspeito para acometimento secundário à _."
+    word: true
+
+  - trigger: "retocompleta"
+    label: "Reto (RM): resposta completa pós-neoadjuvância (achado descritivo)"
+    replace: "Parede retal com aspecto normalizado em duas camadas na topografia da lesão tratada, sem tecido de sinal intermediário em T2 e sem restrição à difusão."
+    word: true
+
+  - trigger: "retocompletac"
+    label: "Reto (RM): resposta completa pós-neoadjuvância"
+    replace: "Achados sugestivos de resposta completa à terapia neoadjuvante."
+    word: true
+
+  - trigger: "retofibrose"
+    label: "Reto (RM): fibrose pós-tratamento, sem tumor residual (achado descritivo)"
+    replace: "Espessamento parietal com acentuado hipossinal em T2 na topografia da lesão tratada, sem tecido de sinal intermediário e sem restrição à difusão."
+    word: true
+
+  - trigger: "retofibrosec"
+    label: "Reto (RM): fibrose pós-tratamento, sem tumor residual"
+    replace: "Fibrose na topografia da lesão tratada, sem sinais de tumor residual."
+    word: true
+
+  - trigger: "oradsrm2"
+    label: "Ovário (RM): O-RADS MRI 2, cisto unilocular simples ou endometriótico"
+    replace: "Lesão cística unilocular no ovário _, de conteúdo com sinal de líquido _ (simples; endometriótico), com parede lisa, sem tecido sólido com realce, medindo _ cm."
+    word: true
+
+  - trigger: "oradsrm2gordura"
+    label: "Ovário (RM): O-RADS MRI 2, lesão com conteúdo lipídico sem tecido sólido"
+    replace: "Lesão no ovário _ com conteúdo lipídico, sem tecido sólido com realce, medindo _ cm."
+    word: true
+
+  - trigger: "oradsrm2escuro"
+    label: "Ovário (RM): O-RADS MRI 2, tecido sólido com hipossinal em T2 e na difusão"
+    replace: "Lesão sólida no ovário _, com hipossinal homogêneo em T2 e na difusão de alto valor de b, medindo _ cm."
+    word: true
+
+  - trigger: "oradsrm3"
+    label: "Ovário (RM): O-RADS MRI 3, cisto uni ou multilocular sem tecido sólido"
+    replace: "Lesão cística _ (unilocular de conteúdo proteináceo, hemorrágico ou mucinoso; multilocular, sem conteúdo lipídico), no ovário _, com paredes e septos lisos, sem tecido sólido, medindo _ cm."
+    word: true
+
+  - trigger: "oradsrm3curva"
+    label: "Ovário (RM): O-RADS MRI 3, tecido sólido com curva de baixo risco"
+    replace: "Lesão no ovário _ com tecido sólido com realce, medindo _ cm, com curva tempo-intensidade sem ombro (baixo risco)."
+    word: true
+
+  - trigger: "oradsrm4"
+    label: "Ovário (RM): O-RADS MRI 4, tecido sólido com curva de risco intermediário"
+    replace: "Lesão no ovário _ com tecido sólido com realce, medindo _ cm, com curva tempo-intensidade com ombro menos íngreme que o do miométrio (risco intermediário)."
+    word: true
+
+  - trigger: "oradsrm5"
+    label: "Ovário (RM): O-RADS MRI 5, tecido sólido com curva de alto risco"
+    replace: "Lesão no ovário _ com tecido sólido com realce, medindo _ cm, com curva tempo-intensidade com ombro mais íngreme que o do miométrio (alto risco)."
+    word: true
+
+  - trigger: "oradsrm5peritonio"
+    label: "Ovário (RM): O-RADS MRI 5, acometimento peritoneal"
+    replace: "Nodularidade ou espessamento irregular do peritônio, do mesentério ou do omento, _ (com; sem) ascite."
+    word: true
+
+  - trigger: "oradsrm2c"
+    label: "Ovário (RM): conclusão O-RADS MRI 2"
+    replace: "Lesão ovariana à _, categoria O-RADS MRI 2 (ACR, v2020)."
+    word: true
+
+  - trigger: "oradsrm3c"
+    label: "Ovário (RM): conclusão O-RADS MRI 3"
+    replace: "Lesão ovariana à _, categoria O-RADS MRI 3 (ACR, v2020)."
+    word: true
+
+  - trigger: "oradsrm4c"
+    label: "Ovário (RM): conclusão O-RADS MRI 4"
+    replace: "Lesão ovariana à _, categoria O-RADS MRI 4 (ACR, v2020)."
+    word: true
+
+  - trigger: "oradsrm5c"
+    label: "Ovário (RM): conclusão O-RADS MRI 5"
+    replace: "Lesão ovariana à _, categoria O-RADS MRI 5 (ACR, v2020)."
+    word: true
+
+  - trigger: "liradsauxrm"
+    label: "Fígado (RM): critérios auxiliares LI-RADS exclusivos da RM"
+    replace: "Associam-se _ (hipersinal leve a moderado em T2; restrição à difusão; hipossinal na fase hepatobiliar; gordura intralesional; produtos de degradação da hemoglobina)."
     word: true
 
   # ==========================================================================
