@@ -81,14 +81,15 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US/TC/RM (não MSK) | Gerais / Diversos | NÃO-MSK | `malu__nao-msk` | 17 | 5 |
 | RM/TC MSK | Gerais / Diversos | GERAIS / OBSERVAÇÕES | `malu__gerais-observacoes` | 22 | 0 |
 | RM/TC MSK | Templates completos | templates de malu.yml | `malu__templates__1` a `__3` | 179 | 179 |
-| MMG | Mama | COMPOSIÇÃO / DENSIDADE DA MAMA (BI-RADS a–d) | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 5 | 0 |
-| MMG | Mama | MASSAS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 10 | 0 |
-| MMG | Mama | CALCIFICAÇÕES | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 15 | 0 |
-| MMG | Mama | ASSIMETRIAS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 6 | 0 |
-| MMG | Mama | DISTORÇÃO ARQUITETURAL | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 2 | 0 |
-| MMG | Mama | ACHADOS ASSOCIADOS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 7 | 0 |
-| MMG | Mama | CASOS ESPECIAIS | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 3 | 0 |
-| MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__composicao-densidade-da-mama-bi-rads-ad` | 11 | 0 |
+| MMG | Mama | DENSIDADE DA MAMA (BI-RADS v2025 a–d) | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 5 | 0 |
+| MMG | Mama | MASSAS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 10 | 0 |
+| MMG | Mama | CALCIFICAÇÕES | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 15 | 0 |
+| MMG | Mama | ASSIMETRIAS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 6 | 0 |
+| MMG | Mama | DISTORÇÃO ARQUITETURAL | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 2 | 0 |
+| MMG | Mama | ACHADOS ASSOCIADOS (BI-RADS v2025: distorção arquitetural, calcificações e | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 4 | 0 |
+| MMG | Mama | LINFONODOS (BI-RADS v2025: achado único, intramamário ou axilar) | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 3 | 0 |
+| MMG | Mama | CASOS ESPECIAIS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 21 | 0 |
+| MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
 | RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 132 | 2 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
@@ -112,7 +113,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 269 | 0 |
-| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__3` | 274 | 0 |
+| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__3` | 289 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
 | TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__4` | 423 | 0 |
 | TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 427 | 0 |
@@ -141,8 +142,8 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__peritonio-retroperitonio-mesenterio` | 13 | 0 |
 | TC | Abdome / Pelve | HÉRNIAS | `tc_abd__peritonio-retroperitonio-mesenterio` | 22 | 0 |
 | TC | Abdome / Pelve | OUTROS | `tc_abd__peritonio-retroperitonio-mesenterio` | 28 | 0 |
-| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 81 | 4 |
-| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 63 | 5 |
+| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 91 | 4 |
+| US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 79 | 6 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 64 | 5 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica-snc-fetal` | 44 | 0 |
@@ -171,4 +172,4 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Vascular | VASCULAR — DOPPLER DO ABDOME SUPERIOR (PORTAL, HEPÁTICO, ESPLÊNICO, MESENTÉRICO) | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 47 | 0 |
 | US | Vascular | VASCULAR — AORTA ABDOMINAL | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 22 | 1 |
 | US | Gerais / Diversos | FRASES AUXILIARES / CURINGAS (USO TRANSVERSAL) | `us__frases-auxiliares-curingas-uso-transversal` | 16 | 0 |
-| US | Templates completos | templates de us.yml | `us__templates` | 61 | 61 |
+| US | Templates completos | templates de us.yml | `us__templates` | 62 | 62 |

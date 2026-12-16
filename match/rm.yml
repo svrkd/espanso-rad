@@ -704,7 +704,7 @@ matches:
 
   - trigger: "emopticoc"
     label: "Esclerose múltipla (RM): neurite óptica"
-    replace: "Neurite óptica à _."
+    replace: "Alteração de sinal do nervo óptico à _, sugerindo neurite óptica."
     word: true
 
   - trigger: "emrealce"
@@ -719,7 +719,7 @@ matches:
 
   - trigger: "emdisc"
     label: "Esclerose múltipla (RM): disseminação no espaço, McDonald 2024 (conclusão) — 2 de 5 topografias: periventricular, justacortical/cortical, infratentorial, medular, nervo óptico"
-    replace: "Lesões desmielinizantes com disseminação no espaço, nas topografias _ (periventricular; justacortical/cortical; infratentorial; medular; nervo óptico), segundo os critérios de McDonald 2024."
+    replace: "Lesões da substância branca com disseminação no espaço, nas topografias _ (periventricular; justacortical/cortical; infratentorial; medular; nervo óptico), segundo os critérios de McDonald 2024."
     word: true
 
   - trigger: "emditc"
@@ -2709,7 +2709,7 @@ matches:
 
   - trigger: "retofibrosec"
     label: "Reto (RM): fibrose pós-tratamento, sem tumor residual"
-    replace: "Fibrose na topografia da lesão tratada, sem sinais de tumor residual."
+    replace: "Hipossinal em T2 na topografia da lesão tratada, sugerindo fibrose, sem sinais de tumor residual macroscópico."
     word: true
 
   - trigger: "oradsrm2"

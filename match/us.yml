@@ -586,6 +586,58 @@ matches:
     replace: Ateromatose aórtica.
     word: true
 
+  # --- Pediatria: piloro, invaginação, adenite mesentérica
+
+  - trigger: "piloronl"
+    label: "Piloro (pediatria): aspecto normal"
+    replace: "Piloro de aspecto habitual, com espessura muscular de _ cm e canal pilórico medindo _ cm de extensão, com passagem de conteúdo gástrico ao duodeno durante o exame."
+    word: true
+
+  - trigger: "piloro1"
+    label: "Piloro (pediatria): estenose hipertrófica (achado descritivo) — espessura muscular ≥ 0,3 cm (metanálise 2022)"
+    replace: "Piloro com espessamento da camada muscular, medindo _ cm de espessura (estenose a partir de 0,3 cm), com canal pilórico alongado medindo _ cm de extensão, sem passagem de conteúdo gástrico ao duodeno durante o exame."
+    word: true
+
+  - trigger: "piloro1c"
+    label: "Piloro (pediatria): estenose hipertrófica do piloro"
+    replace: "Achados compatíveis com estenose hipertrófica do piloro."
+    word: true
+
+  - trigger: "invaginacao1"
+    label: "Intestino (pediatria): invaginação ileocólica (achado descritivo)"
+    replace: "Segmento intestinal com camadas concêntricas alternadamente hipoecogênicas e hiperecogênicas no corte transversal, com gordura mesentérica e linfonodos de permeio, _ (no flanco direito; no hipocôndrio direito; no epigástrio; no hipocôndrio esquerdo), medindo _ cm de diâmetro, com fluxo preservado na parede ao Doppler colorido."
+    word: true
+
+  - trigger: "invaginacao1c"
+    label: "Intestino (pediatria): invaginação ileocólica"
+    replace: "Invaginação intestinal ileocólica."
+    word: true
+
+  - trigger: "invaginacaorisco"
+    label: "Intestino (pediatria): invaginação com sinais de sofrimento de alça"
+    replace: "Associa-se _ (líquido aprisionado entre as alças invaginadas; ausência de fluxo na alça invaginada ao Doppler colorido)."
+    word: true
+
+  - trigger: "invaginacao2"
+    label: "Intestino (pediatria): invaginação de delgado transitória (achado descritivo)"
+    replace: "Segmento de intestino delgado com camadas concêntricas no corte transversal, _ (no quadrante superior esquerdo; na região periumbilical), medindo _ cm de diâmetro, com peristalse preservada, desfazendo-se espontaneamente durante o exame."
+    word: true
+
+  - trigger: "invaginacao2c"
+    label: "Intestino (pediatria): invaginação de delgado transitória"
+    replace: "Invaginação de intestino delgado transitória."
+    word: true
+
+  - trigger: "adenitemesenterica"
+    label: "Linfonodos (pediatria): adenite mesentérica (achado descritivo) — Sivit 1993: ≥ 3 linfonodos ≥ 0,5 cm no menor eixo, sem outro processo inflamatório"
+    replace: "Linfonodos mesentéricos aumentados em número e dimensões na fossa ilíaca direita, o maior medindo _ cm no menor eixo (três ou mais linfonodos a partir de 0,5 cm), com apêndice cecal de aspecto normal."
+    word: true
+
+  - trigger: "adenitemesentericac"
+    label: "Linfonodos (pediatria): adenite mesentérica"
+    replace: "Linfonodomegalias mesentéricas na fossa ilíaca direita, podendo corresponder a adenite mesentérica."
+    word: true
+
   # ==============================================================================
   # RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA
   # ==============================================================================
@@ -1071,6 +1123,110 @@ matches:
   - trigger: "rvutdc"
     label: "Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão)"
     replace: "Dilatação do trato urinário à _, classificação UTD P_."
+    word: true
+
+  # --- Doppler de enxerto renal
+
+  - trigger: "usenxertorenal"
+    label: "Doppler de enxerto renal — normal"
+    replace: |-
+      ULTRASSONOGRAFIA DE ENXERTO RENAL COM DOPPLER
+
+      Técnica:
+      Exame realizado com transdutor convexo multifrequencial, com estudo Doppler colorido e espectral, dirigido à fossa ilíaca _.
+
+      Análise:
+      Enxerto renal na fossa ilíaca _, de forma, contornos e dimensões normais, medindo _ cm no eixo bipolar.
+      Parênquima com espessura e ecogenicidade preservadas, mantendo a diferenciação corticomedular.
+      Ausência de dilatação do sistema coletor.
+      Ausência de coleções perienxerto.
+      Artéria renal pérvia, com pico de velocidade sistólica de _ cm/s na anastomose (estenose significativa acima de 250 cm/s).
+      Artérias interlobares com índice de resistência de _ (normal abaixo de 0,70; indeterminado de 0,70 a 0,80; elevado acima de 0,80).
+      Veia renal pérvia, com fluxo de padrão habitual.
+      Bexiga com capacidade e distensibilidade normais, contornos regulares, paredes lisas e normoespessas.
+
+      Conclusão:
+      Enxerto renal de aspecto ecográfico e Doppler habitual.
+    word: true
+
+  - trigger: "enxertoir"
+    label: "Enxerto renal: índice de resistência elevado (achado descritivo)"
+    replace: "Artérias interlobares do enxerto renal com índice de resistência de _ (elevado acima de 0,80), com redução do fluxo diastólico."
+    word: true
+
+  - trigger: "enxertoirc"
+    label: "Enxerto renal: índice de resistência elevado"
+    replace: "Índice de resistência elevado nas artérias interlobares do enxerto renal, achado inespecífico."
+    word: true
+
+  - trigger: "enxertoestenose"
+    label: "Enxerto renal: estenose da artéria renal (achado descritivo)"
+    replace: "Artéria renal do enxerto com aceleração focal do fluxo _ (na anastomose; no segmento proximal), com pico de velocidade sistólica de _ cm/s (estenose significativa acima de 250 cm/s), correspondendo a _ vezes a velocidade do segmento pré-estenótico. Associa-se onda de padrão tardus parvus nas artérias intrarrenais, com tempo de aceleração de _ s."
+    word: true
+
+  - trigger: "enxertoestenosec"
+    label: "Enxerto renal: estenose da artéria renal"
+    replace: "Sinais de estenose significativa da artéria renal do enxerto."
+    word: true
+
+  - trigger: "enxertotrombose"
+    label: "Enxerto renal: trombose da veia renal (achado descritivo)"
+    replace: "Veia renal do enxerto sem fluxo ao Doppler colorido. Associa-se fluxo diastólico reverso nas artérias intrarrenais."
+    word: true
+
+  - trigger: "enxertotrombosec"
+    label: "Enxerto renal: trombose da veia renal"
+    replace: "Sinais de trombose da veia renal do enxerto."
+    word: true
+
+  - trigger: "enxertofistula"
+    label: "Enxerto renal: fístula arteriovenosa (achado descritivo)"
+    replace: "Área focal de fluxo turbulento em mosaico no terço _ do enxerto renal ao Doppler colorido, com fluxo arterial de alta velocidade e baixa resistência e arterialização do fluxo venoso de drenagem."
+    word: true
+
+  - trigger: "enxertofistulac"
+    label: "Enxerto renal: fístula arteriovenosa"
+    replace: "Achados sugestivos de fístula arteriovenosa intrarrenal no enxerto."
+    word: true
+
+  - trigger: "enxertopseudo"
+    label: "Enxerto renal: pseudoaneurisma (achado descritivo)"
+    replace: "Imagem anecoica no terço _ do enxerto renal, medindo _ cm, com fluxo turbilhonado bidirecional ao Doppler colorido."
+    word: true
+
+  - trigger: "enxertopseudoc"
+    label: "Enxerto renal: pseudoaneurisma"
+    replace: "Imagem com fluxo turbilhonado no enxerto renal, sugerindo pseudoaneurisma."
+    word: true
+
+  - trigger: "enxertocolecao"
+    label: "Enxerto renal: coleção perienxerto (achado descritivo)"
+    replace: "Coleção anecoica _ (com finos septos; com debris), _ (medial; lateral; inferior) ao enxerto renal, medindo _ cm, com volume de _ cm³, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "enxertocolecaoc"
+    label: "Enxerto renal: coleção perienxerto"
+    replace: "Coleção perienxerto, podendo corresponder a linfocele ou urinoma."
+    word: true
+
+  - trigger: "enxertohematoma"
+    label: "Enxerto renal: hematoma perienxerto ou subcapsular (achado descritivo)"
+    replace: "Coleção heterogênea _ (perienxerto; subcapsular), _ (medial; lateral; inferior) ao enxerto renal, medindo _ cm, com volume de _ cm³, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "enxertohematomac"
+    label: "Enxerto renal: hematoma perienxerto ou subcapsular"
+    replace: "Coleção heterogênea _ (perienxerto; subcapsular) no enxerto renal, sugerindo hematoma."
+    word: true
+
+  - trigger: "enxertohidro"
+    label: "Enxerto renal: dilatação do sistema coletor (achado descritivo)"
+    replace: "Dilatação _ (leve; moderada; acentuada) do sistema coletor do enxerto renal, com pelve medindo _ cm no diâmetro anteroposterior."
+    word: true
+
+  - trigger: "enxertohidroc"
+    label: "Enxerto renal: dilatação do sistema coletor"
+    replace: "Dilatação do sistema coletor do enxerto renal."
     word: true
 
   # ==============================================================================
@@ -2461,7 +2617,7 @@ matches:
 
   - trigger: "gemelarmmc"
     label: "Obstétrica (gemelar): monocoriônica e monoamniótica (conclusão)"
-    replace: "Gestação gemelar monocoriônica e monoamniótica."
+    replace: "Gestação gemelar monocoriônica, sem septo intergemelar caracterizado, sugerindo monoamnionicidade."
     word: true
 
   - trigger: "transfusaogemelar"
@@ -8862,7 +9018,7 @@ matches:
 
   - trigger: "linfocervical2c"
     label: "Linfonodo cervical: linfadenite com abscedação"
-    replace: "Linfadenite cervical à _, com sinais de abscedação."
+    replace: "Linfonodo cervical com liquefação central à _, sugerindo linfadenite abscedada, não podendo ser afastada necrose de outra natureza."
     word: true
 
   - trigger: "adenomapara"
@@ -8892,7 +9048,7 @@ matches:
 
   - trigger: "sialolitiase1c"
     label: "Glândulas salivares: sialolitíase com dilatação ductal"
-    replace: "Cálculo no ducto _ (submandibular; parotídeo) à _, com dilatação ductal a montante."
+    replace: "Imagem calcificada no ducto _ (submandibular; parotídeo) à _, com dilatação ductal a montante, sugerindo sialolitíase."
     word: true
 
   - trigger: "sjogren1"
@@ -8942,7 +9098,7 @@ matches:
 
   - trigger: "ranula1c"
     label: "Assoalho da boca: rânula"
-    replace: "Rânula _ (simples; mergulhante) à _."
+    replace: "Imagem cística no assoalho da boca à _, sugerindo rânula _ (simples; mergulhante)."
     word: true
 
   - trigger: "tireoglosso1"
