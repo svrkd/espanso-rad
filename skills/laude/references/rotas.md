@@ -102,9 +102,10 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 93 | 0 |
 | RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 160 | 160 |
 | RX | Técnica | TÉCNICA | `rx__tecnica` | 8 | 0 |
+| RX | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rx__cranio-encefalo-snc` | 15 | 1 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |
 | RX | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `rx__coluna-cervical-toracica-lombar-sacrococcigea` | 48 | 2 |
-| RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 88 | 0 |
+| RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 102 | 0 |
 | RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 22 | 6 |
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 27 | 3 |
 | RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 76 | 0 |
@@ -122,7 +123,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `tc__musculoesqueletico-geral` | 85 | 0 |
 | TC | Vascular | VASCULAR | `tc__vascular` | 77 | 11 |
 | TC | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `tc__templates-completos-cabecalhos-de-exame-assinaturas` | 19 | 166 |
-| TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos` | 136 | 0 |
+| TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos__1` a `__2` | 154 | 0 |
 | TC | Templates completos | templates de tc.yml | `tc__templates__1` a `__3` | 177 | 177 |
 | TC | Abdome / Pelve | NEOPLASIAS | `tc_abd__neoplasias` | 26 | 0 |
 | TC | Abdome / Pelve | OSSO | `tc_abd__neoplasias` | 11 | 0 |

@@ -15065,3 +15065,93 @@ matches:
     label: "Linfonodos regionais aumentados (reacionais)"
     replace: "Aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias."
     word: true
+
+  - trigger: "recistalvo"
+    label: "Resposta oncológica: soma das lesões-alvo (RECIST 1.1)"
+    replace: "Lesões-alvo, segundo os critérios RECIST 1.1, com soma dos diâmetros de _ cm no presente exame, _ cm no exame de referência e _ cm na menor soma prévia."
+    word: true
+
+  - trigger: "recistcompleta"
+    label: "Resposta oncológica: resposta completa (RECIST 1.1)"
+    replace: "Desaparecimento de todas as lesões-alvo e não-alvo, com linfonodos medindo menos de 1,0 cm no menor eixo, sem lesões novas, caracterizando resposta completa segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistparcial"
+    label: "Resposta oncológica: resposta parcial (RECIST 1.1) — redução ≥ 30% da soma em relação ao exame de referência"
+    replace: "Redução de _% na soma dos diâmetros das lesões-alvo em relação ao exame de referência (resposta parcial a partir de 30%), sem progressão das lesões não-alvo e sem lesões novas, caracterizando resposta parcial segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistestavel"
+    label: "Resposta oncológica: doença estável (RECIST 1.1)"
+    replace: "Variação de _% na soma dos diâmetros das lesões-alvo, insuficiente para resposta parcial ou progressão, sem lesões novas, caracterizando doença estável segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistprogressao"
+    label: "Resposta oncológica: progressão (RECIST 1.1) — aumento ≥ 20% e ≥ 0,5 cm em relação à menor soma"
+    replace: "Aumento de _% na soma dos diâmetros das lesões-alvo em relação à menor soma prévia, com aumento absoluto de _ cm (progressão a partir de 20% e de 0,5 cm), caracterizando progressão de doença segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistnaoalvo"
+    label: "Resposta oncológica: progressão inequívoca de lesões não-alvo (RECIST 1.1)"
+    replace: "Aumento acentuado das lesões não-alvo em _, caracterizando progressão inequívoca de doença não-alvo segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistnova"
+    label: "Resposta oncológica: lesão nova inequívoca (RECIST 1.1)"
+    replace: "Lesão nova em _, medindo _ cm, com características de implante secundário, caracterizando progressão de doença segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistindeterminada"
+    label: "Resposta oncológica: imagem nova indeterminada"
+    replace: "Imagem nova em _, medindo _ cm, de natureza indeterminada, não sendo possível caracterizá-la como lesão nova pelos critérios RECIST 1.1 no presente exame."
+    word: true
+
+  - trigger: "irecistiupd"
+    label: "Resposta oncológica: progressão não confirmada por aumento da soma (iRECIST)"
+    replace: "Aumento de _% na soma dos diâmetros das lesões-alvo em relação à menor soma prévia, com aumento absoluto de _ cm, caracterizando progressão não confirmada (iUPD) segundo os critérios iRECIST, a ser confirmada no próximo controle."
+    word: true
+
+  - trigger: "irecistiupdnova"
+    label: "Resposta oncológica: progressão não confirmada por lesão nova (iRECIST)"
+    replace: "Lesão nova em _, medindo _ cm, caracterizando progressão não confirmada (iUPD) segundo os critérios iRECIST, a ser confirmada no próximo controle."
+    word: true
+
+  - trigger: "irecisticpd"
+    label: "Resposta oncológica: progressão confirmada (iRECIST)"
+    replace: "Aumento adicional em relação ao exame anterior, com _ (aumento de _ cm na soma das lesões-alvo; aumento das lesões novas; surgimento de outras lesões novas), caracterizando progressão confirmada (iCPD) segundo os critérios iRECIST."
+    word: true
+
+  - trigger: "mrecistcompleta"
+    label: "Resposta oncológica: CHC, resposta completa (mRECIST)"
+    replace: "Ausência de realce arterial intratumoral em todas as lesões-alvo, caracterizando resposta completa segundo os critérios mRECIST."
+    word: true
+
+  - trigger: "mrecistparcial"
+    label: "Resposta oncológica: CHC, resposta parcial (mRECIST) — redução ≥ 30% da soma dos diâmetros viáveis"
+    replace: "Redução de _% na soma dos diâmetros do tumor viável (com realce na fase arterial) das lesões-alvo em relação ao exame de referência (resposta parcial a partir de 30%), caracterizando resposta parcial segundo os critérios mRECIST."
+    word: true
+
+  - trigger: "mrecistestavel"
+    label: "Resposta oncológica: CHC, doença estável (mRECIST)"
+    replace: "Variação de _% na soma dos diâmetros do tumor viável das lesões-alvo, insuficiente para resposta parcial ou progressão, caracterizando doença estável segundo os critérios mRECIST."
+    word: true
+
+  - trigger: "mrecistprogressao"
+    label: "Resposta oncológica: CHC, progressão (mRECIST) — aumento ≥ 20% da soma dos diâmetros viáveis"
+    replace: "Aumento de _% na soma dos diâmetros do tumor viável das lesões-alvo em relação à menor soma prévia (progressão a partir de 20%), caracterizando progressão de doença segundo os critérios mRECIST."
+    word: true
+
+  - trigger: "choiparcial"
+    label: "Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação"
+    replace: "Redução de _% no tamanho e de _% na atenuação das lesões-alvo na fase portal (resposta a partir de 10% no tamanho ou de 15% na atenuação), sem lesões novas, caracterizando resposta parcial segundo os critérios de Choi."
+    word: true
+
+  - trigger: "choiprogressao"
+    label: "Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação"
+    replace: "Aumento de _% no tamanho das lesões-alvo, sem redução de atenuação que caracterize resposta, caracterizando progressão de doença segundo os critérios de Choi."
+    word: true
+
+  - trigger: "choinodulo"
+    label: "Resposta oncológica: GIST, progressão por nódulo intratumoral novo (Choi)"
+    replace: "Nódulo novo com realce no interior de lesão previamente tratada em _, medindo _ cm, caracterizando progressão de doença segundo os critérios de Choi."
+    word: true
