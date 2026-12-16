@@ -55,6 +55,24 @@ mgaf5c	Mama (linfonodo): linfonodo axilar de aspecto suspeito	conclusão	mgaf5	0
 mgaf6	Mama (caso especial): ducto solitário dilatado	achado		0	sim	
 mges1	Mama (caso especial): esteatonecrose / cisto oleoso	achado		1	sim	
 mges2	Mama (caso especial): correlato mamográfico de cisto	achado		1	sim	
+mgimplante	Mama (caso especial): implantes mamários sem alterações ao método	achado		2	não	
+mgimplantenota	Mama (caso especial): nota — mamografia não avalia rotura intracapsular	achado		0	não	
+mgimplanterotura	Mama (caso especial): material de alta densidade extracapsular (achado descritivo)	achado	mgimplanteroturac	3	não	
+mgimplanteroturac	Mama (caso especial): rotura extracapsular de implante	conclusão	mgimplanterotura	1	não	
+mgcapsula	Mama (caso especial): calcificações capsulares periprotéticas	achado		1	não	
+mgcicatriz	Mama (pós-cirúrgico): distorção relacionada a cicatriz (achado descritivo)	achado	mgcicatrizc	2	não	
+mgcicatrizc	Mama (pós-cirúrgico): alterações cicatriciais	conclusão	mgcicatriz	1	não	
+mgconservadora	Mama (pós-cirúrgico): tratamento conservador com radioterapia (achado descritivo)	achado	mgconservadorac	3	não	
+mgconservadorac	Mama (pós-cirúrgico): alterações pós-tratamento conservador	conclusão	mgconservadora	1	não	
+mgmastectomia	Mama (caso especial): mastectomia	achado		2	não	
+mgredutora	Mama (pós-cirúrgico): mamoplastia redutora (achado descritivo)	achado	mgredutorac	0	não	
+mgredutorac	Mama (pós-cirúrgico): alterações pós-mamoplastia redutora	conclusão	mgredutora	0	não	
+mgginecomastia1	Mama masculina: ginecomastia nodular (achado descritivo)	achado		1	não	
+mgginecomastia2	Mama masculina: ginecomastia dendrítica (achado descritivo)	achado		1	não	
+mgginecomastia3	Mama masculina: ginecomastia difusa (achado descritivo)	achado		1	não	
+mgginecomastiac	Mama masculina: ginecomastia (conclusão)	achado		2	não	
+mgmassamasc	Mama masculina: massa excêntrica à papila (achado descritivo)	achado	mgmassamascc	4	não	
+mgmassamascc	Mama masculina: massa excêntrica à papila, suspeita	conclusão	mgmassamasc	1	não	
 # SEÇÃO: CATEGORIAS BI-RADS E CONDUTA
 mgb0	BI-RADS 0: avaliação incompleta	achado		0	não	
 mgb1	BI-RADS 1: negativo	achado		0	não	

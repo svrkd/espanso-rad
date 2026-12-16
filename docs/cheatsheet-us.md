@@ -93,6 +93,16 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ab1 | Aorta abdominal: trajeto e calibre preservados (normal) |
 | ab2 | Aorta abdominal: trajeto e calibre preservados, com calcificações parietais (achado descritivo) |
 | ab2c | Aorta abdominal: ateromatose aórtica (conclusão) |
+| piloronl | Piloro (pediatria): aspecto normal |
+| piloro1 | Piloro (pediatria): estenose hipertrófica (achado descritivo) — espessura muscular ≥ 0,3 cm (metanálise 2022) |
+| piloro1c | Piloro (pediatria): estenose hipertrófica do piloro |
+| invaginacao1 | Intestino (pediatria): invaginação ileocólica (achado descritivo) |
+| invaginacao1c | Intestino (pediatria): invaginação ileocólica |
+| invaginacaorisco | Intestino (pediatria): invaginação com sinais de sofrimento de alça |
+| invaginacao2 | Intestino (pediatria): invaginação de delgado transitória (achado descritivo) |
+| invaginacao2c | Intestino (pediatria): invaginação de delgado transitória |
+| adenitemesenterica | Linfonodos (pediatria): adenite mesentérica (achado descritivo) — Sivit 1993: ≥ 3 linfonodos ≥ 0,5 cm no menor eixo, sem outro processo inflamatório |
+| adenitemesentericac | Linfonodos (pediatria): adenite mesentérica |
 
 ## Rins, Vias Urinárias, Bexiga E Próstata
 
@@ -166,6 +176,23 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rv15c | Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda |
 | rvutd | Rim (pediatria): dilatação do trato urinário, classificação UTD (achado descritivo) — P1: pelve ≥ 1,0 e < 1,5 cm ou dilatação calicinal central; P2: pelve ≥ 1,5 cm, dilatação calicinal periférica ou ureter dilatado; P3: alteração do parênquima ou da bexiga |
 | rvutdc | Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão) |
+| usenxertorenal | Doppler de enxerto renal — normal |
+| enxertoir | Enxerto renal: índice de resistência elevado (achado descritivo) |
+| enxertoirc | Enxerto renal: índice de resistência elevado |
+| enxertoestenose | Enxerto renal: estenose da artéria renal (achado descritivo) |
+| enxertoestenosec | Enxerto renal: estenose da artéria renal |
+| enxertotrombose | Enxerto renal: trombose da veia renal (achado descritivo) |
+| enxertotrombosec | Enxerto renal: trombose da veia renal |
+| enxertofistula | Enxerto renal: fístula arteriovenosa (achado descritivo) |
+| enxertofistulac | Enxerto renal: fístula arteriovenosa |
+| enxertopseudo | Enxerto renal: pseudoaneurisma (achado descritivo) |
+| enxertopseudoc | Enxerto renal: pseudoaneurisma |
+| enxertocolecao | Enxerto renal: coleção perienxerto (achado descritivo) |
+| enxertocolecaoc | Enxerto renal: coleção perienxerto |
+| enxertohematoma | Enxerto renal: hematoma perienxerto ou subcapsular (achado descritivo) |
+| enxertohematomac | Enxerto renal: hematoma perienxerto ou subcapsular |
+| enxertohidro | Enxerto renal: dilatação do sistema coletor (achado descritivo) |
+| enxertohidroc | Enxerto renal: dilatação do sistema coletor |
 
 ## Pélvica Ginecológica E Transvaginal
 

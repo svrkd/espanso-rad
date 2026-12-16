@@ -348,6 +348,96 @@ matches:
     replace: Massa oval e circunscrita, isodensa, no quadrante _ da mama [direita/esquerda], que ao estudo ecográfico corresponde a formação cística de aspecto benigno.
     word: true
 
+  - trigger: "mgimplante"
+    label: "Mama (caso especial): implantes mamários sem alterações ao método"
+    replace: "Implantes mamários _ (bilaterais; à direita; à esquerda), em posição _ (retroglandular; retropeitoral), de contornos regulares, sem material de alta densidade extracapsular."
+    word: true
+
+  - trigger: "mgimplantenota"
+    label: "Mama (caso especial): nota — mamografia não avalia rotura intracapsular"
+    replace: "A mamografia não avalia a integridade intracapsular dos implantes."
+    word: true
+
+  - trigger: "mgimplanterotura"
+    label: "Mama (caso especial): material de alta densidade extracapsular (achado descritivo)"
+    replace: "Material de alta densidade extracapsular adjacente ao implante da mama _, _ (no quadrante _; e em linfonodos axilares)."
+    word: true
+
+  - trigger: "mgimplanteroturac"
+    label: "Mama (caso especial): rotura extracapsular de implante"
+    replace: "Material extracapsular de alta densidade junto ao implante mamário _, sugerindo rotura extracapsular, não podendo ser afastado silicone residual de implante prévio."
+    word: true
+
+  - trigger: "mgcapsula"
+    label: "Mama (caso especial): calcificações capsulares periprotéticas"
+    replace: "Calcificações grosseiras na cápsula fibrosa periprotética da mama _."
+    word: true
+
+  - trigger: "mgcicatriz"
+    label: "Mama (pós-cirúrgico): distorção relacionada a cicatriz (achado descritivo)"
+    replace: "Distorção arquitetural no quadrante _ da mama _, na topografia do marcador cutâneo de cicatriz, estável em relação ao exame anterior."
+    word: true
+
+  - trigger: "mgcicatrizc"
+    label: "Mama (pós-cirúrgico): alterações cicatriciais"
+    replace: "Distorção arquitetural na mama _, podendo corresponder a alteração cicatricial pós-cirúrgica."
+    word: true
+
+  - trigger: "mgconservadora"
+    label: "Mama (pós-cirúrgico): tratamento conservador com radioterapia (achado descritivo)"
+    replace: "Distorção arquitetural no leito cirúrgico do quadrante _ da mama _, com clipes metálicos. Associa-se espessamento cutâneo e trabecular difuso da mama _, podendo corresponder a alterações actínicas."
+    word: true
+
+  - trigger: "mgconservadorac"
+    label: "Mama (pós-cirúrgico): alterações pós-tratamento conservador"
+    replace: "Alterações pós-tratamento conservador na mama _."
+    word: true
+
+  - trigger: "mgmastectomia"
+    label: "Mama (caso especial): mastectomia"
+    replace: "Mastectomia _ (à direita; à esquerda), _ (sem reconstrução; com reconstrução com prótese; com reconstrução com tecido de densidade predominantemente adiposa, podendo corresponder a retalho autólogo)."
+    word: true
+
+  - trigger: "mgredutora"
+    label: "Mama (pós-cirúrgico): mamoplastia redutora (achado descritivo)"
+    replace: "Distorção arquitetural nos quadrantes inferiores e na região retroareolar de ambas as mamas, com calcificações grosseiras esparsas."
+    word: true
+
+  - trigger: "mgredutorac"
+    label: "Mama (pós-cirúrgico): alterações pós-mamoplastia redutora"
+    replace: "Alterações arquiteturais podendo corresponder a sequela de mamoplastia redutora."
+    word: true
+
+  - trigger: "mgginecomastia1"
+    label: "Mama masculina: ginecomastia nodular (achado descritivo)"
+    replace: "Tecido fibroglandular retroareolar na mama _, de aspecto nodular, centrado na papila."
+    word: true
+
+  - trigger: "mgginecomastia2"
+    label: "Mama masculina: ginecomastia dendrítica (achado descritivo)"
+    replace: "Tecido fibroglandular retroareolar na mama _, com extensões lineares irradiando para o tecido adiposo, centrado na papila."
+    word: true
+
+  - trigger: "mgginecomastia3"
+    label: "Mama masculina: ginecomastia difusa (achado descritivo)"
+    replace: "Tecido fibroglandular difuso na mama _, semelhante ao de mama feminina densa."
+    word: true
+
+  - trigger: "mgginecomastiac"
+    label: "Mama masculina: ginecomastia (conclusão)"
+    replace: "Ginecomastia _ (nodular; dendrítica; difusa) _ (à direita; à esquerda; bilateral)."
+    word: true
+
+  - trigger: "mgmassamasc"
+    label: "Mama masculina: massa excêntrica à papila (achado descritivo)"
+    replace: "Massa _ (oval; redonda; irregular), de margens _ (circunscritas; indistintas; espiculadas), retroareolar e excêntrica em relação à papila na mama _, medindo _ cm."
+    word: true
+
+  - trigger: "mgmassamascc"
+    label: "Mama masculina: massa excêntrica à papila, suspeita"
+    replace: "Massa excêntrica à papila na mama _, suspeita para neoplasia."
+    word: true
+
   # ==============================================================================
   # CATEGORIAS BI-RADS E CONDUTA
   # ==============================================================================

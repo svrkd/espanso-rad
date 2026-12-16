@@ -58,6 +58,11 @@ BLOCOS = [
         ("escada", "ap", "apêndice", [("1", "apendicite"), ("2", "processo inflamatório")]),
         ("escada", "ab", "aorta abdominal", [("1", "normal"), ("2", "calcificações parietais")]),
         ("escada", "dabd", "Doppler abdome superior", [("0", "normal")]),
+        ("triggers", ["piloronl"], "piloro (pediatria)", "normal"),
+        ("triggers", ["piloro1"], "piloro (pediatria)", "estenose hipertrófica"),
+        ("escada", "invaginacao", "invaginação (pediatria)", [("1", "ileocólica"), ("2", "delgado transitória")]),
+        ("triggers", ["invaginacaorisco"], "invaginação", "sinais de sofrimento de alça"),
+        ("triggers", ["adenitemesenterica"], "linfonodos mesentéricos", "adenite mesentérica?"),
     ]),
 
     ("RINS · BEXIGA", [
@@ -77,6 +82,14 @@ BLOCOS = [
         ("escada", "usjuv", "cálculo em JUV", [("1", "direita"), ("2", "esquerda")]),
         ("triggers", ["rvjuv"], "cálculo em JUV", "sem qualificar obstrução, D/E"),
         ("triggers", ["prostn"], "próstata", "impressão vesical"),
+        ("triggers", ["enxertoir"], "enxerto renal", "IR elevado"),
+        ("triggers", ["enxertoestenose"], "enxerto renal", "estenose arterial"),
+        ("triggers", ["enxertotrombose"], "enxerto renal", "trombose venosa"),
+        ("triggers", ["enxertofistula"], "enxerto renal", "fístula AV?"),
+        ("triggers", ["enxertopseudo"], "enxerto renal", "pseudoaneurisma?"),
+        ("triggers", ["enxertocolecao"], "enxerto renal", "coleção (linfocele/urinoma?)"),
+        ("triggers", ["enxertohematoma"], "enxerto renal", "hematoma?"),
+        ("triggers", ["enxertohidro"], "enxerto renal", "dilatação coletora"),
     ]),
 
     ("BOLSA ESCROTAL", [
@@ -169,13 +182,13 @@ BLOCOS = [
             ("4", "Hashimoto?"), ("5", "linfonodo suspeito"),
             ("6", "tireoidite subaguda"),
         ]),
-        ("escada", "linfocervical", "linfonodo cervical", [("1", "reacional"), ("2", "abscedado")]),
+        ("escada", "linfocervical", "linfonodo cervical", [("1", "reacional"), ("2", "liquefação central")]),
         ("triggers", ["adenomapara"], "paratireoide", "adenoma?"),
         ("triggers", ["parotidite1"], "salivares", "parotidite aguda"),
-        ("triggers", ["sialolitiase1"], "salivares", "sialolitíase c/ dilatação ductal"),
+        ("triggers", ["sialolitiase1"], "salivares", "sialolitíase? c/ dilatação ductal"),
         ("escada", "sjogren", "salivares (OMERACT)", [("1", "grau 1"), ("2", "grau 2"), ("3", "grau 3")]),
         ("escada", "parotida", "nódulo de parótida", [("1", "adenoma pleomórfico?"), ("2", "Warthin?")]),
-        ("triggers", ["ranula1"], "assoalho da boca", "rânula"),
+        ("triggers", ["ranula1"], "assoalho da boca", "rânula?"),
         ("triggers", ["tireoglosso1"], "cervical", "cisto tireoglosso"),
         ("triggers", ["branquial1"], "cervical", "cisto branquial"),
     ]),
@@ -292,7 +305,7 @@ BLOCOS = [
 # D/E não são mais uma string tipo "usinguinald/e" para quebrar por "/".
 MODELOS = [
     (("usabdtotal", "usabdtotal2"), "abdome total"), (("usabdsup", "usabdsup2"), "abdome superior"),
-    (("usrv", "usrv2", "usrvres"), "rins e vias urinárias"), (("usprostata",), "próstata"),
+    (("usrv", "usrv2", "usrvres"), "rins e vias urinárias"), (("usenxertorenal",), "enxerto renal c/ Doppler"), (("usprostata",), "próstata"),
     (("uspelvica", "uspelvica2"), "pélvica"), (("ustv", "ustv2"), "transvaginal"),
     (("usbolsa",), "bolsa escrotal"), (("usbolsad", "usbolsad2"), "bolsa escrotal c/ Doppler"),
     (("usob", "usob2"), "obstétrica"), (("usobd", "usobd2"), "obstétrica c/ Doppler"), (("usob1t",), "obstétrica 1ºT"),

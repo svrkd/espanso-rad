@@ -2876,6 +2876,81 @@ matches:
     replace: "Obs.: Nódulo tireoidiano de _ cm que pode ser melhor avaliado através de estudo direcionado."
     word: true
 
+  - trigger: "linfocervicaltc"
+    label: "TC de pescoço: linfonodo cervical suspeito — menor eixo ≥ 1,0 cm (≥ 1,1 cm no nível II), necrose (van den Brekel 1990)"
+    replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial (suspeito a partir de 1,0 cm, ou de 1,1 cm no nível II), com _ (necrose central; realce heterogêneo; contornos irregulares e densificação da gordura adjacente, sugerindo extensão extranodal). Achado suspeito para acometimento secundário."
+    word: true
+
+  - trigger: "niradsprimario1"
+    label: "TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR)"
+    replace: "Sítio primário com alterações pós-tratamento esperadas (distorção tecidual, retração cicatricial e alterações actínicas), sem nódulo ou massa com realce, categoria NI-RADS 1 para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario2a"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2a sítio primário (ACR) — superficial, inspeção direta"
+    replace: "Realce mucoso focal superficial em _, sem componente profundo, categoria NI-RADS 2a para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario2b"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET"
+    replace: "Área profunda mal definida com discreto realce em _, sem nódulo ou massa discreta, categoria NI-RADS 2b para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario3"
+    label: "TC de pescoço pós-tratamento: NI-RADS 3 sítio primário (ACR) — biópsia"
+    replace: "Nódulo _ (novo; em crescimento) com realce intenso em _, medindo _ cm, categoria NI-RADS 3 para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario4"
+    label: "TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR)"
+    replace: "Lesão em _, medindo _ cm, com _ (recidiva comprovada por histologia; progressão radiológica inequívoca), categoria NI-RADS 4 para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradscervical1"
+    label: "TC de pescoço pós-tratamento: NI-RADS 1 cervical (ACR)"
+    replace: "Ausência de linfonodos novos ou em crescimento, categoria NI-RADS 1 para o pescoço (ACR)."
+    word: true
+
+  - trigger: "niradscervical2"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET"
+    replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial, com aspecto indeterminado, sem necrose ou extensão extranodal, categoria NI-RADS 2 para o pescoço (ACR)."
+    word: true
+
+  - trigger: "niradscervical3"
+    label: "TC de pescoço pós-tratamento: NI-RADS 3 cervical (ACR) — biópsia se pertinente"
+    replace: "Linfonodo _ (novo; em crescimento) no nível _ à _, medindo _ cm no menor eixo axial, categoria NI-RADS 3 para o pescoço (ACR)."
+    word: true
+
+  - trigger: "niradscervical4"
+    label: "TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR)"
+    replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial, com _ (recidiva comprovada por histologia; progressão radiológica inequívoca), categoria NI-RADS 4 para o pescoço (ACR)."
+    word: true
+
+  - trigger: "colesteatoma1"
+    label: "TC de ossos temporais: colesteatoma da pars flaccida"
+    replace: "Material com atenuação de partes moles no espaço de Prussak e no ático à _, com erosão do esporão timpânico (scutum), _ (sem erosão ossicular; com erosão da cabeça do martelo e do corpo da bigorna; com erosão do tegme timpânico; com fístula do canal semicircular lateral), sugerindo colesteatoma."
+    word: true
+
+  - trigger: "otosclerose1"
+    label: "TC de ossos temporais: otosclerose fenestral"
+    replace: "Foco hipoatenuante na fissula ante fenestram à _, anterior à janela oval, sugerindo otosclerose fenestral."
+    word: true
+
+  - trigger: "otosclerose2"
+    label: "TC de ossos temporais: otosclerose retrofenestral (coclear)"
+    replace: "Halo hipoatenuante pericoclear à _, sugerindo otosclerose retrofenestral."
+    word: true
+
+  - trigger: "aquedutovestibular"
+    label: "TC de ossos temporais: aqueduto vestibular alargado — critérios de Cincinnati (Vijayasekaran, AJNR 2007): ponto médio ≥ 0,1 cm ou opérculo ≥ 0,2 cm"
+    replace: "Aqueduto vestibular à _ medindo _ cm no ponto médio e _ cm no opérculo (alargado a partir de 0,1 cm no ponto médio ou de 0,2 cm no opérculo), caracterizando alargamento do aqueduto vestibular."
+    word: true
+
+  - trigger: "deiscenciacanal"
+    label: "TC de ossos temporais: deiscência do canal semicircular superior"
+    replace: "Ausência de cobertura óssea no teto do canal semicircular superior à _, em extensão de _ cm, nas reformatações nos planos de Pöschl e Stenvers, caracterizando deiscência do canal semicircular superior."
+    word: true
+
   # ==========================================================================
   # COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA)
   # ==========================================================================
