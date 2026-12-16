@@ -64,6 +64,81 @@ matches:
       Sela túrcica radiologicamente normal.
     word: true
 
+  - trigger: "craniofratura"
+    label: "RX crânio: traço de fratura linear"
+    replace: "Imagem linear hipertransparente de bordas nítidas, sem esclerose marginal, no osso _ (frontal; parietal; temporal; occipital) à _, medindo _ cm de extensão, sugerindo traço de fratura."
+    word: true
+
+  - trigger: "cranioafundamento"
+    label: "RX crânio: fratura com afundamento"
+    replace: "Fratura no osso _ (frontal; parietal; temporal; occipital) à _, com afundamento de fragmento ósseo e área de dupla densidade por sobreposição de fragmentos."
+    word: true
+
+  - trigger: "craniodiastase"
+    label: "RX crânio: alargamento sutural"
+    replace: "Alargamento da sutura _ (coronal; sagital; lambdoide), medindo _ cm, podendo corresponder a diástase sutural."
+    word: true
+
+  - trigger: "cranioestenose"
+    label: "RX crânio: fechamento sutural precoce"
+    replace: "Sutura _ (sagital; coronal; lambdoide; metópica) não caracterizada, com crânio de formato _ (escafocefálico; braquicefálico; plagiocefálico; trigonocefálico), sugerindo cranioestenose."
+    word: true
+
+  - trigger: "wormianos"
+    label: "RX crânio: ossos suturais"
+    replace: "Múltiplos ossos suturais (wormianos) na sutura _ (lambdoide; sagital; coronal)."
+    word: true
+
+  - trigger: "craniolitico"
+    label: "RX crânio: múltiplas lesões líticas"
+    replace: "Múltiplas lesões líticas arredondadas na calota craniana, de margens bem definidas, sem esclerose marginal, sugerindo mieloma múltiplo; os diagnósticos diferenciais incluem metástases."
+    word: true
+
+  - trigger: "craniolitico2"
+    label: "RX crânio: lesão lítica única"
+    replace: "Lesão lítica na calota craniana, no osso _ à _, medindo _ cm, de margens _ (bem definidas, sem esclerose; bem definidas, com esclerose; mal definidas)."
+    word: true
+
+  - trigger: "craniopaget"
+    label: "RX crânio: padrão de doença de Paget"
+    replace: "Espessamento da díploe e da calota craniana, com focos escleróticos mal definidos de permeio, sugerindo doença de Paget."
+    word: true
+
+  - trigger: "craniopaget2"
+    label: "RX crânio: área lítica extensa bem delimitada (Paget, fase lítica)"
+    replace: "Extensa área lítica bem delimitada na calota craniana, _ (frontal; occipital), podendo corresponder a doença de Paget na fase lítica."
+    word: true
+
+  - trigger: "hiperostosefrontal"
+    label: "RX crânio: hiperostose frontal interna"
+    replace: "Espessamento da tábua interna do osso frontal, bilateral e simétrico, poupando a linha média, sugerindo hiperostose frontal interna."
+    word: true
+
+  - trigger: "craniodiploe"
+    label: "RX crânio: expansão da díploe com estriações perpendiculares"
+    replace: "Alargamento da díploe com estriações perpendiculares à tábua externa e afilamento desta, sugerindo expansão medular, como nas anemias hemolíticas crônicas."
+    word: true
+
+  - trigger: "craniohiperpara"
+    label: "RX crânio: padrão granular difuso"
+    replace: "Múltiplos pequenos focos líticos e escleróticos difusos na calota craniana, conferindo aspecto granular, podendo corresponder a hiperparatireoidismo."
+    word: true
+
+  - trigger: "trepanacao"
+    label: "RX crânio: orifício de trepanação"
+    replace: "Orifício de trepanação no osso _ à _."
+    word: true
+
+  - trigger: "craniotomia"
+    label: "RX crânio: craniotomia"
+    replace: "Sinais de craniotomia _ (frontal; temporal; parietal; occipital; frontotemporal) à _, com placas e parafusos metálicos de fixação."
+    word: true
+
+  - trigger: "craniodvp"
+    label: "RX crânio: cateter de derivação ventricular"
+    replace: "Cateter de derivação ventricular com trajeto pela calota craniana à _, sem descontinuidade ao longo do segmento avaliado."
+    word: true
+
   # ==========================================================================
   # FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM
   # ==========================================================================
@@ -898,6 +973,76 @@ matches:
   - trigger: "popa"
     label: "Pequena opacidade nodular pulmonar"
     replace: Pequena opacidade nodular em projeção do campo pulmonar inferior esquerdo.
+    word: true
+
+  - trigger: "rxtimo"
+    label: "RX tórax (pediatria): timo proeminente"
+    replace: "Alargamento do mediastino superior, de contornos ondulados, sem desvio ou compressão da traqueia, podendo corresponder a timo de aspecto habitual para a idade."
+    word: true
+
+  - trigger: "rxbronquiolite"
+    label: "RX tórax (pediatria): espessamento peribrônquico e hiperinsuflação"
+    replace: "Espessamento peribrônquico bilateral, predominando nas regiões peri-hilares, com hiperinsuflação pulmonar, sugerindo processo inflamatório das vias aéreas inferiores, de provável etiologia viral."
+    word: true
+
+  - trigger: "rxpneumoredonda"
+    label: "RX tórax (pediatria): opacidade arredondada"
+    replace: "Opacidade arredondada no _, com broncogramas aéreos de permeio, sugerindo pneumonia redonda, não podendo ser afastada lesão de outra natureza."
+    word: true
+
+  - trigger: "rxaprisionamento"
+    label: "RX tórax (pediatria): hiperinsuflação unilateral com aprisionamento aéreo"
+    replace: "Hiperinsuflação do pulmão _, persistente na incidência _ (expiratória; em decúbito lateral com o lado acometido para baixo), com desvio do mediastino para o lado oposto, sugerindo aprisionamento aéreo, podendo corresponder a corpo estranho brônquico."
+    word: true
+
+  - trigger: "rxcorpoestranho"
+    label: "RX (pediatria): corpo estranho radiopaco"
+    replace: "Corpo estranho radiopaco projetado sobre _ (o esôfago cervical; o esôfago torácico; a traqueia; o brônquio principal direito; o brônquio principal esquerdo; o estômago), medindo _ cm."
+    word: true
+
+  - trigger: "rxmembranahialina"
+    label: "RX tórax (neonatal): padrão de síndrome do desconforto respiratório"
+    replace: "Opacidades reticulogranulares finas, difusas e bilaterais, com broncogramas aéreos e redução dos volumes pulmonares, sugerindo síndrome do desconforto respiratório do recém-nascido."
+    word: true
+
+  - trigger: "rxtaquipneia"
+    label: "RX tórax (neonatal): padrão de taquipneia transitória"
+    replace: "Aumento da trama intersticial peri-hilar bilateral, com líquido nas cissuras, volumes pulmonares preservados ou aumentados, sugerindo taquipneia transitória do recém-nascido."
+    word: true
+
+  - trigger: "rxmeconio"
+    label: "RX tórax (neonatal): padrão de aspiração meconial"
+    replace: "Opacidades grosseiras, assimétricas e bilaterais, alternando com áreas de hiperinsuflação, sugerindo síndrome de aspiração meconial."
+    word: true
+
+  - trigger: "rxdisplasiabp"
+    label: "RX tórax (neonatal): padrão de displasia broncopulmonar"
+    replace: "Opacidades reticulares grosseiras e áreas hipertransparentes císticas bilaterais, com hiperinsuflação pulmonar, sugerindo displasia broncopulmonar."
+    word: true
+
+  - trigger: "rxtubo"
+    label: "RX tórax (neonatal): tubo orotraqueal bem posicionado"
+    replace: "Extremidade do tubo orotraqueal projetada entre a abertura torácica superior e a carina, a _ cm desta."
+    word: true
+
+  - trigger: "rxtuboseletivo"
+    label: "RX tórax (neonatal): intubação seletiva"
+    replace: "Extremidade do tubo orotraqueal projetada no brônquio principal direito. Associa-se redução volumétrica do pulmão esquerdo."
+    word: true
+
+  - trigger: "rxcvu"
+    label: "RX (neonatal): cateter venoso umbilical bem posicionado"
+    replace: "Cateter venoso umbilical com extremidade projetada na veia cava inferior, junto à transição atriocaval, ao nível do diafragma."
+    word: true
+
+  - trigger: "rxcvuhepatico"
+    label: "RX (neonatal): cateter venoso umbilical intra-hepático"
+    replace: "Cateter venoso umbilical com extremidade projetada sobre a sombra hepática, abaixo do diafragma, podendo corresponder a posicionamento em ramo portal."
+    word: true
+
+  - trigger: "rxcau"
+    label: "RX (neonatal): cateter arterial umbilical — alta T6–T9, baixa L3–L5"
+    replace: "Cateter arterial umbilical com trajeto inicial descendente até a pelve e ascendente pela aorta, com extremidade projetada ao nível de _ (posição alta recomendada entre T6 e T9; posição baixa entre L3 e L5)."
     word: true
 
   # ==========================================================================
