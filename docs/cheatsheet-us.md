@@ -350,6 +350,60 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | colocurto | Obstétrica: colo uterino curto, até 2,5 cm no 2º trimestre (SMFM) (achado descritivo) |
 | colocurtoc | Obstétrica: colo uterino curto (SMFM) (conclusão) |
 | ob2c | Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma... |
+| pfebaixo | Obstétrica: peso fetal estimado/CA abaixo do percentil 10 (achado descritivo) |
+| pequenoigc | Obstétrica: feto pequeno para a idade gestacional, sem critérios de RCF (conclusão) — PFE ou CA < p10 |
+| rcfprecocec | Obstétrica: RCF precoce, abaixo de 32 semanas (conclusão) — PFE ou CA < p3, ou diástole zero na AU; ou PFE/CA < p10 com IP das uterinas e/ou da AU > p95 |
+| rcftardiac | Obstétrica: RCF tardia, a partir de 32 semanas (conclusão) — PFE ou CA < p3; ou 2 de 3: PFE/CA < p10, queda de mais de dois quartis, RCP < p5 ou IP da AU > p95 |
+| pfealto | Obstétrica: peso fetal estimado acima do percentil 90 (achado descritivo) |
+| grandeigc | Obstétrica: feto grande para a idade gestacional (conclusão) |
+| umbilicalip | Obstétrica (Doppler): IP das artérias umbilicais acima do p95 (achado descritivo) |
+| umbilicalipc | Obstétrica (Doppler): IP das artérias umbilicais acima do p95 (conclusão) |
+| umbilicalzero | Obstétrica (Doppler): diástole zero nas artérias umbilicais (achado descritivo) |
+| umbilicalzeroc | Obstétrica (Doppler): diástole zero nas artérias umbilicais (conclusão) |
+| umbilicalreversa | Obstétrica (Doppler): diástole reversa nas artérias umbilicais (achado descritivo) |
+| umbilicalreversac | Obstétrica (Doppler): diástole reversa nas artérias umbilicais (conclusão) |
+| centralizacao | Obstétrica (Doppler): relação cérebro-umbilical abaixo do p5 (achado descritivo) |
+| centralizacaoc | Obstétrica (Doppler): centralização hemodinâmica fetal (conclusão) |
+| uterinasalteradas | Obstétrica (Doppler): IP médio das artérias uterinas acima do p95 (achado descritivo) |
+| uterinasalteradasc | Obstétrica (Doppler): IP médio das artérias uterinas acima do p95 (conclusão) |
+| ductovenoso | Obstétrica (Doppler): onda a ausente ou reversa no ducto venoso (achado descritivo) |
+| ductovenosoc | Obstétrica (Doppler): onda a ausente ou reversa no ducto venoso (conclusão) |
+| anemiafetal | Obstétrica (Doppler): PVS da artéria cerebral média ≥ 1,5 MoM (achado descritivo) |
+| anemiafetalc | Obstétrica (Doppler): suspeita de anemia fetal, critério de Mari (conclusão) |
+| oligoamnio | Obstétrica: oligoâmnio, maior bolsão vertical < 2 cm (achado descritivo) |
+| oligoamnioc | Obstétrica: oligoâmnio (conclusão) |
+| polidramnio | Obstétrica: polidrâmnio, MBV ≥ 8 cm ou ILA ≥ 24 cm (achado descritivo) |
+| polidramnioc | Obstétrica: polidrâmnio (conclusão) |
+| placentabaixa | Obstétrica: placenta de inserção baixa, borda < 2 cm do OCI (achado descritivo) |
+| placentabaixac | Obstétrica: placenta de inserção baixa (conclusão) |
+| placentaprevia | Obstétrica: placenta prévia, recobrindo o OCI (achado descritivo) |
+| placentapreviac | Obstétrica: placenta prévia (conclusão) |
+| acretismo1 | Obstétrica: espectro do acretismo placentário, descritores EW-AIP/FIGO (achado descritivo) |
+| acretismo1c | Obstétrica: espectro do acretismo placentário (conclusão) |
+| vasaprevia | Obstétrica: vasa prévia (achado descritivo) |
+| vasapreviac | Obstétrica: vasa prévia (conclusão) |
+| insercaovelamentosa | Obstétrica: inserção velamentosa do cordão (achado descritivo) |
+| insercaovelamentosac | Obstétrica: inserção velamentosa do cordão (conclusão) |
+| arteriaunica | Obstétrica: artéria umbilical única (achado descritivo) |
+| arteriaunicac | Obstétrica: artéria umbilical única (conclusão) |
+| circularcordao | Obstétrica: circular de cordão cervical (achado descritivo) |
+| circularcordaoc | Obstétrica: circular de cordão cervical (conclusão) |
+| gemelardc | Obstétrica (gemelar): dicoriônica e diamniótica (achado descritivo) — corionicidade mais confiável até 13s6d (ISUOG 2025) |
+| gemelardcc | Obstétrica (gemelar): dicoriônica e diamniótica (conclusão) |
+| gemelarmc | Obstétrica (gemelar): monocoriônica e diamniótica (achado descritivo) — corionicidade mais confiável até 13s6d (ISUOG 2025) |
+| gemelarmcc | Obstétrica (gemelar): monocoriônica e diamniótica (conclusão) |
+| gemelarmm | Obstétrica (gemelar): monocoriônica e monoamniótica (achado descritivo) |
+| gemelarmmc | Obstétrica (gemelar): monocoriônica e monoamniótica (conclusão) |
+| transfusaogemelar | Obstétrica (gemelar): síndrome de transfusão feto-fetal (achado descritivo) — Quintero I: poli/oligoâmnio; II: bexiga do doador não visível; III: Doppler alterado na AU, DV ou veia umbilical; IV: hidropisia; V: óbito |
+| transfusaogemelarc | Obstétrica (gemelar): síndrome de transfusão feto-fetal, estágio de Quintero (conclusão) |
+| rcfseletiva | Obstétrica (gemelar): RCF seletiva (achado descritivo) — PFE < p3 de um feto; ou MC 2 de 4 (PFE < p10, CA < p10, discordância ≥ 25%, IP da AU do menor > p95); DC 2 de 3 (sem a CA) |
+| rcfseletivac | Obstétrica (gemelar): RCF seletiva, consenso Delphi (conclusão) |
+| tnaumentada | Obstétrica (11 a 14 semanas): translucência nucal ≥ 3,5 mm (achado descritivo) |
+| tnaumentadac | Obstétrica (11 a 14 semanas): translucência nucal aumentada (conclusão) |
+| ossonasal | Obstétrica (11 a 14 semanas): osso nasal não caracterizado (achado descritivo) |
+| ossonasalc | Obstétrica (11 a 14 semanas): osso nasal não caracterizado (conclusão) |
+| obitofetal | Obstétrica: óbito fetal (achado descritivo) |
+| obitofetalc | Obstétrica: óbito fetal (conclusão) |
 
 ## Obstétrica — Snc Fetal
 
@@ -1469,6 +1523,26 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | te5c | Testículo/bolsa escrotal: Microlitíase testicular à _ |
 | te6 | Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada (achado descritivo) |
 | te6c | Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada |
+| te8 | Testículo/bolsa escrotal: hidrocele à _ (achado descritivo) |
+| te8c | Testículo/bolsa escrotal: hidrocele à _ |
+| te9 | Testículo/bolsa escrotal: cisto na cabeça do epidídimo/espermatocele (achado descritivo) |
+| te9c | Testículo/bolsa escrotal: cisto na cabeça do epidídimo/espermatocele |
+| te10 | Testículo/bolsa escrotal: nódulo sólido testicular vascularizado (achado descritivo) |
+| te10c | Testículo/bolsa escrotal: nódulo sólido testicular suspeito para neoplasia |
+| te11 | Testículo/bolsa escrotal: cisto testicular simples (achado descritivo) |
+| te11c | Testículo/bolsa escrotal: cisto testicular simples |
+| te12 | Testículo/bolsa escrotal: ectasia tubular da rede testicular (achado descritivo) |
+| te12c | Testículo/bolsa escrotal: ectasia tubular da rede testicular |
+| te13 | Testículo/bolsa escrotal: cisto epidermoide (achado descritivo) |
+| te13c | Testículo/bolsa escrotal: cisto epidermoide |
+| te14 | Testículo/bolsa escrotal: torção de apêndice testicular (achado descritivo) |
+| te14c | Testículo/bolsa escrotal: torção de apêndice testicular |
+| te15 | Testículo/bolsa escrotal: rotura testicular (achado descritivo) |
+| te15c | Testículo/bolsa escrotal: rotura testicular |
+| te16 | Testículo/bolsa escrotal: epididimite isolada (achado descritivo) |
+| te16c | Testículo/bolsa escrotal: epididimite isolada |
+| te17 | Testículo/bolsa escrotal: escrotolito (achado descritivo) |
+| te17c | Testículo/bolsa escrotal: escrotolito |
 
 ## Parede Abdominal, Partes Moles E Região Inguinal
 
@@ -1518,6 +1592,32 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ti4c | Tireoide (doença difusa): Tireoide difusamente heterogênea e de dimensões reduzidas |
 | ti5 | Linfonodo cervical: linfonodo com critérios morfológicos de atenção (achado descritivo) — níveis I a VI |
 | ti5c | Linfonodo cervical: Linfonodomegalia cervical à _, com critérios morfológicos de atenção |
+| ti6 | Tireoide (doença difusa): tireoidite subaguda (achado descritivo) |
+| ti6c | Tireoide (doença difusa): tireoidite subaguda |
+| linfocervical1 | Linfonodo cervical: linfonodos de aspecto reacional, hilo preservado (achado descritivo) — ETA 2013 |
+| linfocervical1c | Linfonodo cervical: linfonodos de aspecto reacional |
+| linfocervical2 | Linfonodo cervical: linfadenite com abscedação (achado descritivo) |
+| linfocervical2c | Linfonodo cervical: linfadenite com abscedação |
+| adenomapara | Paratireoide: nódulo sugestivo de adenoma (achado descritivo) — Sung, Ultrasonography 2015 |
+| adenomaparac | Paratireoide: nódulo sugestivo de adenoma |
+| parotidite1 | Glândulas salivares: parotidite aguda (achado descritivo) |
+| parotidite1c | Glândulas salivares: parotidite aguda |
+| sialolitiase1 | Glândulas salivares: sialolitíase com dilatação ductal (achado descritivo) |
+| sialolitiase1c | Glândulas salivares: sialolitíase com dilatação ductal |
+| sjogren1 | Glândulas salivares: escore OMERACT grau 1 (achado descritivo) |
+| sjogren2 | Glândulas salivares: escore OMERACT grau 2 (achado descritivo) |
+| sjogren3 | Glândulas salivares: escore OMERACT grau 3 (achado descritivo) |
+| sjogrenc | Glândulas salivares: sialoadenite crônica autoimune, escore OMERACT (conclusão) |
+| parotida1 | Glândulas salivares: nódulo de parótida sugestivo de adenoma pleomórfico (achado descritivo) |
+| parotida1c | Glândulas salivares: nódulo de parótida sugestivo de adenoma pleomórfico |
+| parotida2 | Glândulas salivares: nódulo de parótida sugestivo de tumor de Warthin (achado descritivo) |
+| parotida2c | Glândulas salivares: nódulo de parótida sugestivo de tumor de Warthin |
+| ranula1 | Assoalho da boca: rânula (achado descritivo) |
+| ranula1c | Assoalho da boca: rânula |
+| tireoglosso1 | Região cervical: cisto do ducto tireoglosso (achado descritivo) |
+| tireoglosso1c | Região cervical: cisto do ducto tireoglosso |
+| branquial1 | Região cervical: cisto da segunda fenda branquial (achado descritivo) |
+| branquial1c | Região cervical: cisto da segunda fenda branquial |
 
 ## Tórax
 

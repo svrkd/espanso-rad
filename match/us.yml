@@ -2244,6 +2244,278 @@ matches:
     replace: Imagem adjacente ao saco gestacional, com características sugestivas de hematoma retrocoriônico.
     word: true
 
+  - trigger: "pfebaixo"
+    label: "Obstétrica: peso fetal estimado/CA abaixo do percentil 10 (achado descritivo)"
+    replace: "Peso fetal estimado de _ gramas, no percentil _ para a idade gestacional, com circunferência abdominal no percentil _."
+    word: true
+
+  - trigger: "pequenoigc"
+    label: "Obstétrica: feto pequeno para a idade gestacional, sem critérios de RCF (conclusão) — PFE ou CA < p10"
+    replace: "Feto pequeno para a idade gestacional, sem critérios de restrição de crescimento fetal (consenso Delphi, ISUOG 2020)."
+    word: true
+
+  - trigger: "rcfprecocec"
+    label: "Obstétrica: RCF precoce, abaixo de 32 semanas (conclusão) — PFE ou CA < p3, ou diástole zero na AU; ou PFE/CA < p10 com IP das uterinas e/ou da AU > p95"
+    replace: "Restrição de crescimento fetal precoce (consenso Delphi, ISUOG 2020)."
+    word: true
+
+  - trigger: "rcftardiac"
+    label: "Obstétrica: RCF tardia, a partir de 32 semanas (conclusão) — PFE ou CA < p3; ou 2 de 3: PFE/CA < p10, queda de mais de dois quartis, RCP < p5 ou IP da AU > p95"
+    replace: "Restrição de crescimento fetal tardia (consenso Delphi, ISUOG 2020)."
+    word: true
+
+  - trigger: "pfealto"
+    label: "Obstétrica: peso fetal estimado acima do percentil 90 (achado descritivo)"
+    replace: "Peso fetal estimado de _ gramas, no percentil _ para a idade gestacional (acima do percentil 90)."
+    word: true
+
+  - trigger: "grandeigc"
+    label: "Obstétrica: feto grande para a idade gestacional (conclusão)"
+    replace: "Feto grande para a idade gestacional."
+    word: true
+
+  - trigger: "umbilicalip"
+    label: "Obstétrica (Doppler): IP das artérias umbilicais acima do p95 (achado descritivo)"
+    replace: "Artérias umbilicais com índice de pulsatilidade de _ (percentil _; acima do percentil 95), com fluxo diastólico presente."
+    word: true
+
+  - trigger: "umbilicalipc"
+    label: "Obstétrica (Doppler): IP das artérias umbilicais acima do p95 (conclusão)"
+    replace: "Aumento da resistência ao fluxo nas artérias umbilicais."
+    word: true
+
+  - trigger: "umbilicalzero"
+    label: "Obstétrica (Doppler): diástole zero nas artérias umbilicais (achado descritivo)"
+    replace: "Artérias umbilicais com ausência de fluxo diastólico final."
+    word: true
+
+  - trigger: "umbilicalzeroc"
+    label: "Obstétrica (Doppler): diástole zero nas artérias umbilicais (conclusão)"
+    replace: "Diástole zero nas artérias umbilicais."
+    word: true
+
+  - trigger: "umbilicalreversa"
+    label: "Obstétrica (Doppler): diástole reversa nas artérias umbilicais (achado descritivo)"
+    replace: "Artérias umbilicais com fluxo diastólico final reverso."
+    word: true
+
+  - trigger: "umbilicalreversac"
+    label: "Obstétrica (Doppler): diástole reversa nas artérias umbilicais (conclusão)"
+    replace: "Diástole reversa nas artérias umbilicais."
+    word: true
+
+  - trigger: "centralizacao"
+    label: "Obstétrica (Doppler): relação cérebro-umbilical abaixo do p5 (achado descritivo)"
+    replace: "Relação cérebro-umbilical (IPC / IPU) de _ (percentil _; abaixo do percentil 5), caracterizando redistribuição do fluxo sanguíneo fetal."
+    word: true
+
+  - trigger: "centralizacaoc"
+    label: "Obstétrica (Doppler): centralização hemodinâmica fetal (conclusão)"
+    replace: "Centralização hemodinâmica fetal."
+    word: true
+
+  - trigger: "uterinasalteradas"
+    label: "Obstétrica (Doppler): IP médio das artérias uterinas acima do p95 (achado descritivo)"
+    replace: "Artérias uterinas com índice de pulsatilidade médio de _ (percentil _; acima do percentil 95)."
+    word: true
+
+  - trigger: "uterinasalteradasc"
+    label: "Obstétrica (Doppler): IP médio das artérias uterinas acima do p95 (conclusão)"
+    replace: "Aumento da resistência ao fluxo nas artérias uterinas."
+    word: true
+
+  - trigger: "ductovenoso"
+    label: "Obstétrica (Doppler): onda a ausente ou reversa no ducto venoso (achado descritivo)"
+    replace: "Ducto venoso com onda a _ (ausente; reversa)."
+    word: true
+
+  - trigger: "ductovenosoc"
+    label: "Obstétrica (Doppler): onda a ausente ou reversa no ducto venoso (conclusão)"
+    replace: "Onda a _ (ausente; reversa) no ducto venoso."
+    word: true
+
+  - trigger: "anemiafetal"
+    label: "Obstétrica (Doppler): PVS da artéria cerebral média ≥ 1,5 MoM (achado descritivo)"
+    replace: "Artéria cerebral média com pico de velocidade sistólica de _ cm/s, correspondendo a _ múltiplos da mediana para a idade gestacional (igual ou superior a 1,5 MoM)."
+    word: true
+
+  - trigger: "anemiafetalc"
+    label: "Obstétrica (Doppler): suspeita de anemia fetal, critério de Mari (conclusão)"
+    replace: "Pico de velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia fetal moderada a grave (critério de Mari)."
+    word: true
+
+  - trigger: "oligoamnio"
+    label: "Obstétrica: oligoâmnio, maior bolsão vertical < 2 cm (achado descritivo)"
+    replace: "Líquido amniótico em quantidade reduzida, com maior bolsão vertical de _ cm (oligoâmnio abaixo de 2 cm)."
+    word: true
+
+  - trigger: "oligoamnioc"
+    label: "Obstétrica: oligoâmnio (conclusão)"
+    replace: "Oligoâmnio."
+    word: true
+
+  - trigger: "polidramnio"
+    label: "Obstétrica: polidrâmnio, MBV ≥ 8 cm ou ILA ≥ 24 cm (achado descritivo)"
+    replace: "Líquido amniótico em quantidade aumentada, com maior bolsão vertical de _ cm (polidrâmnio a partir de 8 cm) e índice de líquido amniótico de _ cm (polidrâmnio a partir de 24 cm)."
+    word: true
+
+  - trigger: "polidramnioc"
+    label: "Obstétrica: polidrâmnio (conclusão)"
+    replace: "Polidrâmnio."
+    word: true
+
+  - trigger: "placentabaixa"
+    label: "Obstétrica: placenta de inserção baixa, borda < 2 cm do OCI (achado descritivo)"
+    replace: "Placenta de inserção baixa, com borda inferior distando _ cm do orifício interno do colo uterino à avaliação transvaginal (inserção baixa abaixo de 2,0 cm), sem recobri-lo."
+    word: true
+
+  - trigger: "placentabaixac"
+    label: "Obstétrica: placenta de inserção baixa (conclusão)"
+    replace: "Placenta de inserção baixa."
+    word: true
+
+  - trigger: "placentaprevia"
+    label: "Obstétrica: placenta prévia, recobrindo o OCI (achado descritivo)"
+    replace: "Placenta de inserção _ (anterior; posterior), recobrindo o orifício interno do colo uterino à avaliação transvaginal."
+    word: true
+
+  - trigger: "placentapreviac"
+    label: "Obstétrica: placenta prévia (conclusão)"
+    replace: "Placenta prévia."
+    word: true
+
+  - trigger: "acretismo1"
+    label: "Obstétrica: espectro do acretismo placentário, descritores EW-AIP/FIGO (achado descritivo)"
+    replace: "Placenta de inserção _ (anterior; posterior), na topografia da cicatriz de cesárea, com _ (perda da zona hipoecoica retroplacentária; lacunas placentárias numerosas e irregulares; afilamento miometrial inferior a 0,1 cm; interrupção da parede vesical; abaulamento placentário; hipervascularização uterovesical ou subplacentária ao Doppler colorido; vasos em ponte)."
+    word: true
+
+  - trigger: "acretismo1c"
+    label: "Obstétrica: espectro do acretismo placentário (conclusão)"
+    replace: "Sinais ecográficos de espectro do acretismo placentário (descritores EW-AIP/FIGO)."
+    word: true
+
+  - trigger: "vasaprevia"
+    label: "Obstétrica: vasa prévia (achado descritivo)"
+    replace: "Vasos fetais percorrendo as membranas sobre o orifício interno do colo uterino, sem proteção de tecido placentário ou do cordão umbilical, com fluxo de padrão arterial fetal ao Doppler."
+    word: true
+
+  - trigger: "vasapreviac"
+    label: "Obstétrica: vasa prévia (conclusão)"
+    replace: "Vasa prévia."
+    word: true
+
+  - trigger: "insercaovelamentosa"
+    label: "Obstétrica: inserção velamentosa do cordão (achado descritivo)"
+    replace: "Cordão umbilical com inserção nas membranas, a _ cm da borda placentária, com vasos percorrendo as membranas até a placenta."
+    word: true
+
+  - trigger: "insercaovelamentosac"
+    label: "Obstétrica: inserção velamentosa do cordão (conclusão)"
+    replace: "Inserção velamentosa do cordão umbilical."
+    word: true
+
+  - trigger: "arteriaunica"
+    label: "Obstétrica: artéria umbilical única (achado descritivo)"
+    replace: "Cordão umbilical contendo uma artéria e uma veia."
+    word: true
+
+  - trigger: "arteriaunicac"
+    label: "Obstétrica: artéria umbilical única (conclusão)"
+    replace: "Artéria umbilical única."
+    word: true
+
+  - trigger: "circularcordao"
+    label: "Obstétrica: circular de cordão cervical (achado descritivo)"
+    replace: "Cordão umbilical envolvendo a região cervical fetal, com _ volta(s) caracterizada(s) ao Doppler colorido."
+    word: true
+
+  - trigger: "circularcordaoc"
+    label: "Obstétrica: circular de cordão cervical (conclusão)"
+    replace: "Circular de cordão cervical."
+    word: true
+
+  - trigger: "gemelardc"
+    label: "Obstétrica (gemelar): dicoriônica e diamniótica (achado descritivo) — corionicidade mais confiável até 13s6d (ISUOG 2025)"
+    replace: "Gestação gemelar, com septo intergemelar espesso e inserção placentária triangular."
+    word: true
+
+  - trigger: "gemelardcc"
+    label: "Obstétrica (gemelar): dicoriônica e diamniótica (conclusão)"
+    replace: "Gestação gemelar dicoriônica e diamniótica."
+    word: true
+
+  - trigger: "gemelarmc"
+    label: "Obstétrica (gemelar): monocoriônica e diamniótica (achado descritivo) — corionicidade mais confiável até 13s6d (ISUOG 2025)"
+    replace: "Gestação gemelar com placenta única e septo intergemelar fino, de inserção perpendicular, sem tecido placentário interposto."
+    word: true
+
+  - trigger: "gemelarmcc"
+    label: "Obstétrica (gemelar): monocoriônica e diamniótica (conclusão)"
+    replace: "Gestação gemelar monocoriônica e diamniótica."
+    word: true
+
+  - trigger: "gemelarmm"
+    label: "Obstétrica (gemelar): monocoriônica e monoamniótica (achado descritivo)"
+    replace: "Gestação gemelar com placenta única, sem septo intergemelar caracterizado."
+    word: true
+
+  - trigger: "gemelarmmc"
+    label: "Obstétrica (gemelar): monocoriônica e monoamniótica (conclusão)"
+    replace: "Gestação gemelar monocoriônica e monoamniótica."
+    word: true
+
+  - trigger: "transfusaogemelar"
+    label: "Obstétrica (gemelar): síndrome de transfusão feto-fetal (achado descritivo) — Quintero I: poli/oligoâmnio; II: bexiga do doador não visível; III: Doppler alterado na AU, DV ou veia umbilical; IV: hidropisia; V: óbito"
+    replace: |-
+      Gestação gemelar monocoriônica e diamniótica, com maior bolsão vertical de _ cm no saco do feto receptor (polidrâmnio a partir de 8 cm até 20 semanas e a partir de 10 cm após 20 semanas) e de _ cm no saco do feto doador (oligoâmnio até 2 cm).
+      Bexiga do feto doador _ (caracterizada; não caracterizada).
+    word: true
+
+  - trigger: "transfusaogemelarc"
+    label: "Obstétrica (gemelar): síndrome de transfusão feto-fetal, estágio de Quintero (conclusão)"
+    replace: "Achados compatíveis com síndrome de transfusão feto-fetal, estágio _ de Quintero."
+    word: true
+
+  - trigger: "rcfseletiva"
+    label: "Obstétrica (gemelar): RCF seletiva (achado descritivo) — PFE < p3 de um feto; ou MC 2 de 4 (PFE < p10, CA < p10, discordância ≥ 25%, IP da AU do menor > p95); DC 2 de 3 (sem a CA)"
+    replace: "Feto _ com peso fetal estimado no percentil _ e circunferência abdominal no percentil _, com discordância de peso entre os fetos de _% (diferença entre os pesos dividida pelo peso do maior)."
+    word: true
+
+  - trigger: "rcfseletivac"
+    label: "Obstétrica (gemelar): RCF seletiva, consenso Delphi (conclusão)"
+    replace: "Restrição de crescimento fetal seletiva (consenso Delphi, ISUOG 2025)."
+    word: true
+
+  - trigger: "tnaumentada"
+    label: "Obstétrica (11 a 14 semanas): translucência nucal ≥ 3,5 mm (achado descritivo)"
+    replace: "Translucência nucal medindo _ mm, com comprimento cabeça-nádega de _ mm (medida válida entre 45 e 84 mm), aumentada (a partir de 3,5 mm)."
+    word: true
+
+  - trigger: "tnaumentadac"
+    label: "Obstétrica (11 a 14 semanas): translucência nucal aumentada (conclusão)"
+    replace: "Translucência nucal aumentada."
+    word: true
+
+  - trigger: "ossonasal"
+    label: "Obstétrica (11 a 14 semanas): osso nasal não caracterizado (achado descritivo)"
+    replace: "Osso nasal não caracterizado no plano sagital médio."
+    word: true
+
+  - trigger: "ossonasalc"
+    label: "Obstétrica (11 a 14 semanas): osso nasal não caracterizado (conclusão)"
+    replace: "Osso nasal não caracterizado."
+    word: true
+
+  - trigger: "obitofetal"
+    label: "Obstétrica: óbito fetal (achado descritivo)"
+    replace: "Feto sem batimentos cardíacos e sem movimentação ao estudo em tempo real e ao Doppler colorido, com biometria compatível com _ semanas."
+    word: true
+
+  - trigger: "obitofetalc"
+    label: "Obstétrica: óbito fetal (conclusão)"
+    replace: "Óbito fetal."
+    word: true
+
   # ==============================================================================
   # OBSTÉTRICA — SNC FETAL
   # ==============================================================================
@@ -8129,6 +8401,110 @@ matches:
     replace: Coleção heterogênea adjacente ao testículo _, com hematocele associada. Considerar a hipótese de hematoma pós-traumático.
     word: true
 
+  - trigger: "te8"
+    label: "Testículo/bolsa escrotal: hidrocele à _ (achado descritivo)"
+    replace: "Aumento de líquido anecoico entre as camadas da túnica vaginal à _, envolvendo o testículo."
+    word: true
+
+  - trigger: "te8c"
+    label: "Testículo/bolsa escrotal: hidrocele à _"
+    replace: "Hidrocele à _."
+    word: true
+
+  - trigger: "te9"
+    label: "Testículo/bolsa escrotal: cisto na cabeça do epidídimo/espermatocele (achado descritivo)"
+    replace: "Imagem cística anecoica, de paredes finas e contornos regulares, na cabeça do epidídimo _, medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "te9c"
+    label: "Testículo/bolsa escrotal: cisto na cabeça do epidídimo/espermatocele"
+    replace: "Cisto na cabeça do epidídimo à _, podendo corresponder a cisto epididimário ou espermatocele."
+    word: true
+
+  - trigger: "te10"
+    label: "Testículo/bolsa escrotal: nódulo sólido testicular vascularizado (achado descritivo)"
+    replace: "Nódulo sólido hipoecogênico no terço _ do testículo _, de contornos _ (regulares; irregulares), medindo _ cm, com fluxo vascular interno ao Doppler colorido."
+    word: true
+
+  - trigger: "te10c"
+    label: "Testículo/bolsa escrotal: nódulo sólido testicular suspeito para neoplasia"
+    replace: "Nódulo sólido vascularizado no testículo _, suspeito para neoplasia."
+    word: true
+
+  - trigger: "te11"
+    label: "Testículo/bolsa escrotal: cisto testicular simples (achado descritivo)"
+    replace: "Imagem cística anecoica no testículo _, de paredes finas e regulares, sem componente sólido, medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "te11c"
+    label: "Testículo/bolsa escrotal: cisto testicular simples"
+    replace: "Cisto testicular simples à _."
+    word: true
+
+  - trigger: "te12"
+    label: "Testículo/bolsa escrotal: ectasia tubular da rede testicular (achado descritivo)"
+    replace: "Múltiplas pequenas imagens tubulares anecoicas no mediastino testicular _, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "te12c"
+    label: "Testículo/bolsa escrotal: ectasia tubular da rede testicular"
+    replace: "Ectasia tubular da rede testicular à _."
+    word: true
+
+  - trigger: "te13"
+    label: "Testículo/bolsa escrotal: cisto epidermoide (achado descritivo)"
+    replace: "Nódulo intratesticular _, de contornos bem definidos, com anéis concêntricos alternadamente hipoecogênicos e hiperecogênicos, medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "te13c"
+    label: "Testículo/bolsa escrotal: cisto epidermoide"
+    replace: "Nódulo testicular à _ com aspecto em casca de cebola, sugerindo cisto epidermoide."
+    word: true
+
+  - trigger: "te14"
+    label: "Testículo/bolsa escrotal: torção de apêndice testicular (achado descritivo)"
+    replace: |-
+      Imagem nodular ovalada, heterogênea, adjacente ao polo superior do testículo _, medindo _ cm, sem fluxo ao Doppler colorido. Associa-se hiperemia reacional do epidídimo, bem como espessamento da pele escrotal.
+      Testículo com fluxo vascular preservado.
+    word: true
+
+  - trigger: "te14c"
+    label: "Testículo/bolsa escrotal: torção de apêndice testicular"
+    replace: "Achados sugestivos de torção de apêndice testicular à _."
+    word: true
+
+  - trigger: "te15"
+    label: "Testículo/bolsa escrotal: rotura testicular (achado descritivo)"
+    replace: "Testículo _ de contornos irregulares, com interrupção da túnica albugínea e parênquima heterogêneo, com áreas de fluxo vascular reduzido ao Doppler colorido."
+    word: true
+
+  - trigger: "te15c"
+    label: "Testículo/bolsa escrotal: rotura testicular"
+    replace: "Sinais de rotura testicular à _."
+    word: true
+
+  - trigger: "te16"
+    label: "Testículo/bolsa escrotal: epididimite isolada (achado descritivo)"
+    replace: |-
+      Epidídimo _ com dimensões aumentadas, ecotextura heterogênea e fluxo vascular aumentado ao Doppler colorido.
+      Testículo com dimensões, ecotextura e fluxo vascular preservados.
+    word: true
+
+  - trigger: "te16c"
+    label: "Testículo/bolsa escrotal: epididimite isolada"
+    replace: "Sinais sugestivos de epididimite à _."
+    word: true
+
+  - trigger: "te17"
+    label: "Testículo/bolsa escrotal: escrotolito (achado descritivo)"
+    replace: "Foco hiperecogênico com sombra acústica posterior, livre entre as camadas da túnica vaginal à _, medindo _ cm."
+    word: true
+
+  - trigger: "te17c"
+    label: "Testículo/bolsa escrotal: escrotolito"
+    replace: "Calcificação livre na túnica vaginal à _, compatível com escrotolito."
+    word: true
+
   # ==============================================================================
   # PAREDE ABDOMINAL, PARTES MOLES E REGIÃO INGUINAL
   # ==============================================================================
@@ -8457,6 +8833,136 @@ matches:
   - trigger: "ti5c"
     label: "Linfonodo cervical: Linfonodomegalia cervical à _, com critérios morfológicos de atenção"
     replace: "Linfonodo cervical no nível _ à _, com critérios morfológicos de atenção. Sugere-se correlação clínica e, se pertinente, investigação complementar."
+    word: true
+
+  - trigger: "ti6"
+    label: "Tireoide (doença difusa): tireoidite subaguda (achado descritivo)"
+    replace: "Áreas hipoecogênicas mal definidas no lobo _, com fluxo vascular reduzido ao Doppler colorido."
+    word: true
+
+  - trigger: "ti6c"
+    label: "Tireoide (doença difusa): tireoidite subaguda"
+    replace: "Achados sugestivos de tireoidite subaguda."
+    word: true
+
+  - trigger: "linfocervical1"
+    label: "Linfonodo cervical: linfonodos de aspecto reacional, hilo preservado (achado descritivo) — ETA 2013"
+    replace: "Linfonodos cervicais _ (bilaterais; à direita; à esquerda), de forma ovalada, com hilo ecogênico preservado e vascularização hilar ao Doppler colorido, o maior no nível _, medindo _ cm no menor eixo."
+    word: true
+
+  - trigger: "linfocervical1c"
+    label: "Linfonodo cervical: linfonodos de aspecto reacional"
+    replace: "Linfonodos cervicais de aspecto reacional."
+    word: true
+
+  - trigger: "linfocervical2"
+    label: "Linfonodo cervical: linfadenite com abscedação (achado descritivo)"
+    replace: "Linfonodo cervical no nível _ à _, aumentado, com área central liquefeita, sem fluxo ao Doppler colorido, medindo _ cm. Associa-se aumento da ecogenicidade da gordura adjacente."
+    word: true
+
+  - trigger: "linfocervical2c"
+    label: "Linfonodo cervical: linfadenite com abscedação"
+    replace: "Linfadenite cervical à _, com sinais de abscedação."
+    word: true
+
+  - trigger: "adenomapara"
+    label: "Paratireoide: nódulo sugestivo de adenoma (achado descritivo) — Sung, Ultrasonography 2015"
+    replace: "Nódulo ovalado, hipoecogênico, de contornos bem definidos, posterior ao terço _ (superior; inferior) do lobo _ da tireoide e separado dela por interface ecogênica, medindo _ cm, com vaso nutridor polar ao Doppler colorido."
+    word: true
+
+  - trigger: "adenomaparac"
+    label: "Paratireoide: nódulo sugestivo de adenoma"
+    replace: "Nódulo posterior à tireoide à _, podendo corresponder a adenoma de paratireoide."
+    word: true
+
+  - trigger: "parotidite1"
+    label: "Glândulas salivares: parotidite aguda (achado descritivo)"
+    replace: "Glândula parótida _ com dimensões aumentadas, ecotextura heterogênea e hipoecogênica, com fluxo vascular aumentado ao Doppler colorido."
+    word: true
+
+  - trigger: "parotidite1c"
+    label: "Glândulas salivares: parotidite aguda"
+    replace: "Sinais sugestivos de parotidite aguda à _."
+    word: true
+
+  - trigger: "sialolitiase1"
+    label: "Glândulas salivares: sialolitíase com dilatação ductal (achado descritivo)"
+    replace: "Imagem hiperecogênica com sombra acústica posterior no ducto _ (submandibular; parotídeo) à _, medindo _ cm. Associa-se dilatação do ducto a montante."
+    word: true
+
+  - trigger: "sialolitiase1c"
+    label: "Glândulas salivares: sialolitíase com dilatação ductal"
+    replace: "Cálculo no ducto _ (submandibular; parotídeo) à _, com dilatação ductal a montante."
+    word: true
+
+  - trigger: "sjogren1"
+    label: "Glândulas salivares: escore OMERACT grau 1 (achado descritivo)"
+    replace: "Glândulas _ (parótidas; submandibulares) com discreta heterogeneidade do parênquima, sem áreas hipoecogênicas ou anecoicas."
+    word: true
+
+  - trigger: "sjogren2"
+    label: "Glândulas salivares: escore OMERACT grau 2 (achado descritivo)"
+    replace: "Glândulas _ (parótidas; submandibulares) com moderada heterogeneidade do parênquima, com áreas focais hipoecogênicas ou anecoicas."
+    word: true
+
+  - trigger: "sjogren3"
+    label: "Glândulas salivares: escore OMERACT grau 3 (achado descritivo)"
+    replace: "Glândulas _ (parótidas; submandibulares) com acentuada heterogeneidade difusa do parênquima, com áreas hipoecogênicas ou anecoicas ocupando toda a glândula."
+    word: true
+
+  - trigger: "sjogrenc"
+    label: "Glândulas salivares: sialoadenite crônica autoimune, escore OMERACT (conclusão)"
+    replace: "Alterações parenquimatosas das glândulas salivares, grau _ pelo escore OMERACT, podendo corresponder a sialoadenite crônica autoimune (síndrome de Sjögren)."
+    word: true
+
+  - trigger: "parotida1"
+    label: "Glândulas salivares: nódulo de parótida sugestivo de adenoma pleomórfico (achado descritivo)"
+    replace: "Nódulo sólido hipoecogênico no lobo superficial da parótida _, de contornos lobulados e bem definidos, com reforço acústico posterior, medindo _ cm, com escasso fluxo vascular periférico ao Doppler colorido."
+    word: true
+
+  - trigger: "parotida1c"
+    label: "Glândulas salivares: nódulo de parótida sugestivo de adenoma pleomórfico"
+    replace: "Nódulo sólido na parótida à _, sugerindo adenoma pleomórfico."
+    word: true
+
+  - trigger: "parotida2"
+    label: "Glândulas salivares: nódulo de parótida sugestivo de tumor de Warthin (achado descritivo)"
+    replace: "Nódulo hipoecogênico no polo inferior da parótida _, de contornos bem definidos, com áreas císticas de permeio, medindo _ cm, com fluxo vascular interno ao Doppler colorido."
+    word: true
+
+  - trigger: "parotida2c"
+    label: "Glândulas salivares: nódulo de parótida sugestivo de tumor de Warthin"
+    replace: "Nódulo na parótida à _, sugerindo tumor de Warthin."
+    word: true
+
+  - trigger: "ranula1"
+    label: "Assoalho da boca: rânula (achado descritivo)"
+    replace: "Imagem cística anecoica no assoalho da boca à _, _ (restrita ao espaço sublingual; com extensão ao espaço submandibular), de paredes finas, medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "ranula1c"
+    label: "Assoalho da boca: rânula"
+    replace: "Rânula _ (simples; mergulhante) à _."
+    word: true
+
+  - trigger: "tireoglosso1"
+    label: "Região cervical: cisto do ducto tireoglosso (achado descritivo)"
+    replace: "Imagem cística na linha média cervical anterior, em contato com o osso hioide, de paredes finas e conteúdo _ (anecoico; com finos ecos), medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "tireoglosso1c"
+    label: "Região cervical: cisto do ducto tireoglosso"
+    replace: "Imagem cística cervical mediana, sugerindo cisto do ducto tireoglosso."
+    word: true
+
+  - trigger: "branquial1"
+    label: "Região cervical: cisto da segunda fenda branquial (achado descritivo)"
+    replace: "Imagem cística cervical à _, anterior ao músculo esternocleidomastoideo, posterior à glândula submandibular e lateral aos vasos carotídeos, de paredes finas e conteúdo _ (anecoico; com finos ecos), medindo _ cm, sem fluxo ao Doppler colorido."
+    word: true
+
+  - trigger: "branquial1c"
+    label: "Região cervical: cisto da segunda fenda branquial"
+    replace: "Imagem cística cervical lateral à _, sugerindo cisto da segunda fenda branquial."
     word: true
 
   # ==============================================================================
