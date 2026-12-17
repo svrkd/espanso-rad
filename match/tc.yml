@@ -1521,6 +1521,121 @@ matches:
     replace: Discreta redução da porção anterior do espaço articular temporomandibular direito, com formação de osteófito marginal anterior no côndilo mandibular ipsilateral.
     word: true
 
+  - trigger: "atmaplanamento"
+    label: "Aplanamento do côndilo mandibular com esclerose subcortical — ATM"
+    replace: "Aplanamento da superfície articular do côndilo mandibular _ (direito; esquerdo), com esclerose subcortical, sem erosões, cistos subcorticais ou osteófitos, podendo corresponder a remodelamento adaptativo ou a alteração degenerativa inicial."
+    word: true
+
+  - trigger: "atmosteofito"
+    label: "Osteófito marginal no côndilo mandibular — ATM"
+    replace: "Osteófito marginal _ (anterior; medial; lateral) no côndilo mandibular _ (direito; esquerdo)."
+    word: true
+
+  - trigger: "atmerosao"
+    label: "Erosão cortical do côndilo mandibular — ATM"
+    replace: "Erosão da cortical da superfície articular do côndilo mandibular _ (direito; esquerdo)."
+    word: true
+
+  - trigger: "atmcisto"
+    label: "Cisto subcortical no côndilo mandibular — ATM"
+    replace: "Cisto subcortical no côndilo mandibular _ (direito; esquerdo), medindo _ cm."
+    word: true
+
+  - trigger: "atmartrose"
+    label: "Osteoartrose da ATM — unilateral"
+    replace: "Redução do espaço articular temporomandibular _ (direito; esquerdo), com aplanamento da superfície articular, osteófito marginal e esclerose subcortical do côndilo mandibular, compatível com osteoartrose."
+    word: true
+
+  - trigger: "atmerosiva"
+    label: "Erosões bilaterais das ATMs — artropatia inflamatória"
+    replace: "Erosões nas superfícies articulares dos côndilos mandibulares e das fossas mandibulares, com redução dos espaços articulares, podendo corresponder a artropatia inflamatória."
+    word: true
+
+  - trigger: "atmreabsorcao"
+    label: "Reabsorção condilar bilateral — ATM"
+    replace: "Redução volumétrica dos côndilos mandibulares, com perda da convexidade da superfície articular e contornos irregulares, podendo corresponder a reabsorção condilar. Os diagnósticos diferenciais incluem reabsorção condilar idiopática e artropatia inflamatória."
+    word: true
+
+  - trigger: "atmhipoexcursao"
+    label: "Hipoexcursão do côndilo mandibular — TC de ATM"
+    replace: "Excursão reduzida do côndilo mandibular _ (direito; esquerdo) à abertura bucal, permanecendo posterior ao ápice da eminência articular."
+    word: true
+
+  - trigger: "atmhiperexcursao"
+    label: "Hiperexcursão do côndilo mandibular — TC de ATM"
+    replace: "Excursão ampliada do côndilo mandibular _ (direito; esquerdo) à abertura bucal, posicionando-se anteriormente ao ápice da eminência articular, podendo corresponder a hipermobilidade articular."
+    word: true
+
+  - trigger: "atmluxacao"
+    label: "Luxação anterior da ATM"
+    replace: "Côndilo mandibular _ (direito; esquerdo) posicionado anteriormente à eminência articular, fora da fossa mandibular, compatível com luxação anterior da articulação temporomandibular."
+    word: true
+
+  - trigger: "atmanquilosefibrosa"
+    label: "Anquilose fibrosa da ATM"
+    replace: "Redução acentuada do espaço articular temporomandibular _ (direito; esquerdo), com irregularidade e esclerose das superfícies articulares do côndilo e da fossa mandibular, sem ponte óssea, podendo corresponder a anquilose fibrosa."
+    word: true
+
+  - trigger: "atmanquiloseossea"
+    label: "Anquilose óssea da ATM"
+    replace: "Fusão óssea entre o côndilo mandibular _ (direito; esquerdo) e a fossa mandibular, com obliteração do espaço articular e massa óssea medindo _ x _ cm (laterolateral x anteroposterior), compatível com anquilose óssea."
+    word: true
+
+  - trigger: "atmfxcabeca"
+    label: "Fratura da cabeça do côndilo mandibular (intracapsular)"
+    replace: "Fratura da cabeça do côndilo mandibular _ (direito; esquerdo), intracapsular, _ (sem desvio dos fragmentos; com desvio anteromedial do fragmento medial)."
+    word: true
+
+  - trigger: "atmfxcolo"
+    label: "Fratura do colo do côndilo mandibular"
+    replace: "Fratura do colo do côndilo mandibular _ (direito; esquerdo), _ (sem desvio dos fragmentos; com desvio anteromedial do fragmento proximal)."
+    word: true
+
+  - trigger: "atmfxbase"
+    label: "Fratura da base do processo condilar da mandíbula"
+    replace: "Fratura da base do processo condilar da mandíbula _ (direita; esquerda), _ (sem desvio dos fragmentos; com desvio anteromedial do fragmento proximal)."
+    word: true
+
+  - trigger: "atmfxluxacao"
+    label: "Fratura-luxação do processo condilar da mandíbula"
+    replace: "Fratura do processo condilar da mandíbula _ (direita; esquerda), com luxação do fragmento condilar para fora da fossa mandibular."
+    word: true
+
+  - trigger: "atmhiperplasia"
+    label: "Hiperplasia condilar — ATM"
+    replace: "Côndilo mandibular _ (direito; esquerdo) aumentado em relação ao contralateral, com morfologia preservada, podendo corresponder a hiperplasia condilar, não podendo ser afastado osteocondroma."
+    word: true
+
+  - trigger: "atmosteocondroma"
+    label: "Osteocondroma do côndilo mandibular"
+    replace: "Projeção óssea exofítica no côndilo mandibular _ (direito; esquerdo), com continuidade cortical e medular com o côndilo, compatível com osteocondroma."
+    word: true
+
+  - trigger: "atmhipoplasia"
+    label: "Hipoplasia condilar — ATM"
+    replace: "Côndilo mandibular _ (direito; esquerdo) de dimensões reduzidas em relação ao contralateral, com fossa mandibular rasa, podendo corresponder a hipoplasia condilar."
+    word: true
+
+  - trigger: "atmbifido"
+    label: "Côndilo mandibular bífido"
+    replace: "Depressão central na superfície articular do côndilo mandibular _ (direito; esquerdo), dividindo a cabeça condilar em dois lobos, compatível com côndilo bífido."
+    word: true
+
+  - trigger: "atmcondromatose"
+    label: "Condromatose sinovial da ATM"
+    replace: "Múltiplos corpos calcificados arredondados no espaço articular temporomandibular _ (direito; esquerdo) e nos recessos articulares, com alargamento do espaço articular, sugerindo condromatose sinovial, não podendo ser afastada doença por depósito de pirofosfato de cálcio."
+    word: true
+
+  - trigger: "atmcorpolivre"
+    label: "Corpo livre calcificado na ATM"
+    replace: "Corpo livre calcificado no espaço articular temporomandibular _ (direito; esquerdo), medindo _ cm."
+    word: true
+
+  - trigger: "atmpneumatizada"
+    label: "Eminência articular pneumatizada — ATM"
+    replace: "Eminência articular _ (direita; esquerda) pneumatizada, com células aéreas em continuidade com as células da mastoide."
+    word: true
+
   - trigger: "bola1"
     label: "Cisto de retenção/pólipo no seio maxilar direito"
     replace: "Imagem arredondada com densidade de partes moles, sugerindo cisto de retenção ou pólipo, localizada no seio maxilar direito."
@@ -14325,7 +14440,7 @@ matches:
   - trigger: "tcatm"
     label: "TC das ATMs S/C — normal, boca fechada e aberta"
     replace: |
-      TOMOGRAFIA COMPUTADORIZADA DAS ARTICULAÇÕES TÊMPORO-MANDIBULARES S/C
+      TOMOGRAFIA COMPUTADORIZADA DAS ARTICULAÇÕES TEMPOROMANDIBULARES S/C
 
       Técnica:
       Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
