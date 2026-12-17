@@ -1,4 +1,28 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+sef	Seio esfenoidal	fragmento		0	não	
+sf	Seio frontal	fragmento		0	não	
+smd	Seio maxilar direito	fragmento		0	não	
+sme	Seio maxilar esquerdo	fragmento		0	não	
+sms	Seios maxilares	fragmento		0	não	
+max	Espessamento mucoso dos seios maxilares	achado		0	não	
+tir	Tireoide heterogênea	achado		0	não	
+tt104	Nódulo tireoidiano hipodenso	achado		2	não	
+tt120	Nódulo tireoidiano hipodenso	achado		2	não	
+thet	Tireoide heterogênea	achado		0	não	
+abscessofaringeo	Abscesso faringolaríngeo em organização	achado		1	não	
+cavum	Hipertrofia adenoideana — com redução da coluna aérea	achado		0	não	
+licer	Linfonodos cervicais aumentados (reacionais)	achado		0	não	
+sinusaguda	Sinusopatia aguda (nível líquido, conteúdo bolhoso)	achado	sinusagudac	1	não	
+sinusagudac	Conclusão — sinusopatia aguda	conclusão	sinusaguda	1	não	
+conteudodenso	Conteúdo hiperatenuante em seio paranasal	achado		1	não	
+lundmackay	Escore de Lund-Mackay (com tabela)	achado		13	não	
+padraoinfund	Padrão obstrutivo infundibular	achado	padraoinfundc	1	não	
+padraoinfundc	Conclusão — padrão obstrutivo infundibular	conclusão	padraoinfund	1	não	
+padraoostio	Padrão obstrutivo da unidade ostiomeatal	achado	padraoostioc	1	não	
+padraoostioc	Conclusão — padrão obstrutivo da unidade ostiomeatal	conclusão	padraoostio	1	não	
+padraorecesso	Padrão obstrutivo do recesso esfenoetmoidal	achado	padraorecessoc	1	não	
+padraorecessoc	Conclusão — padrão obstrutivo do recesso esfenoetmoidal	conclusão	padraorecesso	1	não	
+padraoesparso	Padrão esporádico (espessamento mucoso sem obstrução)	achado		0	não	
 mucoceleseio	Mucocele de seio paranasal	achado	mucoceleseioc	1	não	
 mucoceleorbita	Mucocele com efeito expansivo sobre a órbita	achado		2	não	
 mucoceleseioc	Conclusão — mucocele de seio paranasal	conclusão	mucoceleseio	1	não	
@@ -99,28 +123,3 @@ gera1	Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°)	achado
 gera2	Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)	achado		2	não	
 gera3	Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)	achado		2	não	
 pneumosinus	Pneumosinus dilatans	achado		2	não	
-frontalhipo	Seio frontal hipoplásico	achado		1	não	
-raizseio	Raízes dentárias projetando-se no seio maxilar	achado		3	não	
-atresiacoanal	Atresia coanal	achado		2	não	
-desvioseptal1	Desvio do septo nasal leve (abaixo de 9°)	achado		3	não	
-desvioseptal2	Desvio do septo nasal moderado (9° a 15°)	achado		5	não	
-desvioseptal3	Desvio do septo nasal acentuado (acima de 15°)	achado		5	não	
-posfess1	Pós-FESS — antrostomia maxilar	achado		2	não	
-posfess2	Pós-FESS — etmoidectomia	achado		2	não	
-posfess3	Pós-FESS — sinusotomia frontal	achado		2	não	
-posfess4	Pós-FESS — esfenoidotomia	achado		2	não	
-posfess5	Pós-FESS — processo uncinado remanescente	achado		1	não	
-posfess6	Pós-FESS — célula etmoidal residual no recesso frontal	achado		3	não	
-posfess7	Pós-FESS — concha média lateralizada (sinéquia)	achado		1	não	
-posfess8	Pós-FESS — neo-osteogênese	achado		0	não	
-posfess9	Pós-FESS — falha óssea na base do crânio	achado		2	não	
-posfessc	Conclusão — alterações pós-cirurgia endoscópica nasossinusal	achado		0	não	
-cistpoli	Cisto de retenção/pólipo (template genérico)	achado		0	não	
-desmu	Discreto espessamento mucoso dos seios	fragmento		0	não	
-eagle1	Síndrome de Eagle	achado		0	não	
-eagle2	Síndrome de Eagle	achado		0	não	
-espa	Espessamento das paredes ósseas	fragmento		0	não	
-frafrunapa	Fratura dos ossos próprios do nariz (suspeita)	achado		0	não	
-franapaindet	Fratura nasal de cronicidade indeterminada	achado		0	não	
-franariz1	Fratura dos ossos próprios do nariz	achado		0	não	
-infundi	Obliteração do infundíbulo	fragmento		0	não	
