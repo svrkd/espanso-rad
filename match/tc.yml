@@ -1951,6 +1951,21 @@ matches:
     replace: Aumento volumétrico de partes moles na região da rinofaringe.
     word: true
 
+  - trigger: "adenoidegrande"
+    label: "Hipertrofia adenoideana com repercussão nas coanas"
+    replace: "Aumento volumétrico da tonsila faríngea (adenoide), com atenuação homogênea e contornos regulares, reduzindo a coluna aérea da rinofaringe e _ (sem; ou com) obliteração _ (parcial; ou completa) das coanas, sem infiltração dos espaços parafaríngeos ou erosão da base do crânio, compatível com hipertrofia adenoideana."
+    word: true
+
+  - trigger: "adenoideadulto"
+    label: "Espessamento simétrico da rinofaringe no adulto (diferenciais)"
+    replace: "Espessamento simétrico de partes moles da parede posterossuperior da rinofaringe, com atenuação homogênea, preservando os recessos faríngeos laterais, sem infiltração dos espaços parafaríngeos ou erosão da base do crânio. Os diagnósticos diferenciais incluem hiperplasia linfoide reacional, linfoma e neoplasia epitelial, entre outros."
+    word: true
+
+  - trigger: "rosenmuller"
+    label: "Espessamento assimétrico da rinofaringe com obliteração da fosseta de Rosenmüller"
+    replace: "Espessamento assimétrico de partes moles da rinofaringe à _ (direita; ou esquerda), obliterando o recesso faríngeo lateral (fosseta de Rosenmüller) ipsilateral, não podendo ser descartada lesão neoplásica."
+    word: true
+
   - trigger: "tcbalboa"
     label: "Fratura de paredes do seio maxilar direito"
     replace: "Fratura das paredes anterior, medial e posterolateral, bem como do teto do seio maxilar direito."
@@ -2590,6 +2605,121 @@ matches:
   - trigger: "frontalaplasia"
     label: "Seio frontal não pneumatizado"
     replace: "Seio frontal _ (direito; esquerdo; ou ambos os seios frontais) não pneumatizado."
+    word: true
+
+  - trigger: "conchabolhosa1"
+    label: "Concha bolhosa lamelar (Bolger)"
+    replace: "Concha nasal média _ (direita; esquerda; ou ambas as conchas nasais médias) com pneumatização restrita à lamela vertical (concha bolhosa do tipo lamelar, segundo Bolger), _ (sem; ou com) estreitamento do meato médio ipsilateral."
+    word: true
+
+  - trigger: "conchabolhosa2"
+    label: "Concha bolhosa bulbar (Bolger)"
+    replace: "Concha nasal média _ (direita; esquerda; ou ambas as conchas nasais médias) com pneumatização restrita à porção bulbar inferior (concha bolhosa do tipo bulbar, segundo Bolger), _ (sem; ou com) estreitamento do meato médio ipsilateral."
+    word: true
+
+  - trigger: "conchabolhosa3"
+    label: "Concha bolhosa extensa (Bolger)"
+    replace: "Concha nasal média _ (direita; esquerda; ou ambas as conchas nasais médias) com pneumatização da lamela vertical e da porção bulbar (concha bolhosa do tipo extenso, segundo Bolger), _ (sem; ou com) estreitamento do meato médio ipsilateral."
+    word: true
+
+  - trigger: "uncinadobolha"
+    label: "Processo uncinado pneumatizado"
+    replace: "Processo uncinado _ (direito; esquerdo; ou ambos os processos uncinados) pneumatizado, _ (sem; ou com) estreitamento do infundíbulo etmoidal ipsilateral."
+    word: true
+
+  - trigger: "maxilarseptado"
+    label: "Seio maxilar septado"
+    replace: "Septo ósseo no seio maxilar _ (direito; ou esquerdo), dividindo-o em compartimentos _ (anterior e posterior; ou superior e inferior)."
+    word: true
+
+  - trigger: "infraorbitario1"
+    label: "Canal infraorbitário no teto do seio maxilar (Ference tipo 1)"
+    replace: "Canal infraorbitário _ (direito; esquerdo; ou ambos os canais infraorbitários) contido no teto do seio maxilar (tipo 1 de Ference)."
+    word: true
+
+  - trigger: "infraorbitario2"
+    label: "Canal infraorbitário parcialmente protruso (Ference tipo 2)"
+    replace: "Canal infraorbitário _ (direito; esquerdo; ou ambos os canais infraorbitários) situado abaixo do teto do seio maxilar e justaposto a ele, com protrusão parcial para a luz do seio (tipo 2 de Ference)."
+    word: true
+
+  - trigger: "infraorbitario3"
+    label: "Canal infraorbitário suspenso na luz do seio maxilar (Ference tipo 3)"
+    replace: "Canal infraorbitário _ (direito; esquerdo; ou ambos os canais infraorbitários) protruso na luz do seio maxilar, suspenso do teto _ (por septo ósseo; ou pela parede de célula etmoidal infraorbitária) (tipo 3 de Ference)."
+    word: true
+
+  - trigger: "vidiano1"
+    label: "Canal vidiano contido no corpo do esfenoide"
+    replace: "Canal vidiano _ (direito; esquerdo; ou ambos os canais vidianos) contido no corpo do esfenoide, sem protrusão no assoalho do seio esfenoidal."
+    word: true
+
+  - trigger: "vidiano2"
+    label: "Canal vidiano parcialmente protruso no seio esfenoidal"
+    replace: "Canal vidiano _ (direito; esquerdo; ou ambos os canais vidianos) com protrusão parcial no assoalho do seio esfenoidal."
+    word: true
+
+  - trigger: "vidiano3"
+    label: "Canal vidiano totalmente protruso no seio esfenoidal (haste óssea)"
+    replace: "Canal vidiano _ (direito; esquerdo; ou ambos os canais vidianos) totalmente protruso no seio esfenoidal, suspenso por haste óssea."
+    word: true
+
+  - trigger: "rotundoprotruso"
+    label: "Forame redondo protruso no seio esfenoidal"
+    replace: "Protrusão do canal do nervo maxilar (forame redondo) _ (direito; ou esquerdo) no seio esfenoidal, _ (sem; ou com) deiscência da parede óssea."
+    word: true
+
+  - trigger: "esfenolateral"
+    label: "Recesso lateral do seio esfenoidal (asa maior/processo pterigoide)"
+    replace: "Recesso lateral do seio esfenoidal _ (à direita; à esquerda; ou bilateralmente), com pneumatização _ (da asa maior; do processo pterigoide; ou da asa maior e do processo pterigoide) do esfenoide."
+    word: true
+
+  - trigger: "gera1"
+    label: "Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°)"
+    replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe I: acima de 80°)."
+    word: true
+
+  - trigger: "gera2"
+    label: "Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)"
+    replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe II: 45° a 80°)."
+    word: true
+
+  - trigger: "gera3"
+    label: "Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)"
+    replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe III: abaixo de 45°)."
+    word: true
+
+  - trigger: "pneumosinus"
+    label: "Pneumosinus dilatans"
+    replace: "Seio _ (frontal; esfenoidal; ou maxilar) _ (direito; ou esquerdo) hiperpneumatizado, estendendo-se além dos limites habituais, com abaulamento das paredes ósseas, afiladas e íntegras, sugerindo pneumosinus dilatans."
+    word: true
+
+  - trigger: "frontalhipo"
+    label: "Seio frontal hipoplásico"
+    replace: "Seio frontal _ (direito; esquerdo; ou ambos os seios frontais) hipoplásico."
+    word: true
+
+  - trigger: "raizseio"
+    label: "Raízes dentárias projetando-se no seio maxilar"
+    replace: "Ápices radiculares dos dentes _ projetando-se no assoalho do seio maxilar _ (direito; ou esquerdo), _ (recobertos por fina cortical óssea; ou sem cortical óssea interposta)."
+    word: true
+
+  - trigger: "atresiacoanal"
+    label: "Atresia coanal"
+    replace: "Atresia coanal _ (direita; esquerda; ou bilateral), _ (óssea; ou mista, óssea e membranosa), com espessamento do vômer e medialização da parede lateral posterior da cavidade nasal."
+    word: true
+
+  - trigger: "desvioseptal1"
+    label: "Desvio do septo nasal leve (abaixo de 9°)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau leve (abaixo de 9°), _ (sem; ou com) esporão ósseo."
+    word: true
+
+  - trigger: "desvioseptal2"
+    label: "Desvio do septo nasal moderado (9° a 15°)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau moderado (9° a 15°), _ (sem; ou com) esporão ósseo, _ (sem; ou com) contato com a concha nasal _ (média; ou inferior) ipsilateral."
+    word: true
+
+  - trigger: "desvioseptal3"
+    label: "Desvio do septo nasal acentuado (acima de 15°)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau acentuado (acima de 15°), _ (sem; ou com) esporão ósseo, _ (sem; ou com) contato com a concha nasal _ (média; ou inferior) ipsilateral."
     word: true
 
   - trigger: "posfess1"

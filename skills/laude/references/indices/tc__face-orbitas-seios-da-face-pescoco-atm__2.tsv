@@ -1,5 +1,8 @@
-# ATENÇÃO: omcc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+mucoceleseio	Mucocele de seio paranasal	achado	mucoceleseioc	1	não	
+mucoceleorbita	Mucocele com efeito expansivo sobre a órbita	achado		2	não	
+mucoceleseioc	Conclusão — mucocele de seio paranasal	conclusão	mucoceleseio	1	não	
+polipocoana	Pólipo antrocoanal	achado	polipocoanac	2	não	
 polipocoanac	Conclusão — pólipo antrocoanal	conclusão	polipocoana	1	não	
 fungoalergico	Sinusite fúngica alérgica	achado	fungoalergicoc	1	não	
 fungoalergicoc	Conclusão — sinusite fúngica alérgica	conclusão	fungoalergico	0	não	
@@ -79,6 +82,29 @@ cristagalli	Crista etmoidal (crista galli) pneumatizada	achado		0	não
 bulagigante	Bula etmoidal volumosa	achado		1	não	
 maxilarhipo	Hipoplasia do seio maxilar	achado		1	não	
 frontalaplasia	Seio frontal não pneumatizado	achado		1	não	
+conchabolhosa1	Concha bolhosa lamelar (Bolger)	achado		2	não	
+conchabolhosa2	Concha bolhosa bulbar (Bolger)	achado		2	não	
+conchabolhosa3	Concha bolhosa extensa (Bolger)	achado		2	não	
+uncinadobolha	Processo uncinado pneumatizado	achado		2	não	
+maxilarseptado	Seio maxilar septado	achado		2	não	
+infraorbitario1	Canal infraorbitário no teto do seio maxilar (Ference tipo 1)	achado		1	não	
+infraorbitario2	Canal infraorbitário parcialmente protruso (Ference tipo 2)	achado		1	não	
+infraorbitario3	Canal infraorbitário suspenso na luz do seio maxilar (Ference tipo 3)	achado		2	não	
+vidiano1	Canal vidiano contido no corpo do esfenoide	achado		1	não	
+vidiano2	Canal vidiano parcialmente protruso no seio esfenoidal	achado		1	não	
+vidiano3	Canal vidiano totalmente protruso no seio esfenoidal (haste óssea)	achado		1	não	
+rotundoprotruso	Forame redondo protruso no seio esfenoidal	achado		2	não	
+esfenolateral	Recesso lateral do seio esfenoidal (asa maior/processo pterigoide)	achado		2	não	
+gera1	Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°)	achado		2	não	
+gera2	Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)	achado		2	não	
+gera3	Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)	achado		2	não	
+pneumosinus	Pneumosinus dilatans	achado		2	não	
+frontalhipo	Seio frontal hipoplásico	achado		1	não	
+raizseio	Raízes dentárias projetando-se no seio maxilar	achado		3	não	
+atresiacoanal	Atresia coanal	achado		2	não	
+desvioseptal1	Desvio do septo nasal leve (abaixo de 9°)	achado		3	não	
+desvioseptal2	Desvio do septo nasal moderado (9° a 15°)	achado		5	não	
+desvioseptal3	Desvio do septo nasal acentuado (acima de 15°)	achado		5	não	
 posfess1	Pós-FESS — antrostomia maxilar	achado		2	não	
 posfess2	Pós-FESS — etmoidectomia	achado		2	não	
 posfess3	Pós-FESS — sinusotomia frontal	achado		2	não	
@@ -98,36 +124,3 @@ frafrunapa	Fratura dos ossos próprios do nariz (suspeita)	achado		0	não
 franapaindet	Fratura nasal de cronicidade indeterminada	achado		0	não	
 franariz1	Fratura dos ossos próprios do nariz	achado		0	não	
 infundi	Obliteração do infundíbulo	fragmento		0	não	
-lamelare	Conchas nasais médias lamelares (pneumatizadas)	achado		0	não	
-macampafungo	Sinusite fúngica (frontoetmoidal esquerda)	achado		0	não	
-masdir	Mastoidopatia à direita	achado		0	não	
-masesq	Mastoidopatia à esquerda	achado		0	não	
-mata1	Mastoidopatia à direita	achado		0	não	
-mata2	Mastoidopatia à esquerda	achado		0	não	
-mata3	Mastoidopatia bilateral	achado		0	não	
-olhobranco	Calcificações intraoculares à direita	achado		0	não	
-olhopatologia	Alterações oculares diversas (óleo de silicone, phthisis bulbi)	achado		0	não	
-omc	Otomastoidopatia crônica	fragmento		0	não	
-omcc	Mastoidopatia crônica	fragmento		0	não	
-omcc1	Mastoidopatia crônica à direita	achado		0	não	
-omcc2	Mastoidopatia crônica à esquerda	achado		0	não	
-omcc3	Mastoidopatia crônica bilateral	achado		0	não	
-omccb	Mastoidopatia crônica bilateral	achado		0	não	
-omccd	Mastoidopatia crônica à direita	achado		0	não	
-omcce	Mastoidopatia crônica à esquerda	achado		0	não	
-osteomacutis1	Osteoma cutâneo miliar benigno	achado		0	não	
-paradoxs	Curvatura paradoxal de conchas nasais médias	achado		0	não	
-pcnb	Pneumatização de conchas nasais médias	achado		0	não	
-pedrisco	Corpo estranho hiperdenso subcutâneo frontal	achado		0	não	
-pedriscos	Corpos estranhos hiperdensos subcutâneos frontais	achado		0	não	
-pedriscos1	Corpos estranhos hiperdensos subcutâneos na hemiface	achado		0	não	
-pitbul	Phthisis bulbi (globo ocular)	achado		0	não	
-sanguenozoio	Hemorragia intraocular	achado		0	não	
-tc14	obliterando os óstios de drenagem (fragmento)	fragmento		0	não	
-tcbombom	Irregularidade cortical nasal — fratura?	achado		0	não	
-tcdrusas	Drusas dos discos ópticos	achado		0	não	
-tclichia	Aumento do diâmetro dos globos oculares	achado		0	não	
-tcmarcela	Pneumatização de conchas nasais médias	achado		0	não	
-tcmiiase	Lesão ulcerada frontal — miíase?	achado		0	não	
-cet	Células etmoidais	fragmento		0	não	
-cistpolis	Cisto de retenção ou pólipo	achado		0	não	
