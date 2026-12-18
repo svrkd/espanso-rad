@@ -1,10 +1,6 @@
-# Regras do /laude: pescoço, face e seios paranasais (TC e RM)
+# Regras do /laude: pescoço e face com lesão de boca, faringe ou laringe (TC e RM)
 
 Carregado pela chamada de abertura (`--regras`), conforme a tabela ROTEAMENTO DE REGRAS do SKILL.md. Vale junto com o SKILL.md e, onde trata do mesmo ponto, prevalece sobre ele. Nomes de seção em maiúsculas remetem ao SKILL.md ou a outro arquivo de regras.
-
-REDAÇÃO SOBRE A BASE (seios paranasais)
-- Espessamento mucoso de seios paranasais: frase do `esmu` ("Espessamento mucoso de seios paranasais.", com os seios citados), nunca "revestimento mucoso". "Restante das cavidades paranasais normoaeradas." vem logo depois do achado que altera os seios.
-- Cistos de retenção/pólipos de seios paranasais: forma curta, "Cistos de retenção/pólipos nos seios maxilares." (singular e localização conforme o informado), no lugar da frase descritiva longa (`cistpoli` e afins). Regra geral: havendo frase curta e frase descritiva longa para o mesmo achado, a curta, mais próxima do ditado.
 
 TC/RM DE PESCOÇO COM LESÃO DE BOCA, FARINGE OU LARINGE (estadiamento)
 - Quando: TC (ou RM) de pescoço/face com lesão de cavidade oral, orofaringe, nasofaringe, laringe ou hipofaringe (suspeita ou já diagnosticada), ou com linfonodos cervicais suspeitos. A referência `estadiamento-cabeca-pescoco.md` (Souza RP et al., "Estadiamento por imagem do câncer de boca, faringe e laringe") entra na chamada de abertura (`--regras pescoco-face estadiamento-cabeca-pescoco`), antes das perguntas. Ele dá nomenclatura, ordem das direções, estruturas típicas de cada subsítio, drenagem linfática, níveis linfonodais (Som et al.) e critérios de suspeição; não é fonte de achado: só entra extensão, linfonodo ou critério informado pelo usuário.

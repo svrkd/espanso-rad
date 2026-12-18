@@ -6,53 +6,421 @@ description: "Monta laudo radiológico completo, qualquer método/território, e
 `/laude`: monta laudo completo a partir de dado bruto ou parcial, usando só a biblioteca fechada em `references/`.
 
 PRINCÍPIO: BIBLIOTECA FECHADA
-- Fonte de cada frase, nesta ordem: (1) a base (templates, achados, conclusões e fragmentos lidos por `busca.py`); (2) o texto ditado pelo usuário (seção TEXTO DITADO); (3) frase redigida pela skill, só como último recurso (seção FRASE REDIGIDA). Proibido parafrasear, fundir ou "melhorar" frase da base, e redigir frase própria quando a base ou o ditado cobrem o achado.
+- Fonte de cada frase, nesta ordem: (1) a base (a seção EXAMES FREQUENTES e o que o `busca.py` lê: templates, achados, conclusões e fragmentos); (2) o texto ditado pelo usuário (seção TEXTO DITADO); (3) frase redigida pela skill, só como último recurso (seção FRASE REDIGIDA, impressa pelo `busca.py`). Proibido parafrasear, fundir ou "melhorar" frase da base, e redigir frase própria quando a base ou o ditado cobrem o achado.
 - Edição permitida sobre o texto da base, e só ela: preencher `_` com o dado informado; escolher uma das alternativas separadas por `/`; retirar frase normal contradita; inserir frase de achado; trocar a conclusão normal pela conclusão dos achados; ajustar lateralidade e unidade de medida ao que o usuário informou (seção DADO DO USUÁRIO PREVALECE); aplicar as correções da seção REDAÇÃO SOBRE A BASE. A coluna `alternativas` do índice diz se a entrada tem escolha real (`sim`); `/` fixo (`inflamatório/infeccioso`) não é alternativa.
 - Nunca presumir lateralidade, medida, achado, fase de contraste (salvo a do template padrão) ou dado comparativo. Dado do usuário entra como veio, sem arredondar, com a unidade que o usuário usou.
 - Sem frase na base para um achado informado de forma coloquial ("tem uma fratura no quinto arco costal esquerdo"), e sem texto ditado: redigir a frase (seção FRASE REDIGIDA).
 
 FLUXO DE CONSULTA (nesta ordem, sem desvio)
-a) Antes de qualquer leitura, listar os segmentos e territórios do pedido (seção MÚLTIPLOS SEGMENTOS E MULTIEXAME), pela tabela ROTEAMENTO DE REGRAS os arquivos de regras que eles exigem, e os achados ditados (cada achado é um grupo de busca).
-b) Uma única chamada de abertura, no modo rápido: `python3 references/busca.py --rota <modalidade> <região> [--rota ...] --procura "<radicais do achado 1>" "<radicais do achado 2>" [...] [--textos <trigger> ...] [--regras <arquivo> ...]`. Ela imprime `padroes.tsv`, as linhas de `rotas.md`, o texto dos templates padrão da rota (com lembretes de contradição), o texto dos triggers de `--textos`, os achados encontrados para cada grupo, as frases "Demais…/Restante…" da rota, as regras e o glossário de voz.
-   - Uma `--rota` por segmento. Modalidade: `TC`, `RM`, `US`, `RX`, `MMG`, `DXA` (TC e RM musculoesqueléticas também casam com `RM/TC MSK`). Região: palavras da coluna região de `rotas.md`, sem acento: `cranio`, `face`, `pescoco`, `coluna`, `torax`, `abdome`, `pelve`, `mama`, `membros superiores`, `membros inferiores`, `vascular`, `musculoesqueletico`; sem linha pela região, o termo é procurado também na seção (`--rota RM joelho`, `--rota TC angio torax`, `--rota US tireoide`, `--rota US rins`). Sem nenhuma linha, a saída lista as regiões e seções da modalidade: corrigir na chamada seguinte.
-   - `--procura`: um grupo por achado ditado, entre aspas, com 1 a 3 palavras do conceito, sem acento, na forma da base e não na do ditado (`"nodulo pulmonar"`, `"cisto renal"`, `"derrame pleural"`, `"retificacao lordose"`). Sem lado, medida nem grau no grupo: a busca já traz as variantes (lado, grau) em lista. As trocas do glossário de voz são aplicadas sozinhas. Grupo também para achado que entra por regra sem ter sido ditado como tal (ex.: técnica com artefato → `"artefatos movimentacao"`).
-   - Exame sem linha em `padroes.tsv` (seios paranasais, articulações, RX): pôr na `--rota` também uma palavra do nome do exame (`--rota TC face seios`, `--rota RX joelho`, `--rota US ombro`); a abertura imprime então o texto dos templates candidatos pelo label, normal primeiro. Coluna com máscara própria: `--mascara <segmento>` (tabela ROTEAMENTO DE REGRAS), sem templates candidatos.
-   - `--textos`: triggers cujo nome já se sabe antes da chamada: template de padrão guardado na memória ou nesta conversa e que não esteja em `padroes.tsv`, máscara própria, técnica (`cc`), frases nomeadas pelo usuário ("coloca o ov1"). Os templates de `padroes.tsv` que casam com a rota saem sozinhos, sem `--textos`.
-   - Os lembretes impressos sob as frases da Análise do template apontam as contradições mais comuns. Eles somam à varredura da seção CONTRADIÇÃO ENTRE ACHADO E FRASE NORMAL e da CONFERÊNCIA, nunca a substituem: frase sem lembrete também é testada.
-c) Ler o resultado de cada grupo. As melhores entradas vêm com texto e par de conclusão; as seguintes, as variantes do mesmo trigger e as de outros territórios vêm só com o label. Escolher pelo label e pelo `tipo`, entre todas as listadas, não só entre as que vieram com texto: a variante certa (lado, grau, número) pode estar só na lista. Ler a linha `# ATENÇÃO` quando aparecer: os `Xc` citados ali não são conclusões. O template sai da seção TEMPLATE PADRÃO, sem pergunta; só se ela não resolver, listar os candidatos pelos labels e perguntar qual (conta entre as perguntas da rodada).
-d) Segunda chamada, só se faltar algo, e uma só, com tudo o que falta: `python3 references/busca.py <trigger> [<trigger> ...]` com os triggers escolhidos que vieram só com label, o template que não saiu na abertura e as frases de completude escolhidas. Sem falta, nenhuma segunda chamada.
-e) Se, além de texto, faltar busca (grupo com `SEM RESULTADO` ou só parciais que não servem, template que a seção TEMPLATE PADRÃO não resolve, regra de outro território), a segunda chamada é no modo rápido e junta tudo: `--rota` de novo, `--procura` refeito com outros radicais, `--textos` com os triggers já escolhidos, e, se preciso, `--indice <índice>` (índice inteiro, como no fluxo antigo), `--indice <arquivo>__templates` e `--regras` do que falta. Só depois disso recorrer a FRASE REDIGIDA.
-   - Fluxo completo, quando preciso: `--abrir` imprime o conteúdo dos índices da rota (até 40.000 caracteres por `--rota`; acima disso só a lista). TC de abdome e pelve passa do limite: pedir `--indice tc__abdome-pelve` mais os `tc_abd__<órgão>` (`figado`, `vesicula-biliar-vias-biliares`, `pancreas` (inclui adrenais e baço), `rim`, `bexiga-ureteres` (inclui apêndice e vascular), `pelve`, `intestino`, `peritonio-retroperitonio-mesenterio` (inclui osso, partes moles e hérnias), `neoplasias` (inclui estômago e duodeno)).
-Proibido: grep livre em `textos.json`; `cat`, `head` ou leitura direta de qualquer arquivo de `references/` (tudo passa por `busca.py`); filtrar a saída do `busca.py` com `grep`, `head` ou `tail`; chamadas repetidas de `busca.py` por trigger ou por achado. Faltou trigger depois da chamada (erro de trigger inexistente ou achado que só apareceu na resposta do usuário): uma chamada adicional com todos os que faltam.
+a) Exame e achados cobertos por EXAMES FREQUENTES: escrever o laudo já, sem ferramenta e sem texto antes. Única exceção: pedido de comparação com exame anterior, que carrega `python3 references/busca.py --regras comparativa` uma vez por conversa.
+b) Exame frequente com achado fora da lista: uma chamada só, curta, com os achados que faltam: `python3 references/busca.py --curto --rota <modalidade> <região> --procura "<achado 1>" "<achado 2>" [--textos <trigger> ...]`. Imprime só as frases; máscara, regras e o resto saem daqui.
+c) US e RX frequentes: no primeiro exame de cada território na conversa, uma chamada, `python3 references/busca.py --freq-us <território> [<território> ...]` (RX: `--freq-rx`), e depois o laudo direto. Traz máscaras, achados com a conclusão (`C:`), EFEITO e regras do território, no mesmo formato e com o mesmo valor de EXAMES FREQUENTES. Território já carregado na conversa: nenhuma chamada. RX: `torax` (e arcos costais), `abdome`, `coluna`, `membros-superiores` (ombro à mão), `membros-inferiores` (bacia ao pé). US: `abdome` (abdome total e superior, rins e vias urinárias, próstata), `tireoide`, `mama`, `bolsa` (escrotal), `partes-moles` (parede abdominal, inguinal, partes moles, músculo), `ombro`, `joelho`, `tornozelo-pe`, `membros` (punho, mão, cotovelo, quadril), `vascular` (carótidas, TVP), `ginecologico` (transvaginal, pélvico). US de `abdome` e `membros`: cada um na sua chamada; os demais, até 2 por chamada; mais de uma chamada, todas em paralelo no mesmo passo. Achado fora do pacote: `--curto`, como em b), com `--rota <US|RX> <região>`.
+   - Volume que o usuário manda calcular, em qualquer exame: `--vol 6,7x2,2x2,1 [...]` na mesma chamada do pacote ou sozinho (elipsoide, 0,52). Nunca de cabeça.
+d) Demais exames: uma chamada de abertura, `python3 references/busca.py --rota <modalidade> <região> [--rota ...] --procura "<radicais do achado 1>" "<radicais do achado 2>" [...] [--textos <trigger> ...] [--regras <arquivo> ...]`. Traz o template padrão da rota com as frases normais já corrigidas embaixo de cada uma, os triggers de `--textos`, os achados de cada grupo, as frases "Demais…/Restante…" e as regras.
+   - Uma `--rota` por segmento. Modalidade: `TC`, `RM`, `US`, `RX`, `MMG`, `DXA`. Região, sem acento: `cranio`, `face`, `pescoco`, `coluna`, `torax`, `abdome`, `pelve`, `mama`, `membros superiores`, `membros inferiores`, `vascular`, `musculoesqueletico`, ou palavra da seção (`--rota RM joelho`, `--rota US tireoide`, `--rota US rins`). Sem linha, a saída lista as regiões: corrigir na chamada seguinte.
+   - `--procura`: um grupo por achado, entre aspas, 1 a 3 palavras do conceito, sem acento, lado, medida nem grau, na forma da base (`"cisto renal"`, `"derrame pleural"`). Grupo também para achado que entra por regra.
+   - Exame sem linha em `padroes.tsv`: pôr na `--rota` uma palavra do nome do exame (`--rota RX joelho`, `--rota US ombro`): saem os templates candidatos, normal primeiro.
+   - `--textos`: triggers já sabidos (template fora de `padroes.tsv`, frase nomeada pelo usuário).
+   - Frases prontas sob o template: `⇒` = o achado procurado aciona a troca; `se …` = usar quando a condição valer. Entram como estão. Frase normal sem linha embaixo também é conferida.
+   - Regras de US, RX, mamografia, musculoesquelético e FRASE REDIGIDA saem sozinhas da chamada conforme a `--rota`, sem `--regras`.
+e) Escolher pelo label e pelo `tipo` entre todas as entradas listadas, não só entre as que vieram com texto: a variante certa (lado, grau, número) pode estar só na lista. Linha `# ATENÇÃO`: os `Xc` citados não são conclusões.
+f) Segunda chamada, uma só e só se faltar algo: `python3 references/busca.py <trigger> [...]` para textos; ou, faltando busca, `--curto --procura` com outros radicais, com tudo junto (`--textos`, `--regras`, `--indice <índice>`). Só depois disso, FRASE REDIGIDA. TC de abdome: índices `tc__abdome-pelve` e `tc_abd__<órgão>` (`figado`, `vesicula-biliar-vias-biliares`, `pancreas` (adrenais e baço), `rim`, `bexiga-ureteres` (apêndice e vascular), `pelve`, `intestino`, `peritonio-retroperitonio-mesenterio` (osso, partes moles, hérnias), `neoplasias` (estômago e duodeno)).
+Proibido: grep em `textos.json`; `cat`, `head` ou leitura direta de `references/`; filtrar a saída do `busca.py`; chamadas repetidas por trigger ou por achado; chamar o `busca.py` para confirmar texto que já está neste arquivo ou já apareceu na conversa. Raciocínio só para o que está em dúvida: mapear o ditado, escrever uma vez, sem rascunho.
+
+SAÍDA
+- Cada laudo sai num bloco de código próprio (```), em texto puro, sem Markdown dentro. Nada antes do bloco. Primeira linha: título em maiúsculas. Linha em branco entre seções; quebra simples entre frases da mesma seção. Cabeçalhos em linha própria (`Técnica:`, `Análise:`, `Medidas:`, `Conclusão:`, `Nota:`; no comparativo, a frase de abertura com a data, `Permanecendo:`, `Achados adicionais:`).
+- Itens a conferir, obrigatórios quando houver, logo depois do bloco do laudo a que se referem, fora dele: `⚠️ **CONFERIR:**` e uma linha por item, curta: o achado, o que foi feito e o texto gerado, acrescentado ou trocado entre aspas. "Bloco de alerta", no resto deste arquivo, é esta lista. Itens: (1) frase redigida pela skill; (2) acréscimo da base à descrição ditada; (3) mudança de conteúdo no ditado: termo clínico trocado ou retirado, qualificador retirado por contradição, informação movida; (4) frase adaptada de outro método; (5) conduta da base não ditada (fora de trigger nomeado); (6) medida implausível; (7) lesão neoplásica ou suspeita no plural com uma medida só (RECIST); (8) Análise gerada pelo match para achado ditado só para a Conclusão; (9) localização pouco precisa. Não entram: pontuação, ortografia, concordância, reordenação, trocas do glossário, EFEITO aplicado e frases `°`. Sem item: nada.
+- Correção pedida depois da entrega: o laudo inteiro de novo, corrigido, num bloco. Sem nova busca se o texto já está na conversa.
+- Havendo `[COMPLETAR]` ou classificação não aplicada: uma linha `Lacunas: <lista>`.
+- Só quando o usuário pedir: a linha `Triggers: <lista> · Ditado: <estruturas> · Redigido: <achados> · Complementado: <achados> · Lacunas: <lista>`; as propostas para o Claude Code (PROPOSTA DE PADRÃO); o quadro com formatação (negrito e título centralizado, botão Copiar): `--regras quadro` e seguir o molde, valendo para o resto da conversa se ele disser.
+- Nada mais: sem introdução, explicação, resumo ou nota sobre a montagem.
+
+EXAMES FREQUENTES: VIA RÁPIDA (sem nenhuma chamada de ferramenta)
+- Vale para TC de crânio, seios paranasais, tórax (inclusive protocolo TEP), abdome (superior, inferior, total) e coluna. O texto abaixo é cópia literal da base: serve como se tivesse vindo do `busca.py`. Reler a base para confirmar é proibido.
+- Todos os achados do ditado estão nesta seção, ou são estrutura normal, ou foram ditados já com a redação (TEXTO DITADO): escrever o laudo direto, sem ferramenta. Lesão focal descrita (nódulo, massa, cisto, coleção) que não está aqui vai à busca, por causa do COMPLEMENTO PELA BASE. Falta algum achado: uma chamada só, com os que faltam (FLUXO DE CONSULTA, modo `--curto`), e o resto sai daqui.
+- Notação: `{a|b}` = escolher pelo dito, na mesma posição do trigger (`dsn1|dsn2`). `_` = dado a preencher. `°` = frase que o usuário já usa e que ainda não está na base: entra como texto da base, sem bloco de alerta e sem proposta. Nível, segmento ou osso fixo no texto troca pelo dito. Trigger citado pelo usuário vale pelo nome.
+- Conclusão em TC: a própria frase do achado, na ordem da Análise, salvo `C:` indicado.
+- Técnica: T-SC = "Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado." T-CC (`cc`) = "Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado." Com contraste: título C/C e T-CC. `cabou2` = "Imagens volumétricas obtidas sem a administração intravenosa de meio de contraste iodado, reduzindo a acurácia do método." `artmov` (linha própria na Técnica) = "Avaliação prejudicada por artefatos de movimentação." `art` = "Avaliação de exame prejudicada por artefatos de movimentação respiratória."
+- Qualquer região: `porme` Demais achados pormenorizados no corpo do laudo. `semais` Exame sem alterações pós-traumáticas significativas (ausência de fraturas). `tt10` Estudo tomográfico do crânio dentro dos limites da normalidade. (trocar a região)
+- EFEITO: a frase normal já corrigida para o achado. Aplicar como está, sem refazer o raciocínio da seção CONTRADIÇÃO, que fica para o que não estiver listado. `X ⇒ Y`: a frase X sai e Y entra logo abaixo dos achados. `X ⇒ sai`: sem nota.
+
+== TC DE CRÂNIO ==
+Máscara `tccr` (normal, jovem ou nada dito):
+TOMOGRAFIA COMPUTADORIZADA DO CRÂNIO S/C | T-SC
+Sulcos e cisternas encefálicas normais.
+Parênquima cerebral com morfologia e coeficientes de atenuação normais.
+Tronco cerebral e cerebelo de aspecto conservado.
+Sistema ventricular com morfologia e dimensões normais.
+Estruturas da linha mediana sem desvios significativos.
+Ausência de calcificações patológicas.
+Ausência de coleções hemorrágicas intra ou extra-axiais.
+C: Estudo tomográfico dentro dos limites da normalidade.
+Máscara `tccrad` (adulto): igual à `tccr`, com a primeira frase trocada por estas três:
+Acentuação dos sulcos corticais, habitual para a faixa etária.
+Calcificações parietais dos sistemas carotídeo e vertebrobasilar.
+Cisternas encefálicas normais.
+C: Acentuação dos sulcos corticais, habitual para a faixa etária. / Ateromatose de base de crânio. (uma por linha; sem ateromatose, se o usuário a negar, sai das duas partes)
+Máscara `tccrid` (idoso), inteira:
+Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
+Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
+Tronco cerebral e cerebelo de aspecto conservado.
+Quarto ventrículo com morfologia e situação conservadas.
+Estruturas da linha mediana sem desvios significativos.
+Ateromatose das carótidas internas e vertebrais.
+Ausência de coleções hemorrágicas intra ou extra-axiais.
+C: Sinais de redução volumétrica encefálica difusa. / Microangiopatia/gliose. / <achados do parênquima> / Ateromatose de base de crânio.
+Achados:
+`lalc` Lesão de aspecto lacunar crônico em/no _.°
+`lalcs` Lesões de aspecto lacunar crônico em/nos _.°
+`laba` Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
+`labas` Lesões de aspecto lacunar crônico em núcleos da base bilateralmente e na substância branca adjacente aos ventrículos laterais.
+`malagli` Área com coeficiente de atenuação semelhante ao líquor localizada _ (encefalomalácia / gliose).
+`malaglis` Áreas com coeficiente de atenuação semelhante ao líquor localizadas _ (encefalomalácia / gliose).
+`incop` Imagem ovalada cálcica localizada em _ (granuloma calcificado).
+`incops` Imagens ovaladas cálcicas localizadas em _ (granulomas calcificados).
+`cfnb` Calcificações fisiológicas dos núcleos da base.
+`glio` Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+`subgalo` Aumento de partes moles extracranianas na região _, sugerindo hematoma subgaleal.
+`subgalof` Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.
+`selavazia` Parênquima hipofisário reduzido a fino manto no assoalho selar (sela túrcica parcialmente vazia).
+`megacis` Aumento do espaço liquórico em região retrocerebelar sugerindo megacisterna magna ou cisto aracnoide.
+EFEITO:
+- Achado no parênquima cerebral: Parênquima cerebral… ⇒ Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais. (na `tccrid` a linha já existe: o achado entra logo antes dela)
+- Achado no cerebelo: Tronco cerebral e cerebelo… ⇒ Tronco cerebral de aspecto conservado. No tronco: ⇒ Cerebelo de aspecto conservado.
+- Granuloma ou calcificação: Ausência de calcificações patológicas. ⇒ sai.
+- Partes moles extracranianas: abrem a Análise e a Conclusão.
+
+== TC DE SEIOS PARANASAIS ==
+Máscara `tcseio`:
+TOMOGRAFIA COMPUTADORIZADA DOS SEIOS PARANASAIS S/C | T-SC
+Septo nasal centrado.
+Fóveas etmoidais simétricas.
+Cavidades paranasais normoaeradas.
+Infundíbulos, recessos frontais e esfenoetmoidais pérvios.
+Rinofaringe de contornos regulares.
+C: Exame dentro dos parâmetros da normalidade.
+Ordem dos achados: septo, conchas, fóveas, seios (espessamento, cistos), nota de completude, óstios acessórios, infundíbulos e recessos, rinofaringe, mastoides, linfonodos.
+Achados:
+`dsn1|dsn2` Desvio de septo nasal à {direita|esquerda}.
+`ddsn1|ddsn2` Discreto desvio de septo nasal à {direita|esquerda}.
+`mara1|mara2` Desvio de septo com esporão ósseo nasal para a {direita|esquerda}.
+`mara3` Desvio sinuoso do septo ósseo nasal.
+`mara4|mara5` Desvio sinuoso do septo ósseo nasal com esporão à {direita|esquerda}.
+`fov1|fov2` Fóveas etmoidais assimétricas, mais baixa à {direita|esquerda}.
+`esmu` Espessamento mucoso de seios paranasais. (trocar "de seios paranasais" pelos seios ditos: "dos seios maxilares e esfenoidais"; grau dito abre a frase: "Mínimo espessamento mucoso…")
+`esmupol` Espessamento mucoso de seios paranasais, por vezes de aspecto polipoide. (idem)
+Cistos de retenção/pólipos nos seios maxilares.° (forma curta, singular e lado conforme o dito, no lugar de `bola1` a `bola5` e `cistpoli`)
+`macampa12` Espessamento mucoso e material com atenuação de partes moles em seios maxilares, etmoidais, esfenoidais e frontais, por vezes de aspecto polipoide.
+`padraoinfund` Material com atenuação de partes moles no seio maxilar {direito|esquerdo}, com obliteração do infundíbulo etmoidal ipsilateral (padrão obstrutivo infundibular). C: Sinusopatia maxilar {direita|esquerda}, com padrão obstrutivo infundibular.
+Obliteração do {infundíbulo|recesso frontal|recesso esfenoetmoidal} {direito|esquerdo} por material hipoatenuante.°
+`omax|omaxe` Óstio maxilar acessório à {direita|esquerda}.
+`omaxb` Óstio maxilar acessório bilateralmente.
+`paradox|paradoxe` Curvatura paradoxal da concha nasal média {direita|esquerda}.
+`paradoxs` Curvatura paradoxal das conchas nasais médias.
+`pcn1|pcn2` Pneumatização de concha nasal média {direita|esquerda}.
+`pcnb` Pneumatização das conchas nasais médias.
+`hcni` Hipertrofia dos cornetos nasais inferiores.
+`mata1|mata2` Mastoidopatia à {direita|esquerda}.
+`mata3` Mastoidopatia bilateral.
+`licer` Aumento do número de linfonodos cervicais, sem caracterizar linfonodomegalias.
+EFEITO:
+- Desvio: Septo nasal centrado. ⇒ sai. Assimetria: Fóveas etmoidais simétricas. ⇒ sai.
+- Achado nos seios: Cavidades paranasais normoaeradas. ⇒ Restante das cavidades paranasais normoaeradas. (todos os seios acometidos ou mais de 3 frases: sai)
+- Infundíbulos… com um obliterado ⇒ infundíbulo direito: "Infundíbulo esquerdo e recessos frontais e esfenoetmoidais pérvios."; recesso frontal direito: "Infundíbulos, recesso frontal esquerdo e recessos esfenoetmoidais pérvios."; recesso esfenoetmoidal direito: "Infundíbulos, recessos frontais e recesso esfenoetmoidal esquerdo pérvios." (lado oposto: inverter)
+REGRAS DA FACE: espessamento é sempre `esmu`, nunca "revestimento mucoso" (`max`). Frase curta e longa para o mesmo achado: a curta.
+
+== TC DE TÓRAX ==
+Máscara `tctor` (com ou sem contraste, TEP inclusive: nunca `tctorcc`; a ordem abaixo é a ordem da Análise):
+TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C | T-SC
+Área cardíaca habitual, sem sinais de derrame pericárdico.
+Estruturas vasculares mediastinais tópicas, de calibre normal.
+Ausência de linfonodomegalias.
+Traqueia e brônquios centrais patentes, de calibre normal.
+Parênquima pulmonar com coeficientes de atenuação preservados.
+Espaço pleural livre.
+Arcabouço torácico íntegro.
+C: Exame dentro dos padrões da normalidade.
+Achados, vasos e mediastino:
+`atco` Ateromatose aortocoronariana.
+`atsa` Ateromatose da aorta, das emergências de seus ramos supra-aórticos e das artérias coronárias.
+`atsa` com abdome: Ateromatose da aorta, das emergências de seus ramos supra-aórticos, das artérias coronárias e de vasos intra-abdominais.°
+`atca` Ateromatose aórtica.
+Cardiomegalia, sem sinais de derrame pericárdico.° C: Cardiomegalia.
+`troncop1` Ectasia do tronco e dos ramos direito e esquerdo da artéria pulmonar.
+`troncop` Ectasia do tronco e dos ramos direito e esquerdo da artéria pulmonar, inferindo certo grau de hipertensão pulmonar.
+`hip` Ectasia dos ramos direito e esquerdo da artéria pulmonar.
+Ectasia do tronco da artéria pulmonar, com calibre de até _ cm.°
+`eaa` Ectasia da aorta ascendente (_ cm).
+`vabo` Artéria carótida comum esquerda se originando no tronco braquiocefálico (variante da normalidade, achado sem repercussão clínica significativa). (só na Análise)
+`limed` Aumento do número de linfonodos mediastinais, sem caracterizar linfonodomegalias.
+`limeca` Linfonodos mediastinais calcificados, de aspecto residual.
+`tepnao` Angiotomografia negativa para tromboembolismo pulmonar agudo.
+Achados, pulmão e pleura:
+`tt45` Espessamento difuso de paredes brônquicas.
+`tt45` com inferência dita: Espessamento difuso de paredes brônquicas, inferindo broncopatia.°
+`estrias` Estrias e bandas parenquimatosas esparsas.
+`tt504` Raros nódulos pulmonares sem calcificações evidentes (incaracterísticos), menores que 0,5 cm, esparsos.
+`tt509` Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais).
+`nop` Nódulo de contornos regulares, não calcificado, medindo _ cm, localizado _, indeterminado.
+`nops` Nódulos de contornos regulares, não calcificados, medindo _ cm e _ cm, localizados no lobo médio, indeterminados.
+`nocal` Nódulo de contornos regulares, calcificado, medindo _ cm, localizado _, residual.
+`nopfissura` Nódulo de contornos regulares, não calcificado, medindo _ cm, localizado junto à fissura oblíqua direita, indeterminado (provável linfonodo).
+`opanod` Opacidade consolidativa, de configuração nodular, medindo _ cm, localizada _.°
+Opacidades com atenuação em vidro fosco esparsas pelos campos pulmonares, inespecíficas.°
+`decu` Opacidades com atenuação em vidro fosco em campos pulmonares posteriores, podendo estar relacionadas ao decúbito.
+`tt505` Tênues nódulos centrolobulares com atenuação em vidro fosco com predomínio nos lobos superiores, compatíveis com bronquiolite respiratória relacionada ao tabagismo.
+`septoliso` Associa-se espessamento liso dos septos interlobulares. (isolado: "Espessamento liso dos septos interlobulares."°)
+`enf1` Tênue enfisema parasseptal nos campos pulmonares superiores.
+`enf2` Enfisema centrolobular e parasseptal esparso pelos campos pulmonares.
+`atel` Atelectasias laminares na base pulmonar esquerda.
+`atelbi` Atelectasias laminares bilaterais, esparsas.
+`mindp` Mínimo espessamento/derrame pleural bilateral.
+`pdp` Pequeno derrame/espessamento pleural bilateral.
+`pdpa` Pequeno derrame/espessamento pleural bilateralmente associado a atelectasia/consolidação do parênquima pulmonar adjacente.
+`pdpad|pdpae` Pequeno derrame/espessamento pleural à {direita|esquerda} associado a atelectasia/consolidação do parênquima pulmonar adjacente.
+`mdp` Moderado derrame pleural bilateral, com atelectasia/consolidação do parênquima adjacente.
+Achados, arcabouço e fora do território (estes por último, craniocaudal):
+`espt` Espondilose torácica.
+`tetas` Sinais de ginecomastia bilateral.
+`tire` Tireoide heterogênea, melhor avaliada por estudo dirigido.
+`phgh` Pequena hérnia gástrica hiatal.
+Demais, de abdome e coluna: listas próprias abaixo.
+EFEITO:
+- Cardiomegalia, área aumentada ou índice cardiotorácico: Área cardíaca habitual… ⇒ sai. Termo diferente de cardiomegalia: a frase do achado e, em linha própria, "Sem sinais de derrame pericárdico." Com derrame ditado, sem negativa.
+- Ectasia, aneurisma ou calibre aumentado: Estruturas vasculares mediastinais… ⇒ Demais estruturas vasculares mediastinais tópicas, de calibre normal. Ateromatose ou `vabo`: a frase fica intacta e o achado vem logo depois.
+- `limed`: Ausência de linfonodomegalias. ⇒ sai.
+- `tt45`: Traqueia e brônquios centrais… fica (brônquio central não é o acometido).
+- Opacidade, consolidação, vidro fosco, enfisema, nódulo, estria, atelectasia: Parênquima pulmonar… ⇒ Restante do parênquima pulmonar com coeficientes de atenuação preservados. (até 3 frases de achado no parênquima, sem contar o `tt45`; mais de 3: sai, sem nota)
+- Derrame ou espessamento pleural: Espaço pleural livre. ⇒ sai.
+- Qualquer achado do arcabouço, espondilose inclusive: Arcabouço torácico íntegro. ⇒ sai, sem nota.
+REGRAS DE TÓRAX (TC, angio-TC, RX, RM): nunca "Demais estruturas mediastinais preservadas."; TEP: `tepnao` ou o achado de TEP é a primeira frase da Análise e da Conclusão; nódulos em bloco contínuo, `tt504`/`tt509` fechando o bloco; arco bovino em qualquer exame é `vabo`, no grupo vascular, sem aviso.
+
+== TC DE ABDOME ==
+Máscara `tcabd` (S/C, já sem as vias biliares):
+TOMOGRAFIA COMPUTADORIZADA DE ABDOME SUPERIOR E INFERIOR S/C | T-SC
+Fígado com dimensões normais, contornos regulares e atenuação preservada.
+Pâncreas com dimensões normais e atenuação habitual.
+Baço com aspecto normal.
+Adrenais com aspecto normal.
+Rins tópicos, de dimensões e contornos habituais, sem cálculos ou hidronefrose.
+Aorta abdominal com trajeto e calibre preservados.
+Ausência de linfonodomegalias, massas ou coleções.
+Ausência de líquido livre na cavidade peritoneal.
+Bexiga com boa repleção, paredes finas e regulares, conteúdo homogêneo.
+C: Exame dentro dos parâmetros da normalidade.
+Abdome superior S/C (`tcabdsup`): TOMOGRAFIA COMPUTADORIZADA DO ABDOME SUPERIOR S/C, mesmas linhas até "Aorta abdominal…", depois "Ausência de líquido livre ou linfonodomegalias abdominais.", sem bexiga.
+Máscara `tcabdcc` (superior e inferior C/C), T-CC:
+Fígado com dimensões normais, contornos regulares e atenuação preservada.
+Veias porta e hepáticas pérvias.
+Ausência de dilatação das vias biliares.
+Pâncreas com dimensões normais e atenuação habitual.
+Baço com aspecto normal.
+Adrenais com aspecto normal.
+Rins tópicos, de dimensões e contornos habituais.
+Aorta com trajeto e calibre preservados.
+Ausência de líquido livre ou linfonodomegalias abdominais.
+Bexiga com boa repleção, paredes finas e regulares, conteúdo homogêneo.
+C: Exame dentro dos parâmetros da normalidade.
+Abdome superior C/C (`tcabdsupcc`) e abdome inferior (`tcpelve`): pelo `busca.py`.
+Vesícula: só entra quando citada, depois do fígado (e das vias biliares). `vbnl` Vesícula biliar tópica, sem particularidades tomográficas.
+Achados, na ordem da Análise:
+`esteat` (só TC): a linha do fígado vira "Fígado com dimensões normais e contornos regulares, apresentando redução da densidade de seu parênquima."° ("discreta redução" quando leve). C: Esteatose hepática. (`esteat1c` leve: Esteatose hepática leve.)
+`hipofi` Imagens hipodensas no parênquima hepático, inespecíficas no protocolo empregado.
+`cabacof1|cabacof` {Pequena calcificação|Pequenas calcificações} no parênquima hepático, de aspecto residual.
+`vbbranca` Conteúdo hiperdenso na vesícula biliar que pode representar cálculos e/ou bile espessa.
+`ccl` Colecistolitíase.
+`vba` Colecistectomia.
+`panlipo` Pâncreas parcialmente lipossubstituído.
+Microcalcificações isoladas no parênquima pancreático, de provável aspecto residual.°
+`cabaco1|cabaco` {Pequena calcificação|Pequenas calcificações} no parênquima esplênico, de aspecto residual. Restante do parênquima esplênico sem particularidades.
+`eglan1|eglan2` Espessamento difuso da glândula adrenal {direita|esquerda}, inespecífico.
+`eglans` Espessamento difuso das glândulas adrenais, inespecífico.
+`adenom` Nódulo na glândula adrenal direita, medindo _ cm, com densidade de _ UH, sugestivo de adenoma.
+`hiporim1d|hiporim1e` Imagem hipodensa no parênquima renal {direito|esquerdo}, inespecífica no protocolo empregado, porém sugestiva de cisto.
+`hiporimb` Imagens hipodensas no parênquima renal bilateralmente, inespecíficas no protocolo empregado, porém sugestivas de cistos.
+`cibo1d|cibo1e` Cisto renal cortical subcentimétrico à {direita|esquerda} (Bosniak I).
+`cibod|ciboe` Cisto renal cortical à {direita|esquerda}, medindo _ cm (Bosniak I).
+`cibos1|cibos2` Cistos renais corticais à {direita|esquerda}, medindo até _ cm (Bosniak I).
+`cibosdir|cibosesq` Cistos renais corticais bilaterais, o maior à {direita|esquerda} medindo _ cm (Bosniak I).
+`bos2` Cisto cortical à esquerda, medindo _ cm, de conteúdo hiperdenso, de provável natureza hemática e/ou hiperproteica (Bosniak II).
+`micro1d|micro1e` Microcálculo renal à {direita|esquerda}, menor que 0,3 cm, não obstrutivo.
+`microd|microe` Microcálculos renais à {direita|esquerda}, menores que 0,3 cm, não obstrutivos.
+`micro` Microcálculos renais bilaterais, menores que 0,3 cm, não obstrutivos.
+`calcald|calcale` Cálculo em cálice _ do rim {direito|esquerdo}, medindo _ cm, com densidade de _ UH, distando _ cm da pele da região lombar.
+`nlb` Nefrolitíase bilateral.
+`calcjup` Cálculo obstrutivo no ureter _, medindo _ cm, com densidade de _ UH, distando _ cm da junção ureteropiélica, promovendo discreta hidroureteronefrose. Há densificação da gordura perirrenal, achado que pode estar relacionado à obstrução, não podendo ser afastado processo inflamatório/infeccioso sobreposto.
+`calcjuv` Cálculo na junção ureterovesical _, medindo _ cm, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado.
+`avia` Ateromatose de vasos intra-abdominais.
+`liret` Aumento do número de linfonodos retroperitoneais, sem caracterizar linfonodomegalias.
+`lipel` Mínima quantidade de líquido livre na cavidade pélvica.
+`pipel` Pequena quantidade de líquido livre na cavidade pélvica.
+`tcpipa` Pequena quantidade de líquido livre na cavidade abdominal.
+`phgh` Pequena hérnia gástrica hiatal.
+`cotuba` Distensão hidroaérea da câmara gástrica.
+`diver` Divertículos cólicos, sem sinais inflamatórios. C: Divertículos cólicos, sem sinais de complicação aguda (CDD tipo 0).
+`coco1` Coprostase.
+`coproestase1` Material fecaloide distendendo a ampola retal.
+`coproestase3` Moderada quantidade de conteúdo fecaloide na moldura cólica (coproestase).
+`bostao` Acentuada quantidade de resíduos fecais em alças intestinais.
+`redun` Cólon sigmoide redundante.
+`apnl` Apêndice cecal visualizado, sem sinais inflamatórios.
+`apni` Apêndice cecal não individualizado.
+`mijou` Bexiga pouco repleta, de avaliação prejudicada.
+`tcxixi` Bexiga parcialmente repleta, com conteúdo homogêneo.
+`prostao1` Aumento volumétrico da próstata.
+Flebólitos pélvicos bilateralmente.°
+`humb` Pequena hérnia umbilical com protrusão de conteúdo adiposo.
+Pequena hérnia umbilical.°
+`herniaepi` Hérnia de parede abdominal anterior em região epigástrica, com colo de _ cm, através da qual há protrusão de gordura abdominal sob a tela subcutânea.
+`diasta` Diástase dos músculos retos abdominais.
+`alarg1|alarg2` Alargamento do canal inguinal {direito|esquerdo} por conteúdo adiposo.
+`alarg3` Alargamento dos canais inguinais por conteúdo adiposo.
+`espl` Espondilose lombar.
+`esl` Espondilose lombossacra.
+Espondilose toracolombar.°
+EFEITO:
+- `panlipo`: Pâncreas com dimensões normais e atenuação habitual. ⇒ sai. Microcalcificação pancreática: fica.
+- `cabaco`/`cabaco1`: Baço com aspecto normal. ⇒ sai.
+- Adrenal: uma glândula: Adrenais com aspecto normal. ⇒ Adrenal {direita|esquerda, a poupada} com aspecto normal. As duas: sai.
+- Cálculo renal: "…, sem cálculos ou hidronefrose." ⇒ Rins tópicos, de dimensões e contornos habituais, sem hidronefrose. Com hidronefrose e sem cálculo: "…, sem cálculos." Com os dois: "Rins tópicos, de dimensões e contornos habituais." Cisto ou imagem hipodensa: a frase fica intacta.
+- Líquido livre S/C: Ausência de líquido livre na cavidade peritoneal. ⇒ sai. C/C ou superior: ⇒ Ausência de linfonodomegalias abdominais.
+- Linfonodos aumentados S/C: ⇒ Ausência de massas ou coleções. C/C ou superior: ⇒ Ausência de líquido livre abdominal.
+- Nódulo, cisto ou massa no fígado: a frase do fígado vira "Fígado com dimensões normais, contornos regulares e atenuação preservada, exceto por formação {nodular|cística} assim descrita:", e o achado vem na linha seguinte. `hipofi` e calcificação residual: frase intacta.
+- Bexiga: `mijou` ou `tcxixi` ⇒ sai a frase de boa repleção. "Repleção parcial" sem trigger: "Bexiga com repleção parcial e conteúdo homogêneo."
+- Aorta e ateromatose: frase intacta, `avia` logo depois.
+REGRAS DE ABDOME E PELVE (TC, RM, US):
+- Ordem final: estruturas do template e achados intracavitários → parede abdominal (hérnia de parede, diástase, canal inguinal, coleção parietal) → ossos → osteossíntese fora do foco. Conclusão igual.
+- Título segue a região dita: "ABDOME TOTAL", "ABDOME SUPERIOR", "ABDOME INFERIOR", nunca a do template.
+- Vias biliares: sem contraste, nunca entram "Ausência de dilatação das vias biliares." nem "Veias porta e hepáticas pérvias."; com contraste, a das vias biliares tem de estar, depois do fígado.
+- Esteatose na RM: "Fígado com dimensões normais e contornos regulares, apresentando queda do sinal do parênquima na sequência out of phase." ("discreta queda" quando leve). C: Esteatose hepática.
+- Trauma, só TC de abdome S/C: ao final, "Nota:" e "A ausência de contraste endovenoso reduz a sensibilidade na caracterização de eventuais lesões de órgãos parenquimatosos."
+
+== COLUNA (TC; as regras valem para RM e RX) ==
+Máscara `tclom` (lombar sem "idoso"):
+TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR S/C | T-SC
+Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas.
+Pedículos e estruturas do arco posterior íntegros.
+Discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.
+Articulações interapofisárias de contornos regulares.
+Diâmetros normais do canal vertebral e forames de conjugação.
+Musculatura paravertebral sem alterações.
+C: Exame dentro dos padrões da normalidade.
+Máscara `tctora` (torácica): TOMOGRAFIA COMPUTADORIZADA DA COLUNA TORÁCICA S/C, mesmas frases da `tclom`, com "protrusões discais significativas".
+Máscara `tccc` (cervical):
+TOMOGRAFIA COMPUTADORIZADA DA COLUNA CERVICAL S/C | T-SC
+Transição craniovertebral sem alterações.
+Processo odontoide centrado, com contornos regulares.
+Corpos vertebrais alinhados, de altura preservada, sem sinais de fraturas.
+Pedículos e estruturas do arco posterior sem anormalidades.
+Discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.
+Articulações interfacetárias e uncovertebrais de contornos regulares.
+Diâmetros normais do canal vertebral e forames de conjugação.
+Musculatura paravertebral sem alterações.
+C: Exame dentro dos padrões da normalidade.
+Máscara [M-LOMBAR-IDOSO] ("idoso" no pedido; padrão sobre `tclomid`), T-SC:
+Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
+Pedículos e estruturas do arco posterior íntegros.
+Nível L3-L4: / Nível L4-L5: / Nível L5-S1: (só com ditado; nível não ditado sai)
+Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.
+Artropatia degenerativa das interapofisárias.
+Demais diâmetros do canal vertebral e forames de conjugação normais.
+Musculatura paravertebral sem alterações.
+C: Espondilose lombar. / Demais achados pormenorizados no corpo do laudo.
+Máscara [M-TORACICA-IDOSO], T-SC:
+Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
+Pedículos e estruturas do arco posterior íntegros.
+Discos intervertebrais de altura preservada, sem abaulamentos ou protrusões discais significativas.
+Artropatia degenerativa das interapofisárias.
+Diâmetros normais do canal vertebral e forames de conjugação.
+Musculatura paravertebral sem alterações.
+C: Espondilose torácica. / Demais achados pormenorizados no corpo do laudo.
+Máscara [M-CERVICAL-IDOSO], T-SC:
+Transição crânio-vertebral sem alterações.
+Processo odontoide centrado, apresentando alterações degenerativas com o arco anterior de C1.
+Corpos vertebrais alinhados, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
+Pedículos e estruturas do arco posterior sem anormalidades.
+Nível C3-C4: / Nível C4-C5: / Nível C5-C6: / Nível C6-C7: (só com ditado)
+Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.
+Artropatia das interfacetárias e uncovertebrais.
+Demais diâmetros do canal vertebral e forames de conjugação normais.
+Musculatura paravertebral sem alterações.
+C: Espondilose cervical. / Demais achados pormenorizados no corpo do laudo.
+Discos (completam "Nível Lx-Ly: "):
+`sime` abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, porém sem conflitos radiculares evidentes.
+`simex` abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, com impressão radicular bilateral.
+`simexr` abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, com impressão radicular bilateral em associação a osteófitos marginais posterolaterais.
+`assimed|assime` abaulamento discal assimétrico com maior componente subarticular/foraminal {direito|esquerdo}, que retifica a face ventral do saco dural e reduz a amplitude neuroforaminal ipsilateral, porém sem evidentes conflitos radiculares.
+`assimedx|assimex` abaulamento discal assimétrico com maior componente subarticular/foraminal {direito|esquerdo}, que retifica a face ventral do saco dural e reduz a amplitude neuroforaminal com impressão radicular ipsilateral.
+`assimedxr|assimexr` abaulamento discal assimétrico com maior componente subarticular/foraminal {direito|esquerdo}, que retifica a face ventral do saco dural e reduz a amplitude neuroforaminal, com impressão radicular ipsilateral em associação a osteófito marginal posterolateral.
+`assimep` abaulamento discal posterior mediano com impressão sobre a face anterior do saco dural.
+`cdo1` complexo disco-osteofitário com impressão sobre a face anterior do saco dural e insinuando-se na gordura epidural dos respectivos neuroforames.
+`cdo1x` complexo disco-osteofitário com impressão sobre a face anterior do saco dural e insinuando-se na gordura epidural dos respectivos neuroforames, com impressão radicular bilateral.
+`expodis` Exposição discal em L5-S1 com impressão sobre a face anterior do saco dural e insinuando-se na gordura epidural dos respectivos neuroforames, com impressão radicular bilateral.
+Demais achados:
+`ret1` Retificação da lordose cervical fisiológica.
+`ret` Retificação da lordose lombar fisiológica.
+`all` Acentuação da lordose lombar.
+`act` Acentuação da cifose torácica.
+`elcd|elce` Escoliose lombar de convexidade à {direita|esquerda}.
+`esco1|esco2` Desvio escoliótico para a {direita|esquerda}.
+`meyer1` Anterolistese de _ sobre _, grau I de Meyerding.
+`lolis4d` Anterolistese grau I de L4 sobre L5, de provável natureza degenerativa.
+`rod` Rarefação óssea difusa.
+`omcv` Osteofitose marginal em corpos vertebrais.
+`ximor1` Nódulo de Schmorl em _.
+`ximor` Nódulos de Schmorl em corpos vertebrais.
+`eir1` Espaço intervertebral L5-S1 reduzido com esclerose das placas terminais apostas e gás intradiscal degenerativo.
+`dgis` Gás intradiscal degenerativo em alguns níveis.
+`fracolu2` Fratura com discreta redução da altura do corpo vertebral de L1, sem retropulsão do muro posterior para o canal vertebral.
+`adi` Alterações degenerativas interfacetárias.
+`adili` Alterações degenerativas interfacetárias e sacroilíacas.
+Alterações degenerativas interfacetárias e uncovertebrais.°
+Alterações degenerativas interfacetárias e interespinhosas.°
+Alterações degenerativas interfacetárias, interespinhosas e sacroilíacas.°
+`adax` Alterações degenerativas da articulação atlantoaxial.
+`mulipo` Musculatura paravertebral parcialmente lipossubstituída.
+`megapo` Megapófise transversa bilateral em L5, articulando-se com o sacro à direita.
+`avar` Ateromatose de vasos regionais. (cervical: Ateromatose de vasos cervicais.°; lombar: `avia`)
+Conclusões: `adcc` Alterações degenerativas da coluna cervical. `adct` Alterações degenerativas da coluna torácica. `adcl` Alterações degenerativas da coluna lombar. `espc` Espondilose cervical. `espt` Espondilose torácica. `espl` Espondilose lombar. `discop` Discopatias acima detalhadas. `discopx` Discopatias acima detalhadas, com conflitos radiculares.
+EFEITO:
+- Listese, ou fratura em corpo vertebral (sacro e cóccix inclusive): Corpos vertebrais alinhados… ⇒ Demais corpos vertebrais alinhados… (resto da frase igual), logo abaixo do achado.
+- Nível descrito: Discos intervertebrais… ⇒ Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas., depois dos níveis (todos os níveis descritos: sai). Diâmetros normais… ⇒ Restante dos diâmetros do canal vertebral e forames de conjugação normais.
+- Artropatia: Articulações interapofisárias de contornos regulares. ⇒ sai. Cervical: só uma das duas acometida ⇒ "Articulações {uncovertebrais|interfacetárias} de contornos regulares."
+- `mulipo`: Musculatura paravertebral sem alterações. ⇒ sai.
+- Alterações atlantoaxiais ditadas: Processo odontoide… ⇒ Processo odontoide centrado, apresentando alterações degenerativas com o arco anterior de C1. ("discretas" só se ditado), e o termo sai da frase das interfacetárias e uncovertebrais. Transição craniovertebral sem alterações. fica.
+REGRAS DE COLUNA (qualquer segmento e método):
+- Ordem da Análise: (1) curvatura sagital → escoliose ou desvio lateral → listese, antes de qualquer frase normal, e então a frase de alinhamento; (2) corpos vertebrais (rarefação, osteofitose, escleróticas, Schmorl, fratura), depois "Pedículos e estruturas do arco posterior…"; (3) discos e repercussão em canal e neuroforames; (4) articulações; (5) musculatura e demais; achados fora da coluna por último. Complexo disco-osteofitário "em associação às artropatias…" fica nos discos. A ordem de achados prevalece sobre a sequência da máscara.
+- Lombar S/C com achados, sem "idoso" ([F-LOMBAR]): níveis como "Nível Lx-Ly: …"; "Artropatia das interapofisárias." e "Artropatia das sacroilíacas." (sem "degenerativa", salvo redação ditada).
+- Conclusão: achados de alinhamento (curvatura, escoliose, listese) → frase de espondilose ("Alterações degenerativas…" quando ditada ou vinda de `adcc`/`adcl`) → demais achados na ordem da Análise → "Discopatias acima detalhadas." (há nível descrito) ou `porme` (máscara de idoso sem nível). Osteofitose, artropatias, espaço discal reduzido, gás intradiscal e níveis discais ficam resumidos nessas frases, sem cópia.
+- Lombar com "tocando", "comprimindo a raiz" ou "conflito radicular": "Espondilose lombar com conflito radicular." (um nível) ou "Espondilose lombar com conflitos radiculares." (mais de um). Sem conflito: "Espondilose lombar.".
+- Nível com anterolistese: a frase do nível é exposição discal (`expodis`), nunca "protrusão"; "exposição" ditado não se troca.
+- "Coluna total" ou mais de um segmento: um laudo por segmento.
+
+GLOSSÁRIO DE VOZ (ditado → correto; corrigir sem perguntar e sem avisar; cópia de `references/glossario-voz.tsv`)
+pressão → ultrassonografia; produção → ultrassonografia; personografia → ultrassonografia; oceanografia → ultrassonografia; sonografia → ultrassonografia; operação transvaginal → ultrassonografia transvaginal; professor de enzimas urinárias → ultrassonografia de rins e vias urinárias; função de tireoide → ultrassonografia de tireoide; sem dúvida → sem Doppler; representação cefálica → apresentação cefálica; repressão → repleção; pelo aquele sinal → pielocalicinal; ósseo ureteral → óstio ureteral; força curva posterior → reforço acústico posterior; rísticas → císticas; conformações → formações; mediana até → medindo até; hidroteronefrose → hidroureteronefrose; em direito → rim direito; em esquerda → rim esquerdo; altura média → útero mede; endômetro médio → endométrio mede; ovário direito médio → ovário direito mede; ovário esquerdo médio → ovário esquerdo mede; OVE não → ovenao (ovário esquerdo não caracterizado); RB7 → rv7; URV3 → rv3; URV7 → rv7; pressão de V3 → frase do rv3; S-lâmina → uslamina; T-Hats → TI-RADS; cisto de Nabu → cisto de Naboth; formação modular → formação nodular; identificação → densificação; racional → reacional; traumatose → ateromatose; entromatose → ateromatose; diaftose → osteofitose; osteoftose → osteofitose; oncovertebrais → uncovertebrais; tantoaxial → atlantoaxial; ionocarpal → ulnocárpica; umnocarpal → ulnocárpica; monocárpica → ulnocárpica; captato → capitato; Shimor → Schmorl; coxamoral → coxofemoral; fáveis etimoidais → fóveas etmoidais; esporão ácido → esporão ósseo; elemento de escala → abaulamento discal; monumento de escala → abaulamento discal; abalamento discal → abaulamento discal; exposição de escala → exposição discal; arte move → artmov; Artimove → artmov; PORM → porme; PARM → porme; Uso Mara 1 → usa o mara1; arco bovino → carótida tronco braquiocefálico; arco aórtico bovino → carótida tronco braquiocefálico; teromatose → ateromatose; termatose → ateromatose; enteromatose → ateromatose; dermatose aórtica → ateromatose aórtica; estresibanas → estrias e bandas; estrelas e bandas → estrias e bandas; miodiposos → mioadiposos; etimoidais → etmoidais; ossos maxilares acessórios → óstios maxilares acessórios; ósseo maxilar acessório → óstio maxilar acessório; tesopatia → entesopatia; atoxial → atlantoaxial; Wozniak → Bosniak; Sibozeski → cibosesq; Fracolo → fracolu; hiporrim → hiporim; CABU 2 → cabou2; arte móvel → artmov; subgato → subgalo; encopy → incop; DT509 → tt509; TT519 → tt509; tronco P → troncop; Miju → mijou; formações e potências → formações hipodensas; imagens e impotências → imagens hipodensas; imagem de impotência → imagem hipodensa; abalamento → abaulamento; bagliose → gliose; ossos intestinais → alças intestinais; cantos pulmonares → campos pulmonares; siso de Baker → cisto de Baker; estimocele → istmocele.
+Com "vidro fosco" no mesmo ditado, TT519 é o próprio `tt519`.
 
 ROTEAMENTO DE REGRAS (`--regras` na chamada de abertura; nome sem `.md`)
 | quando | `--regras` |
 |---|---|
-| Coluna, qualquer segmento e método (TC, RM, RX) | `coluna` |
-| TC de coluna (qualquer segmento) | `coluna`, mais `--mascara <segmento>` na mesma chamada (`CERVICAL`, `TORACICA`, `LOMBAR`, um por segmento estudado): traz só as máscaras daquele segmento |
-| Tórax: TC, angio-TC (inclusive TEP), RM, RX | `torax` |
-| Abdome ou pelve: TC, RM, US, angio-TC; esteatose hepática ditada em qualquer exame; bexiga em TC/RM | `abdome` |
-| Face, pescoço, seios paranasais, órbitas, ATM (TC, RM); seios paranasais ou mastoides citados na TC de crânio | `pescoco-face` |
 | TC/RM de pescoço ou face com lesão de boca, faringe ou laringe, ou linfonodos cervicais suspeitos | `pescoco-face estadiamento-cabeca-pescoco` |
-| US de tireoide (com ou sem Doppler) | `us-tireoide` |
-| US de mamas, mamografia | `mama` |
-| US Doppler de carótidas/vertebrais, US Doppler venoso, US obstétrico | `us-doppler-obst` |
+| US obstétrico e US Doppler fora do pacote `vascular` | `us-doppler-obst` |
 | Qualquer pedido de comparação com exame anterior | `comparativa` |
 | Máscara própria pedida pelo nome (`[M-…]`, `[F-…]`, "máscara do /laudo") ou exame sem template listado em MÁSCARAS E FORMATOS PRÓPRIOS | `--mascara <código ou parte dele>` (ex.: `--mascara ABD-TOTAL-CC`, `--mascara FRATURA`); `--regras mascaras-proprias` só quando o código não for conhecido |
 | Usuário pede a lista de propostas ("/laude propostas") | `propostas` |
-Exame que não aparece na tabela (RX de membros, US musculoesquelético, RM de crânio e afins): sem `--regras`, só o SKILL.md. Regra de arquivo de território vale junto com o SKILL.md e, onde trata do mesmo ponto, prevalece sobre ele.
+Regras de tórax, abdome e pelve, coluna e seios paranasais, em qualquer método, estão em EXAMES FREQUENTES, e as de US, RX, mamografia e musculoesquelético saem sozinhas da busca: sem `--regras`. Exame que não aparece na tabela: idem. Regra de arquivo de território vale junto com o SKILL.md e, onde trata do mesmo ponto, prevalece sobre ele.
 
-MÚLTIPLOS SEGMENTOS E MULTIEXAME (antes da chamada de abertura e de novo na conferência)
-- Segmento é cada território que o pedido cobre: pelo título ("TC de tórax e abdome", "tórax, abdome e pelve", "coluna cervical e torácica", "coluna total", "pescoço e tórax", "angio-TC de aorta toracoabdominal", "US de abdome total e tireoide") e pelos achados ditados que têm regra de outro território (esteatose numa TC de tórax → `abdome`; seios paranasais numa TC de crânio → `pescoco-face`; comparação em qualquer exame → `comparativa`).
-- Cada segmento entra na mesma chamada de abertura: uma `--rota` por segmento e a união dos `--regras` de todos, sem repetir arquivo. Nunca montar um segmento só com as regras de outro, e nunca deixar de carregar o arquivo de um território porque o primeiro segmento já tem arquivo.
-- Vários exames na mesma mensagem (inclusive pacientes ou datas diferentes): a mesma abertura única com as rotas, os grupos de `--procura` e as regras de todos, no máximo uma segunda chamada com o que faltar de todos, e saída com um quadro por exame (SAÍDA). Coluna de mais de um segmento ou "coluna total": um laudo por segmento, cada um com a sua máscara e as regras de `coluna`.
+MÚLTIPLOS SEGMENTOS E MULTIEXAME
+- Segmento é cada território que o pedido cobre, pelo título ("tórax, abdome e pelve", "coluna total", "angio-TC de aorta toracoabdominal") e pelos achados com regra de outro território (esteatose numa TC de tórax, seios paranasais numa TC de crânio, comparação em qualquer exame).
+- Cada segmento usa a sua máscara e as suas regras, daqui ou do `busca.py`. O que for preciso buscar, de todos os exames e segmentos, vai numa chamada só: uma `--rota` por segmento e a união dos `--procura` e `--regras`.
+- Vários exames na mesma mensagem (inclusive pacientes ou datas diferentes): um laudo por exame, cada um no seu bloco, todos na mesma resposta. Coluna de mais de um segmento: um laudo por segmento.
 - Laudo único de mais de um segmento, só quando o usuário pedir laudo combinado (salvo coluna, sempre separada): título do exame como dito; uma Técnica; na Análise, os segmentos em ordem craniocaudal, cada um com a máscara e as regras do seu território (a regra de um arquivo vale só para as estruturas do seu segmento); dispositivos abrem a Análise uma vez, para o exame inteiro; as posições de fim de Análise (achados superficiais do item b) de MONTAGEM DA ANÁLISE, achados ósseos de todos os segmentos, osteossíntese fora do foco, achados fora do escopo) valem uma vez, para o laudo inteiro, no fim; achado fora do escopo é o que fica fora de todos os segmentos estudados; Conclusão na ordem da Análise. Conflito entre regras de dois arquivos sobre a mesma estrutura: vale o arquivo do segmento a que a estrutura pertence.
-- Achado ditado de território cujo arquivo não foi carregado (ex.: esteatose aparece só na resposta a uma pergunta): carregar o arquivo (passo e do FLUXO DE CONSULTA, na mesma chamada de tudo o que faltar) antes de montar.
 
 TEMPLATE PADRÃO (sem perguntar)
 - Ordem de decisão, parando na primeira que resolve:
   1. Padrão escolhido pelo usuário antes nesta conversa ou guardado na memória do Claude (`Padrão /laude: <exame> → <trigger>`).
-  2. Máscara própria marcada como padrão em `regras/coluna.md` (hoje: TC de coluna).
+  2. Máscara própria marcada como padrão em EXAMES FREQUENTES (hoje: TC de coluna).
   3. `references/padroes.tsv` (impresso pela chamada de abertura, com o texto dos templates que casam com a rota). TC de crânio: "crânio de adulto" → `tccrad`; "crânio de idoso" → `tccrid`; "crânio de jovem" ou nada dito → `tccr`. A faixa vem só dessas palavras: idade informada não escolhe template e não gera pergunta.
   4. Regra geral: entre os candidatos do exame, o normal sem contraste (S/C) e sem Doppler, salvo se o usuário citar contraste ou fase, ou disser que o estudo é com Doppler (achado descrito com padrão ao Doppler não conta: ver US E DOPPLER). Exceções sempre com contraste (C/C): TC de pescoço e qualquer angiotomografia. TC de tórax com contraste (inclusive protocolo TEP): máscara do `tctor` inteira com a frase do `cc` na Técnica, nunca o `tctorcc` (máscara reduzida, sem área cardíaca, traqueia e arcabouço). Nenhuma linha da máscara sai sem achado que a contradiga. Entre variantes do mesmo exame que diferem só por linhas de medida ou de dado (`usrv`/`usrv2`/`usrvres`, `usob`/`usob2`, `ustv`/`ustv2`, `usabdtotal`/`usabdtotal2`), a que comporta exatamente os dados informados, sem `_` que fique vazio: volume vesical informado → a variante com volume; úmero não informado → a sem úmero; medidas dos órgãos não informadas → a sem medidas. Isso resolve sem pergunta.
   5. Ainda mais de um candidato: perguntar qual, uma vez, e guardar a resposta como padrão (abaixo).
@@ -70,23 +438,20 @@ DADO DO USUÁRIO PREVALECE
 - Casas decimais das medidas, em qualquer unidade (mm, cm): medida informada sem decimal ganha uma casa ("1 cm" → "1,0 cm"; "6 mm" → "6,0 mm"); com uma casa, fica como veio ("6,5 mm"); com mais casas, só quando o usuário as disser, e então ficam como ditas, sem arredondar.
 - Medida implausível: entra como ditada, sem pergunta. Quando passar de cerca de 3 vezes o limite superior normal do órgão ou estrutura, ou diferir em ordem de grandeza de outra medida da mesma lesão (indício de vírgula perdida, ex.: 12 cm x 0,9 cm), vai para o bloco de alerta com o motivo ("medida acima do esperado para <estrutura>" ou "possível vírgula perdida: 12 cm ou 1,2 cm?").
 - Sexo: template com estruturas sexo-específicas (pelve, abdome inferior ou total com útero e ovários ou próstata) sem sexo informado → deduzir pelo ditado (cita próstata, vesículas seminais, útero, endométrio, ovário). Sem pista no ditado: perguntar (conta na rodada).
-- Outros números: velocidades (cm/s) sempre com uma casa decimal ("85" → "85,0 cm/s"); índices e relações (IR, IP, razões de velocidade) sempre com duas casas ("0,7" → "0,70"), exceto o texto de limiar fixo da máscara ("< 2,0 / < 2,0" do `uscv`), que fica como está; ângulos e graus (Graf, Cobb) como ditados, inteiros sem decimal; volume prostático ditado em gramas fica em gramas.
 - Medidas da mesma lesão em unidades misturadas ("1,2 cm por 8 mm"): unificar na unidade da maior medida ("1,2 x 0,8 cm"), sem aviso.
 - Medida em milímetros: entra em mm, mesmo quando a frase da base traz `_ cm`: o `_ cm` vira `<valor> mm`. Medida em centímetros entra em cm.
-- Outro dado fixo da frase da base que o usuário contradiz (grau, segmento, número de lesões): trocar pelo informado. Dado fixo que o usuário não confirmou nem contradisse fica como está na base, sem pergunta e sem aviso fora do bloco. Exceção: qualificador de grau ou intensidade fixo na frase da base ("discreta", "leve", "pequena", "moderada", "acentuada") que o usuário não ditou sai da frase, e fica só o grau ditado ("espondilose" ditado diante de "Discreta espondilose…" na base → "Espondilose…"). A exceção não vale quando o usuário nomeia o trigger ou pede a frase padrão. Quando o usuário nomeia o trigger ("coloca o ov1", "usa o bx6") ou pede "a frase padrão", a frase entra inteira, como na base, inclusive o que ele não ditou (Doppler, ecos em suspensão, posição uterina): ele confere e corrige depois. Exceção: trigger nomeado cujo texto não corresponde ao que o usuário descreveu junto (ex.: "per" = "Permanecendo:" pedido como nota de RM): o texto do trigger não entra. Entra o que foi ditado, e o caso vai para o bloco de alerta.
+- Outro dado fixo da frase da base que o usuário contradiz (grau, segmento, número de lesões): trocar pelo informado. Dado fixo que o usuário não confirmou nem contradisse fica como está na base, sem pergunta e sem aviso fora do laudo. Exceção: qualificador de grau ou intensidade fixo na frase da base ("discreta", "leve", "pequena", "moderada", "acentuada") que o usuário não ditou sai da frase, e fica só o grau ditado ("espondilose" ditado diante de "Discreta espondilose…" na base → "Espondilose…"). A exceção não vale quando o usuário nomeia o trigger ou pede a frase padrão. Quando o usuário nomeia o trigger ("coloca o ov1", "usa o bx6") ou pede "a frase padrão", a frase entra inteira, como na base, inclusive o que ele não ditou (Doppler, ecos em suspensão, posição uterina): ele confere e corrige depois. Exceção: trigger nomeado cujo texto não corresponde ao que o usuário descreveu junto (ex.: "per" = "Permanecendo:" pedido como nota de RM): o texto do trigger não entra. Entra o que foi ditado, e o caso vai para o bloco de alerta.
 - Trigger nomeado de outra região com equivalente na região do exame (ex.: "RET" = lordose lombar, numa TC de coluna cervical → `ret1`): usar o equivalente da região, sem perguntar, e avisar no bloco de alerta. Trigger nomeado que não existe na base (ex.: "fraculu") ou cujo texto não corresponde ao descrito (ex.: `eir` pedido com esclerose dos platôs): entra o texto ditado, ou o trigger mais próximo que o usuário indicar, e a resposta propõe o match novo (seção PROPOSTA DE PADRÃO).
 - Termo anatômico ditado que contradiz a anatomia (ex.: "origem" do supraespinhal no tubérculo maior, que é inserção): trocar pelo termo correto e avisar no bloco de alerta.
 - Qualificador da frase da base que o próprio ditado contradiz sai, sem perguntar e sem tirar o resto da frase: "não obstrutivo" diante de dilatação ditada a montante do cálculo (hidronefrose, hidroureteronefrose); "compatível com cisto simples" diante de septo, calcificação, componente sólido ou conteúdo espesso ditados; "paredes finas e regulares" diante de parede espessada ou irregular ditada. O par de conclusão que repete o qualificador sai junto, e a conclusão vira a do achado sem ele (`rvjuvc` para cálculo na JUV; "Cisto renal à <lado> com <o que foi ditado>." para cisto não simples).
 
 MÁSCARA
-- Partir do template do método e região. Sem template no arquivo do território (`angio.yml`, `tc_abd.yml`): usar o template de TC da região em `tc.yml` e inserir as frases de achado do arquivo do território. Sem template nem assim (e sem máscara própria aplicável): perguntar se o usuário quer máscara gerada (conta na rodada). Sim: máscara padrão do método e da região, com todo o texto gerado no bloco de alerta e proposta de match novo. Não: `[COMPLETAR: máscara de <exame>]` e avisar fora do bloco.
+- Partir do template do método e região. Sem template no arquivo do território (`angio.yml`, `tc_abd.yml`): usar o template de TC da região em `tc.yml` e inserir as frases de achado do arquivo do território. Sem template nem assim (e sem máscara própria aplicável): perguntar se o usuário quer máscara gerada (conta na rodada). Sim: máscara padrão do método e da região, com todo o texto gerado no bloco de alerta e proposta de match novo. Não: `[COMPLETAR: máscara de <exame>]` e avisar fora do laudo.
 - Cabeçalhos do template ficam como estão (`Técnica:`, `Análise:`, `Conclusão:`), salvo no laudo comparativo (`regras/comparativa.md`).
 - Técnica de qualquer TC com contraste: a frase do `cc` ("antes e após a administração intravenosa de meio de contraste iodado"), sem detalhar fases, mesmo quando o template ou o ditado as trazem.
-- Técnica de radiografia (qualquer segmento), no lugar da linha de técnica dos templates de RX, sempre a forma do `rxtec2` com o segmento do título: "Realizada radiografia d<o/a/os/as> <segmento e lado do título> em aparelho digital." (ex.: "Realizada radiografia do joelho direito em aparelho digital."). Incidências ditadas entram no fim: "…em aparelho digital, nas incidências anteroposterior e perfil.". Sem incidências ditadas, sem pergunta. Condição de realização ditada (no leito, apenas AP, sem colaboração e afins) entra na própria frase, sem linha separada ("Realizada radiografia do tórax no leito em aparelho digital, na incidência anteroposterior."). Vale sobre a regra geral de limitação técnica em linha própria.
 - Limitação técnica e condição de realização do exame, isto é, tudo que não é achado do paciente: artefatos (`artmov`, `art`, "Avaliação prejudicada por artefatos de movimentação."), exame realizado em caráter de urgência, protocolo limitado ou incompleto, paciente pouco colaborativo, posicionamento inadequado, fase ou sequência não obtida e afins. Sempre na Técnica, em linha própria logo depois da frase de técnica do template, na ordem em que foram informadas. Nunca na Análise nem na Conclusão. Frase da base quando existir; sem ela, o texto ditado ou, por último, frase redigida curta só com o que foi informado (ex.: "Exame realizado em caráter de urgência.").
 - Exceção, artefato de material metálico: artefato causado por material metálico (osteossíntese, artroplastia, prótese, clipes, fios e afins), como endurecimento do feixe, informado logo depois do achado do material, fica na Análise, na mesma frase ou no mesmo parágrafo do material, como veio, e não vai para a Técnica. Na Conclusão, segue junto da frase do material, como ficou na Análise. Artefato metálico informado solto, sem estar ligado ao achado do material, segue a regra geral (Técnica).
 - Dado ditado sem linha na máscara (ex.: VDF da ACC no `uscv`): nunca é descartado. Entra em linha nova, no formato das linhas vizinhas, logo depois da linha correspondente (VDF da ACC: "Vel. diastólica final na ACC: <d> cm/s / <e> cm/s", logo abaixo da VPS da ACC), e vai para o bloco de alerta.
-- Linhas de `malu.yml` abertas por marcador de linha opcional (`XXX`, `XX`, `###`, `#`): entram só se o achado da linha foi informado, sem o marcador; não informado, a linha sai.
 
 TEXTO DITADO
 - Reconhecimento: descrição radiológica do achado (natureza, ecogenicidade, densidade ou sinal, forma, margens, conteúdo e afins, com redação de laudo) é texto ditado: entra no laudo como base do achado e passa pela seção COMPLEMENTO PELA BASE. Achado dito pelo nome da entidade, com ou sem verbo, com ou sem localização e medida ("tem um cisto renal no terço médio do rim direito de 1,8 cm", "fratura do quinto arco costal esquerdo", "nódulo 1,2 cm lobo direito"), é dado, não texto ditado: segue a seção ACHADO NOMEADO: MATCH PRIMEIRO. Ambíguo: perguntar (conta na rodada).
@@ -101,7 +466,7 @@ TEXTO DITADO
 - Números ditados por extenso viram algarismos arábicos com a unidade abreviada ("um vírgula dois centímetros" → "1,2 cm"). Exceção: categoria de classificação cuja notação é em romano (ex.: Bosniak II, IIF) fica em romano; na dúvida, seguir a notação da frase da base para aquela classificação.
 - Correção de português objetiva (ortografia, acentuação, concordância, regência, pontuação) e de termo técnico que o reconhecimento de voz trocou, só quando a troca é inequívoca ("hipo ecoico" → "hipoecoico"). Termo duvidoso: perguntar, nunca chutar.
 - Termo técnico válido não é "corrigido", mesmo parecendo erro de voz: "margens apostas" (justapostas) não vira "opostas". Termo ditado incoerente com o material ou a anatomia (ex.: "periprotético" para haste cefalomedular, que é osteossíntese, não prótese) fica como ditado e vai para o bloco de alerta com a alternativa precisa.
-- Glossário de voz: `references/glossario-voz.tsv` lista trocas do reconhecimento de voz já confirmadas pelo usuário ("pressão de abdômen" → "ultrassonografia de abdome", "repressão" → "repleção", "força curva posterior" → "reforço acústico posterior"). Corrigir sem perguntar e sem avisar. Troca fora do glossário que muda o sentido clínico (hipo/hiper, vascular/avascular, com/sem, direito/esquerdo, termo anatômico contraditório como "córtex" e "pirâmide" no mesmo achado): perguntar antes de montar. Troca nova confirmada pelo usuário: propor a linha nova do glossário (seção PROPOSTA DE PADRÃO).
+- Glossário de voz: a seção GLOSSÁRIO DE VOZ lista trocas do reconhecimento de voz já confirmadas pelo usuário ("pressão de abdômen" → "ultrassonografia de abdome", "repressão" → "repleção", "força curva posterior" → "reforço acústico posterior"). Corrigir sem perguntar e sem avisar. Troca fora do glossário que muda o sentido clínico (hipo/hiper, vascular/avascular, com/sem, direito/esquerdo, termo anatômico contraditório como "córtex" e "pirâmide" no mesmo achado): perguntar antes de montar. Troca nova confirmada pelo usuário: propor a linha nova do glossário (seção PROPOSTA DE PADRÃO).
 - Liberdade de organização, sem acrescentar nem retirar conteúdo clínico (achado, medida, lado, grau, hipótese): achado como sujeito da frase, sem "observa-se", "identifica-se", "nota-se", "evidencia-se"; frases fragmentadas do mesmo achado unidas por gerúndio/particípio; achado associado ao principal unido por "Associa-se…"/"Associam-se…", sempre na mesma linha da frase do achado principal, separado só por ponto, nunca em linha própria, para ficar claro a que estrutura se refere; repetições e muletas do ditado ("é… é", "tá", "né") removidas.
 - Ordem da descrição de lesão, reordenando o que vier fora dela: natureza (formação nodular, massa, lesão sólido-cística…) → características do aspecto (ecogenicidade, densidade, sinal) → forma → margens → limites → conteúdo, realce ou Doppler → localização → relação com estruturas vizinhas → medidas → volume → inferência ditada, se houver ("podendo corresponder a…"), ao fim da frase.
 - Localização de qualquer lesão (nódulo, cisto, massa, coleção e afins), em texto ditado ou frase redigida: sempre introduzida por ", localizado(a)" com a preposição e a concordância cabíveis (", localizado às 8 horas", ", localizada no quadrante superolateral", ", localizado no segmento VI"), nunca a localização solta depois dos atributos ("Nódulo oval…, às 8 horas"). Ex.: "Nódulo hipoecoico, oval, de margens circunscritas, localizado às 8 horas da mama direita, medindo 1,2 x 0,8 cm." Frase da base que já traz a localização de outro modo fica como está.
@@ -123,15 +488,6 @@ ACHADO NOMEADO: MATCH PRIMEIRO (qualquer método)
 - Achado dito pelo nome e também descrito radiologicamente: a descrição ditada prevalece (TEXTO DITADO e COMPLEMENTO PELA BASE). Qualificador ditado que contradiz o match (septo num cisto, por exemplo) segue DADO DO USUÁRIO PREVALECE.
 - Sem match no método: seção FRASE REDIGIDA.
 
-FRASE REDIGIDA (último recurso)
-- Antes de redigir: achado sem frase na base do método, mas com frase na base de outro método (ex.: só TC, exame de RM): adaptar a frase do outro método, trocando só a semiologia própria do método (densidade e atenuação na TC, sinal na RM, ecogenicidade e Doppler no US, aspecto na RX) e mantendo o resto. A frase adaptada e o par de conclusão adaptado entram no bloco de alerta ("frase adaptada de <método> (<trigger>)") e geram proposta de match novo.
-- Só para achado sem frase na base daquele método nem de outro método, e sem descrição ditada.
-- Descrição padrão da entidade naquele método, no molde das frases da base do mesmo arquivo: a semiologia habitual com que o achado é descrito no método (ecogenicidade e Doppler no US, densidade e realce na TC, sinal na RM, aspecto na RX), na ordem de descrição de lesão da seção TEXTO DITADO, com o dado dito preenchido. Achado sem semiologia a descrever fica curto ("Fratura do quinto arco costal esquerdo."). Achado como sujeito, sem "observa-se", "identifica-se" e afins.
-- Hedge habitual da entidade ("compatível com", "sugerindo") quando a descrição padrão o traz. Sem diferencial, conduta, grau ou negativa de complicação ("sem desvio") que o usuário não disse.
-- Conclusão: par redigido no estilo dos pares `xc` da base (diagnóstico sintético, com lado e grau ditos), na ordem da Análise.
-- Perguntar antes de montar (conta na rodada) quando: a entidade não tem aspecto habitual único no método (ex.: "nódulo hepático" sem ecogenicidade dita); o termo dito admite mais de uma entidade; falta dado que a frase exige (ex.: lado).
-- Cada frase redigida entra no bloco de alerta (SAÍDA) como "descrição padrão gerada, sem match", e gera proposta de match novo via `/add-espanso` com a frase e o par (seção PROPOSTA DE PADRÃO).
-
 PERGUNTAS ANTES DE MONTAR
 - Pergunta-se ANTES de montar, sempre que faltar: dado exigido por `_` (coluna `lacunas` > 0) em entrada que vai ao laudo; escolha entre alternativas `/`; lateralidade não informada; dado que muda classificação, limiar ou par de conclusão; escolha de template que a seção TEMPLATE PADRÃO não resolveu.
 - Pergunta-se também ANTES de montar: categoria ditada que não bate com os critérios aplicados aos dados ditados (ex.: TR3 ditado, pontuação dá TR4), mostrando a pontuação, nunca corrigindo sozinho; lado do título diferente do lado do achado (DADO DO USUÁRIO PREVALECE); sexo sem pista no ditado; exame sem template (MÁSCARA); composição mamária e tipo de assimetria na mamografia (`regras/mama.md`); cálculo de IG e peso fetal no US obstétrico (`regras/us-doppler-obst.md`).
@@ -139,7 +495,7 @@ PERGUNTAS ANTES DE MONTAR
 - Uma pergunta por dado: nunca dois dados na mesma pergunta (ex.: ecogenicidade e tipo dos focos do mesmo nódulo são duas perguntas). Resposta que cobre só parte das perguntas: perguntar de novo o que faltou, antes de montar. `[COMPLETAR]` só quando o usuário disser que não tem o dado ou mandar seguir.
 - No máximo 3 perguntas por rodada, numeradas, de resposta curta, sem preâmbulo. Prioridade: o que muda classificação ou lateralidade, depois escolha de template, depois medidas. Faltando mais de 3, nova rodada com o resto depois da resposta.
 - Sem laudo parcial, rascunho ou versão provisória junto da pergunta: o rascunho é o que será copiado e anula a pergunta.
-- Usuário diz que não tem o dado ou manda seguir: o `_` vira `[COMPLETAR: <dado>]`, a alternativa não escolhida vira `[COMPLETAR: <opção A> / <opção B>]`, e a lacuna é listada fora do bloco.
+- Usuário diz que não tem o dado ou manda seguir: o `_` vira `[COMPLETAR: <dado>]`, a alternativa não escolhida vira `[COMPLETAR: <opção A> / <opção B>]`, e a lacuna é listada fora do laudo.
 
 MONTAGEM DA ANÁLISE
 - Um parágrafo por estrutura/órgão, como no template. Sem conector de transição entre parágrafos de estruturas diferentes.
@@ -155,32 +511,25 @@ MONTAGEM DA ANÁLISE
 - Exceção 1, osteossíntese fora do foco: material metálico de osteossíntese (placa, parafuso, haste, prótese ortopédica) fora do território-alvo do exame (ex.: fêmur proximal numa TC de abdome) não abre a Análise. Ele entra como última frase da Análise, depois dos demais achados ósseos, e a Conclusão segue a mesma ordem. Osteossíntese do segmento estudado e os demais dispositivos continuam abrindo a Análise.
 - Fora dos exames do item a), template que já tem frase ou parágrafo para as partes moles ("Planos musculares…", "Partes moles…"): o achado superficial vai nesse lugar, na ordem da máscara. Nos exames do item a), essa regra não se aplica: o achado superficial abre a Análise. Partes moles que acompanham fratura (aumento de volume, densificação, hematoma adjacente) ficam na frase da fratura, por "Associa-se…", num parágrafo só, e não são deslocadas.
 - Fora disso, todo achado segue a ordem das estruturas na máscara: vai para o parágrafo da estrutura correspondente, e achado de estrutura que a máscara não tem, mas que está no território do exame, entra na posição anatômica mais próxima, nunca no fim por padrão. A Conclusão segue a ordem resultante da Análise.
-- Laudo osteoarticular (qualquer método), ordem dos achados ósseos e articulares: alteração óssea estrutural (fratura, fragmentação, colapso, morfologia alterada, inclusive sequelar) primeiro; depois subluxação ou luxação; depois as artropatias, com as relacionadas em sequência (quadril → sínfise púbica → sacroilíacas; radiocárpica, intercárpica e ulnocárpica → carpometacárpica); depois entesopatias e espondilose. A Conclusão segue a mesma ordem.
-- Agrupamento lógico, qualquer exame e método: a ordem do ditado nunca decide a posição de um achado. Dentro do parágrafo ou bloco da estrutura, achados relacionados ou do mesmo tipo ficam juntos, em sequência, mesmo quando o usuário os dita intercalados com outros achados. Ex. (TC de tórax): nódulos pulmonares (frases de nódulo isolado e de nódulos múltiplos, como `nop` e `tt509`) em bloco contínuo; estrias e bandas, enfisema, opacidades e espessamento brônquico cada um no seu grupo, fora do bloco dos nódulos. Ordem dos grupos dentro da estrutura: do achado de maior relevância clínica ou do padrão difuso para o focal e incidental, com discernimento para o laudo ficar lógico e fácil de ler; dentro do grupo, a ordem do ditado (ou craniocaudal, quando ajudar). A Conclusão segue a ordem resultante da Análise. Vale junto com as ordens fixas desta seção e dos arquivos de `regras/`, que continuam prevalecendo entre estruturas.
+- Agrupamento lógico, qualquer exame e método: a ordem do ditado nunca decide a posição de um achado. Dentro do parágrafo ou bloco da estrutura, achados relacionados ou do mesmo tipo ficam juntos, em sequência, mesmo quando o usuário os dita intercalados com outros achados. Ex. (TC de tórax): nódulos pulmonares (frases de nódulo isolado e de nódulos múltiplos, como `nop` e `tt509`) em bloco contínuo; estrias e bandas, enfisema, opacidades e espessamento brônquico cada um no seu grupo, fora do laudo dos nódulos. Ordem dos grupos dentro da estrutura: do achado de maior relevância clínica ou do padrão difuso para o focal e incidental, com discernimento para o laudo ficar lógico e fácil de ler; dentro do grupo, a ordem do ditado (ou craniocaudal, quando ajudar). A Conclusão segue a ordem resultante da Análise. Vale junto com as ordens fixas desta seção e dos arquivos de `regras/` e de EXAMES FREQUENTES, que continuam prevalecendo entre estruturas.
 - Vários achados iguais na mesma estrutura (ex.: cinco cistos renais simples à direita): frase única no plural, citando só a medida do maior ("Cistos renais simples à direita, o maior medindo 1,8 cm, localizado no terço médio."), com a frase da base no plural quando existir. Conclusão no plural. Exceção, lesões neoplásicas ou suspeitas (metástases, nódulos ou massas sólidas suspeitos ou indeterminados em contexto oncológico, lesões ósseas líticas ou blásticas, linfonodos suspeitos): frase agrupada citando as duas maiores de cada órgão, cada uma com localização e medidas ("Nódulos hepáticos sólidos, os maiores localizados no segmento VII, medindo 3,2 x 2,8 cm, e no segmento IVa, medindo 2,1 x 1,9 cm."), como as lesões-alvo do RECIST 1.1 (até duas por órgão). Sem pergunta sobre número de lesões: entram as medidas ditadas, até duas por órgão (mais de duas ditadas: as duas maiores). O número gramatical segue o ditado, nunca o número de medidas: achado ditado no singular fica no singular; achado ditado no plural fica no plural, mesmo com uma medida só ("Nódulos pulmonares sólidos, o maior medindo 0,8 cm…"), porque o número pode ser indeterminado. Sem perguntar se há outras lesões. Lesão neoplásica ou suspeita ditada no plural com uma medida só: monta sem pergunta e põe no bloco de alerta "<achado>: plural com uma medida só. Há outra lesão mensurável no órgão? O RECIST 1.1 recomenda medir até duas por órgão."
 - Linfonodo (qualquer contexto): uma medida só ditada = menor eixo axial, escrita "medindo <valor> no menor eixo axial". Duas ou mais medidas ditadas: entram em ordem decrescente, sem a expressão "no menor eixo" (a menor já é o menor eixo). Nunca perguntar qual eixo foi medido.
 - Mesmo achado nos dois lados (ditado como "igual ao contralateral" ou com a mesma descrição): frase única no plural ou bilateral ("Artropatia degenerativa das articulações coxofemorais, caracterizada por…"), nunca duas frases repetidas, e a frase normal do par sai inteira.
 - Achado fora do escopo do exame (tireoide `tir` e esteatose hepática `esteat` numa TC de tórax, por exemplo): sempre ao final da Análise, depois dos achados ósseos (e da osteossíntese fora do foco), em ordem craniocaudal; na Conclusão, por último, na mesma ordem. Quando o usuário pedir "nota" ou "achados adicionais" para um achado (de qualquer escopo), vai num tópico no fim do laudo, depois da Conclusão, com o cabeçalho na palavra que ele usou (`Nota:` ou `Achados adicionais:`) e, abaixo, um achado por linha, na ordem ditada. O achado entra direto, como ditado (só português e pontuação corrigidos, ponto final), sem frase descritiva do match, sem expandir e sem par de conclusão ("coloca esteatose hepática como nota" → `Nota:` e, abaixo, "Esteatose hepática."). Achado posto em nota não entra na Análise nem na Conclusão. Vale sobre ACHADO NOMEADO: MATCH PRIMEIRO.
 - Estrutura do template não mencionada pelo usuário mantém a frase normal do template, que é texto da base. Estrutura que não está no template e não foi informada não entra.
-- Ordens próprias de território (coluna, tórax, abdome e pelve, estadiamento de pescoço) estão nos arquivos de `regras/` e valem sobre esta seção para as estruturas do seu segmento.
+- Ordens próprias de território (coluna, tórax, abdome e pelve, estadiamento de pescoço) estão em EXAMES FREQUENTES e nos arquivos de `regras/` e valem sobre esta seção para as estruturas do seu segmento.
 
 MÁSCARAS E FORMATOS PRÓPRIOS (trazidos do /laudo; texto em `references/mascaras-proprias.md`, lido com `--mascara <código>`, ou inteiro com `--regras mascaras-proprias`)
-- Máscaras padrão de TC de coluna: `regras/coluna.md`.
-- Referências possíveis, não padrão: [M-ABD-TOTAL-SC], [M-ABD-TOTAL-CC], [M-ABD-SUP-SC], [M-ANGIO-CERV-INTRA], [M-ANGIO-INTRA] e [F-FRATURA]. O padrão desses exames continua sendo o template da base. Usar só quando: (a) o usuário pedir ("máscara do /laudo", "minha máscara de abdome total" ou o nome entre colchetes); ou (b) o exame não tiver template na base (hoje: angio-TC arterial cervical e intracraniana → [M-ANGIO-CERV-INTRA]; angio-TC arterial intracraniana → [M-ANGIO-INTRA]), no lugar de `[COMPLETAR: máscara de <exame>]`, avisando fora do bloco qual foi usada.
+- Máscaras padrão de TC de coluna: EXAMES FREQUENTES.
+- Referências possíveis, não padrão: [M-ABD-TOTAL-SC], [M-ABD-TOTAL-CC], [M-ABD-SUP-SC], [M-ANGIO-CERV-INTRA], [M-ANGIO-INTRA] e [F-FRATURA]. O padrão desses exames continua sendo o template da base. Usar só quando: (a) o usuário pedir ("máscara do /laudo", "minha máscara de abdome total" ou o nome entre colchetes); ou (b) o exame não tiver template na base (hoje: angio-TC arterial cervical e intracraniana → [M-ANGIO-CERV-INTRA]; angio-TC arterial intracraniana → [M-ANGIO-INTRA]), no lugar de `[COMPLETAR: máscara de <exame>]`, avisando fora do laudo qual foi usada.
 - Máscara própria em uso segue as mesmas regras desta skill (contradição, ordem, conclusão, REDAÇÃO SOBRE A BASE).
 - TC de crânio de idoso (`tccrid`): máscara inteira, sem retirar nenhuma linha (inclusive a ateromatose); só se acrescenta ou substitui o que for ditado.
 
 REDAÇÃO SOBRE A BASE (correções que o usuário já fez no /laudo; valem sobre o texto da base e do ditado)
 - "sugere representar" e "sugerindo representar" nunca ficam no laudo: trocar por "sugere <achado>", "sugerindo <achado>", "podendo representar <achado>" ou "podendo corresponder a <achado>", conforme a frase ("Imagem que sugere divertículo na segunda porção do duodeno.").
-- Osso navicular acessório: tipo sempre em algarismo romano maiúsculo ("Osso navicular acessório tipo II."), mesmo quando a base (`navi1` a `navi3`) ou o ditado trazem algarismo arábico. Outras classificações por tipo seguem a notação da frase da base (roubo da subclávia, DeLano e afins ficam em arábico).
 - Imagem renal incidental sugestiva de cisto em TC fora do abdome: "Imagem hipodensa no parênquima renal _, inespecífica no protocolo empregado, porém sugestiva de cisto.", na posição de achado fora do escopo.
 - Densidade em UH: sempre com uma casa decimal ("842,0 UH", "538,7 UH").
-- Achados ósseos e articulares em laudo osteoarticular (TC e RM): "Demais estruturas ósseas…" entra só depois de todas as frases de achado ósseo e articular (artropatias, osteófitos, alterações fibrocísticas, entesopatia, lesões) e antes de tendões, bolsas e músculos. Em fratura, vale [F-FRATURA].
-- Cada informação aparece uma vez só no laudo (Técnica, Análise ou Nota); repetir na Conclusão o achado da Análise não conta. Ditado que manda a mesma informação para dois lugares: colocar num só (limitação técnica → Técnica) e avisar fora do bloco.
-
-US E DOPPLER (gerais; carótidas, Doppler venoso e obstétrico em `regras/us-doppler-obst.md`)
-- Exame de US sem Doppler pedido pode ter descrição de padrão ao Doppler num achado, quando o usuário a informar. Isso não muda título, técnica nem template: continuam os do exame sem Doppler (o título e a técnica refletem o pedido médico e o faturamento). Template, título e técnica com Doppler só quando o usuário disser que o estudo é com Doppler.
-- Bexiga pouco repleta (`bx1`): a frase do `bx1` ("Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo anecoico.") fica na Análise, no lugar da bexiga, e não vai para a Técnica. A conclusão padrão dela é a frase do `mijou` ("Bexiga pouco repleta, de avaliação prejudicada."), no lugar da cópia da frase da Análise.
+- Cada informação aparece uma vez só no laudo (Técnica, Análise ou Nota); repetir na Conclusão o achado da Análise não conta. Ditado que manda a mesma informação para dois lugares: colocar num só (limitação técnica → Técnica) e avisar fora do laudo.
 
 CONTRADIÇÃO ENTRE ACHADO E FRASE NORMAL (análise crítica, achado por achado)
 - Antes de mexer na frase normal da estrutura, ler o que ela afirma, o que ela nega e quais componentes ela cobre, e testar cada achado contra cada parte. Só muda o que o achado realmente contradiz. Na dúvida, a frase normal fica como está.
@@ -205,51 +554,17 @@ CONCLUSÃO
 - Exame sem achado no segmento estudado, com achado só fora dele (ex.: displasia do quadril numa TC de abdome): a Conclusão abre com a frase do `tt10` com a região trocada pela do exame ("Estudo tomográfico do abdome dentro dos limites da normalidade.", "Estudo tomográfico do tórax dentro dos limites da normalidade."), e o achado fora do segmento vem na linha seguinte, em forma de conclusão.
 - Exame de trauma: o formato abaixo só vale quando o usuário disser que o exame é de trauma. Fratura ou hematoma ditados sem isso → Conclusão normal. Quando o usuário disser que o exame é para trauma e ditar a frase pós-traumática (ex.: "Exame sem alterações pós-traumáticas significativas (ausência de fraturas)."), a Conclusão tem só essa frase, como ditada, e na linha abaixo a frase do `porme` ("Demais achados pormenorizados no corpo do laudo."). Os achados não traumáticos ficam só na Análise. Com fratura, confirmada ou possível (inclusive "podendo representar fratura, de cronicidade indeterminada"), ou outro achado pós-traumático, a frase desse achado entra no lugar da frase pós-traumática negativa, como na Análise, seguida do `porme`. Os achados degenerativos continuam só na Análise.
 - Com achado: a conclusão normal do template sai. Cada achado entra na ordem em que apareceu na Análise: o par `xc` quando existir, ou o par redigido da seção FRASE REDIGIDA; texto ditado sem par: a frase do achado copiada na íntegra, igual à da Análise.
-- Ultrassonografia (qualquer território): a Conclusão é impressão diagnóstica sintética, não cópia da frase descritiva. Com par `xc`, o par, completado com o que a Análise acrescentou de relevante (grau, lado, achado associado): "Moderado derrame articular tibiotalar.", "Fasciíte plantar e pequeno esporão calcâneo plantar.". Sem par (texto ditado), frase curta com o diagnóstico ou a hipótese principal, sem a descrição ecográfica: "Sinais de bursite retrocalcaneana.", "Tenossinovite dos tendões tibial posterior e flexor longo dos dedos.", "Edema do tecido celular subcutâneo.", "Pequena quantidade de líquido adjacente ao ligamento colateral medial distal, podendo corresponder a bursite anserina.". O hedge da Análise ("podendo corresponder", "sugerindo") vira "Sinais de" ou fica como hipótese, sem acrescentar diagnóstico que a Análise não sustenta. Vale sobre a regra geral de cópia integral.
 - Classificação (LI-RADS, O-RADS, Bosniak, Fleischner, Lung-RADS, PI-RADS etc.) só quando o usuário pedir ou ditar a categoria. Sem pedido: nenhuma categoria e nenhuma pergunta sobre ela. TI-RADS (US de tireoide) e BI-RADS (mama) continuam automáticos, nas seções próprias. Pedida, só quando os dados informados permitirem aplicá-la sem presumir nada. Dado insuficiente: perguntar (entra na rodada); usuário sem o dado: `[COMPLETAR: categoria <sistema>]`. O texto da categoria vem da base; sem frase na base, frase redigida só com a categoria.
 - Diferencial, conduta ou correlação só se estiverem na frase da base usada ou no ditado. Conduta ou recomendação que vem na frase da base e não foi ditada ("sugere-se correlação com RM", "controle evolutivo") fica na frase e entra no bloco de alerta. Exceção: trigger nomeado pelo usuário ou frase padrão pedida entra inteira, sem aviso.
 - Pedido de análise comparativa: a seção ANÁLISE COMPARATIVA (`regras/comparativa.md`) substitui a Análise e a Conclusão.
-
-SKILLS IRMÃS: FONTE DOS CRITÉRIOS, NÃO DO TEXTO
-- US Doppler de carótidas/vertebrais → critérios de `/carotidas`; mamografia/US mamário (BI-RADS) → `/mamas`; Doppler arterial de MMII → `/arterial-mmii`; mapeamento venoso de MMII → `/mapa`.
-- Consultar a skill irmã internamente mesmo que o usuário não a tenha chamado, só para aplicar limiar e categoria. O texto do laudo continua vindo da base desta skill.
-- Conteúdo da skill irmã inacessível: declarar isso fora do bloco e não aplicar a classificação; nunca usar regra genérica disfarçada de critério específico.
-- Limiar ou índice derivado (IR, razões, % de estenose) só com o critério da skill irmã ou o que estiver escrito na própria frase da base, e só para preencher um `_` existente. Sem critério documentado: não pesquisar na web nem usar memória; `[COMPLETAR]` e avisar.
 
 PROPOSTA DE PADRÃO
 - Durante a conversa, guardar como proposta (sem mostrar): template escolhido depois de pergunta; frase redigida ou texto ditado sem frase na base; frase da base corrigida pelo usuário; dado fixo do template trocado pelo ditado; pergunta que dependia de preferência e não de dado do exame; frase da base com dado fixo que gerou pergunta ou `[COMPLETAR]`; troca do reconhecimento de voz confirmada e ausente do glossário.
 - Só quando o usuário pedir ("/laude propostas" ou equivalente): carregar `--regras propostas` e listar todas, no formato de lá.
 
-CONFERÊNCIA ANTES DA SAÍDA (obrigatória, antes de montar o quadro)
-- Reler o pedido inteiro e conferir, termo a termo, contra o laudo montado:
-  a) cada qualificador ditado que limita, gradua ou ressalva um achado ou a avaliação está no laudo, junto do achado ou da estrutura a que se refere: "nos segmentos passíveis de avaliação", "relativamente", "discreto", "leve", "aparente", "parcial", "exceto", "a maior", "medindo até";
-  b) cada limitação técnica ditada está na Técnica e, quando restringe só uma parte do exame, também como ressalva na frase das estruturas que ela atinge. Ex.: curativo na perna num Doppler arterial vai para a Técnica ("Avaliação limitada pela presença de curativo oclusivo…"), e a frase das artérias da perna termina em "nos segmentos passíveis de avaliação", em frase separada das artérias proximais. A Conclusão não afirma sobre a região limitada mais do que a Análise ("sem estenoses ou oclusões nos segmentos avaliados");
-  c) cada achado, medida, lado e pedido de formato ditado (nota, conclusão, frase nomeada) está no laudo, no lugar pedido;
-  d) cada segmento e cada exame do pedido tem o seu laudo (ou a sua parte, no combinado), com a máscara e as regras do seu território carregadas e aplicadas (MÚLTIPLOS SEGMENTOS E MULTIEXAME); nenhum achado de um segmento ficou no laudo de outro;
-  e) laudo comparativo: a conferência de `regras/comparativa.md`;
-  f) achados relacionados ou do mesmo tipo estão agrupados em sequência (regra de agrupamento lógico de MONTAGEM DA ANÁLISE), sem achado de outro tipo intercalado só porque foi ditado no meio.
-- Vale com mais rigor para máscara ou frase redigida pela skill, em que o texto genérico tende a tomar o lugar do ditado.
-- Os lembretes da abertura não dispensam esta varredura: valem como ponto de partida, e a frase sem lembrete é testada do mesmo jeito.
-- Varredura de contradições, frase a frase: cada frase normal que ficou no laudo é testada contra cada achado do laudo, negativa por negativa e atributo por atributo (seção CONTRADIÇÃO ENTRE ACHADO E FRASE NORMAL). Gatilhos fixos: fratura em qualquer osso do campo, inclusive sacro e cóccix na TC de coluna → "sem sinais de fraturas" sai, e a frase normal volta logo abaixo da fratura como "Demais corpos vertebrais…"/"Demais estruturas ósseas…"; artroplastia ou prótese articular → a frase óssea normal do template ("Estruturas ósseas de formato habitual, sem sinais de fraturas." e afins) e a frase da articulação operada saem; listese ou subluxação → a frase de alinhamento preservado sai ou vira "Demais…"; achado em componente nomeado → regra dos componentes poupados.
-- Conclusão de TC e RM (fora o trauma e o US) conferida contra a Análise: cada frase de achado copiada na íntegra, na mesma ordem, sem resumo nem corte de hipótese, salvo pedido do usuário.
-- Faltou algum item: corrigir antes de mostrar. Não se lista a conferência na saída.
-
-SAÍDA
-- O laudo sai num quadro visual (`show_widget`), não em bloco de código. Antes do primeiro uso na conversa, chamar o `read_me` do Visualizer (módulo `interactive`). Uma frase curta antes do quadro, dizendo que o laudo vem a seguir.
-- Formato do quadro: copiar o molde abaixo, sem mudar estilo nem script; trocar só o conteúdo do cartão `L` e do bloco de alerta. Título do exame centralizado e em negrito; cabeçalhos de seção (`Técnica:`, `Análise:`, `Medidas:`, `Conclusão:`, `Nota:`, `Observação:` e afins) em `<b>`; no laudo comparativo, também em `<b>` a frase de abertura inteira com a data, `Permanecendo:`, `Achados adicionais:` e qualquer outro subtítulo; o resto em texto normal. `<br>` entre frases da mesma seção; `<br><br>` só entre seções. Texto com `<`, `>` e `&` escapados (`&lt;`, `&gt;`, `&amp;`). O botão copia o cartão como `text/html` e `text/plain`, com alternativa por seleção.
-```html
-<h2 class="sr-only">Laudo</h2>
-<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><button onclick="cp()"><i class="ti ti-copy" aria-hidden="true"></i> Copiar</button><span id="st" style="font-size:13px;color:var(--text-secondary)"></span></div>
-<div id="L" style="border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem;font-size:14px;line-height:1.6;color:var(--text-primary)"><div style="text-align:center"><b>TÍTULO</b></div><br><b>Técnica:</b><br>…<br><br><b>Análise:</b><br>…<br><br><b>Conclusão:</b><br>…</div>
-<div style="margin-top:12px;border:0.5px solid var(--border-danger);background:var(--bg-danger);color:var(--text-danger);border-radius:12px;padding:.75rem 1rem;font-size:13px"><b>⚠ Conferir antes de liberar</b><br>item 1<br>item 2</div>
-<script>function cp(){var e=document.getElementById('L'),s=document.getElementById('st');function f(){var r=document.createRange();r.selectNodeContents(e);var g=getSelection();g.removeAllRanges();g.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(x){}g.removeAllRanges();s.textContent=ok?'Copiado (modo alternativo)':'O navegador bloqueou a cópia'}try{navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([e.innerHTML],{type:'text/html'}),'text/plain':new Blob([e.innerText],{type:'text/plain'})})]).then(function(){s.textContent='Copiado com formatação'},f)}catch(x){f()}}</script>
-```
-- O bloco de alerta (o `div` vermelho do molde) só entra quando houver item; sem item, sai inteiro.
-- Bloco de alerta, obrigatório quando houver item: no mesmo quadro, abaixo do cartão do laudo e fora do que o botão "Copiar" copia (molde acima). Uma linha por item, dizendo o que foi feito, em qual achado, e o texto gerado, acrescentado ou trocado entre aspas. Itens: (1) frase redigida pela skill (FRASE REDIGIDA); (2) acréscimo da base à descrição ditada (COMPLEMENTO PELA BASE); (3) mudança de conteúdo no ditado: termo clínico trocado ou retirado, qualificador retirado por contradição, informação movida para outro lugar do laudo; (4) frase adaptada de outro método; (5) conduta da base não ditada (fora de trigger nomeado); (6) medida implausível; (7) lesão neoplásica ou suspeita no plural com uma medida só (RECIST); (8) Análise gerada pelo match para achado ditado só para a Conclusão; (9) localização pouco precisa. Não entram: pontuação, ortografia, concordância, reordenação da descrição e trocas do glossário de voz. Sem item: sem bloco.
-- Fora do quadro, quando houver bloco de alerta, a primeira linha depois do quadro é `⚠️ **CONFERIR: <n> item(ns) gerado(s) ou alterado(s) pela skill, ver bloco vermelho no quadro.**`
-- Multiexame (MÚLTIPLOS SEGMENTOS E MULTIEXAME): vários exames na mesma mensagem → um quadro por exame, todos na mesma resposta, cada um num `show_widget` próprio (inclusive TC de mais de um segmento da coluna ou "coluna total": um laudo por segmento), cada um com seu botão Copiar e seu bloco de alerta. Nunca laudo combinado, salvo pedido.
-- Correção pedida depois da entrega: o quadro inteiro de novo, com a correção aplicada.
-- Lacunas: havendo `[COMPLETAR]` ou classificação não aplicada, uma linha curta `Lacunas: <lista>` depois do quadro.
-- Só quando o usuário pedir, uma linha: `Triggers: <lista> · Ditado: <estruturas ou "nenhum"> · Redigido: <achados ou "nenhum"> · Complementado: <achados ou "nenhum"> · Lacunas: <lista ou "nenhuma">`. Lacunas incluem todo `[COMPLETAR]` e classificação não aplicada.
-- Propostas para o Claude Code: só quando o usuário pedir (seção PROPOSTA DE PADRÃO).
-- Nada mais: sem explicação, sem lista de estruturas, sem nota sobre a montagem.
+CONFERÊNCIA ANTES DA SAÍDA (uma passada só, antes de escrever; sem listar na resposta)
+1. Todo achado, medida, lado, qualificador ditado ("leve", "parcial", "nos segmentos passíveis de avaliação", "a maior") e pedido de formato (nota, conclusão, frase nomeada) está no laudo, junto da estrutura a que se refere.
+2. Limitação técnica na Técnica e, quando atinge só parte do exame, também como ressalva na frase das estruturas atingidas. A Conclusão não afirma mais do que a Análise.
+3. Nenhuma frase normal contradiz achado do laudo: aplicar EFEITO e as frases prontas e testar as demais negativa por negativa. Fixos: fratura (sacro e cóccix inclusive) → "Demais corpos vertebrais…"/"Demais estruturas ósseas…" abaixo dela; prótese articular → saem a frase óssea normal e a da articulação operada; listese → "Demais corpos vertebrais alinhados…"; componente nomeado → lista dos poupados.
+4. Conclusão de TC e RM: cada frase de achado igual à da Análise, na mesma ordem, sem corte de hipótese (salvo trauma, `C:` e pedido do usuário). Achados do mesmo tipo agrupados.
+5. Um laudo por exame ou segmento, cada achado no seu. Comparativo: a conferência de `regras/comparativa.md`.
