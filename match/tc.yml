@@ -2887,6 +2887,66 @@ matches:
     replace: "Alterações pós-operatórias de cirurgia endoscópica nasossinusal."
     word: true
 
+  - trigger: "caldwellluc"
+    label: "Pós-operatório nasossinusal: Caldwell-Luc"
+    replace: "Seio maxilar _ (direito; esquerdo) com falha óssea na parede anterior, relacionada a acesso pela fossa canina (Caldwell-Luc), paredes espessadas e esclerosadas, _ (sem; ou com) redução volumétrica."
+    word: true
+
+  - trigger: "maxilectomiamedial"
+    label: "Pós-operatório nasossinusal: maxilectomia medial"
+    replace: "Ressecção da parede medial do seio maxilar _ (direito; esquerdo), _ (com; ou sem) ressecção da concha nasal inferior, com ampla comunicação entre o seio e a cavidade nasal, compatível com maxilectomia medial."
+    word: true
+
+  - trigger: "draf2b"
+    label: "Pós-operatório nasossinusal: sinusotomia frontal Draf IIb"
+    replace: "Ressecção do assoalho do seio frontal _ (direito; esquerdo) entre a lâmina papirácea e o septo nasal, compatível com sinusotomia frontal Draf IIb, _ (pérvia; ou obliterada)."
+    word: true
+
+  - trigger: "draf3"
+    label: "Pós-operatório nasossinusal: sinusotomia frontal Draf III (Lothrop modificada)"
+    replace: "Ressecção do assoalho dos seios frontais, do septo intersinusal frontal e da porção superior do septo nasal, com abertura frontal comum _ (pérvia; ou obliterada), compatível com sinusotomia frontal Draf III (Lothrop modificada)."
+    word: true
+
+  - trigger: "ostioseparado"
+    label: "Pós-operatório nasossinusal: antrostomia sem continuidade com o óstio natural"
+    replace: "Antrostomia maxilar _ (direita; esquerda) sem continuidade com o óstio natural, permanecendo dois orifícios de drenagem separados, achado que pode favorecer recirculação de muco."
+    word: true
+
+  - trigger: "septoplastia1"
+    label: "Pós-operatório nasossinusal: septoplastia"
+    replace: "Septo nasal retificado, com ressecção parcial de seu componente _ (cartilaginoso; ósseo; cartilaginoso e ósseo), relacionada a septoplastia."
+    word: true
+
+  - trigger: "perfuracaoseptal"
+    label: "Pós-operatório nasossinusal: perfuração septal"
+    replace: "Falha no septo nasal _ (cartilaginoso; ósseo; cartilaginoso e ósseo), medindo _ cm, compatível com perfuração septal."
+    word: true
+
+  - trigger: "turbinectomia1"
+    label: "Pós-operatório nasossinusal: turbinectomia"
+    replace: "Ressecção _ (parcial; total) da concha nasal _ (inferior; média) _ (direita; esquerda; bilateralmente)."
+    word: true
+
+  - trigger: "dacriocisto"
+    label: "Pós-operatório nasossinusal: dacriocistorrinostomia"
+    replace: "Falha óssea na fossa lacrimal _ (direita; esquerda), com comunicação entre o saco lacrimal e a cavidade nasal, compatível com dacriocistorrinostomia."
+    word: true
+
+  - trigger: "postransesfenoidal"
+    label: "Pós-operatório nasossinusal: acesso transesfenoidal"
+    replace: "Esfenoidotomia ampla, com ressecção do septo intersinusal esfenoidal e falha óssea no assoalho selar, _ (sem; ou com) material de reconstrução _ (com atenuação de gordura; com atenuação de partes moles) no seio esfenoidal e na sela túrcica, relacionadas a acesso transesfenoidal."
+    word: true
+
+  - trigger: "papiraceapos"
+    label: "Pós-operatório nasossinusal: falha da lâmina papirácea em área operada"
+    replace: "Falha da lâmina papirácea _ (direita; esquerda) em área operada, _ (sem; ou com) herniação de gordura orbitária, _ (sem; ou com) hematoma orbitário."
+    word: true
+
+  - trigger: "tamponasal"
+    label: "Pós-operatório nasossinusal: tamponamento nasal"
+    replace: "Material de tamponamento _ (na cavidade nasal direita; na cavidade nasal esquerda; nas cavidades nasais), _ (sem; ou com) lâminas de silicone junto ao septo nasal."
+    word: true
+
   - trigger: "cistpoli"
     label: "Cisto de retenção/pólipo (template genérico)"
     replace: "Imagem arredondada com densidade de partes moles, sugerindo cisto de retenção ou pólipo, localizada"
@@ -3194,6 +3254,246 @@ matches:
   - trigger: "deiscenciacanal"
     label: "TC de ossos temporais: deiscência do canal semicircular superior"
     replace: "Ausência de cobertura óssea no teto do canal semicircular superior à _, em extensão de _ cm, nas reformatações nos planos de Pöschl e Stenvers, caracterizando deiscência do canal semicircular superior."
+    word: true
+
+  - trigger: "mastoidecoalescente"
+    label: "TC de ossos temporais: otomastoidite coalescente"
+    replace: "Material com atenuação de partes moles preenchendo a caixa timpânica e as células da mastoide _ (direita; esquerda), com reabsorção dos septos intercelulares e coalescência das células, compatível com otomastoidite coalescente."
+    word: true
+
+  - trigger: "abscessosubperiosteo"
+    label: "TC de ossos temporais: abscesso subperiosteal retroauricular"
+    replace: "Coleção com realce periférico na região retroauricular _ (direita; esquerda), subperiosteal, medindo _ cm, _ (sem; ou com) falha da cortical lateral da mastoide subjacente, compatível com abscesso subperiosteal."
+    word: true
+
+  - trigger: "apicitepetrosa"
+    label: "TC de ossos temporais: apicite petrosa"
+    replace: "Material com atenuação de partes moles no ápice petroso _ (direito; esquerdo) pneumatizado, com erosão das trabéculas e da cortical, em continuidade com a otomastoidite ipsilateral, podendo corresponder a apicite petrosa."
+    word: true
+
+  - trigger: "trombosesigmoide"
+    label: "TC de ossos temporais: trombose do seio sigmoide (otogênica)"
+    replace: "Falha de enchimento no seio sigmoide _ (direito; esquerdo), adjacente à mastoide acometida, _ (restrita ao seio sigmoide; estendendo-se ao seio transverso; estendendo-se ao bulbo e à veia jugular interna), compatível com trombose venosa dural."
+    word: true
+
+  - trigger: "labirintiteossificante"
+    label: "TC de ossos temporais: labirintite ossificante"
+    replace: "Hiperatenuação óssea obliterando parcialmente o lúmen _ (do giro basal da cóclea; dos canais semicirculares; da cóclea e dos canais semicirculares) à _ (direita; esquerda), sugerindo labirintite ossificante."
+    word: true
+
+  - trigger: "otitenecrotizante"
+    label: "TC de ossos temporais: otite externa necrotizante"
+    replace: "Espessamento das partes moles do conduto auditivo externo _ (direito; esquerdo), com erosão da cortical óssea do conduto e densificação dos planos adiposos infratemporais, _ (sem; ou com) extensão à articulação temporomandibular, à ponta da mastoide e ao ápice petroso. Admite-se inicialmente a hipótese de otite externa necrotizante. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de neoplasia do conduto auditivo externo."
+    word: true
+
+  - trigger: "colesteatoma2"
+    label: "TC de ossos temporais: colesteatoma da pars tensa"
+    replace: "Material com atenuação de partes moles no recesso do facial e no seio timpânico à _ (direita; esquerda), medial à cadeia ossicular, _ (sem erosão ossicular; com erosão do ramo longo da bigorna; com erosão da supraestrutura do estribo), sugerindo colesteatoma da pars tensa."
+    word: true
+
+  - trigger: "colesteatomamural"
+    label: "TC de ossos temporais: colesteatoma mural (automastoidectomia)"
+    replace: "Cavidade ampla e aerada no ático e no antro mastóideo _ (direitos; esquerdos), de contornos lisos e remodelados, sem conteúdo, podendo corresponder a colesteatoma mural (automastoidectomia)."
+    word: true
+
+  - trigger: "erosaoossicular"
+    label: "TC de ossos temporais: erosão ossicular"
+    replace: "Erosão _ (do ramo longo da bigorna; do processo lenticular da bigorna; da supraestrutura do estribo; do cabo do martelo) à _ (direita; esquerda)."
+    word: true
+
+  - trigger: "timpanosclerose1"
+    label: "TC de ossos temporais: timpanosclerose"
+    replace: "Focos de calcificação _ (na membrana timpânica; na membrana timpânica e na caixa timpânica) _ (direita; esquerda), _ (sem; ou com) envolvimento da cadeia ossicular, sugerindo timpanosclerose."
+    word: true
+
+  - trigger: "timpanoretraido"
+    label: "TC de ossos temporais: membrana timpânica retraída"
+    replace: "Membrana timpânica _ (direita; esquerda) retraída, em contato com _ (a cadeia ossicular; o promontório coclear)."
+    word: true
+
+  - trigger: "fistulalabirinto"
+    label: "TC de ossos temporais: fístula labiríntica (canal semicircular lateral)"
+    replace: "Erosão da cápsula óssea do canal semicircular lateral _ (direito; esquerdo), em contato com o material da caixa timpânica, podendo corresponder a fístula labiríntica."
+    word: true
+
+  - trigger: "facialdeiscente"
+    label: "TC de ossos temporais: deiscência do canal do nervo facial (segmento timpânico)"
+    replace: "Ausência de cobertura óssea do segmento timpânico do canal do nervo facial _ (direito; esquerdo), _ (sem; ou com) contato com o material da caixa timpânica, podendo corresponder a deiscência do canal."
+    word: true
+
+  - trigger: "tegmefalha"
+    label: "TC de ossos temporais: falha óssea no tegme (meningocele/meningoencefalocele?)"
+    replace: "Falha óssea no tegme _ (timpânico; mastóideo) _ (direito; esquerdo), _ (sem; ou com) material com atenuação de partes moles herniado para a _ (caixa timpânica; mastoide), podendo corresponder a meningocele ou meningoencefalocele."
+    word: true
+
+  - trigger: "glomustimpanico"
+    label: "TC de ossos temporais: paraganglioma timpânico"
+    replace: "Formação com atenuação de partes moles sobre o promontório coclear _ (direito; esquerdo), medindo _ cm, com assoalho da caixa timpânica e parede óssea do bulbo jugular íntegros, podendo corresponder a paraganglioma timpânico."
+    word: true
+
+  - trigger: "exostoseconduto"
+    label: "TC de ossos temporais: exostoses do conduto auditivo externo"
+    replace: "Exostoses ósseas de base larga nas paredes do conduto auditivo externo _ (direito; esquerdo; bilateralmente), _ (sem; ou com) redução acentuada da luz."
+    word: true
+
+  - trigger: "osteomaconduto"
+    label: "TC de ossos temporais: osteoma do conduto auditivo externo"
+    replace: "Formação óssea pediculada no conduto auditivo externo _ (direito; esquerdo), medindo _ cm, compatível com osteoma."
+    word: true
+
+  - trigger: "colesteatomaconduto"
+    label: "TC de ossos temporais: colesteatoma do conduto auditivo externo"
+    replace: "Material com atenuação de partes moles no conduto auditivo externo _ (direito; esquerdo), com erosão da parede óssea _ (inferior; posterior) e fragmentos ósseos de permeio, sugerindo colesteatoma do conduto auditivo externo, não podendo ser afastada queratose obturante."
+    word: true
+
+  - trigger: "apiceliquido"
+    label: "TC de ossos temporais: líquido retido no ápice petroso"
+    replace: "Material com atenuação de líquido no ápice petroso _ (direito; esquerdo) pneumatizado, sem expansão ou erosão das trabéculas ósseas, podendo corresponder a líquido retido em células do ápice petroso."
+    word: true
+
+  - trigger: "apiceassimetrico"
+    label: "TC de ossos temporais: pneumatização assimétrica dos ápices petrosos"
+    replace: "Pneumatização assimétrica dos ápices petrosos, presente apenas à _ (direita; esquerda), variação anatômica."
+    word: true
+
+  - trigger: "granulomacolesterol"
+    label: "TC de ossos temporais: granuloma de colesterol do ápice petroso"
+    replace: "Lesão expansiva no ápice petroso _ (direito; esquerdo), de contornos regulares, com afilamento e remodelamento da cortical, medindo _ cm, podendo corresponder a granuloma de colesterol. Os diagnósticos diferenciais incluem mucocele e colesteatoma do ápice petroso, entre outros."
+    word: true
+
+  - trigger: "bulboalto"
+    label: "TC de ossos temporais: bulbo jugular alto"
+    replace: "Bulbo jugular _ (direito; esquerdo) alto, com cúpula alcançando o nível _ (do giro basal da cóclea; do conduto auditivo interno)."
+    word: true
+
+  - trigger: "bulbodeiscente"
+    label: "TC de ossos temporais: bulbo jugular deiscente"
+    replace: "Deiscência da parede óssea entre o bulbo jugular _ (direito; esquerdo) e a caixa timpânica, com protrusão do bulbo para o hipotímpano."
+    word: true
+
+  - trigger: "bulbodiverticulo"
+    label: "TC de ossos temporais: divertículo do bulbo jugular"
+    replace: "Divertículo do bulbo jugular _ (direito; esquerdo), projetando-se superiormente no osso temporal."
+    word: true
+
+  - trigger: "sigmoidedeiscente"
+    label: "TC de ossos temporais: deiscência do sulco do seio sigmoide"
+    replace: "Deiscência da parede óssea do sulco do seio sigmoide _ (direito; esquerdo), em contato com as células da mastoide."
+    word: true
+
+  - trigger: "sigmoideanterior"
+    label: "TC de ossos temporais: seio sigmoide anteriorizado"
+    replace: "Seio sigmoide _ (direito; esquerdo) anteriorizado, próximo à parede posterior do conduto auditivo externo."
+    word: true
+
+  - trigger: "tegmebaixo"
+    label: "TC de ossos temporais: tegme mastóideo baixo"
+    replace: "Tegme mastóideo _ (direito; esquerdo) baixo, próximo ao nível do teto do conduto auditivo externo."
+    word: true
+
+  - trigger: "carotidaaberrante"
+    label: "TC de ossos temporais: artéria carótida interna aberrante"
+    replace: "Estrutura tubular cruzando a caixa timpânica _ (direita; esquerda) sobre o promontório coclear, em continuidade com o canal carotídeo horizontal, com ausência do segmento vertical do canal carotídeo e alargamento do canalículo timpânico inferior, compatível com trajeto aberrante da artéria carótida interna."
+    word: true
+
+  - trigger: "estapedicapersistente"
+    label: "TC de ossos temporais: artéria estapédica persistente"
+    replace: "Ausência do forame espinhoso _ (direito; esquerdo) e alargamento do segmento timpânico anterior do canal do nervo facial, sugerindo artéria estapédica persistente."
+    word: true
+
+  - trigger: "fxtemporal1"
+    label: "TC de ossos temporais: fratura do temporal que poupa a cápsula ótica"
+    replace: "Fratura do osso temporal _ (direito; esquerdo) que poupa a cápsula ótica, com traço estendendo-se _ (à mastoide; ao conduto auditivo externo; à caixa timpânica; ao tegme)."
+    word: true
+
+  - trigger: "fxtemporal2"
+    label: "TC de ossos temporais: fratura do temporal que acomete a cápsula ótica"
+    replace: "Fratura do osso temporal _ (direito; esquerdo) que acomete a cápsula ótica, com traço atravessando _ (a cóclea; o vestíbulo; os canais semicirculares)."
+    word: true
+
+  - trigger: "fxfacial"
+    label: "TC de ossos temporais: fratura acometendo o canal do nervo facial"
+    replace: "Traço de fratura acometendo o canal do nervo facial _ (direito; esquerdo) no segmento _ (labiríntico; da fossa do gânglio geniculado; timpânico; mastóideo)."
+    word: true
+
+  - trigger: "fxcarotideo"
+    label: "TC de ossos temporais: fratura atravessando o canal carotídeo"
+    replace: "Traço de fratura atravessando o canal carotídeo _ (direito; esquerdo)."
+    word: true
+
+  - trigger: "luxacaoossicular"
+    label: "TC de ossos temporais: luxação ossicular"
+    replace: "Luxação _ (incudomaleolar; incudoestapédica; estapediovestibular; da bigorna, deslocada de sua posição habitual) à _ (direita; esquerda)."
+    word: true
+
+  - trigger: "gaslabirinto"
+    label: "TC de ossos temporais: pneumolabirinto"
+    replace: "Foco gasoso _ (no vestíbulo; na cóclea; no canal semicircular) _ (direito; esquerdo), compatível com pneumolabirinto, podendo indicar fístula perilinfática."
+    word: true
+
+  - trigger: "hemotimpano1"
+    label: "TC de ossos temporais: hemotímpano"
+    replace: "Material com atenuação de partes moles preenchendo a caixa timpânica e as células da mastoide _ (direitas; esquerdas), podendo corresponder a conteúdo hemático."
+    word: true
+
+  - trigger: "mastoidectomia1"
+    label: "TC de ossos temporais: mastoidectomia canal wall up"
+    replace: "Mastoidectomia _ (direita; esquerda) com preservação da parede posterior do conduto auditivo externo (canal wall up), com cavidade _ (aerada; parcialmente preenchida por material com atenuação de partes moles; preenchida por material com atenuação de partes moles)."
+    word: true
+
+  - trigger: "mastoidectomia2"
+    label: "TC de ossos temporais: mastoidectomia canal wall down"
+    replace: "Mastoidectomia _ (direita; esquerda) com remoção da parede posterior do conduto auditivo externo (canal wall down), formando cavidade comum com o conduto, _ (aerada; parcialmente preenchida por material com atenuação de partes moles; preenchida por material com atenuação de partes moles)."
+    word: true
+
+  - trigger: "mastoidectomia3"
+    label: "TC de ossos temporais: mastoidectomia com obliteração da cavidade"
+    replace: "Mastoidectomia _ (direita; esquerda) com obliteração da cavidade por material _ (com atenuação de partes moles; com atenuação de gordura; hiperatenuante granular)."
+    word: true
+
+  - trigger: "cavidadematerial"
+    label: "TC de ossos temporais: material na cavidade de mastoidectomia (inespecífico)"
+    replace: "Material com atenuação de partes moles na cavidade operatória _ (direita; esquerda), _ (sem; ou com) erosão óssea, inespecífico à tomografia computadorizada, podendo corresponder a tecido de granulação, fibrose, secreção ou colesteatoma residual ou recidivado."
+    word: true
+
+  - trigger: "ossiculoplastia1"
+    label: "TC de ossos temporais: prótese ossicular parcial (PORP)"
+    replace: "Prótese ossicular parcial _ (direita; esquerda) interposta entre a membrana timpânica e a cabeça do estribo, em posição habitual."
+    word: true
+
+  - trigger: "ossiculoplastia2"
+    label: "TC de ossos temporais: prótese ossicular total (TORP)"
+    replace: "Prótese ossicular total _ (direita; esquerda) interposta entre a membrana timpânica e a platina do estribo, em posição habitual."
+    word: true
+
+  - trigger: "ossiculoplastia3"
+    label: "TC de ossos temporais: prótese ossicular deslocada"
+    replace: "Prótese ossicular _ (direita; esquerda) deslocada, sem contato com _ (a membrana timpânica; a cabeça do estribo; a platina do estribo)."
+    word: true
+
+  - trigger: "estapedotomia1"
+    label: "TC de ossos temporais: prótese de estapedotomia em posição habitual"
+    replace: "Prótese de estapedotomia _ (direita; esquerda), com alça no ramo longo da bigorna e pistão na janela oval, em posição habitual."
+    word: true
+
+  - trigger: "estapedotomia2"
+    label: "TC de ossos temporais: pistão de estapedotomia profundo no vestíbulo"
+    replace: "Pistão da prótese de estapedotomia _ (direita; esquerda) projetando-se no vestíbulo além da metade de sua largura."
+    word: true
+
+  - trigger: "estapedotomia3"
+    label: "TC de ossos temporais: pistão de estapedotomia fora da janela oval"
+    replace: "Pistão da prótese de estapedotomia _ (direita; esquerda) deslocado, fora da janela oval."
+    word: true
+
+  - trigger: "implantecoclear1"
+    label: "TC de ossos temporais: implante coclear em posição habitual"
+    replace: "Implante coclear _ (direito; esquerdo), com feixe de eletrodos inserido pela _ (janela redonda; cocleostomia) no giro basal, estendendo-se até _ (o giro basal; o giro médio; o giro apical), sem dobramento ou eletrodos extracocleares."
+    word: true
+
+  - trigger: "implantecoclear2"
+    label: "TC de ossos temporais: implante coclear com eletrodos mal posicionados"
+    replace: "Feixe de eletrodos do implante coclear _ (direito; esquerdo) com _ (dobramento da extremidade distal; eletrodos proximais fora da cóclea; trajeto fora da cóclea)."
     word: true
 
   # ==========================================================================
