@@ -2350,6 +2350,65 @@ matches:
       Grau 3 por volta da 39ª semana, Placenta com calcificação da placa basal à coriônica.
     word: true
 
+  - trigger: "usmorf2t"
+    label: "Obstétrica, morfológica de 2º trimestre — normal"
+    replace: |-
+      ULTRASSONOGRAFIA OBSTÉTRICA MORFOLÓGICA DE 2º TRIMESTRE
+
+      Técnica:
+      Exame realizado com transdutor convexo multifrequencial, por via transabdominal, em tempo real, com modo B.
+
+      Análise:
+      Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
+      O feto apresenta movimentação ativa e batimentos cardíacos. Frequência cardíaca em torno de _ batimentos por minuto (bpm).
+
+      Biometria fetal:
+      Diâmetro biparietal medindo _ cm.
+      Circunferência cefálica medindo _ cm.
+      Circunferência abdominal medindo _ cm.
+      Comprimento femoral fetal medindo _ cm.
+      Comprimento tibial fetal medindo _ cm.
+      Comprimento fibular fetal medindo _ cm.
+      Comprimento umeral fetal medindo _ cm.
+      Comprimento radial fetal medindo _ cm.
+      Comprimento ulnar fetal medindo _ cm.
+      Diâmetro transverso do cerebelo medindo _ cm.
+      Cisterna magna medindo _ cm (normal de 0,2 a 1,0 cm).
+      Átrio do ventrículo lateral medindo _ cm (normal abaixo de 1,0 cm).
+      Diâmetro interorbitário externo medindo _ cm.
+      Diâmetro interorbitário interno medindo _ cm.
+      Osso nasal medindo _ cm.
+      Peso fetal estimado (Hadlock): _ gramas (variação de +/- 15%). Percentil _ para a idade gestacional.
+
+      Morfologia fetal:
+      Calota craniana de dimensões e forma normais, sem solução de continuidade aparente. Estruturas intracranianas de aspecto habitual, sem dilatação ventricular. Órbitas simétricas, perfil facial habitual e lábio superior íntegro. Região cervical sem formações expansivas. Coluna vertebral alinhada, sem sinais de disrafismo. Pulmões e diafragma de aspecto habitual. Coração com eixo à esquerda, ritmo regular, quatro câmaras proporcionais e vias de saída de aspecto habitual. Estômago tópico, à esquerda, e alças intestinais de aspecto habitual. Parede abdominal anterior íntegra. Rins e bexiga de aspecto habitual. Membros superiores e inferiores presentes, com mãos e pés de posição habitual.
+
+      Cordão umbilical com inserção fetal e placentária preservadas, contendo duas artérias e uma veia.
+
+      Placenta de inserção _, não se estendendo até o segmento inferior do útero. Grau _ de maturidade (Grannum).
+
+      Líquido amniótico com aspecto e quantidade normais (ILA = _ / Maior bolsão vertical _ cm).
+
+      Conclusão:
+      Gestação tópica, única, correspondendo a _ semanas e _ dias, de acordo com a ultrassonografia prévia.
+      Feto crescendo no percentil _ para a idade gestacional.
+      Morfologia fetal sem alterações detectáveis ao método para a fase da gestação.
+
+      Obs.: A ultrassonografia morfológica de 2º trimestre tem como finalidade o estudo da anatomia fetal, além da biometria fetal e da avaliação da placenta e do líquido amniótico. Um exame normal não exclui todas as malformações, e parte delas só se manifesta mais tarde. Não substitui a ecocardiografia fetal, quando indicada.
+
+
+      < ou = 8s + 6d - erro de 5 dias: (erro de +/- 5 dias)
+      9sem até 15sem + 6d - erro 7 dias: (erro de +/- 7 dias)
+      16sem até 21sem + 6d - erro 10 dias: (erro de +/- 10 dias)
+      22sem até 27sem + 6d - erro 14 dias: (erro de +/- 14 dias)
+      > ou = 28sem - 21d - erro 21 dias: (erro de +/- 21 dias)
+
+      Grau 0 até à 18ª semana, Placenta homogênea e sem calcificação.
+      Grau 1 entre a 18ª e 29ª semana, Placenta com pequenas calcificações intraplacentárias.
+      Grau 2 entre a 30ª e 38ª semana, Placenta com calcificações na placa basal.
+      Grau 3 por volta da 39ª semana, Placenta com calcificação da placa basal à coriônica.
+    word: true
+
   - trigger: "usrestos"
     label: "Cavidade uterina: restos ovulares/coágulos (achado descritivo)"
     replace: Material heterogêneo, sem fluxo ao estudo Doppler, na transição do corpo e colo uterino, medindo _ cm, com volume de _ cm³, podendo corresponder a restos ovulares e/ou coágulos.

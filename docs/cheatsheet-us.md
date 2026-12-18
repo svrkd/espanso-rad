@@ -367,6 +367,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usob2 | Obstétrica — normal, com medidas e valores de referência |
 | usobd | Obstétrica com Doppler — normal |
 | usobd2 | Obstétrica com Doppler — normal, com medidas e valores de referência |
+| usmorf2t | Obstétrica, morfológica de 2º trimestre — normal |
 | usrestos | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
 | usrestosc | Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos... |
 | ob1 | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
