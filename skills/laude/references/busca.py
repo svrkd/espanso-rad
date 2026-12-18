@@ -697,7 +697,7 @@ def frequentes(nomes, mod="us"):
         if par and par in textos and tipos.get(t) != "conclusão":
             c = " C: " + " / ".join(x for x in textos[par].strip().splitlines() if x.strip())
         elif t == "bx1":
-            c = " C: " + textos["mijou"].strip()
+            c = " C: " + textos["mijou1"].strip()
         print(f"`{t}` {txt}{c}")
 
     for n in nomes:
