@@ -2267,7 +2267,7 @@ matches:
 
       Placenta de inserção _, não se estendendo até o segmento inferior do útero. Grau _ de maturidade (Grannum).
 
-      Líquido amniótico com aspecto e quantidade normais (ILA = _ cm / Maior bolsão vertical _ cm).
+      Líquido amniótico com aspecto e quantidade normais (índice de líquido amniótico = _ cm / Maior bolsão vertical _ cm).
 
       Doppler obstétrico:
       As artérias cerebrais médias apresentam fluxo de padrão habitual para a fase da gestação, com:
@@ -2387,7 +2387,7 @@ matches:
 
       Placenta de inserção _, não se estendendo até o segmento inferior do útero. Grau _ de maturidade (Grannum).
 
-      Líquido amniótico com aspecto e quantidade normais (ILA = _ cm / Maior bolsão vertical _ cm).
+      Líquido amniótico com aspecto e quantidade normais (índice de líquido amniótico = _ cm / Maior bolsão vertical _ cm).
 
       Conclusão:
       Gestação tópica, única, correspondendo a _ semanas e _ dias, de acordo com a ultrassonografia prévia.
@@ -2570,7 +2570,7 @@ matches:
     word: true
 
   - trigger: "polidramnio"
-    label: "Obstétrica: polidrâmnio, MBV ≥ 8 cm ou ILA ≥ 24 cm (achado descritivo)"
+    label: "Obstétrica: polidrâmnio, MBV ≥ 8 cm ou índice de líquido amniótico ≥ 24 cm (achado descritivo)"
     replace: "Líquido amniótico em quantidade aumentada, com maior bolsão vertical de _ cm (polidrâmnio a partir de 8 cm) e índice de líquido amniótico de _ cm (polidrâmnio a partir de 24 cm)."
     word: true
 
@@ -3017,7 +3017,7 @@ matches:
 
   - trigger: "ob30"
     label: "Obstétrica — Tórax: CPAM microcística (achado descritivo) — CVR > 1,6: risco de hidropisia"
-    replace: Massa ecogênica de aspecto sólido no pulmão _, sem cistos identificáveis ao exame, que promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (ILA = _).
+    replace: Massa ecogênica de aspecto sólido no pulmão _, sem cistos identificáveis ao exame, que promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (índice de líquido amniótico = _ cm).
     word: true
 
   - trigger: "ob30c"
@@ -3027,7 +3027,7 @@ matches:
 
   - trigger: "ob31"
     label: "Obstétrica — Tórax: CPAM macrocística à esquerda (achado descritivo) — CVR > 1,6: risco de hidropisia"
-    replace: Massa heterogênea no pulmão esquerdo, caracterizada por formação sólido-cística, com componente sólido ecogênico e cistos de permeio, medindo o maior cerca de _ x _ cm. A massa promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (ILA = _).
+    replace: Massa heterogênea no pulmão esquerdo, caracterizada por formação sólido-cística, com componente sólido ecogênico e cistos de permeio, medindo o maior cerca de _ x _ cm. A massa promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (índice de líquido amniótico = _ cm).
     word: true
 
   - trigger: "ob31c"
@@ -3037,7 +3037,7 @@ matches:
 
   - trigger: "ob32"
     label: "Obstétrica — Tórax: CPAM macrocística à direita (achado descritivo) — CVR > 1,6: risco de hidropisia"
-    replace: Massa heterogênea no pulmão direito, caracterizada por formação sólido-cística, com componente sólido ecogênico e cistos de permeio, medindo o maior cerca de _ x _ cm. A massa promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (ILA = _).
+    replace: Massa heterogênea no pulmão direito, caracterizada por formação sólido-cística, com componente sólido ecogênico e cistos de permeio, medindo o maior cerca de _ x _ cm. A massa promove desvio do mediastino e do eixo cardíaco e mede em sua totalidade _ x _ x _ cm (comprimento x altura x largura), com volume de _ cm³. A relação entre o volume da lesão e a circunferência cefálica (CVR) é de _. Ao mapeamento com Doppler colorido, não são observados vasos provenientes da circulação sistêmica (aorta) que irrigam esta massa. Não são observados derrames cavitários nem edema de pele e tecido subcutâneo. A quantidade de líquido amniótico é normal/aumentada (índice de líquido amniótico = _ cm).
     word: true
 
   - trigger: "ob32c"

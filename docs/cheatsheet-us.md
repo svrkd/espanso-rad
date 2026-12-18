@@ -400,7 +400,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | anemiafetalc | Obstétrica (Doppler): suspeita de anemia fetal, critério de Mari (conclusão) |
 | oligoamnio | Obstétrica: oligoâmnio, maior bolsão vertical < 2 cm (achado descritivo) |
 | oligoamnioc | Obstétrica: oligoâmnio (conclusão) |
-| polidramnio | Obstétrica: polidrâmnio, MBV ≥ 8 cm ou ILA ≥ 24 cm (achado descritivo) |
+| polidramnio | Obstétrica: polidrâmnio, MBV ≥ 8 cm ou índice de líquido amniótico ≥ 24 cm (achado descritivo) |
 | polidramnioc | Obstétrica: polidrâmnio (conclusão) |
 | placentabaixa | Obstétrica: placenta de inserção baixa, borda < 2 cm do OCI (achado descritivo) |
 | placentabaixac | Obstétrica: placenta de inserção baixa (conclusão) |
