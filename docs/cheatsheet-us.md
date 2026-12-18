@@ -367,6 +367,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usob2 | Obstétrica — normal, com medidas e valores de referência |
 | usobd | Obstétrica com Doppler — normal |
 | usobd2 | Obstétrica com Doppler — normal, com medidas e valores de referência |
+| usmorf2t | Obstétrica, morfológica de 2º trimestre — normal |
 | usrestos | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
 | usrestosc | Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos... |
 | ob1 | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
@@ -399,7 +400,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | anemiafetalc | Obstétrica (Doppler): suspeita de anemia fetal, critério de Mari (conclusão) |
 | oligoamnio | Obstétrica: oligoâmnio, maior bolsão vertical < 2 cm (achado descritivo) |
 | oligoamnioc | Obstétrica: oligoâmnio (conclusão) |
-| polidramnio | Obstétrica: polidrâmnio, MBV ≥ 8 cm ou ILA ≥ 24 cm (achado descritivo) |
+| polidramnio | Obstétrica: polidrâmnio, MBV ≥ 8 cm ou índice de líquido amniótico ≥ 24 cm (achado descritivo) |
 | polidramnioc | Obstétrica: polidrâmnio (conclusão) |
 | placentabaixa | Obstétrica: placenta de inserção baixa, borda < 2 cm do OCI (achado descritivo) |
 | placentabaixac | Obstétrica: placenta de inserção baixa (conclusão) |

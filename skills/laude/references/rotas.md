@@ -146,7 +146,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 91 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 79 | 6 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
-| US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 64 | 5 |
+| US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 64 | 6 |
 | US | Abdome / Pelve | OBSTÉTRICA — SNC FETAL | `us__obstetrica-snc-fetal` | 44 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — FACE E PESCOÇO FETAL | `us__obstetrica-snc-fetal` | 4 | 0 |
 | US | Abdome / Pelve | OBSTÉTRICA — TÓRAX FETAL | `us__obstetrica-snc-fetal` | 12 | 0 |
@@ -173,4 +173,4 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Vascular | VASCULAR — DOPPLER DO ABDOME SUPERIOR (PORTAL, HEPÁTICO, ESPLÊNICO, MESENTÉRICO) | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 47 | 0 |
 | US | Vascular | VASCULAR — AORTA ABDOMINAL | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 22 | 1 |
 | US | Gerais / Diversos | FRASES AUXILIARES / CURINGAS (USO TRANSVERSAL) | `us__frases-auxiliares-curingas-uso-transversal` | 16 | 0 |
-| US | Templates completos | templates de us.yml | `us__templates` | 62 | 62 |
+| US | Templates completos | templates de us.yml | `us__templates` | 63 | 63 |

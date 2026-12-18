@@ -308,7 +308,7 @@ MODELOS = [
     (("usrv", "usrv2", "usrvres"), "rins e vias urinárias"), (("usenxertorenal",), "enxerto renal c/ Doppler"), (("usprostata",), "próstata"),
     (("uspelvica", "uspelvica2"), "pélvica"), (("ustv", "ustv2"), "transvaginal"),
     (("usbolsa",), "bolsa escrotal"), (("usbolsad", "usbolsad2"), "bolsa escrotal c/ Doppler"),
-    (("usob", "usob2"), "obstétrica"), (("usobd", "usobd2"), "obstétrica c/ Doppler"), (("usob1t",), "obstétrica 1ºT"),
+    (("usob", "usob2"), "obstétrica"), (("usobd", "usobd2"), "obstétrica c/ Doppler"), (("usob1t",), "obstétrica 1ºT"), (("usmorf2t",), "morfológica 2ºT"),
     (("usmamas",), "mamas"), (("ustireoide", "ustireoiden"), "tireoide"), (("ustireoided",), "tireoide c/ Doppler"),
     (("uscervical",), "cervical"), (("ustorax",), "tórax"), (("usestsup",), "partes moles"),
     (("usparede",), "parede abdominal"),
