@@ -19,14 +19,14 @@ Uso:
         4. os arquivos pedidos em --regras (nome sem .md), procurados em regras/ e depois em
            references/ (estadiamento-cabeca-pescoco, mascaras-proprias);
         5. os índices pedidos em --indice (nome base, sem __1/__2 e sem .tsv);
-        6. glossario-voz.tsv (salvo --sem-glossario).
+        6. glossario-voz.tsv (só com --glossario: ele já está no SKILL.md).
 
     python3 busca.py --rota <modalidade> <termo> [...] [--rota ...] --procura "<radicais>" ["<radicais>" ...]
                      [--textos <trigger> [...]] [--regras <arq> [...]] [--indice <nome> [...]]
         Modo rápido (preferido): abertura e textos numa chamada só. Além de padroes.tsv, das rotas,
         das regras e do glossário, imprime:
         a. TEMPLATES PADRÃO: o texto de cada template de padroes.tsv cujo exame casa com a --rota,
-           com LEMBRETES de contradição embaixo de cada frase normal;
+           com a frase normal já corrigida embaixo de cada uma (⇒ achado procurado aciona, se = condição);
         b. TEXTOS: o texto (e o par de conclusão) de cada trigger de --textos;
         c. ACHADOS: para cada grupo de --procura (um por achado ditado), as entradas da modalidade
            cujo label ou texto contém todos os radicais (sem acento, sem caixa, por início de
@@ -35,6 +35,8 @@ Uso:
            grau) em lista; sem nenhuma com todos os radicais, as parciais em lista;
         d. COMPLETUDE: as frases "Demais…"/"Restante…" dos índices da rota.
         Índices não são impressos inteiros nesse modo (só com --abrir ou --indice).
+        --curto: só b, c e as regras (exame cuja máscara já está no SKILL.md).
+        Regras de US, RX, MMG, musculoesquelético e frase redigida saem sozinhas pela rota.
 
 Trigger inexistente, índice ou regra inexistente: erro em stderr e saída 1 (o resto é impresso).
 """
@@ -184,20 +186,139 @@ def casa(rad, toks):
     return any(t.startswith(rad) for t in toks)
 
 
-# Lembretes de contradição: frase normal do template -> achados que a derrubam.
-# Somam à varredura frase a frase do SKILL.md, nunca a substituem.
-LEMBRETES = [
-    (r"sem (sinais de )?fraturas?|sem traços de fratura|íntegr", "fratura no campo: frase da fratura primeiro, esta volta abaixo como \"Demais …\" | prótese/artroplastia: a frase óssea sai inteira"),
-    (r"alinhad|alinhamento", "listese, subluxação ou escoliose: sai ou vira \"Demais …\""),
-    (r"homogêne", "lesão focal neste órgão: a frase fica e termina em \", exceto por formação nodular/cística assim descrita:\""),
-    (r"^(Infundíbulos|Glândulas parótidas|Cócleas|Traqueia e brônquios|Tronco cerebral e cerebelo|Veias porta|Adrenais|Artérias carótidas|Articulações interfacetárias|Articulações sacroilíacas|Ligamentos cruzados|Tendões |Veias femoral|Veias safenas|Veias axilar|Veias cefálica|Mastoides|Caixas timpânicas|Rins |Ausência de dilatações dos sistemas|Não se observam linfonodomegalias)|ambos os|bilateralmente",
-     "nomeia componentes/par bilateral: só se o achado contradiz o que a frase afirma ou nega de parte deles → abaixo do achado, listar os poupados pelo nome e lado, nunca \"Demais/Restante\" (achado que não contradiz: frase intacta)"),
-    (r"^Epiglote", "lesão laríngea na TC/RM de pescoço: esta frase sai inteira, sem linha de completude"),
+# Frases normais já corrigidas: frase do template -> [(condição, gatilho nos grupos de --procura, texto pronto)].
+# Texto pronto None: a frase sai. Vale a seção CONTRADIÇÃO do SKILL.md; aqui ela já vem aplicada.
+SAI = "sai inteira"
+FRAT = r"fratura|listese|luxac|colapso|acunham|esmagam"
+FOCAL = r"nodul|cist|massa|lesao|hemangiom|metasta|tumor|adenom"
+PULM = r"nodul|opacid|consolid|vidro|enfisem|estri|banda|atelect|bronquiect|cisto|massa|reticul|faveol|cavidad|escava"
+SEIOS = r"mucos|sinus|retenc|polip|seio|velamento|secrec"
+VASOS_MED = r"ectasia|aneurism|dilatac|calibre|dissecc"
+
+EXATAS = {
+    "Infundíbulos, recessos frontais e esfenoetmoidais pérvios.": [
+        ("infundíbulo direito", None, "Infundíbulo esquerdo e recessos frontais e esfenoetmoidais pérvios."),
+        ("infundíbulo esquerdo", None, "Infundíbulo direito e recessos frontais e esfenoetmoidais pérvios."),
+        ("recesso frontal direito", None, "Infundíbulos, recesso frontal esquerdo e recessos esfenoetmoidais pérvios."),
+        ("recesso frontal esquerdo", None, "Infundíbulos, recesso frontal direito e recessos esfenoetmoidais pérvios."),
+        ("recesso esfenoetmoidal direito", None, "Infundíbulos, recessos frontais e recesso esfenoetmoidal esquerdo pérvios."),
+        ("recesso esfenoetmoidal esquerdo", None, "Infundíbulos, recessos frontais e recesso esfenoetmoidal direito pérvios.")],
+    "Glândulas parótidas e submandibulares sem alterações.": [
+        ("parótida direita", None, "Glândula parótida esquerda e glândulas submandibulares sem alterações."),
+        ("parótida esquerda", None, "Glândula parótida direita e glândulas submandibulares sem alterações."),
+        ("submandibular direita", None, "Glândulas parótidas e glândula submandibular esquerda sem alterações."),
+        ("submandibular esquerda", None, "Glândulas parótidas e glândula submandibular direita sem alterações.")],
+    "Mastoides normopneumatizadas.": [("mastoide direita", None, "Mastoide esquerda normopneumatizada."),
+                                      ("mastoide esquerda", None, "Mastoide direita normopneumatizada.")],
+    "Caixas timpânicas normoaeradas.": [("caixa timpânica direita", None, "Caixa timpânica esquerda normoaerada."),
+                                        ("caixa timpânica esquerda", None, "Caixa timpânica direita normoaerada.")],
+    "Tronco cerebral e cerebelo de aspecto conservado.": [("cerebelo", r"cerebel", "Tronco cerebral de aspecto conservado."),
+                                                          ("tronco cerebral", r"tronco|ponte|bulbo|mesencef", "Cerebelo de aspecto conservado.")],
+    "Veias porta e hepáticas pérvias.": [("veia porta", None, "Veias hepáticas pérvias."), ("veias hepáticas", None, "Veia porta pérvia.")],
+    "Adrenais com aspecto normal.": [("adrenal direita", None, "Adrenal esquerda com aspecto normal."), ("adrenal esquerda", None, "Adrenal direita com aspecto normal.")],
+    "Adrenais de densidade e volume normais.": [("adrenal direita", None, "Adrenal esquerda de densidade e volume normais."), ("adrenal esquerda", None, "Adrenal direita de densidade e volume normais.")],
+    "Adrenais de morfologia, dimensões e sinal usuais.": [("adrenal direita", None, "Adrenal esquerda de morfologia, dimensões e sinal usuais."), ("adrenal esquerda", None, "Adrenal direita de morfologia, dimensões e sinal usuais.")],
+    "Adrenais, baço e pâncreas sem particularidades.": [
+        ("adrenal direita", None, "Adrenal esquerda, baço e pâncreas sem particularidades."),
+        ("adrenal esquerda", None, "Adrenal direita, baço e pâncreas sem particularidades."),
+        ("baço", None, "Adrenais e pâncreas sem particularidades."), ("pâncreas", None, "Adrenais e baço sem particularidades.")],
+    "Articulações interfacetárias e uncovertebrais de contornos regulares.": [
+        ("só interfacetárias", None, "Articulações uncovertebrais de contornos regulares."), ("só uncovertebrais", None, "Articulações interfacetárias de contornos regulares.")],
+    "Ausência de dilatações dos sistemas pielocalicinais.": [
+        ("dilatação à direita", None, "Ausência de dilatação do sistema pielocalicinal esquerdo."), ("dilatação à esquerda", None, "Ausência de dilatação do sistema pielocalicinal direito.")],
+    "Ligamentos cruzados e colaterais íntegros.": [
+        ("cruzado anterior", None, "Ligamento cruzado posterior e colaterais íntegros."), ("cruzado posterior", None, "Ligamento cruzado anterior e colaterais íntegros."),
+        ("colateral medial", None, "Ligamentos cruzados e colateral lateral íntegros."), ("colateral lateral", None, "Ligamentos cruzados e colateral medial íntegros.")],
+    "Ligamentos cruzados e colaterais com continuidade, espessura e sinal conservados.": [
+        ("cruzado anterior", None, "Ligamentos cruzado posterior e colaterais com continuidade, espessura e sinal conservados."),
+        ("cruzado posterior", None, "Ligamentos cruzado anterior e colaterais com continuidade, espessura e sinal conservados."),
+        ("colateral medial", None, "Ligamentos cruzados e colateral lateral com continuidade, espessura e sinal conservados."),
+        ("colateral lateral", None, "Ligamentos cruzados e colateral medial com continuidade, espessura e sinal conservados.")],
+    "Veias safenas magna e parva se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.": [
+        ("magna", None, "Veia safena parva se apresenta com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose."),
+        ("parva", None, "Veia safena magna se apresenta com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.")],
+    "Veias cefálica e basílica se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.": [
+        ("cefálica", None, "Veia basílica se apresenta com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose."),
+        ("basílica", None, "Veia cefálica se apresenta com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.")],
+    "Arcabouço torácico íntegro.": [("qualquer achado do arcabouço", r"espondil|fratura|costa|escoli|vertebr|escler", None)],
+    "Espaço pleural livre.": [("derrame, espessamento pleural ou pneumotórax", r"derrame pleur|pleura|pneumotorax", None)],
+    "Ausência de calcificações patológicas.": [("calcificação ou granuloma", r"calcif|granulom", None)],
+    "Septo nasal centrado.": [("desvio", r"desvio|septo|esporao", None)],
+    "Fóveas etmoidais simétricas.": [("assimetria", r"fove", None)],
+}
+
+# (regex da frase, condição, gatilho, função que devolve o texto pronto ou None)
+PADROES = [
+    (r"^Corpos vertebrais\b.*(alinhad|fratura|altura)", "fratura ou listese", FRAT, lambda f: "Demais c" + f[1:]),
+    (r"^Estruturas ósseas\b", "fratura ou outro achado ósseo (prótese: sai inteira)", FRAT + r"|lesao osse|osteocond", lambda f: "Demais e" + f[1:]),
+    (r"^Estruturas vasculares\b", "ectasia, aneurisma ou calibre alterado (ateromatose: frase intacta)", VASOS_MED, lambda f: "Demais e" + f[1:]),
+    (r"^Parênquima pulmonar\b", "achado no parênquima, até 3 frases (mais de 3: sai)", PULM, lambda f: "Restante do p" + f[1:]),
+    (r"^Parênquima cerebral\b", "achado no parênquima, até 3 frases (mais de 3: sai)", r"lacun|encefalomal|gliose|isquem|hipoaten|granulom|nodul|lesao|hemorrag|calcif", lambda f: "Restante do p" + f[1:]),
+    (r"^Cavidades paranasais\b", "achado em parte dos seios", SEIOS, lambda f: "Restante das c" + f[1:]),
+    (r"^Discos intervertebrais\b", "nível discal descrito", r"abaul|protrus|extrus|disc|herni", lambda f: "Demais d" + f[1:]),
+    (r"^Planos musculares\b", "achado em parte dos planos", r"muscul|mioadip|partes moles|densific", lambda f: "Demais p" + f[1:]),
+    (r"^(Fígado|Baço|Tireoide|Glândula tireoide|Próstata|Pâncreas|Parênquima (hepático|esplênico|testicular|tireoid)|Ecotextura miometrial|Útero|Testículo)\b.*homogêne[^.]*\.$",
+     "lesão focal neste órgão", FOCAL, lambda f: f[:-1] + ", exceto por formação nodular assim descrita:"),
 ]
 
+NOMES = ["supraespinhal", "infraespinhal", "subescapular", "redondo menor", "tibial anterior", "tibial posterior", "fibulares",
+         "extensores", "flexores", "reto femoral", "retos femorais", "iliopsoas", "isquiotibiais", "glúteos médios", "glúteos mínimos",
+         "femoral comum", "femoral profunda", "femoral", "poplítea", "tibiais anteriores e posteriores", "fibulares",
+         "axilar", "braquiais", "radiais", "ulnares", "quadricipital", "patelar"]
 
-def lembretes_template(texto):
-    """Lembretes só nas frases da Análise; somam à varredura do SKILL.md, não a substituem."""
+
+def lista(itens):
+    return itens[0] if len(itens) == 1 else ", ".join(itens[:-1]) + " e " + itens[-1]
+
+
+def poupados(f):
+    """'Tendões a, b, c e d <pred>' -> [(item, frase sem o item)], só com nomes conhecidos e 3 ou mais itens."""
+    m = re.match(r"^(Tendões|Veias) ", f)
+    if not m or f.count(". ") or not f.endswith("."):
+        return []
+    resto, itens = f[m.end():], []
+    nomes = sorted(set(NOMES), key=len, reverse=True)
+    while True:
+        n = next((x for x in nomes if re.match(re.escape(x) + r"(?![a-zà-ú])", resto)), None)
+        if not n:
+            return []
+        itens.append(n)
+        resto = resto[len(n):]
+        sep = re.match(r"(, | e )", resto)
+        if not sep or not any(resto[sep.end():].startswith(x) for x in nomes):
+            break
+        resto = resto[sep.end():]
+    if len(itens) < 3:
+        return []
+    return [(x, f"{m.group(1)} {lista([y for y in itens if y != x])}{resto}") for x in itens]
+
+
+def frases_prontas(f, grupos=()):
+    """Linhas a imprimir sob a frase normal f."""
+    out, g = [], " | ".join(norm(x) for x in grupos)
+    regras = [(c, gat, t) for c, gat, t in EXATAS.get(f, [])]
+    if not regras:
+        for rx, cond, gat, fn in PADROES:
+            if re.search(rx, f):
+                regras.append((cond, gat, fn(f)))
+    for cond, gat, txt in regras:
+        aciona = bool(gat and g and re.search(gat, g))
+        if aciona and gat == FOCAL:
+            org = {"f": r"figad|hepat", "b": r"bac|esplen", "t": r"tireo|testic", "g": r"tireo", "p": r"prost|pancr|parenq|hepat|esplen|testic|tireo", "e": r"mioma|miomet|uter", "u": r"mioma|miomet|uter"}
+            aciona = bool(re.search(org.get(norm(f)[0], "."), g))
+        out.append(f"    {'⇒' if aciona else 'se'} {cond}: " + (f"\"{txt}\"" if txt else SAI))
+    ps = poupados(f) if not regras else []
+    if ps:
+        out.append("    se um componente acometido: a mesma frase sem ele, ex. " + ps[0][0] + f": \"{ps[0][1]}\"")
+    if not regras and not ps and re.search(r"ambos os|bilateralmente|^(Cócleas|Artérias carótidas|Traqueia e brônquios|Articulações sacroilíacas|Não se observam linfonodomegalias)", f):
+        out.append("    se parte dos componentes acometida: listar os poupados pelo nome e lado, nunca \"Demais/Restante\"")
+    if f.startswith("Epiglote"):
+        out.append("    se lesão laríngea na TC/RM de pescoço: sai inteira")
+    return out
+
+
+def lembretes_template(texto, grupos=()):
+    """Frases prontas só sob as frases da Análise; somam à conferência do SKILL.md."""
     out, na_analise = [], False
     for frase in texto.splitlines():
         out.append(frase)
@@ -211,17 +332,15 @@ def lembretes_template(texto):
             continue
         if not na_analise or not f or "_" in f or f.startswith("- "):
             continue
-        for rx, msg in LEMBRETES:
-            if re.search(rx, f, re.I if not rx.startswith("^(") else 0):
-                out.append(f"    ↳ lembrete: {msg}")
+        out += frases_prontas(f, grupos)
     return "\n".join(out)
 
 
-def imprimir_texto(t, textos, pares, tipos, com_lembrete=False):
+def imprimir_texto(t, textos, pares, tipos, com_lembrete=False, grupos=()):
     tipo = tipos.get(t, "?")
     print(f"=== {t} ({tipo}) ===")
     txt = textos[t].rstrip("\n")
-    print(lembretes_template(txt) if (com_lembrete and tipo == "template") else txt)
+    print(lembretes_template(txt, grupos) if (com_lembrete and tipo == "template") else txt)
     par = pares.get(t)
     if par and tipo != "conclusão" and par in textos:
         print(f"--- conclusão: {par} ---")
@@ -378,11 +497,12 @@ def completude(nomes_rota):
 def abertura(args):
     rotas, regras, indices, procura, pedidos, mascaras = [], [], [], [], [], []
     abrir = "--abrir" in args
+    so_achados = "--curto" in args
     com_templates = "--templates" in args
-    glossario = "--sem-glossario" not in args
+    glossario = "--glossario" in args
     alvo = None
     for a in args:
-        if a in ("--abrir", "--templates", "--sem-glossario"):
+        if a in ("--abrir", "--templates", "--sem-glossario", "--glossario", "--curto"):
             continue
         if a == "--rota":
             rotas.append([]); alvo = rotas[-1]
@@ -402,9 +522,13 @@ def abertura(args):
             alvo.append(a)
     ok = True
 
-    print("##### PADRÕES (padroes.tsv)")
-    print((AQUI / "padroes.tsv").read_text(encoding="utf-8").rstrip("\n"))
-    print()
+    if not so_achados:
+        mods = {norm(r[0]) for r in rotas if r}
+        print("##### PADRÕES (padroes.tsv, modalidade da rota)")
+        for linha in (AQUI / "padroes.tsv").read_text(encoding="utf-8").splitlines():
+            if linha and not linha.startswith("#") and (not mods or norm(linha.split()[0]) in mods):
+                print("\t".join(linha.split("\t")[:3]))
+        print()
 
     todas = linhas_rotas()
     abertos = set(indices)
@@ -417,7 +541,8 @@ def abertura(args):
         achadas = [l for l in da_mod if all(t in norm(l["regiao"]) for t in termos)]
         if not achadas:
             achadas = [l for l in da_mod if all(t in norm(l["regiao"] + " " + l["secao"]) for t in termos)]
-        print(f"##### ROTAS: {' '.join(r)}")
+        if not so_achados or not achadas:
+            print(f"##### ROTAS: {' '.join(r)}")
         if not achadas:
             print("(nenhuma linha com esses termos; regiões e seções da modalidade, para refazer a --rota ou abrir com --indice:)")
             for l in da_mod:
@@ -425,7 +550,8 @@ def abertura(args):
             ok = False
         grupo = []
         for l in achadas:
-            print(l["linha"])
+            if not so_achados:
+                print(l["linha"])
             eh_tpl = "templates" in l["indice"]
             if l["indice"] and l["indice"] not in grupo and l["indice"] not in abertos and (com_templates or not eh_tpl):
                 grupo.append(l["indice"])
@@ -449,16 +575,16 @@ def abertura(args):
     rapido = bool(procura or pedidos)
     if rapido:
         textos, pares, tipos = carregar()
-        tpls = templates_padrao(rotas)
-        if not tpls and not mascaras:
+        tpls = [] if so_achados else templates_padrao(rotas)
+        if not tpls and not mascaras and not so_achados:
             tpls = templates_candidatos(rotas, textos, tipos)
             if tpls:
                 print("##### (sem padrão em padroes.tsv para esta rota: templates candidatos pelo label; escolher pela seção TEMPLATE PADRÃO)")
         if tpls:
-            print("##### TEMPLATES PADRÃO da rota (padroes.tsv; escolher pela condição; lembretes somam à varredura, não a substituem)")
+            print("##### TEMPLATES PADRÃO da rota (padroes.tsv; escolher pela condição; sob cada frase, a versão já corrigida: ⇒ = achado procurado aciona, confirmar; se = quando a condição valer)")
             for t in tpls:
                 if t in textos:
-                    imprimir_texto(t, textos, pares, tipos, com_lembrete=True)
+                    imprimir_texto(t, textos, pares, tipos, com_lembrete=True, grupos=procura)
         if pedidos:
             print("##### TEXTOS (--textos)")
             for t in pedidos:
@@ -466,7 +592,7 @@ def abertura(args):
                     print(f"ERRO: trigger inexistente: {t}", file=sys.stderr)
                     ok = False
                     continue
-                imprimir_texto(t, textos, pares, tipos, com_lembrete=True)
+                imprimir_texto(t, textos, pares, tipos, com_lembrete=True, grupos=procura)
         nomes_rota = []
         for _, grupo in grupos:
             for n in grupo:
@@ -483,7 +609,8 @@ def abertura(args):
                 nomes_mod.append(extra)
         if procura:
             procurar(procura, nomes_rota, nomes_mod, textos, pares, tipos)
-        completude(nomes_rota)
+        if not so_achados:
+            completude(nomes_rota)
 
     if abrir:
         for nome_rota, grupo in grupos:
@@ -503,8 +630,29 @@ def abertura(args):
     for n in indices:
         ok = imprimir_indice(n, ok)
 
+    # regras que saem sozinhas, pela rota
+    auto = []
+    if rapido or not (indices or pedidos):
+        for r in rotas:
+            if not r:
+                continue
+            m, resto = norm(r[0]), norm(" ".join(r[1:]))
+            if m == "us" and not so_achados:
+                auto += ["us", "irmas"]
+            if m in ("mmg", "mamografia"):
+                auto += ["irmas", "mama"]
+            if m == "rx":
+                auto.append("rx")
+            if re.search(r"membro|musculo|msk|joelho|ombro|quadril|bacia|punho|mao|dedo|tornozelo|pe\b|cotovelo|coxa|perna|antebraco|braco|sacro|costa", resto):
+                auto.append("msk")
+        if procura:
+            auto.append("frase-redigida")
+    regras = list(dict.fromkeys(regras + [a for a in auto if a not in regras]))
     for n in regras:
         nome = n.removesuffix(".md")
+        if nome in ("torax", "abdome", "coluna"):
+            print(f"##### REGRAS {nome}: já estão no SKILL.md, seção EXAMES FREQUENTES\n")
+            continue
         p = AQUI / "regras" / f"{nome}.md"
         if not p.exists():
             p = AQUI / f"{nome}.md"
@@ -522,8 +670,85 @@ def abertura(args):
     return ok
 
 
+def volumes(itens):
+    """--vol 6,7x2,2x2,1 [...]: elipsoide, 0,52."""
+    for it in itens:
+        v = [float(x.replace(",", ".")) for x in re.split(r"[xX×*]", it)]
+        if len(v) != 3:
+            print(f"ERRO: volume pede três medidas: {it}", file=sys.stderr)
+            continue
+        r = f"{v[0] * v[1] * v[2] * 0.52:.1f}".replace(".", ",")
+        print(f"VOLUME {it}: {r} (cm³ se em cm)")
+
+
+REGRAS_FREQ = {"tireoide": ["us-tireoide"], "mama": ["mama"], "vascular": ["us-doppler-obst"],
+               "rx-membros-superiores": ["msk"], "rx-membros-inferiores": ["msk"]}
+
+
+def frequentes(nomes, mod="us"):
+    """Pacotes de references/frequentes/<us|rx>-<nome>.md. @I inclui arquivo; @M máscara; @ triggers; @P prefixos; o resto sai como está."""
+    textos, pares, tipos = carregar()
+    ok, regras = True, [mod]
+
+    def frase(t):
+        txt = " / ".join(x for x in textos[t].strip().splitlines() if x.strip())
+        par = pares.get(t)
+        c = ""
+        if par and par in textos and tipos.get(t) != "conclusão":
+            c = " C: " + " / ".join(x for x in textos[par].strip().splitlines() if x.strip())
+        elif t == "bx1":
+            c = " C: " + textos["mijou"].strip()
+        print(f"`{t}` {txt}{c}")
+
+    for n in nomes:
+        p = AQUI / "frequentes" / f"{mod}-{norm(n).replace(' ', '-')}.md"
+        if not p.exists():
+            print(f"ERRO: pacote inexistente: {n}. Existem: " + ", ".join(sorted(x.stem[3:] for x in (AQUI / 'frequentes').glob(mod + '-*.md'))), file=sys.stderr)
+            ok = False
+            continue
+        corpo_p = re.sub(r"(?m)^@I (.+)$", lambda x: (AQUI / "frequentes" / x.group(1).strip()).read_text(encoding="utf-8").strip(), p.read_text(encoding="utf-8"))
+        for linha in corpo_p.splitlines():
+            if linha.startswith("@M "):
+                t = linha[3:].strip()
+                print(f"--- `{t}`\n" + textos[t].strip())
+            elif linha.startswith("@P "):
+                for pre in linha[3:].split():
+                    for t in textos:
+                        if re.fullmatch(pre + r"\d+", t):
+                            frase(t)
+            elif linha.startswith("@ "):
+                for t in linha[2:].split():
+                    if t in textos:
+                        frase(t)
+                    else:
+                        print(f"ERRO: trigger inexistente no pacote {n}: {t}", file=sys.stderr)
+                        ok = False
+            else:
+                print(linha)
+        print()
+        regras += REGRAS_FREQ.get(norm(n) if mod == 'us' else 'rx-' + norm(n).replace(' ', '-'), [])
+    for r in dict.fromkeys(regras):
+        corpo = (AQUI / "regras" / f"{r}.md").read_text(encoding="utf-8").split("\n", 4)[-1].strip()
+        print(f"##### REGRAS {r}\n{corpo}\n")
+    return ok
+
+
 def main():
     args = sys.argv[1:]
+    if args and args[0] in ("--freq-us", "--freq-rx", "--vol"):
+        alvo, grupos = None, {"--freq-us": [], "--freq-rx": [], "--vol": []}
+        for a in args:
+            if a in grupos:
+                alvo = a
+            elif a.startswith("--"):
+                sys.exit("--freq-us, --freq-rx e --vol só combinam entre si")
+            else:
+                grupos[alvo].append(a)
+        volumes(grupos["--vol"])
+        ok = [frequentes(grupos["--freq-" + m], m) for m in ("us", "rx") if grupos["--freq-" + m]]
+        if not all(ok):
+            sys.exit(1)
+        return
     if not args:
         sys.exit("uso: python3 busca.py <trigger> [...]  |  python3 busca.py --rota <modalidade> <termo> [...]")
     if any(a in ("--rota", "--regras", "--indice", "--procura", "--textos", "--mascara") for a in args):
