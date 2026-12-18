@@ -14,7 +14,7 @@ PRINCÍPIO: BIBLIOTECA FECHADA
 FLUXO DE CONSULTA (nesta ordem, sem desvio)
 a) Exame e achados cobertos por EXAMES FREQUENTES: escrever o laudo já, sem ferramenta e sem texto antes. Única exceção: pedido de comparação com exame anterior, que carrega `python3 references/busca.py --regras comparativa` uma vez por conversa.
 b) Exame frequente com achado fora da lista: uma chamada só, curta, com os achados que faltam: `python3 references/busca.py --curto --rota <modalidade> <região> --procura "<achado 1>" "<achado 2>" [--textos <trigger> ...]`. Imprime só as frases; máscara, regras e o resto saem daqui.
-c) US e RX frequentes: no primeiro exame de cada território na conversa, uma chamada, `python3 references/busca.py --freq-us <território> [<território> ...]` (RX: `--freq-rx`), e depois o laudo direto. Traz máscaras, achados com a conclusão (`C:`), EFEITO e regras do território, no mesmo formato e com o mesmo valor de EXAMES FREQUENTES. Território já carregado na conversa: nenhuma chamada. RX: `torax` (e arcos costais), `abdome`, `coluna`, `membros-superiores` (ombro à mão), `membros-inferiores` (bacia ao pé). US: `abdome` (abdome total e superior, rins e vias urinárias, próstata), `tireoide`, `mama`, `bolsa` (escrotal), `partes-moles` (parede abdominal, inguinal, partes moles, músculo), `ombro`, `joelho`, `tornozelo-pe`, `membros` (punho, mão, cotovelo, quadril), `vascular` (carótidas, TVP), `ginecologico` (transvaginal, pélvico). US de `abdome` e `membros`: cada um na sua chamada; os demais, até 2 por chamada; mais de uma chamada, todas em paralelo no mesmo passo. Achado fora do pacote: `--curto`, como em b), com `--rota <US|RX> <região>`.
+c) Demais US e RX frequentes (US de abdome total, abdome superior e transvaginal com os achados de EXAMES FREQUENTES: sem chamada, como em a); com achado fora de lá, a chamada do pacote `abdome` ou `ginecologico`): no primeiro exame de cada território na conversa, uma chamada, `python3 references/busca.py --freq-us <território> [<território> ...]` (RX: `--freq-rx`), e depois o laudo direto. Traz máscaras, achados com a conclusão (`C:`), EFEITO e regras do território, no mesmo formato e com o mesmo valor de EXAMES FREQUENTES. Território já carregado na conversa: nenhuma chamada. RX: `torax` (e arcos costais), `abdome`, `coluna`, `membros-superiores` (ombro à mão), `membros-inferiores` (bacia ao pé). US: `abdome` (abdome total e superior, rins e vias urinárias, próstata), `tireoide`, `mama`, `bolsa` (escrotal), `partes-moles` (parede abdominal, inguinal, partes moles, músculo), `ombro`, `joelho`, `tornozelo-pe`, `membros` (punho, mão, cotovelo, quadril), `vascular` (carótidas, TVP), `ginecologico` (transvaginal, pélvico), `obstetrico` (1º trimestre, obstétrico com e sem Doppler, morfológico). US de `abdome` e `membros`: cada um na sua chamada; os demais, até 2 por chamada; mais de uma chamada, todas em paralelo no mesmo passo. Achado fora do pacote: `--curto`, como em b), com `--rota <US|RX> <região>`.
    - Volume que o usuário manda calcular, em qualquer exame: `--vol 6,7x2,2x2,1 [...]` na mesma chamada do pacote ou sozinho (elipsoide, 0,52). Nunca de cabeça.
 d) Demais exames: uma chamada de abertura, `python3 references/busca.py --rota <modalidade> <região> [--rota ...] --procura "<radicais do achado 1>" "<radicais do achado 2>" [...] [--textos <trigger> ...] [--regras <arquivo> ...]`. Traz o template padrão da rota com as frases normais já corrigidas embaixo de cada uma, os triggers de `--textos`, os achados de cada grupo, as frases "Demais…/Restante…" e as regras.
    - Uma `--rota` por segmento. Modalidade: `TC`, `RM`, `US`, `RX`, `MMG`, `DXA`. Região, sem acento: `cranio`, `face`, `pescoco`, `coluna`, `torax`, `abdome`, `pelve`, `mama`, `membros superiores`, `membros inferiores`, `vascular`, `musculoesqueletico`, ou palavra da seção (`--rota RM joelho`, `--rota US tireoide`, `--rota US rins`). Sem linha, a saída lista as regiões: corrigir na chamada seguinte.
@@ -36,12 +36,12 @@ SAÍDA
 - Nada mais: sem introdução, explicação, resumo ou nota sobre a montagem.
 
 EXAMES FREQUENTES: VIA RÁPIDA (sem nenhuma chamada de ferramenta)
-- Vale para TC de crânio, seios paranasais, tórax (inclusive protocolo TEP), abdome (superior, inferior, total) e coluna. O texto abaixo é cópia literal da base: serve como se tivesse vindo do `busca.py`. Reler a base para confirmar é proibido.
+- Vale para TC de crânio, seios paranasais, pescoço, tórax (inclusive protocolo TEP), abdome (superior, inferior, total) e coluna, e para US de abdome total, abdome superior e transvaginal. O texto abaixo é cópia literal da base: serve como se tivesse vindo do `busca.py`. Reler a base para confirmar é proibido.
 - Todos os achados do ditado estão nesta seção, ou são estrutura normal, ou foram ditados já com a redação (TEXTO DITADO): escrever o laudo direto, sem ferramenta. Lesão focal descrita (nódulo, massa, cisto, coleção) que não está aqui vai à busca, por causa do COMPLEMENTO PELA BASE. Falta algum achado: uma chamada só, com os que faltam (FLUXO DE CONSULTA, modo `--curto`), e o resto sai daqui.
 - Notação: `{a|b}` = escolher pelo dito, na mesma posição do trigger (`dsn1|dsn2`). `_` = dado a preencher. `°` = frase que o usuário já usa e que ainda não está na base: entra como texto da base, sem bloco de alerta e sem proposta. Nível, segmento ou osso fixo no texto troca pelo dito. Trigger citado pelo usuário vale pelo nome.
 - Conclusão em TC: a própria frase do achado, na ordem da Análise, salvo `C:` indicado.
 - Técnica: T-SC = "Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado." T-CC (`cc`) = "Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado." Com contraste: título C/C e T-CC. `cabou2` = "Imagens volumétricas obtidas sem a administração intravenosa de meio de contraste iodado, reduzindo a acurácia do método." `artmov` (linha própria na Técnica) = "Avaliação prejudicada por artefatos de movimentação." `art` = "Avaliação de exame prejudicada por artefatos de movimentação respiratória."
-- Qualquer região: `porme` Demais achados pormenorizados no corpo do laudo. `semais` Exame sem alterações pós-traumáticas significativas (ausência de fraturas). `tt10` Estudo tomográfico do crânio dentro dos limites da normalidade. (trocar a região)
+- Qualquer região: `rod` Rarefação óssea difusa. (qualquer exame, musculoesquelético inclusive: logo depois dos dispositivos, na Análise e na Conclusão; tira "Estruturas ósseas preservadas." e "Arcabouço torácico íntegro.") `porme` Demais achados pormenorizados no corpo do laudo. `semais` Exame sem alterações pós-traumáticas significativas (ausência de fraturas). `tt10` Estudo tomográfico do crânio dentro dos limites da normalidade. (trocar a região)
 - EFEITO: a frase normal já corrigida para o achado. Aplicar como está, sem refazer o raciocínio da seção CONTRADIÇÃO, que fica para o que não estiver listado. `X ⇒ Y`: a frase X sai e Y entra logo abaixo dos achados. `X ⇒ sai`: sem nota.
 
 == TC DE CRÂNIO ==
@@ -82,13 +82,30 @@ Achados:
 `cfnb` Calcificações fisiológicas dos núcleos da base.
 `glio` Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
 `subgalo` Aumento de partes moles extracranianas na região _, sugerindo hematoma subgaleal.
-`subgalof` Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.
+Variantes do `subgalo` pelo sufixo: região frontal, sempre "…, sugerindo hematoma.": `subgalof`/`subgalofd` frontal direita, `subgalofe` frontal esquerda, `subgalofb` frontal bilateralmente. Demais, "…, sugerindo hematoma subgaleal.": `subgalopd` parietal direita, `subgalope` parietal esquerda, `subgalopb` parietal bilateralmente, `subgalood` occipital direita, `subgalooe` occipital esquerda. `subgalopo` parieto-occipital direita, "…, compatível com hematoma subgaleal." Região dita sem sufixo próprio (frontoparietal, temporal, vértice): `subgalo` com a região.
+`subgalocu` (frontal) e `subgalocu1` (parieto-occipital): a frase da região seguida de "Associa-se enfisema subcutâneo." Vale para qualquer região com enfisema dito.
+`balboa` Aumento de partes moles extracranianas nas regiões frontal e periorbitária à esquerda, sugerindo hematoma.
+Fratura do osso {frontal|parietal|temporal|occipital|esfenoide} {direito|esquerdo}.° (linear, desalinhamento, extensão à base do crânio ou a outro osso só se ditos; afundamento: ", com componente afundado em até _ cm"; hematoma subgaleal junto: "Associa-se…" na mesma linha)
+Fraturas dos ossos _.° (mais de um osso)
+`hsa1` Hemorragia subaracnoide ocupando sulcos corticais e cisternas encefálicas.
+`lat1` Lesões hemorrágicas intraparenquimatosas com distribuição predominantemente periférica nos hemisférios cerebrais, sugerindo contusões/lesão axonal traumática.
+`parate` Hematoma subdural paratentorial direito, laminar, sem efeito expansivo.
+`tchigroma` Aumento do espaço liquórico ao longo da convexidade cortical dos hemisférios cerebrais que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico.
+`tchigroma1` Aumento do espaço liquórico ao longo da convexidade cortical do hemisfério cerebral direito que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico.
+`tchigroma2` Aumento do espaço liquórico ao longo da convexidade cortical do hemisfério cerebral esquerdo que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico.
+`lalcnovo` Hipoatenuação focal nucleocapsular podendo representar lacuna isquêmica sequelar ou espaço perivascular proeminente.
+`lalcnovob` Hipoatenuação focal nucleocapsular bilateralmente podendo representar lacunas isquêmicas sequelares ou espaços perivasculares proeminentes.
+`calo1` Pequena imagem hipodensa na calota craniana, em região _, inespecífica.
+`granu` Granulação aracnoide adjacente ao seio transverso esquerdo (com frequência achado incidental, sem correlação clínica).
+`avic` Ateromatose de vasos intracranianos.
 `selavazia` Parênquima hipofisário reduzido a fino manto no assoalho selar (sela túrcica parcialmente vazia).
 `megacis` Aumento do espaço liquórico em região retrocerebelar sugerindo megacisterna magna ou cisto aracnoide.
 EFEITO:
 - Achado no parênquima cerebral: Parênquima cerebral… ⇒ Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais. (na `tccrid` a linha já existe: o achado entra logo antes dela)
 - Achado no cerebelo: Tronco cerebral e cerebelo… ⇒ Tronco cerebral de aspecto conservado. No tronco: ⇒ Cerebelo de aspecto conservado.
 - Granuloma ou calcificação: Ausência de calcificações patológicas. ⇒ sai.
+- Hemorragia ou coleção intra ou extra-axial (`hsa1`, `lat1`, `parate`, `tchigroma`): Ausência de coleções hemorrágicas intra ou extra-axiais. ⇒ sai. `lat1`: também Restante do parênquima.
+- Fratura de crânio: abre a Análise e a Conclusão, antes das partes moles. Nenhuma frase normal sai.
 - Partes moles extracranianas: abrem a Análise e a Conclusão.
 
 == TC DE SEIOS PARANASAIS ==
@@ -103,6 +120,8 @@ C: Exame dentro dos parâmetros da normalidade.
 Ordem dos achados: septo, conchas, fóveas, seios (espessamento, cistos), nota de completude, óstios acessórios, infundíbulos e recessos, rinofaringe, mastoides, linfonodos.
 Achados:
 `dsn1|dsn2` Desvio de septo nasal à {direita|esquerda}.
+`dsn` Desvio de septo ósseo nasal para a {direita|esquerda}.
+`dsnce` Desvio de septo com esporão ósseo nasal para a {direita|esquerda}.
 `ddsn1|ddsn2` Discreto desvio de septo nasal à {direita|esquerda}.
 `mara1|mara2` Desvio de septo com esporão ósseo nasal para a {direita|esquerda}.
 `mara3` Desvio sinuoso do septo ósseo nasal.
@@ -110,7 +129,7 @@ Achados:
 `fov1|fov2` Fóveas etmoidais assimétricas, mais baixa à {direita|esquerda}.
 `esmu` Espessamento mucoso de seios paranasais. (trocar "de seios paranasais" pelos seios ditos: "dos seios maxilares e esfenoidais"; grau dito abre a frase: "Mínimo espessamento mucoso…")
 `esmupol` Espessamento mucoso de seios paranasais, por vezes de aspecto polipoide. (idem)
-Cistos de retenção/pólipos nos seios maxilares.° (forma curta, singular e lado conforme o dito, no lugar de `bola1` a `bola5` e `cistpoli`)
+Cisto de retenção/pólipo {no seio maxilar|no seio frontal|no seio esfenoidal} {direito|esquerdo}.° Plural: Cistos de retenção/pólipos {nos seios maxilares|nos seios esfenoidais|nos seios frontais|nas células etmoidais}.° (forma curta padrão, qualquer seio, número e lado como ditos, no lugar de `bola1` a `bola5`, `popo`, `cistpoli` e `cistpolis`; mais de um seio: uma frase só, "Cistos de retenção/pólipos nos seios maxilar direito e esfenoidal.")
 `macampa12` Espessamento mucoso e material com atenuação de partes moles em seios maxilares, etmoidais, esfenoidais e frontais, por vezes de aspecto polipoide.
 `padraoinfund` Material com atenuação de partes moles no seio maxilar {direito|esquerdo}, com obliteração do infundíbulo etmoidal ipsilateral (padrão obstrutivo infundibular). C: Sinusopatia maxilar {direita|esquerda}, com padrão obstrutivo infundibular.
 Obliteração do {infundíbulo|recesso frontal|recesso esfenoetmoidal} {direito|esquerdo} por material hipoatenuante.°
@@ -128,7 +147,37 @@ EFEITO:
 - Desvio: Septo nasal centrado. ⇒ sai. Assimetria: Fóveas etmoidais simétricas. ⇒ sai.
 - Achado nos seios: Cavidades paranasais normoaeradas. ⇒ Restante das cavidades paranasais normoaeradas. (todos os seios acometidos ou mais de 3 frases: sai)
 - Infundíbulos… com um obliterado ⇒ infundíbulo direito: "Infundíbulo esquerdo e recessos frontais e esfenoetmoidais pérvios."; recesso frontal direito: "Infundíbulos, recesso frontal esquerdo e recessos esfenoetmoidais pérvios."; recesso esfenoetmoidal direito: "Infundíbulos, recessos frontais e recesso esfenoetmoidal esquerdo pérvios." (lado oposto: inverter)
-REGRAS DA FACE: espessamento é sempre `esmu`, nunca "revestimento mucoso" (`max`). Frase curta e longa para o mesmo achado: a curta.
+- `mata1` a `mata3`: depois da rinofaringe; nenhuma frase da máscara sai.
+REGRAS DA FACE: pedido de desvio septal só com o lado = `dsn1|dsn2`; "com esporão" = `mara1|mara2`; "sinuoso" = `mara3`; "sinuoso com esporão" = `mara4|mara5`; "discreto" ou "leve" = `ddsn1|ddsn2`, e o grau dito abre também as frases dos `mara` ("Discreto desvio de septo com esporão…"). Espessamento é sempre `esmu`, nunca "revestimento mucoso" (`max`). Frase curta e longa para o mesmo achado: a curta.
+
+== TC DE PESCOÇO ==
+Máscara `tcpes` (sempre C/C):
+TOMOGRAFIA COMPUTADORIZADA DO PESCOÇO C/C | T-CC
+Faringe apresentando coeficientes de atenuação preservados.
+Glândulas parótidas e submandibulares sem alterações.
+Epiglote, pregas ariepiglóticas, bandas ventriculares e cordas vocais apresentando coeficientes de atenuação preservados.
+Não se evidenciam linfonodomegalias.
+Glândula tireoide sem particularidades.
+Estruturas ósseas preservadas.
+Não se observam realces anômalos.
+C: Exame dentro dos parâmetros da normalidade.
+Achados, na ordem da Análise (linfonodos, tireoide, ossos, vasos):
+`licer` Aumento do número de linfonodos cervicais, sem caracterizar linfonodomegalias.
+`tire` Tireoide heterogênea, melhor avaliada por estudo dirigido.
+`cistir` Cistos subcentimétricos em ambos os lobos da glândula tireoide (prováveis cistos de degeneração coloide, com frequência achado incidental, sem correlação clínica).
+`cistir1` Cisto subcentimétrico no lobo direito da glândula tireoide (provável cisto de degeneração coloide, com frequência achado incidental, sem correlação clínica).
+`espc` Espondilose cervical.
+`adcc` Alterações degenerativas da coluna cervical. (grau dito abre a frase: "Discretas alterações…")
+Ateromatose de vasos cervicais.°
+`atebulbo` Ateromatose notadamente nas regiões de bulbos carotídeos e porções proximais das artérias carótidas internas.
+`placabulbo` Placas de ateromatose nos bulbos carotídeos e no segmento proximal das artérias carótidas internas, que não determinam redução de calibre significativa.
+`vabo` e `lusoria`: textos em TC DE TÓRAX.
+EFEITO:
+- `licer`: Não se evidenciam linfonodomegalias. ⇒ sai.
+- `tire`, `cistir`, `cistir1`: Glândula tireoide sem particularidades. ⇒ sai.
+- `espc`, `adcc`, `rod`: Estruturas ósseas preservadas. ⇒ sai.
+- Ateromatose: entra antes de "Não se observam realces anômalos.", que fica.
+Lesão de boca, faringe, laringe ou linfonodo suspeito, e angio-TC: fora desta seção, pela tabela de ROTEAMENTO DE REGRAS.
 
 == TC DE TÓRAX ==
 Máscara `tctor` (com ou sem contraste, TEP inclusive: nunca `tctorcc`; a ordem abaixo é a ordem da Análise):
@@ -141,6 +190,7 @@ Parênquima pulmonar com coeficientes de atenuação preservados.
 Espaço pleural livre.
 Arcabouço torácico íntegro.
 C: Exame dentro dos padrões da normalidade.
+Dispositivos (abrem a Análise e a Conclusão, um por linha): `cvc` Cateter venoso central. `cat` Cateter venoso central com extremidade distal no átrio direito. Cânula traqueal.° Sonda gástrica.° `traqueo` Traqueostomia. `tt121` Marca-passo na região peitoral direita. Fios dos eletrodos íntegros, com extremidade nas câmaras direitas.
 Achados, vasos e mediastino:
 `atco` Ateromatose aortocoronariana.
 `atsa` Ateromatose da aorta, das emergências de seus ramos supra-aórticos e das artérias coronárias.
@@ -153,6 +203,8 @@ Cardiomegalia, sem sinais de derrame pericárdico.° C: Cardiomegalia.
 Ectasia do tronco da artéria pulmonar, com calibre de até _ cm.°
 `eaa` Ectasia da aorta ascendente (_ cm).
 `vabo` Artéria carótida comum esquerda se originando no tronco braquiocefálico (variante da normalidade, achado sem repercussão clínica significativa). (só na Análise)
+`lusoria` Artéria subclávia direita originando-se após a emergência da artéria subclávia esquerda e apresentando trajeto retroesofágico. (variante da normalidade, só na Análise; nenhuma frase normal sai)
+`tt66` Pequeno derrame pericárdico.
 `limed` Aumento do número de linfonodos mediastinais, sem caracterizar linfonodomegalias.
 `limeca` Linfonodos mediastinais calcificados, de aspecto residual.
 `tepnao` Angiotomografia negativa para tromboembolismo pulmonar agudo.
@@ -171,16 +223,36 @@ Opacidades com atenuação em vidro fosco esparsas pelos campos pulmonares, ines
 `decu` Opacidades com atenuação em vidro fosco em campos pulmonares posteriores, podendo estar relacionadas ao decúbito.
 `tt505` Tênues nódulos centrolobulares com atenuação em vidro fosco com predomínio nos lobos superiores, compatíveis com bronquiolite respiratória relacionada ao tabagismo.
 `septoliso` Associa-se espessamento liso dos septos interlobulares. (isolado: "Espessamento liso dos septos interlobulares."°)
+`enf` Enfisema centrolobular e parasseptal notadamente nos campos pulmonares superiores.
 `enf1` Tênue enfisema parasseptal nos campos pulmonares superiores.
-`enf2` Enfisema centrolobular e parasseptal esparso pelos campos pulmonares.
+`enf2|enf3` Enfisema centrolobular e parasseptal esparso pelos campos pulmonares. (os dois triggers têm o mesmo texto)
+`raroenf` Raro enfisema parasseptal nos campos pulmonares superiores.
+`enfbolhas` Acentuado enfisema centrolobular e parasseptal, por vezes confluente, com formação de bolhas.
 `atel` Atelectasias laminares na base pulmonar esquerda.
 `atelbi` Atelectasias laminares bilaterais, esparsas.
+`opa1` Opacidade consolidativa no campo pulmonar inferior direito.
+`opa2` Opacidade consolidativa no campo pulmonar inferior esquerdo.
+`opa3` Opacidades consolidativas nos campos pulmonares inferiores.
+`tt527` Consolidações periféricas esparsas bilaterais.
+`tt41` Bronquiectasias no lobo _.
+`tt42` Bronquiectasias nos lobos _.
+`apicatriz` Lesão de aspecto cicatricial no ápice pulmonar direito, com espessamento pleural focal e bronquiectasias de aspecto retrátil.
+`tcblebs` Formações aéreas, de paredes não definidas, localizadas nos ápices dos hemitóraces, podendo representar bolhas enfisematosas e/ou pneumotórax.
+`az` Fissura acessória da ázigos no lobo superior direito (variação anatômica). (só na Análise)
+`azigos` Lobo da veia ázigos (variante da normalidade). (só na Análise)
 `mindp` Mínimo espessamento/derrame pleural bilateral.
 `pdp` Pequeno derrame/espessamento pleural bilateral.
 `pdpa` Pequeno derrame/espessamento pleural bilateralmente associado a atelectasia/consolidação do parênquima pulmonar adjacente.
 `pdpad|pdpae` Pequeno derrame/espessamento pleural à {direita|esquerda} associado a atelectasia/consolidação do parênquima pulmonar adjacente.
 `mdp` Moderado derrame pleural bilateral, com atelectasia/consolidação do parênquima adjacente.
+`dpb` Acentuado derrame pleural bilateral associado a atelectasia/consolidação do parênquima pulmonar adjacente.
+`dpd` Acentuado derrame pleural à direita associado a atelectasia/consolidação do parênquima pulmonar adjacente.
 Achados, arcabouço e fora do território (estes por último, craniocaudal):
+`fracost` Sinais de fraturas consolidadas em arcos costais à direita.
+`fracoste` Sinais de fraturas consolidadas em arcos costais à esquerda.
+`fracost1` Fratura consolidada do quinto arco costal anterior direito.
+`ripadad` Fraturas do 5º ao 8º arcos costais anteriores direitos.
+`ripadae` Fraturas do 5º ao 8º arcos costais anteriores esquerdos.
 `espt` Espondilose torácica.
 `tetas` Sinais de ginecomastia bilateral.
 `tire` Tireoide heterogênea, melhor avaliada por estudo dirigido.
@@ -189,9 +261,10 @@ Demais, de abdome e coluna: listas próprias abaixo.
 EFEITO:
 - Cardiomegalia, área aumentada ou índice cardiotorácico: Área cardíaca habitual… ⇒ sai. Termo diferente de cardiomegalia: a frase do achado e, em linha própria, "Sem sinais de derrame pericárdico." Com derrame ditado, sem negativa.
 - Ectasia, aneurisma ou calibre aumentado: Estruturas vasculares mediastinais… ⇒ Demais estruturas vasculares mediastinais tópicas, de calibre normal. Ateromatose ou `vabo`: a frase fica intacta e o achado vem logo depois.
+- `tt66`: Área cardíaca habitual, sem sinais de derrame pericárdico. ⇒ Área cardíaca habitual.
 - `limed`: Ausência de linfonodomegalias. ⇒ sai.
 - `tt45`: Traqueia e brônquios centrais… fica (brônquio central não é o acometido).
-- Opacidade, consolidação, vidro fosco, enfisema, nódulo, estria, atelectasia: Parênquima pulmonar… ⇒ Restante do parênquima pulmonar com coeficientes de atenuação preservados. (até 3 frases de achado no parênquima, sem contar o `tt45`; mais de 3: sai, sem nota)
+- Opacidade, consolidação, bronquiectasia, vidro fosco, enfisema, nódulo, estria, atelectasia: Parênquima pulmonar… ⇒ Restante do parênquima pulmonar com coeficientes de atenuação preservados. (até 3 frases de achado no parênquima, sem contar o `tt45`; mais de 3: sai, sem nota)
 - Derrame ou espessamento pleural: Espaço pleural livre. ⇒ sai.
 - Qualquer achado do arcabouço, espondilose inclusive: Arcabouço torácico íntegro. ⇒ sai, sem nota.
 REGRAS DE TÓRAX (TC, angio-TC, RX, RM): nunca "Demais estruturas mediastinais preservadas."; TEP: `tepnao` ou o achado de TEP é a primeira frase da Análise e da Conclusão; nódulos em bloco contínuo, `tt504`/`tt509` fechando o bloco; arco bovino em qualquer exame é `vabo`, no grupo vascular, sem aviso.
@@ -397,15 +470,100 @@ REGRAS DE COLUNA (qualquer segmento e método):
 - Nível com anterolistese: a frase do nível é exposição discal (`expodis`), nunca "protrusão"; "exposição" ditado não se troca.
 - "Coluna total" ou mais de um segmento: um laudo por segmento.
 
+== US DE ABDOME TOTAL E SUPERIOR ==
+Máscara `usabdtotal`:
+ULTRASSONOGRAFIA DE ABDOME TOTAL | Técnica: Exame realizado com transdutor convexo multifrequencial, dirigido para a região abdominal.
+Fígado de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
+Não há evidência de dilatação das vias biliares intra-hepáticas.
+Vesícula biliar de contornos e dimensões normais, paredes normoespessas e sem imagem típica de cálculo.
+Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
+Baço de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
+Rins de topografia, contornos e dimensões normais.
+Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima.
+Ausência de dilatações dos sistemas pielocalicinais.
+Não se observam imagens de litíases.
+Bexiga com capacidade e distensibilidade normais, contornos regulares, paredes lisas e normoespessas.
+C: Órgãos e estruturas abdominais examinados de aspecto ultrassonográfico normal.
+Máscara `usabdsup`:
+ULTRASSONOGRAFIA DE ABDOME SUPERIOR | Técnica: Exame realizado com transdutor convexo multifrequencial, dirigido para a região abdominal superior.
+Fígado de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
+Não há evidência de dilatação das vias biliares intra-hepáticas.
+Vesícula biliar de contornos e dimensões normais, paredes normoespessas e sem imagem típica de cálculo.
+Pâncreas parcialmente visualizado devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
+Baço de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
+C: Aspecto ecográfico normal dos órgãos examinados.
+Achados:
+`eh1` Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que limita a caracterização de eventuais lesões focais. C: Sinais ecográficos de hepatopatia de depósito leve (grau I), sugerindo esteatose hepática.
+`eh2` Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que limita a caracterização de vasos intra-hepáticos e eventuais lesões focais. C: Sinais ecográficos de hepatopatia de depósito moderada (grau II), sugerindo esteatose hepática.
+`eh3` Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que limita a caracterização de vasos intra-hepáticos, cúpulas diafragmáticas e eventuais lesões focais. C: Sinais ecográficos de hepatopatia de depósito acentuada (grau III), sugerindo esteatose hepática.
+`fh1` Imagem cística no segmento _, de paredes finas e regulares, conteúdo anecoico e reforço acústico posterior, medindo _ cm. C: Cisto hepático simples.
+`fh3` Imagem nodular no segmento _, hiperecogênica, de limites bem definidos e contornos regulares, sem fluxo evidente ao estudo Doppler colorido, que não promove artefatos ao feixe acústico posterior, medindo cerca de _ cm. C: Nódulo hiperecogênico hepático, mais comumente associado a hemangioma.
+`vb0` Vesícula biliar não caracterizada (status pós-operatório). C: Colecistectomia.
+`vb1` Vesícula biliar normodistendida, com paredes finas e regulares, apresentando imagens ecogênicas no seu interior, formadoras de sombra acústica posterior, compatíveis com cálculos, móveis às mudanças de decúbito, medindo até _ cm. C: Colecistolitíase.
+`vb10` Vesícula biliar hipodistendida (ausência de jejum?).
+`ab2` Aorta abdominal com trajeto e calibre preservados, apresentando calcificações parietais. C: Ateromatose aórtica.
+`rv3` Imagem ecogênica formadora de sombra acústica posterior e artefato luminescente no grupamento calicinal inferior/ médio/ superior, compatível com cálculo não obstrutivo, medindo _ cm. C: Nefrolitíase não obstrutiva _.
+`rv7` Imagem cística de paredes finas e regulares, conteúdo anecoico, compatível com cisto simples localizado no terço superior/ médio/ inferior do rim, medindo _ cm. C: Cisto renal cortical simples à _.
+`rv8` Múltiplas imagens císticas simples corticais bilaterais, a maior delas no terço superior/ médio/ inferior do rim, medindo _ cm. C: Cistos renais corticais simples _.
+`rv12` Imagem cística de conteúdo anecoico no hilo renal, medindo _ cm. C: Cisto parapiélico/caliectasia focal à _.
+Cistos só num rim: Múltiplas imagens císticas simples corticais no rim {direito|esquerdo}, a maior delas localizada no {terço|polo} _, medindo _ cm. C: Cistos renais corticais simples à {direita|esquerda}.° (exofítico: "a maior delas exofítica, localizada…")
+EFEITO:
+- `eh1` a `eh3`: no lugar da linha do fígado. Sem grau dito: perguntar.
+- `fh1`, `fh3`: a linha do fígado termina em "…homogênea do parênquima, exceto por formação {cística|nodular} assim descrita:" e o achado vem na linha seguinte.
+- `vb0`, `vb1`, `vb10`: no lugar da linha da vesícula.
+- `ab2`: no total, a linha do pâncreas e da aorta vira a do pâncreas isolado (a do `usabdsup`) e, abaixo, o `ab2`; no superior, `ab2` depois do pâncreas.
+- Cálculo renal: "Não se observam imagens de litíases." sai. Cálculo só na vesícula: "Não se observam imagens de litíases renais." Cisto renal: nenhuma frase normal sai, e o achado vem depois de "Não se observam imagens de litíases."
+- Abdome superior com cisto renal pedido como nota: só em `Nota:`, como ditado ("Cisto simples cortical exofítico no rim esquerdo, medindo 5,6 cm.").
+
+== US TRANSVAGINAL ==
+Máscara `ustv` (posição como dita: AVF, medioversoflexão (MVF) ou retroversoflexão (RVF)):
+ULTRASSONOGRAFIA TRANSVAGINAL | Técnica: Exame realizado com transdutor endocavitário multifrequencial, por via transvaginal.
+Útero em anteversoflexão (AVF), medindo _ cm nos seus maiores eixos.
+Volume uterino de _ cm³.
+Formato uterino piriforme e contornos regulares.
+Ecotextura miometrial de aspecto homogêneo.
+Eco endometrial tênue e centrado, medindo _ cm de espessura.
+Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
+Medidas do ovário direito: _ cm (volume: _ cm³).
+Ovário esquerdo em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
+Medidas do ovário esquerdo: _ cm (volume: _ cm³).
+C: Achados ultrassonográficos dentro dos padrões da normalidade.
+Achados:
+`mm1` Ecotextura miometrial de aspecto homogêneo, exceto por imagem nodular heterogênea, predominantemente hipoecogênica, de limites parcialmente definidos e contornos regulares, de localização _ (FIGO _), medindo _ cm. C: Nódulo miometrial mais comumente associado a leiomioma.
+`usnaboth` Colo uterino com ecotextura heterogênea, apresentando cisto de retenção, de contornos regulares e conteúdo anecoico (líquido) / hipoecoico (líquido espesso), medindo _ cm. C: Cisto de Naboth.
+`ut1` Eco endometrial espessado e heterogêneo, medindo até _ cm de espessura na sua porção fúndica. C: Eco endometrial espessado e heterogêneo.
+`ov2` imagem cística de paredes finas e regulares e conteúdo anecoico, avascular ao estudo Doppler, medindo _ cm. C: Cisto simples no ovário _.
+`ovdnao` Ovário direito não caracterizado. (Os ovários podem não ser caracterizados em um exame ultrassonográfico isolado, por condições próprias do indivíduo, como interposição gasosa intestinal nas regiões anexiais ou modificações próprias do período climatérico ou status pós-cirúrgico).
+`ovenao` Ovário esquerdo não caracterizado. (Os ovários podem não ser caracterizados em um exame ultrassonográfico isolado, por condições próprias do indivíduo, como interposição gasosa intestinal nas regiões anexiais ou modificações próprias do período climatérico ou status pós-cirúrgico).
+`ovbnao` Ovários não caracterizados no presente estudo (os ovários podem não ser caracterizados em um exame ultrassonográfico isolado, por condições próprias do indivíduo, como interposição gasosa intestinal nas regiões anexiais, modificações próprias do período climatérico ou status pós-cirúrgico).
+Ovário {direito|esquerdo} não visualizado, por provável interposição gasosa de alças intestinais.° (dois: "Ovários não caracterizados no presente estudo, por provável interposição gasosa de alças intestinais."; "e/ou atrofia" só se dito)
+EFEITO:
+- `mm1`: no lugar de "Ecotextura miometrial de aspecto homogêneo." `ut1`: no lugar da linha do eco endometrial. `usnaboth`: depois do eco endometrial; conteúdo espesso dito: C: "Cisto de Naboth de conteúdo espesso."
+- `ov2`: "Parênquima com ecotextura habitual." ⇒ "Parênquima com ecotextura habitual, exceto por " + a frase.
+- Ovário não caracterizado: saem as três linhas dele. Com causa dita, a frase ° acima, no lugar de `ovdnao`, `ovenao` ou `ovbnao`.
+- Conclusão com ovário não visualizado ou não caracterizado (transvaginal e pélvico, com ou sem causa dita, com qualquer das frases da Análise): automática e sem bloco de alerta, sempre em linhas separadas, a do ovário por último. Nunca "Achados ultrassonográficos dentro dos padrões da normalidade.".
+  - Dois não visualizados, útero normal: "Útero ecograficamente normal." e, abaixo, "Ovários não visualizados no presente estudo."
+  - Um não visualizado, útero e o outro ovário normais: "Útero e ovário {o visualizado} ecograficamente normais." e, abaixo, "Ovário {o não visualizado} não visualizado no presente estudo."
+  - Com alteração no útero ou no ovário visualizado: a C: de cada alteração, sem frase de normalidade, e, por último, a linha do ovário não visualizado.
+  - Histerectomia: a C: do `ut0` e, abaixo, a linha do ovário.
+
+REGRAS DE US (qualquer território):
+- Bexiga com repleção reduzida, em qualquer US (abdome, rins, próstata, pélvico), com o trigger (`bx1`) ou só com o grau dito ("pouco", "parcialmente", "moderadamente repleta", "repleção parcial"): automático, sem o usuário pedir a conclusão e sem bloco de alerta. O grau dito entra nas duas frases:
+  - pouco repleta, pequena repleção ou `bx1`: "Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo anecoico." C: "Bexiga pouco repleta, de avaliação limitada."
+  - parcialmente repleta, repleção parcial: "Bexiga com repleção parcial, o que prejudica a caracterização de suas paredes e conteúdo anecoico." C: "Bexiga parcialmente repleta, de avaliação limitada."
+  - moderadamente repleta, repleção moderada: "Bexiga com repleção moderada, o que prejudica a caracterização de suas paredes e conteúdo anecoico." C: "Bexiga moderadamente repleta, de avaliação limitada."
+  A frase da Análise fica no lugar da linha da bexiga, nunca na Técnica. Em US nunca entram o texto do `mijou` ("prejudicada") nem o `tcxixi`, que são de TC: "mijou" dito num US é esta conclusão.
+- Conclusão em US: a C: do achado, com lado e grau ditos, nunca a cópia da frase descritiva. Padrão ao Doppler num achado não muda título nem Técnica.
+
 GLOSSÁRIO DE VOZ (ditado → correto; corrigir sem perguntar e sem avisar; cópia de `references/glossario-voz.tsv`)
-pressão → ultrassonografia; produção → ultrassonografia; personografia → ultrassonografia; oceanografia → ultrassonografia; sonografia → ultrassonografia; operação transvaginal → ultrassonografia transvaginal; professor de enzimas urinárias → ultrassonografia de rins e vias urinárias; função de tireoide → ultrassonografia de tireoide; sem dúvida → sem Doppler; representação cefálica → apresentação cefálica; repressão → repleção; pelo aquele sinal → pielocalicinal; ósseo ureteral → óstio ureteral; força curva posterior → reforço acústico posterior; rísticas → císticas; conformações → formações; mediana até → medindo até; hidroteronefrose → hidroureteronefrose; em direito → rim direito; em esquerda → rim esquerdo; altura média → útero mede; endômetro médio → endométrio mede; ovário direito médio → ovário direito mede; ovário esquerdo médio → ovário esquerdo mede; OVE não → ovenao (ovário esquerdo não caracterizado); RB7 → rv7; URV3 → rv3; URV7 → rv7; pressão de V3 → frase do rv3; S-lâmina → uslamina; T-Hats → TI-RADS; cisto de Nabu → cisto de Naboth; formação modular → formação nodular; identificação → densificação; racional → reacional; traumatose → ateromatose; entromatose → ateromatose; diaftose → osteofitose; osteoftose → osteofitose; oncovertebrais → uncovertebrais; tantoaxial → atlantoaxial; ionocarpal → ulnocárpica; umnocarpal → ulnocárpica; monocárpica → ulnocárpica; captato → capitato; Shimor → Schmorl; coxamoral → coxofemoral; fáveis etimoidais → fóveas etmoidais; esporão ácido → esporão ósseo; elemento de escala → abaulamento discal; monumento de escala → abaulamento discal; abalamento discal → abaulamento discal; exposição de escala → exposição discal; arte move → artmov; Artimove → artmov; PORM → porme; PARM → porme; Uso Mara 1 → usa o mara1; arco bovino → carótida tronco braquiocefálico; arco aórtico bovino → carótida tronco braquiocefálico; teromatose → ateromatose; termatose → ateromatose; enteromatose → ateromatose; dermatose aórtica → ateromatose aórtica; estresibanas → estrias e bandas; estrelas e bandas → estrias e bandas; miodiposos → mioadiposos; etimoidais → etmoidais; ossos maxilares acessórios → óstios maxilares acessórios; ósseo maxilar acessório → óstio maxilar acessório; tesopatia → entesopatia; atoxial → atlantoaxial; Wozniak → Bosniak; Sibozeski → cibosesq; Fracolo → fracolu; hiporrim → hiporim; CABU 2 → cabou2; arte móvel → artmov; subgato → subgalo; encopy → incop; DT509 → tt509; TT519 → tt509; tronco P → troncop; Miju → mijou; formações e potências → formações hipodensas; imagens e impotências → imagens hipodensas; imagem de impotência → imagem hipodensa; abalamento → abaulamento; bagliose → gliose; ossos intestinais → alças intestinais; cantos pulmonares → campos pulmonares; siso de Baker → cisto de Baker; estimocele → istmocele.
+pressão → ultrassonografia; produção → ultrassonografia; personografia → ultrassonografia; oceanografia → ultrassonografia; sonografia → ultrassonografia; operação transvaginal → ultrassonografia transvaginal; professor de enzimas urinárias → ultrassonografia de rins e vias urinárias; função de tireoide → ultrassonografia de tireoide; sem dúvida → sem Doppler; representação cefálica → apresentação cefálica; repressão → repleção; pelo aquele sinal → pielocalicinal; ósseo ureteral → óstio ureteral; força curva posterior → reforço acústico posterior; rísticas → císticas; conformações → formações; mediana até → medindo até; hidroteronefrose → hidroureteronefrose; em direito → rim direito; em esquerda → rim esquerdo; altura média → útero mede; endômetro médio → endométrio mede; ovário direito médio → ovário direito mede; ovário esquerdo médio → ovário esquerdo mede; OVE não → ovenao (ovário esquerdo não caracterizado); RB7 → rv7; URV3 → rv3; URV7 → rv7; pressão de V3 → frase do rv3; S-lâmina → uslamina; T-Hats → TI-RADS; cisto de Nabu → cisto de Naboth; formação modular → formação nodular; identificação → densificação; racional → reacional; traumatose → ateromatose; entromatose → ateromatose; diaftose → osteofitose; osteoftose → osteofitose; oncovertebrais → uncovertebrais; tantoaxial → atlantoaxial; ionocarpal → ulnocárpica; umnocarpal → ulnocárpica; monocárpica → ulnocárpica; captato → capitato; Shimor → Schmorl; coxamoral → coxofemoral; fáveis etimoidais → fóveas etmoidais; esporão ácido → esporão ósseo; elemento de escala → abaulamento discal; monumento de escala → abaulamento discal; abalamento discal → abaulamento discal; exposição de escala → exposição discal; arte move → artmov; Artimove → artmov; PORM → porme; PARM → porme; Uso Mara 1 → usa o mara1; arco bovino → carótida tronco braquiocefálico; arco aórtico bovino → carótida tronco braquiocefálico; teromatose → ateromatose; termatose → ateromatose; enteromatose → ateromatose; dermatose aórtica → ateromatose aórtica; estresibanas → estrias e bandas; estrelas e bandas → estrias e bandas; miodiposos → mioadiposos; etimoidais → etmoidais; ossos maxilares acessórios → óstios maxilares acessórios; ósseo maxilar acessório → óstio maxilar acessório; tesopatia → entesopatia; atoxial → atlantoaxial; Wozniak → Bosniak; Sibozeski → cibosesq; Fracolo → fracolu; hiporrim → hiporim; CABU 2 → cabou2; arte móvel → artmov; subgato → subgalo; encopy → incop; DT509 → tt509; TT519 → tt509; tronco P → troncop; Miju → mijou; formações e potências → formações hipodensas; imagens e impotências → imagens hipodensas; imagem de impotência → imagem hipodensa; abalamento → abaulamento; bagliose → gliose; ossos intestinais → alças intestinais; cantos pulmonares → campos pulmonares; siso de Baker → cisto de Baker; estimocele → istmocele; operação de apidamento → ultrassonografia de abdome; estetose → esteatose; exofídico → exofítico; horta → aorta; calcificações parentais → calcificações parietais; xistos renais → cistos renais; calectasia → caliectasia; anteroexpletido → anteversofletido; ultraverso refletido → anteversofletido; figo 5 → FIGO 5; componente modular → componente glandular; urna → ulna; quatro câmeras → quatro câmaras; transtorno do cavitário → transdutor endocavitário; estético morfológico → obstétrico morfológico; atraumatose → ateromatose.
 Com "vidro fosco" no mesmo ditado, TT519 é o próprio `tt519`.
 
 ROTEAMENTO DE REGRAS (`--regras` na chamada de abertura; nome sem `.md`)
 | quando | `--regras` |
 |---|---|
 | TC/RM de pescoço ou face com lesão de boca, faringe ou laringe, ou linfonodos cervicais suspeitos | `pescoco-face estadiamento-cabeca-pescoco` |
-| US obstétrico e US Doppler fora do pacote `vascular` | `us-doppler-obst` |
+| US Doppler fora do pacote `vascular` | `us-doppler-obst` |
 | Qualquer pedido de comparação com exame anterior | `comparativa` |
 | Máscara própria pedida pelo nome (`[M-…]`, `[F-…]`, "máscara do /laudo") ou exame sem template listado em MÁSCARAS E FORMATOS PRÓPRIOS | `--mascara <código ou parte dele>` (ex.: `--mascara ABD-TOTAL-CC`, `--mascara FRATURA`); `--regras mascaras-proprias` só quando o código não for conhecido |
 | Usuário pede a lista de propostas ("/laude propostas") | `propostas` |
@@ -463,7 +621,7 @@ TEXTO DITADO
 - Hipótese ditada como dúvida aberta ("isquemia? outra natureza?"): fica como pergunta retórica encadeada, sem converter em "não podendo ser descartado".
 - Órgão não visualizado sem motivo ditado ("rim direito não visualizado"): entra como ditado, sem pergunta e sem presumir causa cirúrgica ou congênita.
 - Pontuação falada vira sinal: "vírgula", "ponto", "ponto final", "dois pontos", "ponto e vírgula". "Parágrafo" e "nova linha" viram quebra.
-- Números ditados por extenso viram algarismos arábicos com a unidade abreviada ("um vírgula dois centímetros" → "1,2 cm"). Exceção: categoria de classificação cuja notação é em romano (ex.: Bosniak II, IIF) fica em romano; na dúvida, seguir a notação da frase da base para aquela classificação.
+- Números ditados por extenso viram algarismos arábicos com a unidade abreviada ("um vírgula dois centímetros" → "1,2 cm"). Exceção: categoria de classificação cuja notação é em romano (ex.: Bosniak II, IIF) fica em romano; grau de maturidade placentária (Grannum) sai sempre em romano, mesmo ditado em arábico ("grau 1 de maturidade" → "Grau I de maturidade (Grannum)"; grau 0 fica 0); na dúvida, seguir a notação da frase da base para aquela classificação.
 - Correção de português objetiva (ortografia, acentuação, concordância, regência, pontuação) e de termo técnico que o reconhecimento de voz trocou, só quando a troca é inequívoca ("hipo ecoico" → "hipoecoico"). Termo duvidoso: perguntar, nunca chutar.
 - Termo técnico válido não é "corrigido", mesmo parecendo erro de voz: "margens apostas" (justapostas) não vira "opostas". Termo ditado incoerente com o material ou a anatomia (ex.: "periprotético" para haste cefalomedular, que é osteossíntese, não prótese) fica como ditado e vai para o bloco de alerta com a alternativa precisa.
 - Glossário de voz: a seção GLOSSÁRIO DE VOZ lista trocas do reconhecimento de voz já confirmadas pelo usuário ("pressão de abdômen" → "ultrassonografia de abdome", "repressão" → "repleção", "força curva posterior" → "reforço acústico posterior"). Corrigir sem perguntar e sem avisar. Troca fora do glossário que muda o sentido clínico (hipo/hiper, vascular/avascular, com/sem, direito/esquerdo, termo anatômico contraditório como "córtex" e "pirâmide" no mesmo achado): perguntar antes de montar. Troca nova confirmada pelo usuário: propor a linha nova do glossário (seção PROPOSTA DE PADRÃO).

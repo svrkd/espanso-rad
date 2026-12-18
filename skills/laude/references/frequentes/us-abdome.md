@@ -14,10 +14,11 @@ Pâncreas parcialmente visualizado devido à interposição gasosa de alças int
 == RINS ==
 @ rv1 rv3 rv3p rv4 usfocos rv5 rv6 rvjuv rv7 rv8 rv12 rv10 rv14
 Cálculos nos dois rins, C: Nefrolitíase não obstrutiva bilateralmente.°
+Cistos só num rim: Múltiplas imagens císticas simples corticais no rim {direito|esquerdo}, a maior delas localizada no {terço|polo} _, medindo _ cm. C: Cistos renais corticais simples à {direita|esquerda}.° (exofítico: "a maior delas exofítica, localizada…")
 Cistos nos dois rins, C: Cistos renais corticais simples bilaterais.°
 Jatos ureterais presentes bilateralmente.° (última linha da bexiga, só na Análise)
 == BEXIGA E PRÓSTATA ==
-@ bx1 mijou bx2 bx6 bx8
+@ bx1 bx2 bx6 bx8
 Balonete de sonda, C: Balão de sonda vesical tópico.°
 Sinais de manipulação cirúrgica prostática, relacionados a ressecção transuretral da próstata.°
 EFEITO:
@@ -30,6 +31,6 @@ EFEITO:
 - Dilatação pielocalicinal no abdome: à direita, "Ausência de dilatação do sistema pielocalicinal esquerdo."; à esquerda, "…direito."; bilateral, sai.
 - Cisto renal: nenhuma frase normal sai.
 - Rins e vias urinárias, dentro do rim acometido: cálculo tira "Não visibilizadas imagens compatíveis com cálculos…"; dilatação tira "Sistema pielocalicinal compacto."; `rv1` tira morfologia e parênquima. O outro rim fica inteiro.
-- `bx1`: no abdome, no lugar da linha da bexiga; em rins, no lugar de "Normodistendida…" e "Parede vesical…"; na próstata, no lugar de "Bexiga urinária com repleção hídrica adequada…". C: sempre a do `mijou`.
+- `bx1`: no abdome, no lugar da linha da bexiga; em rins, no lugar de "Normodistendida…" e "Parede vesical…"; na próstata, no lugar de "Bexiga urinária com repleção hídrica adequada…". Grau dito e conclusão: regra da bexiga, em REGRAS us.
 - "Obs.:" da máscara fica sempre.
 REGRAS: o lado do `_` da conclusão vem do rim. Sem grau de esteatose, perguntar. Grau da dilatação como dito ("pequena" entra no lugar de "Leve/Moderada/Acentuada"); "(e do ureter proximal)" só se ditado.
