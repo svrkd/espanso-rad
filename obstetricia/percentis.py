@@ -904,9 +904,10 @@ def fmt_ig(g: float) -> str:
 
 
 def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = None,
-             peso_formula_auto: bool = True) -> dict:
+             peso_formula_auto: bool = True, ir: dict[str, str] | None = None) -> dict:
     """medidas: {medida: texto do valor}. Devolve resultados e erros."""
     curvas = curvas or {}
+    ir = {k: ler_numero(v) for k, v in (ir or {}).items() if v is not None}
     sem_dias = ler_ig(ig)
     res, erros = [], []
     vals: dict[str, float] = {}
@@ -942,6 +943,9 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
             erros.append({"medida": m, "erro": str(e)})
     saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
     bio = laudo_biometria(saida, {m: v for m, v in vals.items() if m in ("dbp", "cc", "ca", "cf", "peso")})
+    dop = laudo_doppler(saida, {"ip_acm": ir.get("ir_acm"), "ip_au": ir.get("ir_au")} if ir else None)
+    if dop:
+        saida["laudo_doppler"] = dop
     if bio:
         saida["laudo_biometria"] = bio
     if "ila" in vals or "mbv" in vals:
@@ -974,6 +978,10 @@ def texto(saida: dict) -> str:
     bio = saida.get("laudo_biometria")
     if bio:
         linhas += ["", "Análise (biometria):"] + bio
+    dp = saida.get("laudo_doppler")
+    if dp:
+        linhas += ["", "Análise (Doppler):"] + dp["analise"] + ["Conclusão (Doppler):"] + dp["conclusao"]
+        linhas += [f"NOTA: {n}" for n in dp["notas"]]
     ll = saida.get("laudo_liquido")
     if ll:
         linhas += ["", "Análise (líquido amniótico):", ll["analise"]]
@@ -1011,8 +1019,11 @@ def _pct_texto(r: dict | None) -> str:
         return ""
     if r["percentil"] is not None:
         p = r["percentil"]
+        if p < 1:
+            return "abaixo do percentil 1"
+        if p > 99:
+            return "acima do percentil 99"
         n = math.floor(p) if p < 50 else math.ceil(p)
-        n = min(max(n, 1), 99)
         return f"percentil {n}"
     f = r["faixa_percentil"] or ""
     if f.startswith("<"):
@@ -1141,12 +1152,110 @@ def laudo_biometria(saida: dict, valores: dict | None = None) -> list[str]:
     return linhas
 
 
+# --------------------------------------------------------------------------
+# Texto de laudo do Doppler obstétrico. Normal: linhas da máscara usobd;
+# alterado: frases do us.yml (umbilicalip, centralizacao, uterinasalteradas,
+# anemiafetal e conclusões "c"). Frases novas (sem par no us.yml): ACM com IP
+# abaixo do P5 e PVS da ACM abaixo de 1,5 MoM.
+# Cortes: IP AU > P95, IP ACM < P5, RCP < P5, IP médio uterinas > P95,
+# PVS ACM ≥ 1,5 MoM (Mari 2000).
+# --------------------------------------------------------------------------
+
+def _num(v: float, casas: int = 2) -> str:
+    return f"{v:.{casas}f}".replace(".", ",")
+
+
+def _pct_paren(r: dict, extra: str = "") -> str:
+    t = _pct_texto(r) or "percentil _"
+    if t.startswith(("abaixo", "acima")) and extra.startswith(("abaixo", "acima")):
+        extra = ""
+    return f"({t}{'; ' + extra if extra else ''})"
+
+
+def _abaixo(r, corte):
+    f = r["faixa_percentil"] or ""
+    return (r["percentil"] is not None and r["percentil"] < corte) or f.startswith("<")
+
+
+def _acima(r, corte):
+    f = r["faixa_percentil"] or ""
+    return (r["percentil"] is not None and r["percentil"] > corte) or f.startswith(">")
+
+
+def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
+    """Análise e Conclusão do Doppler obstétrico a partir de calcular().
+    ir: {"ip_acm": IR da ACM, "ip_au": IR da AU}, opcional (sem percentil)."""
+    por = {r["medida"]: r for r in saida["resultados"]}
+    if not any(m in por for m in ("ip_acm", "ip_au", "rcp", "ip_ut", "pvs_acm")):
+        return None
+    ir = ir or {}
+    irt = lambda m: _num(ir[m]) if ir.get(m) is not None else "_"
+    an, co, notas = [], [], []
+    r = por.get("ip_acm")
+    if r:
+        if _abaixo(r, 5):
+            an.append("As artérias cerebrais médias apresentam redução da resistência ao fluxo, com:")
+            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])} {_pct_paren(r, 'abaixo do percentil 5')}.")
+            co.append("Redução da resistência ao fluxo nas artérias cerebrais médias.")
+            notas.append("Frase nova para IP da ACM abaixo do P5 (não existe no us.yml).")
+        else:
+            an.append("As artérias cerebrais médias apresentam fluxo de padrão habitual para a fase da gestação, com:")
+            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])} {_pct_paren(r)}.")
+    r = por.get("ip_au")
+    if r:
+        if _acima(r, 95):
+            an.append(f"Artérias umbilicais com índice de pulsatilidade de {_num(r['valor'])} "
+                      f"{_pct_paren(r, 'acima do percentil 95')}, com fluxo diastólico presente.")
+            co.append("Aumento da resistência ao fluxo nas artérias umbilicais.")
+            notas.append("Confira o fluxo diastólico: com diástole zero ou reversa, use umbilicalzero/umbilicalreversa.")
+        else:
+            an.append("Artérias umbilicais com onda de padrão normal e adequado fluxo diastólico para a fase da gestação:")
+            an.append(f" IR = {irt('ip_au')}. IP = {_num(r['valor'])} {_pct_paren(r)}.")
+    r = por.get("ip_ut")
+    if r:
+        if _acima(r, 95):
+            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
+                      f"{_pct_paren(r, 'acima do percentil 95')}.")
+            co.append("Aumento da resistência ao fluxo nas artérias uterinas.")
+        else:
+            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
+                      f"{_pct_paren(r, 'normal abaixo do percentil 95')}.")
+    r = por.get("rcp")
+    if r:
+        if _abaixo(r, 5):
+            an.append(f"Relação cérebro-umbilical (IPC / IPU) de {_num(r['valor'])} "
+                      f"{_pct_paren(r, 'abaixo do percentil 5')}, caracterizando redistribuição do fluxo sanguíneo fetal.")
+            co.append("Centralização hemodinâmica fetal.")
+        else:
+            an.append("A relação cérebro-umbilical não evidencia fenômeno de centralização hemodinâmica fetal:")
+            an.append(f" IPC / IPU = {_num(r['valor'])} {_pct_paren(r)}.")
+    r = por.get("pvs_acm")
+    if r and r.get("mom") is not None:
+        mom = _num(r["mom"])
+        v = f"{r['valor']:.1f}".replace(".", ",")
+        if r["mom"] >= 1.5:
+            an.append(f"Artéria cerebral média com pico de velocidade sistólica de {v} cm/s, correspondendo a {mom} "
+                      "múltiplos da mediana para a idade gestacional (igual ou superior a 1,5 MoM).")
+            co.append("Pico de velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia fetal "
+                      "moderada a grave (critério de Mari).")
+        else:
+            an.append(f"Artéria cerebral média com pico de velocidade sistólica de {v} cm/s, correspondendo a {mom} "
+                      "múltiplos da mediana para a idade gestacional (abaixo de 1,5 MoM).")
+            notas.append("Frase nova para PVS da ACM abaixo de 1,5 MoM (não existe no us.yml).")
+            if r["mom"] >= 1.29:
+                notas.append("PVS entre 1,29 e 1,5 MoM: faixa de anemia leve em Mari 2000; o texto não a nomeia.")
+    conclusao = co or ["Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."]
+    return {"analise": ["Doppler obstétrico:"] + an, "conclusao": conclusao, "notas": notas}
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ig", help="idade gestacional, ex.: 38s4d")
     for m in PADRAO:
         un = UNIDADE_ENTRADA[m]
         ap.add_argument("--" + m.replace("_", "-"), dest=m, help=f"{NOMES[m]}" + (f" ({un})" if un else ""))
+    ap.add_argument("--ir-acm", help="IR da artéria cerebral média (só entra no texto)")
+    ap.add_argument("--ir-au", help="IR da artéria umbilical (só entra no texto)")
     ap.add_argument("--curva", action="append", default=[], help="medida=curva, ex.: cc=snijders1994")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     ap.add_argument("--listar-curvas", action="store_true", help="lista curvas e sai")
@@ -1165,7 +1274,7 @@ def main(argv=None) -> int:
         k, v = s.split("=", 1)
         curvas[k.strip()] = v.strip()
     try:
-        saida = calcular(a.ig, medidas, curvas)
+        saida = calcular(a.ig, medidas, curvas, ir={"ir_acm": a.ir_acm, "ir_au": a.ir_au})
     except ErroIG as e:
         print(f"ERRO: {e}", file=sys.stderr)
         return 2
