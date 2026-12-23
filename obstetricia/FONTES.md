@@ -61,6 +61,8 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 | Oligoâmnio, índice de líquido amniótico | ≤ 5 cm | Magann 2000 (mesmo corte, na introdução e nos resultados); Whittington 2023 atribui o corte a Phelan 1987 e Morris 2003, que não conferi |
 | Polidrâmnio, maior bolsão vertical ou índice | ≥ 8 cm ou ≥ 24 cm | SMFM Consult Series #46 (Dashe et al.), Am J Obstet Gynecol 2018;219(4):B2-B8, doi:10.1016/j.ajog.2018.07.016 |
 
+Quando as duas medidas são informadas e só uma cruza o corte, o texto descreve a divergência, a pedido do usuário: "Líquido amniótico em quantidade reduzida pelo critério do índice de líquido amniótico, que mede 4,5 cm (…), porém dentro da normalidade pelo critério do maior bolsão vertical, que mede 2,6 cm (…)." e "Oligoâmnio pelo critério do índice de líquido amniótico, porém com maior bolsão vertical dentro da normalidade.". Se a outra medida não cruza o corte mas está além do P5/P95 da curva, o texto diz "sem atingir o critério … pelo maior bolsão vertical, que se encontra abaixo do percentil 5 para a idade gestacional", em vez de chamá-la de normal.
+
 Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a conclusão diz só isso ("… abaixo do percentil 5 para a idade gestacional."), sem nomear oligoâmnio ou polidrâmnio. Com quantidade normal e percentil dentro da faixa, não há frase de conclusão (as máscaras não trazem uma). O percentil do texto é arredondado para a cauda (piso abaixo da mediana, teto acima), para não cair do outro lado de um corte.
 
 ## Texto da biometria
