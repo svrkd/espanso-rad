@@ -903,9 +903,49 @@ def fmt_ig(g: float) -> str:
     return f"{s}s{d}d" if d else f"{s}s"
 
 
+def _ler_informado(txt: str) -> tuple[float | None, str | None]:
+    """'94', 'P94', '94,5', '<3', '<P5', '>P97' -> (percentil, faixa)."""
+    t = str(txt).strip().replace(" ", "").upper().replace("P", "")
+    if t[:1] in "<>":
+        return None, f"{t[0]}P{fmt_p(ler_numero(t[1:]))}"
+    v = ler_numero(t)
+    if not 0 <= v <= 100:
+        raise ErroEntrada(f"percentil informado fora de 0 a 100: {txt!r}")
+    return v, None
+
+
+def _resultado_informado(m: str, sem_dias, v: float, txt: str) -> dict:
+    """Resultado com o percentil (ou, no PVS da ACM, o MoM) lido do relatório do
+    aparelho: não recalcula, só classifica e alerta."""
+    base = {"medida": m, "nome": NOMES[m], "valor": v, "unidade": UNIDADE_ENTRADA[m],
+            "ig": f"{sem_dias[0]}s{sem_dias[1]}d", "curva": "informado", "fonte": "relatório do aparelho",
+            "origem": "", "faixa_ig": "", "z": None, "percentil": None, "faixa_percentil": None,
+            "esperado": None, "limites": {}, "mom": None, "so_referencia": False, "ressalva": "",
+            "alertas": [], "avisos": []}
+    if m == "pvs_acm":
+        mom = ler_numero(txt)
+        base["mom"] = round(mom, 2)
+        if mom >= 1.55:
+            base["alertas"].append("≥ 1,55 MoM: sugere anemia grave (Mari 2000)")
+        elif mom >= 1.50:
+            base["alertas"].append("≥ 1,50 MoM: sugere anemia moderada (Mari 2000)")
+        elif mom >= 1.29:
+            base["alertas"].append("≥ 1,29 MoM: sugere anemia leve (Mari 2000)")
+        return base
+    pct, faixa = _ler_informado(txt)
+    base["percentil"], base["faixa_percentil"] = pct, faixa
+    base["alertas"] = ([f"{'abaixo' if faixa[0] == '<' else 'acima'} do {faixa[1:]} (relatório)"] if faixa
+                       else _alertas(m, Resultado(percentil=pct)))
+    return base
+
+
 def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = None,
-             peso_formula_auto: bool = True, ir: dict[str, str] | None = None) -> dict:
-    """medidas: {medida: texto do valor}. Devolve resultados e erros."""
+             peso_formula_auto: bool = True, ir: dict[str, str] | None = None,
+             informados: dict[str, str] | None = None) -> dict:
+    """medidas: {medida: texto do valor}. informados: {medida: percentil lido no
+    relatório do aparelho (MoM, no PVS da ACM)}; esses não são recalculados.
+    Devolve resultados e erros."""
+    informados = informados or {}
     curvas = curvas or {}
     ir = {k: ler_numero(v) for k, v in (ir or {}).items() if v is not None}
     sem_dias = ler_ig(ig)
@@ -933,6 +973,9 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
             erros.append({"medida": m, "erro": "medida desconhecida"})
             continue
         try:
+            if m in informados:
+                res.append(_resultado_informado(m, sem_dias, v, informados[m]))
+                continue
             r = avaliar(m, sem_dias, v, curvas.get(m))
             if m == "peso" and res_peso_formula:
                 r["formula_peso"] = res_peso_formula + " (" + _H85 + ")"
@@ -950,7 +993,8 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
         saida["laudo_biometria"] = bio
     if "ila" in vals or "mbv" in vals:
         try:
-            ll = laudo_liquido(sem_dias, vals.get("ila"), vals.get("mbv"), curvas)
+            prontos = {r["medida"]: r for r in res if r["curva"] == "informado"}
+            ll = laudo_liquido(sem_dias, vals.get("ila"), vals.get("mbv"), curvas, prontos)
             saida["laudo_liquido"] = {k: ll[k] for k in ("analise", "conclusao", "notas")}
         except ErroEntrada as e:
             erros.append({"medida": "liquido", "erro": str(e)})
@@ -964,7 +1008,8 @@ def texto(saida: dict) -> str:
         if r.get("mom") is not None:
             pct = f"{r['mom']:.2f} MoM".replace(".", ",") + f" (mediana {r['esperado']:.1f} cm/s)".replace(".", ",")
         elif r["percentil"] is not None:
-            pct = f"P{r['percentil']:.1f}".replace(".", ",") + f" (z {r['z']:+.2f})".replace(".", ",")
+            pct = f"P{r['percentil']:.1f}".replace(".", ",") + (
+                f" (z {r['z']:+.2f})".replace(".", ",") if r["z"] is not None else "")
         elif r["faixa_percentil"]:
             pct = r["faixa_percentil"]
         else:
@@ -1034,7 +1079,7 @@ def _pct_texto(r: dict | None) -> str:
 
 
 def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | None = None,
-                  curvas: dict[str, str] | None = None) -> dict:
+                  curvas: dict[str, str] | None = None, prontos: dict | None = None) -> dict:
     """Frases de Análise e Conclusão a partir do ILA e/ou MBV (cm)."""
     if ila is None and mbv is None:
         raise ErroEntrada("informe o índice de líquido amniótico e/ou o maior bolsão vertical")
@@ -1044,6 +1089,9 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
     for m, v in medidas.items():
         if v < 0:
             raise ErroEntrada(f"{NOMES[m]}: valor negativo")
+        if prontos and m in prontos:
+            res[m] = prontos[m]
+            continue
         try:
             res[m] = avaliar(m, ig, v, curvas.get(m)) if v > 0 else None
         except ErroIG as e:
@@ -1280,6 +1328,9 @@ def main(argv=None) -> int:
         ap.add_argument("--" + m.replace("_", "-"), dest=m, help=f"{NOMES[m]}" + (f" ({un})" if un else ""))
     ap.add_argument("--ir-acm", help="IR da artéria cerebral média (só entra no texto)")
     ap.add_argument("--ir-au", help="IR da artéria umbilical (só entra no texto)")
+    ap.add_argument("--percentil", action="append", default=[],
+                    help="percentil lido no relatório do aparelho, medida=valor (ex.: cc=94, ip_au=<5; "
+                         "pvs_acm=MoM); essa medida não é recalculada")
     ap.add_argument("--curva", action="append", default=[], help="medida=curva, ex.: cc=snijders1994")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     ap.add_argument("--listar-curvas", action="store_true", help="lista curvas e sai")
@@ -1298,7 +1349,14 @@ def main(argv=None) -> int:
         k, v = s.split("=", 1)
         curvas[k.strip()] = v.strip()
     try:
-        saida = calcular(a.ig, medidas, curvas, ir={"ir_acm": a.ir_acm, "ir_au": a.ir_au})
+        informados = {}
+        for t in a.percentil:
+            if "=" not in t:
+                ap.error(f"--percentil espera medida=valor: {t!r}")
+            k, v = t.split("=", 1)
+            informados[k.strip().replace("-", "_")] = v.strip()
+        saida = calcular(a.ig, medidas, curvas, ir={"ir_acm": a.ir_acm, "ir_au": a.ir_au},
+                         informados=informados)
     except ErroIG as e:
         print(f"ERRO: {e}", file=sys.stderr)
         return 2

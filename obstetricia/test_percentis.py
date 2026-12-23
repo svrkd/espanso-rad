@@ -314,5 +314,24 @@ class TextoDoppler(unittest.TestCase):
                                          "fetal moderada a grave (critério de Mari).")
 
 
+
+class PercentilInformado(unittest.TestCase):
+    def test_usa_o_do_relatorio_e_calcula_o_resto(self):
+        s = p.calcular("36s0d", {"cc": "31", "ca": "28,8", "cf": "6,5", "ip_au": "1,25", "ip_acm": "1,05",
+                                 "ila": "9", "mbv": "2,6"},
+                       informados={"cc": "12", "ip_au": ">95", "mbv": "<5"})
+        por = {r["medida"]: r for r in s["resultados"]}
+        self.assertEqual(por["cc"]["curva"], "informado")
+        self.assertEqual(por["cc"]["percentil"], 12)
+        self.assertEqual(por["ca"]["curva"], "hadlock1984")
+        self.assertIn("Circunferência cefálica medindo 31,0 cm, no percentil 12.", s["laudo_biometria"])
+        self.assertTrue(any("acima do percentil 95" in l for l in s["laudo_doppler"]["analise"]))
+        self.assertIn("maior bolsão vertical de 2,6 cm (abaixo do percentil 5)", s["laudo_liquido"]["analise"])
+
+    def test_mom_informado(self):
+        s = p.calcular("30s0d", {"pvs_acm": "60"}, informados={"pvs_acm": "1,62"})
+        self.assertIn("Pico de velocidade sistólica", s["laudo_doppler"]["conclusao"])
+
+
 if __name__ == "__main__":
     unittest.main()

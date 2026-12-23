@@ -71,6 +71,10 @@ Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a 
 
 `laudo_doppler()` (e a CLI; `--ir-acm` e `--ir-au` só entram no texto, e sem eles o IR sai como `[COMPLETAR]`) monta o bloco "Doppler obstétrico:". Normal: as linhas da máscara `usobd`, com o percentil. Alterado: as frases do `us.yml` (`umbilicalip`, `centralizacao`, `uterinasalteradas`, `anemiafetal`) e as conclusões pareadas. Cortes: IP AU > P95, IP ACM < P5, RCP < P5, IP médio das uterinas > P95, PVS da ACM ≥ 1,5 MoM. Frases novas, sem par no `us.yml`: ACM com IP abaixo do P5 ("As artérias cerebrais médias apresentam redução da resistência ao fluxo, com:" / conclusão "Redução da resistência ao fluxo nas artérias cerebrais médias.") e PVS da ACM abaixo de 1,5 MoM. A conclusão junta resistência e centralização num parágrafo corrido; a suspeita de anemia vai em parágrafo próprio. Diástole zero ou reversa e ducto venoso continuam nas máscaras próprias (`umbilicalzero`, `umbilicalreversa`, `ductovenoso`), porque não dependem de percentil.
 
+## Percentis do relatório do aparelho
+
+`--percentil medida=valor` (repetível; `calcular(..., informados=...)`) usa o percentil lido no relatório do aparelho, por exemplo de uma foto, em vez de recalcular: `cc=94`, `ip_au=>95`, `mbv=<5`; no PVS da ACM o valor é o MoM. Só as medidas sem percentil no relatório são calculadas pelas curvas padrão. Os textos de biometria, Doppler e líquido usam o percentil informado; a curva aparece como `informado`.
+
 ## Referências
 
 - Arduini D, Rizzo G. J Perinat Med 1990;18(3):165-172. doi:10.1515/jpme.1990.18.3.165
