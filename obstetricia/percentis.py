@@ -941,9 +941,12 @@ def _resultado_informado(m: str, sem_dias, v: float, txt: str) -> dict:
 
 def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = None,
              peso_formula_auto: bool = True, ir: dict[str, str] | None = None,
-             informados: dict[str, str] | None = None) -> dict:
+             informados: dict[str, str] | None = None,
+             mostrar: str | set | None = None) -> dict:
     """medidas: {medida: texto do valor}. informados: {medida: percentil lido no
     relatório do aparelho (MoM, no PVS da ACM)}; esses não são recalculados.
+    mostrar: percentis que entram no texto do laudo; None = todos, "alterados" =
+    só os fora da faixa normal (ver _alterado), ou um conjunto de medidas.
     Devolve resultados e erros."""
     informados = informados or {}
     curvas = curvas or {}
@@ -984,6 +987,9 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
             res.append(r)
         except (ErroIG, ErroEntrada) as e:
             erros.append({"medida": m, "erro": str(e)})
+    if mostrar is not None:
+        for r in res:
+            r["ocultar_percentil"] = not (_alterado(r) if mostrar == "alterados" else r["medida"] in mostrar)
     saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
     bio = laudo_biometria(saida, {m: v for m, v in vals.items() if m in ("dbp", "cc", "ca", "cf", "peso")})
     dop = laudo_doppler(saida, {"ip_acm": ir.get("ir_acm"), "ip_au": ir.get("ir_au")} if ir else None)
@@ -993,7 +999,7 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
         saida["laudo_biometria"] = bio
     if "ila" in vals or "mbv" in vals:
         try:
-            prontos = {r["medida"]: r for r in res if r["curva"] == "informado"}
+            prontos = {r["medida"]: r for r in res if r["medida"] in ("ila", "mbv")}
             ll = laudo_liquido(sem_dias, vals.get("ila"), vals.get("mbv"), curvas, prontos)
             saida["laudo_liquido"] = {k: ll[k] for k in ("analise", "conclusao", "notas")}
         except ErroEntrada as e:
@@ -1060,7 +1066,7 @@ def _cm(v: float) -> str:
 def _pct_texto(r: dict | None) -> str:
     """'percentil 52' ou 'abaixo do percentil 5'. Arredonda para a cauda (piso
     abaixo da mediana, teto acima) para o texto não cair do outro lado de um corte."""
-    if not r:
+    if not r or r.get("ocultar_percentil"):
         return ""
     if r["percentil"] is not None:
         p = r["percentil"]
@@ -1137,8 +1143,9 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
         if extremo:
             analise = (f"Líquido amniótico em quantidade {qtd} pelo critério do {_TERMO[alt]}, {_med(alt)}, "
                        f"sem atingir o critério de {dx.lower()} pelo {_TERMO[nl]}, {_med(nl)}.")
-            conclusao = (f"{dx} pelo critério do {_TERMO[alt]}, sem atingir o critério pelo {_TERMO[nl]}, "
-                         f"que se encontra {extremo} para a idade gestacional.")
+            conclusao = (f"{dx} pelo critério do {_TERMO[alt]}, sem atingir o critério pelo {_TERMO[nl]}"
+                         + ("." if rn.get("ocultar_percentil") else
+                            f", que se encontra {extremo} para a idade gestacional."))
         else:
             analise = (f"Líquido amniótico em quantidade {qtd} pelo critério do {_TERMO[alt]}, {_med(alt)}, "
                        f"porém dentro da normalidade pelo critério do {_TERMO[nl]}, {_med(nl)}.")
@@ -1155,7 +1162,7 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
         extremos = {"abaixo do percentil 5": [], "acima do percentil 95": []}
         for m in ("ila", "mbv"):
             r = res.get(m)
-            if not r:
+            if not r or r.get("ocultar_percentil"):
                 continue
             f = r["faixa_percentil"] or ""
             if (r["percentil"] is not None and r["percentil"] < 5) or f.startswith("<"):
@@ -1239,10 +1246,14 @@ def _num(v: float, casas: int = 2) -> str:
 
 
 def _pct_paren(r: dict, extra: str = "") -> str:
+    """' (percentil N; extra)', com espaço inicial. Percentil oculto: só o
+    extra que é um corte ('acima do percentil 95'), ou nada."""
+    if r.get("ocultar_percentil"):
+        return f" ({extra})" if extra.startswith(("abaixo", "acima")) else ""
     t = _pct_texto(r) or "percentil _"
     if t.startswith(("abaixo", "acima")) and extra.startswith(("abaixo", "acima")):
         extra = ""
-    return f"({t}{'; ' + extra if extra else ''})"
+    return f" ({t}{'; ' + extra if extra else ''})"
 
 
 def _abaixo(r, corte):
@@ -1253,6 +1264,23 @@ def _abaixo(r, corte):
 def _acima(r, corte):
     f = r["faixa_percentil"] or ""
     return (r["percentil"] is not None and r["percentil"] > corte) or f.startswith(">")
+
+
+# Faixa normal para "mostrar só os alterados": biometria e peso entre P10 e P90;
+# Doppler pelos cortes do texto (AU e uterinas > P95; ACM e RCP < P5); líquido
+# e medidas da morfologia entre P5 e P95, ou cruzando o corte absoluto do líquido.
+_CORTE_ALTERADO = {"dbp": (10, 90), "cc": (10, 90), "ca": (10, 90), "cf": (10, 90), "peso": (10, 90),
+                   "ip_au": (None, 95), "ip_ut": (None, 95), "ip_acm": (5, None), "rcp": (5, None)}
+
+
+def _alterado(r: dict) -> bool:
+    m = r["medida"]
+    if m == "pvs_acm":
+        return r.get("mom") is not None and r["mom"] >= 1.5
+    if m in ("ila", "mbv") and (CORTES_LIQUIDO[m]["oligo"](r["valor"]) or CORTES_LIQUIDO[m]["poli"](r["valor"])):
+        return True
+    lo, hi = _CORTE_ALTERADO.get(m, (5, 95))
+    return bool((lo is not None and _abaixo(r, lo)) or (hi is not None and _acima(r, hi)))
 
 
 def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
@@ -1269,40 +1297,40 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
     if r:
         if _abaixo(r, 5):
             an.append("As artérias cerebrais médias apresentam redução da resistência ao fluxo, com:")
-            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])} {_pct_paren(r, 'abaixo do percentil 5')}.")
+            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])}{_pct_paren(r, 'abaixo do percentil 5')}.")
             red.append("cerebrais médias")
             notas.append("Frase nova para IP da ACM abaixo do P5 (não existe no us.yml).")
         else:
             an.append("As artérias cerebrais médias apresentam fluxo de padrão habitual para a fase da gestação, com:")
-            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])} {_pct_paren(r)}.")
+            an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])}{_pct_paren(r)}.")
     r = por.get("ip_au")
     if r:
         if _acima(r, 95):
-            an.append(f"Artérias umbilicais com índice de pulsatilidade de {_num(r['valor'])} "
+            an.append(f"Artérias umbilicais com índice de pulsatilidade de {_num(r['valor'])}"
                       f"{_pct_paren(r, 'acima do percentil 95')}, com fluxo diastólico presente.")
             aum.append("umbilicais")
             notas.append("Confira o fluxo diastólico: com diástole zero ou reversa, use umbilicalzero/umbilicalreversa.")
         else:
             an.append("Artérias umbilicais com onda de padrão normal e adequado fluxo diastólico para a fase da gestação:")
-            an.append(f" IR = {irt('ip_au')}. IP = {_num(r['valor'])} {_pct_paren(r)}.")
+            an.append(f" IR = {irt('ip_au')}. IP = {_num(r['valor'])}{_pct_paren(r)}.")
     r = por.get("ip_ut")
     if r:
         if _acima(r, 95):
-            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
+            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])}"
                       f"{_pct_paren(r, 'acima do percentil 95')}.")
             aum.append("uterinas")
         else:
-            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
+            an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])}"
                       f"{_pct_paren(r, 'normal abaixo do percentil 95')}.")
     r = por.get("rcp")
     if r:
         if _abaixo(r, 5):
-            an.append(f"Relação cérebro-umbilical (IPC / IPU) de {_num(r['valor'])} "
+            an.append(f"Relação cérebro-umbilical (IPC / IPU) de {_num(r['valor'])}"
                       f"{_pct_paren(r, 'abaixo do percentil 5')}, caracterizando redistribuição do fluxo sanguíneo fetal.")
             central = True
         else:
             an.append("A relação cérebro-umbilical não evidencia fenômeno de centralização hemodinâmica fetal:")
-            an.append(f" IPC / IPU = {_num(r['valor'])} {_pct_paren(r)}.")
+            an.append(f" IPC / IPU = {_num(r['valor'])}{_pct_paren(r)}.")
     r = por.get("pvs_acm")
     if r and r.get("mom") is not None:
         mom = _num(r["mom"])
@@ -1356,6 +1384,9 @@ def main(argv=None) -> int:
     ap.add_argument("--percentil", action="append", default=[],
                     help="percentil lido no relatório do aparelho, medida=valor (ex.: cc=94, ip_au=<5; "
                          "pvs_acm=MoM); essa medida não é recalculada")
+    ap.add_argument("--mostrar-percentis", metavar="QUAIS",
+                    help="percentis que entram no texto do laudo: 'alterados' (fora da faixa normal) "
+                         "ou lista de medidas, ex.: cc,peso,ip_au (padrão: todos)")
     ap.add_argument("--curva", action="append", default=[], help="medida=curva, ex.: cc=snijders1994")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     ap.add_argument("--listar-curvas", action="store_true", help="lista curvas e sai")
@@ -1380,8 +1411,12 @@ def main(argv=None) -> int:
                 ap.error(f"--percentil espera medida=valor: {t!r}")
             k, v = t.split("=", 1)
             informados[k.strip().replace("-", "_")] = v.strip()
+        mostrar = None
+        if a.mostrar_percentis:
+            mostrar = ("alterados" if a.mostrar_percentis.strip() == "alterados" else
+                       {x.strip().replace("-", "_") for x in a.mostrar_percentis.split(",") if x.strip()})
         saida = calcular(a.ig, medidas, curvas, ir={"ir_acm": a.ir_acm, "ir_au": a.ir_au},
-                         informados=informados)
+                         informados=informados, mostrar=mostrar)
     except ErroIG as e:
         print(f"ERRO: {e}", file=sys.stderr)
         return 2
