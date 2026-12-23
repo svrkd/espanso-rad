@@ -1189,7 +1189,7 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
     if not any(m in por for m in ("ip_acm", "ip_au", "rcp", "ip_ut", "pvs_acm")):
         return None
     ir = ir or {}
-    irt = lambda m: _num(ir[m]) if ir.get(m) is not None else "_"
+    irt = lambda m: _num(ir[m]) if ir.get(m) is not None else "[COMPLETAR]"
     an, notas, aum, red = [], [], [], []
     central = anemia = False
     r = por.get("ip_acm")
@@ -1249,8 +1249,8 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
 
 
 def _conclusao_doppler(aum: list, red: list, central: bool, anemia: bool) -> str:
-    """Um parágrafo corrido: resistência (aumento/redução) e centralização numa
-    frase; anemia, achado independente, em frase própria."""
+    """Resistência (aumento/redução) e centralização num parágrafo corrido;
+    anemia em parágrafo próprio (pedido do usuário)."""
     partes = []
     if aum:
         partes.append("aumento da resistência ao fluxo nas artérias " + " e ".join(aum))
@@ -1266,7 +1266,10 @@ def _conclusao_doppler(aum: list, red: list, central: bool, anemia: bool) -> str
     if anemia:
         frases.append("Pico de velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia fetal "
                       "moderada a grave (critério de Mari).")
-    return " ".join(frases) or "Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."
+    if anemia:
+        frases[-1] = "\n" + frases[-1]
+    return " ".join(frases).replace(" \n", "\n").lstrip("\n") or \
+        "Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."
 
 
 def main(argv=None) -> int:

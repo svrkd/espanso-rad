@@ -292,6 +292,8 @@ class TextoDoppler(unittest.TestCase):
                        ir={"ir_acm": "0,82", "ir_au": "0,62"})
         d = s["laudo_doppler"]
         self.assertIn(" IR = 0,82. IP = 1,95 (percentil 44).", d["analise"])
+        s2 = p.calcular("32s0d", {"ip_au": "0,95"})
+        self.assertIn(" IR = [COMPLETAR]. IP = 0,95 (percentil 44).", s2["laudo_doppler"]["analise"])
         self.assertIn("Artérias uterinas com índice de pulsatilidade médio de 0,80 (percentil 65; normal abaixo "
                       "do percentil 95).", d["analise"])
         self.assertEqual(d["conclusao"], "Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação.")
@@ -307,7 +309,7 @@ class TextoDoppler(unittest.TestCase):
     def test_umbilical_e_anemia(self):
         s = p.calcular("30s0d", {"ip_au": "1,60", "pvs_acm": "75"})
         d = s["laudo_doppler"]
-        self.assertEqual(d["conclusao"], "Aumento da resistência ao fluxo nas artérias umbilicais. Pico de "
+        self.assertEqual(d["conclusao"], "Aumento da resistência ao fluxo nas artérias umbilicais.\nPico de "
                                          "velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia "
                                          "fetal moderada a grave (critério de Mari).")
 
