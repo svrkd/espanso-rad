@@ -463,6 +463,11 @@ matches:
     replace: "Lesão nodular medindo cerca de _ cm localizada centralmente no parênquima da adeno-hipófise, caracterizada por alto sinal na ponderação T1, sugerindo microadenoma com provável área de apoplexia."
     word: true
 
+  - trigger: "mta0"
+    label: "Escala visual MTA 0 (Scheltens) — hipocampos preservados"
+    replace: "Formações hipocampais com volume preservado, sem alargamento das fissuras coroideas ou dos cornos temporais (escala de Scheltens, MTA 0)."
+    word: true
+
   - trigger: "mta1"
     label: "Escala visual MTA 1"
     replace: "Hipocampos simétricos, com discreta proeminência da fissura coroide (escala visual MTA 1)."
@@ -476,6 +481,21 @@ matches:
   - trigger: "mta3"
     label: "Atrofia moderada a acentuada dos lobos temporais mediais"
     replace: "Alargamento acentuado dos cornos temporais dos ventrículos laterais e das fissuras coroideas, associado à redução marcada do volume dos hipocampos e das estruturas adjacentes dos lobos temporais mediais. Os achados correspondem a MTA score 3, compatíveis com atrofia moderada a acentuada dos lobos temporais mediais."
+    word: true
+
+  - trigger: "mta4"
+    label: "Escala visual MTA 4 (Scheltens) — atrofia hipocampal acentuada"
+    replace: "Alargamento acentuado das fissuras coroideas e dos cornos temporais, com acentuada redução volumétrica e perda da arquitetura interna das formações hipocampais _ (à direita / à esquerda / bilateralmente) (escala de Scheltens, MTA 4)."
+    word: true
+
+  - trigger: "mtac"
+    label: "Atrofia temporal medial acima do esperado para a idade (conclusão)"
+    replace: "Atrofia temporal medial acima do esperado para a faixa etária (critério etário de Claus et al., 2017)."
+    word: true
+
+  - trigger: "mtaidade"
+    label: "Atrofia temporal medial compatível com a idade (conclusão)"
+    replace: "Atrofia temporal medial compatível com a faixa etária."
     word: true
 
   - trigger: "necrosecortical"
@@ -672,6 +692,36 @@ matches:
   - trigger: "erica1"
     label: "Atrofia entorrinal discreta (ERICA 1)"
     replace: "Discreta redução volumétrica dos córtices entorrinais e dos giros para-hipocampais bilateralmente, compatível com ERICA 1."
+    word: true
+
+  - trigger: "precuneo1"
+    label: "Atrofia parietal posterior — Koedam 1"
+    replace: "Discreto alargamento dos sulcos cingulados posteriores e parieto-occipitais, com leve redução volumétrica dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 1)."
+    word: true
+
+  - trigger: "precuneo2"
+    label: "Atrofia parietal posterior — Koedam 2"
+    replace: "Alargamento dos sulcos cingulados posteriores e parieto-occipitais, com redução volumétrica moderada dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 2)."
+    word: true
+
+  - trigger: "precuneo3"
+    label: "Atrofia parietal posterior — Koedam 3"
+    replace: "Alargamento acentuado dos sulcos cingulados posteriores e parieto-occipitais, com redução volumétrica acentuada dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 3)."
+    word: true
+
+  - trigger: "atrofiaglobal1"
+    label: "Atrofia cortical global — Pasquier GCA 1"
+    replace: "Discreto alargamento difuso dos sulcos corticais (escala de atrofia cortical global de Pasquier, GCA 1)."
+    word: true
+
+  - trigger: "atrofiaglobal2"
+    label: "Atrofia cortical global — Pasquier GCA 2"
+    replace: "Alargamento difuso dos sulcos corticais, com redução volumétrica dos giros (escala de atrofia cortical global de Pasquier, GCA 2)."
+    word: true
+
+  - trigger: "atrofiaglobal3"
+    label: "Atrofia cortical global — Pasquier GCA 3"
+    replace: "Acentuado alargamento difuso dos sulcos corticais, com giros afilados (escala de atrofia cortical global de Pasquier, GCA 3)."
     word: true
 
   - trigger: "neurogli"

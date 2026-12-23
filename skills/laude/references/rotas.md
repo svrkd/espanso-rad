@@ -92,7 +92,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
 | RM | Técnica | TÉCNICA | `rm__tecnica` | 5 | 0 |
-| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 140 | 0 |
+| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 150 | 0 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 158 | 0 |
 | RM | Tórax | TÓRAX | `rm__torax` | 10 | 0 |
@@ -110,7 +110,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 112 | 0 |
 | RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 28 | 7 |
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 40 | 3 |
-| RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 92 | 0 |
+| RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 100 | 0 |
 | RX | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `rx__musculoesqueletico-geral` | 58 | 0 |
 | RX | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `rx__templates-completos-cabecalhos-de-exame-assinaturas` | 11 | 100 |
 | RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 6 | 0 |
@@ -146,7 +146,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__peritonio-retroperitonio-mesenterio` | 13 | 0 |
 | TC | Abdome / Pelve | HÉRNIAS | `tc_abd__peritonio-retroperitonio-mesenterio` | 22 | 0 |
 | TC | Abdome / Pelve | OUTROS | `tc_abd__peritonio-retroperitonio-mesenterio` | 28 | 0 |
-| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 91 | 4 |
+| US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 104 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 79 | 6 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
 | US | Abdome / Pelve | OBSTÉTRICA | `us__obstetrica` | 64 | 6 |

@@ -362,6 +362,71 @@ matches:
     replace: Sinais ecográficos de hepatopatia de depósito acentuada (grau III), sugerindo esteatose hepática.
     word: true
 
+  - trigger: "elastotec"
+    label: "Fígado (elastografia): técnica por ondas de cisalhamento"
+    replace: "Complementado com elastografia hepática por ondas de cisalhamento _ (pontual / bidimensional), com _ medidas no lobo hepático direito, em jejum."
+    word: true
+
+  - trigger: "elasto1"
+    label: "Fígado (elastografia): rigidez normal (≤ 5 kPa, SRU 2020)"
+    replace: "Elastografia hepática com rigidez mediana de _ kPa e razão IQR/mediana de _%, valor com alta probabilidade de parênquima hepático normal (rigidez ≤ 5 kPa, SRU 2020)."
+    word: true
+
+  - trigger: "elasto1c"
+    label: "Fígado (elastografia): rigidez normal (conclusão)"
+    replace: "Rigidez hepática normal à elastografia."
+    word: true
+
+  - trigger: "elasto2"
+    label: "Fígado (elastografia): afasta DHCAc (< 9 kPa, SRU 2020)"
+    replace: "Elastografia hepática com rigidez mediana de _ kPa e razão IQR/mediana de _%, valor que, na ausência de outros sinais clínicos, afasta doença hepática crônica avançada compensada (rigidez < 9 kPa, SRU 2020)."
+    word: true
+
+  - trigger: "elasto2c"
+    label: "Fígado (elastografia): sem sinais de DHCAc (conclusão)"
+    replace: "Rigidez hepática sem sinais de doença hepática crônica avançada compensada."
+    word: true
+
+  - trigger: "elasto3"
+    label: "Fígado (elastografia): sugestivo de DHCAc (9 a 13 kPa, SRU 2020)"
+    replace: "Elastografia hepática com rigidez mediana de _ kPa e razão IQR/mediana de _%, valor sugestivo de doença hepática crônica avançada compensada, podendo ser necessário outro método para confirmação (rigidez entre 9 e 13 kPa, SRU 2020)."
+    word: true
+
+  - trigger: "elasto3c"
+    label: "Fígado (elastografia): sugestivo de DHCAc (conclusão)"
+    replace: "Rigidez hepática aumentada, sugerindo doença hepática crônica avançada compensada."
+    word: true
+
+  - trigger: "elasto4"
+    label: "Fígado (elastografia): altamente sugestivo de DHCAc (> 13 kPa, SRU 2020)"
+    replace: "Elastografia hepática com rigidez mediana de _ kPa e razão IQR/mediana de _%, valor altamente sugestivo de doença hepática crônica avançada compensada (rigidez > 13 kPa, SRU 2020)."
+    word: true
+
+  - trigger: "elasto4c"
+    label: "Fígado (elastografia): altamente sugestivo de DHCAc (conclusão)"
+    replace: "Rigidez hepática aumentada, altamente sugestiva de doença hepática crônica avançada compensada."
+    word: true
+
+  - trigger: "elasto5"
+    label: "Fígado (elastografia): DHCAc com hipertensão portal (> 17 kPa, SRU 2020)"
+    replace: "Elastografia hepática com rigidez mediana de _ kPa e razão IQR/mediana de _%, valor sugestivo de doença hepática crônica avançada compensada com hipertensão portal clinicamente significativa (rigidez > 17 kPa, SRU 2020)."
+    word: true
+
+  - trigger: "elasto5c"
+    label: "Fígado (elastografia): DHCAc com hipertensão portal (conclusão)"
+    replace: "Rigidez hepática acentuadamente aumentada, sugerindo doença hepática crônica avançada compensada com hipertensão portal clinicamente significativa."
+    word: true
+
+  - trigger: "elastoesteatose"
+    label: "Fígado (elastografia): ressalva na doença hepática esteatótica (7 a 9 kPa)"
+    replace: "Na doença hepática esteatótica, o limiar para doença hepática crônica avançada compensada pode ser menor, e valores entre 7 e 9 kPa merecem seguimento ou teste complementar (SRU 2020)."
+    word: true
+
+  - trigger: "elastoinval"
+    label: "Fígado (elastografia): medidas não confiáveis (IQR/mediana > 30%)"
+    replace: "Medidas de elastografia hepática com razão IQR/mediana de _% (acima de 30%), não confiáveis para estimar a rigidez hepática."
+    word: true
+
   - trigger: "esteatose1"
     label: "Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada"
     replace: "Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade."

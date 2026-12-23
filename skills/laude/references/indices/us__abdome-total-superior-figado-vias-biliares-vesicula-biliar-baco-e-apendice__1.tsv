@@ -36,6 +36,19 @@ eh2	Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática m
 eh2c	Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito moderada (grau II)	conclusão	eh2	0	não	
 eh3	Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática acentuada (grau III) (achado descritivo)	achado	eh3c	0	não	
 eh3c	Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito acentuada (grau III)	conclusão	eh3	0	não	
+elastotec	Fígado (elastografia): técnica por ondas de cisalhamento	achado		2	sim	
+elasto1	Fígado (elastografia): rigidez normal (≤ 5 kPa, SRU 2020)	achado	elasto1c	2	sim	
+elasto1c	Fígado (elastografia): rigidez normal (conclusão)	conclusão	elasto1	0	não	
+elasto2	Fígado (elastografia): afasta DHCAc (< 9 kPa, SRU 2020)	achado	elasto2c	2	sim	
+elasto2c	Fígado (elastografia): sem sinais de DHCAc (conclusão)	conclusão	elasto2	0	não	
+elasto3	Fígado (elastografia): sugestivo de DHCAc (9 a 13 kPa, SRU 2020)	achado	elasto3c	2	sim	
+elasto3c	Fígado (elastografia): sugestivo de DHCAc (conclusão)	conclusão	elasto3	0	não	
+elasto4	Fígado (elastografia): altamente sugestivo de DHCAc (> 13 kPa, SRU 2020)	achado	elasto4c	2	sim	
+elasto4c	Fígado (elastografia): altamente sugestivo de DHCAc (conclusão)	conclusão	elasto4	0	não	
+elasto5	Fígado (elastografia): DHCAc com hipertensão portal (> 17 kPa, SRU 2020)	achado	elasto5c	2	sim	
+elasto5c	Fígado (elastografia): DHCAc com hipertensão portal (conclusão)	conclusão	elasto5	0	não	
+elastoesteatose	Fígado (elastografia): ressalva na doença hepática esteatótica (7 a 9 kPa)	achado		0	não	
+elastoinval	Fígado (elastografia): medidas não confiáveis (IQR/mediana > 30%)	achado		1	sim	
 esteatose1	Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada	achado		0	não	
 esteatose2	Fígado com forma, dimensões e contornos normais — com atenuação do feixe	achado		0	não	
 esteatose3	Fígado com forma, dimensões e contornos normais — com atenuação, vasos e vias biliares não visualizados	achado		0	não	
@@ -70,15 +83,3 @@ vb5	Vesícula biliar: Sinais sugestivos de colesterolose/adenomiomatose da vesí
 vb5c	Vesícula biliar: Sinais sugestivos de colesterolose/adenomiomatose da vesícula biliar	conclusão	vb5	0	sim	
 vb6	Vesícula biliar: Sinais de colecistopatia calculosa crônica (achado descritivo)	achado	vb6c	1	não	
 vb6c	Vesícula biliar: Sinais de colecistopatia calculosa crônica	conclusão	vb6	0	não	
-vb7	Vesícula biliar: Interface ecogênica na topografia da vesícula biliar (achado descritivo)	achado	vb7c	0	não	
-vb7c	Vesícula biliar: Interface ecogênica na topografia da vesícula biliar	conclusão	vb7	0	não	
-vb8	Vesícula biliar: Paredes da vesícula biliar hiperecogênicas (achado descritivo)	achado	vb8c	0	não	
-vb8c	Vesícula biliar: Paredes da vesícula biliar hiperecogênicas	conclusão	vb8	0	não	
-vb9	Vesícula biliar: paredes espessadas por ascite	achado		0	não	
-vbcole	Vesícula biliar: colecistolitíase com hidropsia | Vias biliares: dilatação sem fator obstrutivo definido	achado		2	não	
-vb11	Vesícula biliar: colecistolitíase com hidropsia | Vias biliares: dilatação sem fator obstrutivo definido	achado		2	não	
-ab1	Aorta abdominal: trajeto e calibre preservados (normal)	achado		0	não	
-ab2	Aorta abdominal: trajeto e calibre preservados, com calcificações parietais (achado descritivo)	achado	ab2c	0	não	
-ab2c	Aorta abdominal: ateromatose aórtica (conclusão)	conclusão	ab2	0	não	
-piloronl	Piloro (pediatria): aspecto normal	achado		2	não	
-piloro1	Piloro (pediatria): estenose hipertrófica (achado descritivo) — espessura muscular ≥ 0,3 cm (metanálise 2022)	achado	piloro1c	2	não	
