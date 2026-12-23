@@ -1866,6 +1866,151 @@ matches:
     replace: Silhueta cardiotímica de aspecto normal.
     word: true
 
+  - trigger: "rmmama"
+    label: "RM das mamas — normal (BI-RADS 1)"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DAS MAMAS
+
+      Técnica:
+      Exame realizado com bobina dedicada de mama, em decúbito ventral, com sequências ponderadas em T1, T2 e difusão, e estudo dinâmico antes e após a administração endovenosa de meio de contraste paramagnético.
+
+      Análise:
+      Pele, complexos areolopapilares e músculos peitorais preservados.
+      Tecido fibroglandular _ (quase inteiramente adiposo / disperso / heterogêneo / extremo).
+      Realce de fundo do parênquima _ (mínimo / leve / moderado / acentuado), simétrico.
+      Ausência de massas ou de realces não nodulares suspeitos.
+      Linfonodos axilares e mamários internos de aspecto habitual.
+
+      Conclusão:
+      Exame sem achados suspeitos.
+      Categoria 1 (negativo).
+    word: true
+
+  - trigger: "rmmamabpe"
+    label: "RM mama — realce de fundo assimétrico"
+    replace: "Realce de fundo do parênquima assimétrico, maior na mama _ (direita / esquerda)."
+    word: true
+
+  - trigger: "rmmamafibro"
+    label: "RM mama — massa sugestiva de fibroadenoma"
+    replace: "Massa oval, de margens circunscritas, com septações internas escuras e hiperintensa em T2, medindo _ cm, na mama _ (direita / esquerda), no _ (quadrante), sugerindo fibroadenoma."
+    word: true
+
+  - trigger: "rmmamasusp"
+    label: "RM mama — massa suspeita"
+    replace: "Massa irregular, de margens _ (espiculadas / indistintas), com realce _ (heterogêneo / periférico espesso), não hiperintensa em T2, medindo _ cm, na mama _ (direita / esquerda), no _ (quadrante), distando _ cm do mamilo."
+    word: true
+
+  - trigger: "rmmamarnn"
+    label: "RM mama — realce não nodular"
+    replace: "Realce não nodular _ (focal / linear / segmentar / regional / difuso), com padrão interno _ (homogêneo / heterogêneo / agrupado / em anéis agrupados), na mama _ (direita / esquerda), no _ (quadrante), com extensão de _ cm."
+    word: true
+
+  - trigger: "rmmamacinetica"
+    label: "RM mama — cinética de realce"
+    replace: "Cinética de realce com captação _ (lenta / média / rápida) na fase precoce e padrão _ (persistente / em platô / de lavagem) na fase tardia."
+    word: true
+
+  - trigger: "rmmamaedema"
+    label: "RM mama — edema peritumoral"
+    replace: "Associa-se edema peritumoral."
+    word: true
+
+  - trigger: "rmmamaacomete"
+    label: "RM mama — acometimento de pele, mamilo, peitoral ou parede"
+    replace: "Sinais de acometimento _ (da pele / do complexo areolopapilar / do músculo peitoral maior / da parede torácica) pela lesão."
+    word: true
+
+  - trigger: "rmmamalinfo"
+    label: "RM mama — linfonodo axilar anormal"
+    replace: "Linfonodo axilar _ (direito / esquerdo) com espessamento cortical _ (difuso / focal) e redução do hilo adiposo, medindo _ cm no menor eixo, de aspecto anormal."
+    word: true
+
+  - trigger: "rmmamacisto"
+    label: "RM mama — cisto simples"
+    replace: "Cisto simples na mama _ (direita / esquerda), no _ (quadrante), medindo _ cm, hiperintenso em T2 e sem realce."
+    word: true
+
+  - trigger: "rmmamat1"
+    label: "RM mama — ductos com hipersinal em T1"
+    replace: "Ductos com hipersinal em T1 na região retroareolar _ (direita / esquerda), sem realce associado, sugerindo conteúdo proteico ou hemático."
+    word: true
+
+  - trigger: "rmmamanecrose"
+    label: "RM mama — necrose gordurosa"
+    replace: "Lesão com conteúdo de sinal de gordura e realce periférico fino na mama _ (direita / esquerda), no _ (quadrante), sugerindo necrose gordurosa."
+    word: true
+
+  - trigger: "rmmamaimplante"
+    label: "RM mama — implantes de silicone íntegros"
+    replace: "Implantes mamários de silicone de lúmen único, em posição _ (retroglandular / retropeitoral), de contornos regulares, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamaprotese"
+    label: "RM mama — prótese pós-mastectomia íntegra"
+    replace: "Prótese mamária de silicone de lúmen único na mama _ (direita / esquerda), em posição retropeitoral, pós-mastectomia, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamapregas"
+    label: "RM mama — pregas radiais no implante"
+    replace: "Pregas radiais no implante _ (direito / esquerdo), achado habitual, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamaruptura1"
+    label: "RM mama — rotura intracapsular do implante"
+    replace: "Múltiplas linhas curvilíneas hipointensas no interior do implante _ (direito / esquerdo), correspondendo ao envelope colabado, sem silicone além da cápsula fibrosa, sugerindo rotura intracapsular."
+    word: true
+
+  - trigger: "rmmamaruptura2"
+    label: "RM mama — rotura extracapsular do implante"
+    replace: "Silicone livre além da cápsula fibrosa, adjacente ao implante _ (direito / esquerdo), no _ (quadrante), sugerindo rotura extracapsular."
+    word: true
+
+  - trigger: "rmmamasilicone"
+    label: "RM mama — silicone em linfonodo axilar"
+    replace: "Linfonodo axilar _ (direito / esquerdo) com sinal de silicone, sugerindo migração de silicone."
+    word: true
+
+  - trigger: "rmmamabr0"
+    label: "RM mama — BI-RADS 0, imagem adicional"
+    replace: "Categoria 0 (avaliação incompleta): necessária avaliação complementar por imagem."
+    word: true
+
+  - trigger: "rmmamabr0comp"
+    label: "RM mama — BI-RADS 0, comparação com exames anteriores"
+    replace: "Categoria 0 (avaliação incompleta): necessária comparação com exames anteriores."
+    word: true
+
+  - trigger: "rmmamabr1"
+    label: "RM mama — BI-RADS 1"
+    replace: "Categoria 1 (negativo)."
+    word: true
+
+  - trigger: "rmmamabr2"
+    label: "RM mama — BI-RADS 2"
+    replace: "Categoria 2 (achado benigno)."
+    word: true
+
+  - trigger: "rmmamabr3"
+    label: "RM mama — BI-RADS 3"
+    replace: "Categoria 3 (achado provavelmente benigno): recomenda-se controle por ressonância magnética em intervalo reduzido (6 meses)."
+    word: true
+
+  - trigger: "rmmamabr4"
+    label: "RM mama — BI-RADS 4"
+    replace: "Categoria 4_ (A / B / C) (achado suspeito): recomenda-se avaliação histopatológica."
+    word: true
+
+  - trigger: "rmmamabr5"
+    label: "RM mama — BI-RADS 5"
+    replace: "Categoria 5 (achado altamente sugestivo de malignidade): recomenda-se avaliação histopatológica."
+    word: true
+
+  - trigger: "rmmamabr6"
+    label: "RM mama — BI-RADS 6"
+    replace: "Categoria 6 (malignidade comprovada por biópsia)."
+    word: true
+
   # ==========================================================================
   # ABDOME / PELVE
   # ==========================================================================

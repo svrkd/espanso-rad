@@ -95,14 +95,14 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 150 | 0 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 158 | 0 |
-| RM | Tórax | TÓRAX | `rm__torax` | 10 | 0 |
+| RM | Tórax | TÓRAX | `rm__torax` | 35 | 1 |
 | RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve__1` a `__2` | 202 | 1 |
 | RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 55 | 0 |
 | RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores__1` a `__2` | 155 | 0 |
 | RM | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `rm__musculoesqueletico-geral` | 11 | 0 |
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
 | RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 16 | 0 |
-| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 157 | 157 |
+| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 158 | 158 |
 | RX | Técnica | TÉCNICA | `rx__tecnica` | 13 | 0 |
 | RX | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rx__cranio-encefalo-snc` | 15 | 1 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |

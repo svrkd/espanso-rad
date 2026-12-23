@@ -75,13 +75,14 @@ BANNER_RULE = re.compile(r"^\s*#\s*={10,}\s*$")
 
 
 def parse_banners(path):
-    """Retorna (banners, linha_da_primeira_entrada): banners = [(nome, linha)].
+    """Retorna (banners, linha_da_primeira_entrada, linhas_soltas): banners = [(nome, linha)].
 
     Banner é uma caixa de comentário entre duas linhas `# ====`; o nome é a
     primeira linha de dentro (caixas de índice com várias linhas contam pelo nome).
     """
     lines = path.read_text(encoding="utf-8").split("\n")
     banners, first_entry, i = [], None, 0
+    soltas = []
     while i < len(lines):
         if BANNER_RULE.match(lines[i]):
             j = i + 1
@@ -91,16 +92,17 @@ def parse_banners(path):
                 banners.append((re.sub(r"^\s*#\s*", "", lines[i + 1]).strip(), i + 2))
                 i = j + 1
                 continue
+            soltas.append(i + 1)
         if first_entry is None and re.match(r'^  - trigger: "', lines[i]):
             first_entry = i + 1
         i += 1
-    return banners, first_entry
+    return banners, first_entry, soltas
 
 
 def check_banners(path):
     fname = path.name
-    banners, first_entry = parse_banners(path)
-    problems = []
+    banners, first_entry, soltas = parse_banners(path)
+    problems = [f"{fname}:{n}: linha `# ====` solta, fora de uma caixa de banner" for n in soltas]
     vistos = {}
     for nome, n in banners:
         if nome in vistos:
