@@ -14,6 +14,9 @@ Uso:
     python3 scripts/gen_laude_index.py          # regrava a saída
     python3 scripts/gen_laude_index.py --check  # não grava nada; falha se a saída estiver desatualizada
 
+As duas formas também rodam check_laude_skill.py (cópias da base no SKILL.md, frequentes/ e
+glossário): com --check, divergência é erro; sem ele, é aviso.
+
 Só stdlib + PyYAML. Saída determinística: mesma entrada, mesmos bytes.
 
 REGRAS DE CLASSIFICAÇÃO (coluna `tipo`), aplicadas nesta ordem
@@ -58,6 +61,8 @@ import unicodedata
 from pathlib import Path
 
 import yaml
+
+import check_laude_skill
 
 REPO = Path(__file__).resolve().parent.parent
 MATCH_DIR = REPO / "match"
@@ -470,6 +475,7 @@ def main():
             print("rode: python3 scripts/gen_laude_index.py")
             sys.exit(1)
         print(f"OK: {len(arquivos)} índices em dia")
+        check_laude_skill.main()
         return
     IDX.mkdir(parents=True, exist_ok=True)
     for p in sobrando:
@@ -477,6 +483,9 @@ def main():
     for p, c in esperado.items():
         p.write_text(c, encoding="utf-8", newline="\n")
     print(f"{len(arquivos)} índices, rotas.md {len(rotas_md)} caracteres")
+    erros, _ = check_laude_skill.conferir(json.loads(textos_json))
+    if erros:
+        print("AVISO, cópias a corrigir à mão em skills/laude/:\n" + "\n".join(erros))
 
 
 if __name__ == "__main__":
