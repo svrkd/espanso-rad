@@ -100,6 +100,9 @@ Fraturas dos ossos _.° (mais de um osso)
 `avic` Ateromatose de vasos intracranianos.
 `selavazia` Parênquima hipofisário reduzido a fino manto no assoalho selar (sela túrcica parcialmente vazia).
 `megacis` Aumento do espaço liquórico em região retrocerebelar sugerindo megacisterna magna ou cisto aracnoide.
+Tênues calcificações palidais.°
+Espessamento focal da tábua externa da calota craniana na região _, compatível com hiperostose.° C: Hiperostose da tábua externa da calota craniana na região _. (achado ósseo: fim da Análise)
+`tcosteoma` Imagem sugestiva de osteoma no seio etmoidal esquerdo, medindo _ cm. (células etmoidais: "nas células etmoidais à {direita|esquerda}")
 EFEITO:
 - Achado no parênquima cerebral: Parênquima cerebral… ⇒ Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais. (na `tccrid` a linha já existe: o achado entra logo antes dela)
 - Achado no cerebelo: Tronco cerebral e cerebelo… ⇒ Tronco cerebral de aspecto conservado. No tronco: ⇒ Cerebelo de aspecto conservado.
@@ -177,6 +180,8 @@ EFEITO:
 - `tire`, `cistir`, `cistir1`: Glândula tireoide sem particularidades. ⇒ sai.
 - `espc`, `adcc`, `rod`: Estruturas ósseas preservadas. ⇒ sai.
 - Ateromatose: entra antes de "Não se observam realces anômalos.", que fica.
+- Exame S/C ditado: título S/C, T-SC, e "Não se observam realces anômalos." sai (vale para qualquer TC sem contraste com frase de realce na máscara).
+- Mastoides (sem linha na máscara): logo antes da faringe, pela ordem craniocaudal.
 Lesão de boca, faringe, laringe ou linfonodo suspeito, e angio-TC: fora desta seção, pela tabela de ROTEAMENTO DE REGRAS.
 
 == TC DE TÓRAX ==
@@ -202,6 +207,8 @@ Cardiomegalia, sem sinais de derrame pericárdico.° C: Cardiomegalia.
 `hip` Ectasia dos ramos direito e esquerdo da artéria pulmonar.
 Ectasia do tronco da artéria pulmonar, com calibre de até _ cm.°
 `eaa` Ectasia da aorta ascendente (_ cm).
+Aumento do calibre da raiz aórtica, com diâmetro de _ cm nos seios de Valsalva [e _ cm na junção sinotubular], sem atingir dimensão aneurismática.° C (com aneurisma da ascendente): Aneurisma fusiforme da aorta ascendente, associado a dilatação da raiz aórtica.
+`aneuascendente` (angio-TC): usar sem o parêntese "(≥ 4,5 cm, …)". "Sem comprometimento da raiz aórtica" só com raiz normal (seios até 4,0 cm e junção sinotubular dentro do limite para sexo e idade). Raiz dilatada: a frase acima, antes do aneurisma, e "poupando o arco aórtico" quando ditado.
 `vabo` Artéria carótida comum esquerda se originando no tronco braquiocefálico (variante da normalidade, achado sem repercussão clínica significativa). (só na Análise)
 `lusoria` Artéria subclávia direita originando-se após a emergência da artéria subclávia esquerda e apresentando trajeto retroesofágico. (variante da normalidade, só na Análise; nenhuma frase normal sai)
 `tt66` Pequeno derrame pericárdico.
@@ -332,6 +339,7 @@ Microcalcificações isoladas no parênquima pancreático, de provável aspecto 
 `phgh` Pequena hérnia gástrica hiatal.
 `cotuba` Distensão hidroaérea da câmara gástrica.
 `diver` Divertículos cólicos, sem sinais inflamatórios. C: Divertículos cólicos, sem sinais de complicação aguda (CDD tipo 0).
+Espessamento parietal segmentar do cólon sigmoide associado a divertículo, com densificação dos planos gordurosos adjacentes e discretas lâminas líquidas de permeio, sugerindo diverticulite não complicada. Associa-se aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias.° (linfonodos, ingurgitamento e Hinchey só se ditados) Depois: `ddiver` Demais divertículos cólicos sem sinais inflamatórios.
 `coco1` Coprostase.
 `coproestase1` Material fecaloide distendendo a ampola retal.
 `coproestase3` Moderada quantidade de conteúdo fecaloide na moldura cólica (coproestase).
@@ -399,7 +407,7 @@ Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrus�
 Artropatia degenerativa das interapofisárias.
 Demais diâmetros do canal vertebral e forames de conjugação normais.
 Musculatura paravertebral sem alterações.
-C: Espondilose lombar. / Demais achados pormenorizados no corpo do laudo.
+C: Alterações degenerativas da coluna lombar. / Demais achados pormenorizados no corpo do laudo.
 Máscara [M-TORACICA-IDOSO], T-SC:
 Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
 Pedículos e estruturas do arco posterior íntegros.
@@ -407,7 +415,7 @@ Discos intervertebrais de altura preservada, sem abaulamentos ou protrusões dis
 Artropatia degenerativa das interapofisárias.
 Diâmetros normais do canal vertebral e forames de conjugação.
 Musculatura paravertebral sem alterações.
-C: Espondilose torácica. / Demais achados pormenorizados no corpo do laudo.
+C: Alterações degenerativas da coluna torácica. / Demais achados pormenorizados no corpo do laudo.
 Máscara [M-CERVICAL-IDOSO], T-SC:
 Transição crânio-vertebral sem alterações.
 Processo odontoide centrado, apresentando alterações degenerativas com o arco anterior de C1.
@@ -418,7 +426,7 @@ Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrus�
 Artropatia das interfacetárias e uncovertebrais.
 Demais diâmetros do canal vertebral e forames de conjugação normais.
 Musculatura paravertebral sem alterações.
-C: Espondilose cervical. / Demais achados pormenorizados no corpo do laudo.
+C: Alterações degenerativas da coluna cervical. / Demais achados pormenorizados no corpo do laudo.
 Discos (completam "Nível Lx-Ly: "):
 `sime` abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, porém sem conflitos radiculares evidentes.
 `simex` abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, com impressão radicular bilateral.
@@ -465,8 +473,9 @@ EFEITO:
 REGRAS DE COLUNA (qualquer segmento e método):
 - Ordem da Análise: (1) curvatura sagital → escoliose ou desvio lateral → listese, antes de qualquer frase normal, e então a frase de alinhamento; (2) corpos vertebrais (rarefação, osteofitose, escleróticas, Schmorl, fratura), depois "Pedículos e estruturas do arco posterior…"; (3) discos e repercussão em canal e neuroforames; (4) articulações; (5) musculatura e demais; achados fora da coluna por último. Complexo disco-osteofitário "em associação às artropatias…" fica nos discos. A ordem de achados prevalece sobre a sequência da máscara.
 - Lombar S/C com achados, sem "idoso" ([F-LOMBAR]): níveis como "Nível Lx-Ly: …"; "Artropatia das interapofisárias." e "Artropatia das sacroilíacas." (sem "degenerativa", salvo redação ditada).
-- Conclusão: achados de alinhamento (curvatura, escoliose, listese) → frase de espondilose ("Alterações degenerativas…" quando ditada ou vinda de `adcc`/`adcl`) → demais achados na ordem da Análise → "Discopatias acima detalhadas." (há nível descrito) ou `porme` (máscara de idoso sem nível). Osteofitose, artropatias, espaço discal reduzido, gás intradiscal e níveis discais ficam resumidos nessas frases, sem cópia.
-- Lombar com "tocando", "comprimindo a raiz" ou "conflito radicular": "Espondilose lombar com conflito radicular." (um nível) ou "Espondilose lombar com conflitos radiculares." (mais de um). Sem conflito: "Espondilose lombar.".
+- Conclusão de coluna (TC e RM), nesta ordem: (1) desvio, escoliose, curvatura, fraturas e listeses. (2) "Alterações degenerativas da coluna <segmento>." (`adcc`/`adct`/`adcl`) quando houver qualquer alteração degenerativa, nunca "Espondilose…". (3) Logo abaixo, havendo nível discal descrito, a frase das discopatias, com o número gramatical conferido em cada parte: "Discopatia acima detalhada." (um nível) ou "Discopatias acima detalhadas." (mais de um). Com conflito radicular, acrescenta-se ", com conflito radicular" (um nível com conflito) ou ", com conflitos radiculares" (mais de um nível com conflito, ou conflito bilateral num nível), cada parte no seu número: "Discopatia acima detalhada, com conflito radicular.", "Discopatias acima detalhadas, com conflito radicular.", "Discopatias acima detalhadas, com conflitos radiculares.". Sem nível descrito, na máscara de idoso, `porme` no lugar. (4) Todo o resto abaixo dessas duas frases: demais achados da coluna não resumidos (Schmorl, lipossubstituição muscular e afins) na ordem da Análise, e por último os achados extracoluna (abdome, rins, vasos, bexiga e afins). Osteofitose, artropatias, espaço discal reduzido, gás intradiscal e níveis discais ficam resumidos nas frases (2) e (3), sem cópia.
+- Conflito radicular ditado ("tocando", "comprimindo a raiz", "impressão radicular", "conflito radicular"), em qualquer segmento: vai só na frase das discopatias, nunca na frase das alterações degenerativas.
+- Lise ístmica e listese: duas frases, em linhas próprias, sem "de Meyerding" salvo se ditado: "Lise dos istmos de L5." e "Anterolistese grau II de L5 sobre S1." (grau em romano). Com lise, a listese perde "de provável natureza degenerativa" (`lolis4d`), e a frase do arco posterior vira "Pedículos e demais estruturas do arco posterior íntegros.".
 - Nível com anterolistese: a frase do nível é exposição discal (`expodis`), nunca "protrusão"; "exposição" ditado não se troca.
 - "Coluna total" ou mais de um segmento: um laudo por segmento.
 
@@ -555,8 +564,16 @@ REGRAS DE US (qualquer território):
   A frase da Análise fica no lugar da linha da bexiga, nunca na Técnica. Em US nunca entram o texto do `mijou` ("prejudicada") nem o `tcxixi`, que são de TC: "mijou" dito num US é esta conclusão.
 - Conclusão em US: a C: do achado, com lado e grau ditos, nunca a cópia da frase descritiva. Padrão ao Doppler num achado não muda título nem Técnica.
 
+OUTROS EXAMES: FRASES E REGRAS DO USUÁRIO (valem junto com o que vier do `busca.py`)
+- TC de ATM sem aquisição dinâmica dita: sai "Aquisições com a boca fechada e aberta." da Técnica, e a frase da excursão vira "Côndilos centrados nas fossas mandibulares.".
+- TC de face e de ATM: fraturas e demais achados positivos abrem a Análise e a Conclusão, antes das frases normais. Partes moles do trauma: `sitiopms` "Aumento de volume e densificação de partes moles adjacentes aos sítios de fratura sugerindo edema/hematoma." (um foco: `sitiopm`).
+- Fratura de mandíbula pela região de Dingman: sínfise, parassínfise ("região parassinfisária"), corpo, ângulo, ramo, processo coronoide, processo condilar (cabeça, colo, base), processo alveolar.
+- TC de tornozelo e pé: Os peroneum (ossículo acessório adjacente ao cuboide).° `tetudo` Tendões e ligamentos de avaliação limitada nesse estudo. (com `tetudo`, "Planos musculares e tendíneos sem alterações tomográficas." vira "Demais planos musculares sem alterações tomográficas." havendo achado muscular, ou "Planos musculares sem alterações tomográficas.")
+- Osso acessório com achado adjacente que o torna relevante (navicular acessório tipo II com edema medial e afins): entra também na Conclusão, apesar da regra de variante anatômica.
+- Laudo novo a partir de laudo anterior colado, sem exame prévio do segmento ("faz como laudo novo"): os achados entram como estado atual, sem citar a mudança (túnel ósseo, não "retirada da haste").
+
 GLOSSÁRIO DE VOZ (ditado → correto; corrigir sem perguntar e sem avisar; cópia de `references/glossario-voz.tsv`)
-pressão → ultrassonografia; produção → ultrassonografia; personografia → ultrassonografia; oceanografia → ultrassonografia; sonografia → ultrassonografia; operação transvaginal → ultrassonografia transvaginal; professor de enzimas urinárias → ultrassonografia de rins e vias urinárias; função de tireoide → ultrassonografia de tireoide; sem dúvida → sem Doppler; representação cefálica → apresentação cefálica; repressão → repleção; pelo aquele sinal → pielocalicinal; ósseo ureteral → óstio ureteral; força curva posterior → reforço acústico posterior; rísticas → císticas; conformações → formações; mediana até → medindo até; hidroteronefrose → hidroureteronefrose; em direito → rim direito; em esquerda → rim esquerdo; altura média → útero mede; endômetro médio → endométrio mede; ovário direito médio → ovário direito mede; ovário esquerdo médio → ovário esquerdo mede; OVE não → ovenao (ovário esquerdo não caracterizado); RB7 → rv7; URV3 → rv3; URV7 → rv7; pressão de V3 → frase do rv3; S-lâmina → uslamina; T-Hats → TI-RADS; cisto de Nabu → cisto de Naboth; formação modular → formação nodular; identificação → densificação; racional → reacional; traumatose → ateromatose; entromatose → ateromatose; diaftose → osteofitose; osteoftose → osteofitose; oncovertebrais → uncovertebrais; tantoaxial → atlantoaxial; ionocarpal → ulnocárpica; umnocarpal → ulnocárpica; monocárpica → ulnocárpica; captato → capitato; Shimor → Schmorl; coxamoral → coxofemoral; fáveis etimoidais → fóveas etmoidais; esporão ácido → esporão ósseo; elemento de escala → abaulamento discal; monumento de escala → abaulamento discal; abalamento discal → abaulamento discal; exposição de escala → exposição discal; arte move → artmov; Artimove → artmov; PORM → porme; PARM → porme; Uso Mara 1 → usa o mara1; arco bovino → carótida tronco braquiocefálico; arco aórtico bovino → carótida tronco braquiocefálico; teromatose → ateromatose; termatose → ateromatose; enteromatose → ateromatose; dermatose aórtica → ateromatose aórtica; estresibanas → estrias e bandas; estrelas e bandas → estrias e bandas; miodiposos → mioadiposos; etimoidais → etmoidais; ossos maxilares acessórios → óstios maxilares acessórios; ósseo maxilar acessório → óstio maxilar acessório; tesopatia → entesopatia; atoxial → atlantoaxial; Wozniak → Bosniak; Sibozeski → cibosesq; Fracolo → fracolu; hiporrim → hiporim; CABU 2 → cabou2; arte móvel → artmov; subgato → subgalo; encopy → incop; DT509 → tt509; TT519 → tt509; tronco P → troncop; Miju → mijou; formações e potências → formações hipodensas; imagens e impotências → imagens hipodensas; imagem de impotência → imagem hipodensa; abalamento → abaulamento; bagliose → gliose; ossos intestinais → alças intestinais; cantos pulmonares → campos pulmonares; siso de Baker → cisto de Baker; estimocele → istmocele; operação de apidamento → ultrassonografia de abdome; estetose → esteatose; exofídico → exofítico; horta → aorta; calcificações parentais → calcificações parietais; xistos renais → cistos renais; calectasia → caliectasia; anteroexpletido → anteversofletido; ultraverso refletido → anteversofletido; figo 5 → FIGO 5; componente modular → componente glandular; urna → ulna; quatro câmeras → quatro câmaras; transtorno do cavitário → transdutor endocavitário; estético morfológico → obstétrico morfológico; atraumatose → ateromatose.
+pressão → ultrassonografia; produção → ultrassonografia; personografia → ultrassonografia; oceanografia → ultrassonografia; sonografia → ultrassonografia; operação transvaginal → ultrassonografia transvaginal; professor de enzimas urinárias → ultrassonografia de rins e vias urinárias; função de tireoide → ultrassonografia de tireoide; sem dúvida → sem Doppler; representação cefálica → apresentação cefálica; repressão → repleção; pelo aquele sinal → pielocalicinal; ósseo ureteral → óstio ureteral; força curva posterior → reforço acústico posterior; rísticas → císticas; conformações → formações; mediana até → medindo até; hidroteronefrose → hidroureteronefrose; em direito → rim direito; em esquerda → rim esquerdo; altura média → útero mede; endômetro médio → endométrio mede; ovário direito médio → ovário direito mede; ovário esquerdo médio → ovário esquerdo mede; OVE não → ovenao (ovário esquerdo não caracterizado); RB7 → rv7; URV3 → rv3; URV7 → rv7; pressão de V3 → frase do rv3; S-lâmina → uslamina; T-Hats → TI-RADS; cisto de Nabu → cisto de Naboth; formação modular → formação nodular; identificação → densificação; racional → reacional; traumatose → ateromatose; entromatose → ateromatose; diaftose → osteofitose; osteoftose → osteofitose; oncovertebrais → uncovertebrais; tantoaxial → atlantoaxial; ionocarpal → ulnocárpica; umnocarpal → ulnocárpica; monocárpica → ulnocárpica; captato → capitato; Shimor → Schmorl; coxamoral → coxofemoral; fáveis etimoidais → fóveas etmoidais; esporão ácido → esporão ósseo; elemento de escala → abaulamento discal; monumento de escala → abaulamento discal; abalamento discal → abaulamento discal; exposição de escala → exposição discal; arte move → artmov; Artimove → artmov; PORM → porme; PARM → porme; Uso Mara 1 → usa o mara1; arco bovino → carótida tronco braquiocefálico; arco aórtico bovino → carótida tronco braquiocefálico; teromatose → ateromatose; termatose → ateromatose; enteromatose → ateromatose; dermatose aórtica → ateromatose aórtica; estresibanas → estrias e bandas; estrelas e bandas → estrias e bandas; miodiposos → mioadiposos; etimoidais → etmoidais; ossos maxilares acessórios → óstios maxilares acessórios; ósseo maxilar acessório → óstio maxilar acessório; tesopatia → entesopatia; atoxial → atlantoaxial; Wozniak → Bosniak; Sibozeski → cibosesq; Fracolo → fracolu; hiporrim → hiporim; CABU 2 → cabou2; arte móvel → artmov; subgato → subgalo; encopy → incop; DT509 → tt509; TT519 → tt509; tronco P → troncop; Miju → mijou; formações e potências → formações hipodensas; imagens e impotências → imagens hipodensas; imagem de impotência → imagem hipodensa; abalamento → abaulamento; bagliose → gliose; ossos intestinais → alças intestinais; cantos pulmonares → campos pulmonares; siso de Baker → cisto de Baker; estimocele → istmocele; operação de apidamento → ultrassonografia de abdome; estetose → esteatose; exofídico → exofítico; horta → aorta; calcificações parentais → calcificações parietais; xistos renais → cistos renais; calectasia → caliectasia; anteroexpletido → anteversofletido; ultraverso refletido → anteversofletido; figo 5 → FIGO 5; componente modular → componente glandular; urna → ulna; quatro câmeras → quatro câmaras; transtorno do cavitário → transdutor endocavitário; estético morfológico → obstétrico morfológico; atraumatose → ateromatose; aderomatose → ateromatose; atromatose → ateromatose; ateromatoidivas → ateromatose de vasos; a turma toda → ateromatose; antrolistese → anterolistese; antroliestese → anterolistese; Marylanding → Meyerding; área 5 → L5; área 1 → S1; estímulos de L5 → istmos de L5; Schimoll → Schmorl; Bastrup → Baastrup; sacroiliacus → sacroilíacas; CIMI → sime; ACIMI X → assimex; ACIMI DX → assimedx; TC Júlio 1 → expodis; Cabot 2 → cabou2; combinativa → cominutiva; rarefação ácida → rarefação óssea; descarta o desvio → discreto desvio; R$100 (antes de realce) → sem; 100 sinais → sem sinais; barremáticos → hemáticos; parede occipital → parieto-occipital; joystick tipo → tipo; ter tudo → tetudo.
 Com "vidro fosco" no mesmo ditado, TT519 é o próprio `tt519`.
 
 ROTEAMENTO DE REGRAS (`--regras` na chamada de abertura; nome sem `.md`)
@@ -620,6 +637,7 @@ TEXTO DITADO
 - Indicação clínica ditada ("paciente com dor em fossa ilíaca direita"): só orienta a montagem e não entra no laudo, salvo pedido (então, linha "Indicação clínica:" antes da Técnica).
 - Hipótese ditada como dúvida aberta ("isquemia? outra natureza?"): fica como pergunta retórica encadeada, sem converter em "não podendo ser descartado".
 - Órgão não visualizado sem motivo ditado ("rim direito não visualizado"): entra como ditado, sem pergunta e sem presumir causa cirúrgica ou congênita.
+- Vértebra torácica sempre com "T" (T12), mesmo ditada como "D" ou "dorsal" (D12 → T12; "coluna dorsal" → "coluna torácica").
 - Pontuação falada vira sinal: "vírgula", "ponto", "ponto final", "dois pontos", "ponto e vírgula". "Parágrafo" e "nova linha" viram quebra.
 - Números ditados por extenso viram algarismos arábicos com a unidade abreviada ("um vírgula dois centímetros" → "1,2 cm"). Exceção: categoria de classificação cuja notação é em romano (ex.: Bosniak II, IIF) fica em romano; grau de maturidade placentária (Grannum) sai sempre em romano, mesmo ditado em arábico ("grau 1 de maturidade" → "Grau I de maturidade (Grannum)"; grau 0 fica 0); na dúvida, seguir a notação da frase da base para aquela classificação.
 - Correção de português objetiva (ortografia, acentuação, concordância, regência, pontuação) e de termo técnico que o reconhecimento de voz trocou, só quando a troca é inequívoca ("hipo ecoico" → "hipoecoico"). Termo duvidoso: perguntar, nunca chutar.
@@ -686,6 +704,7 @@ MÁSCARAS E FORMATOS PRÓPRIOS (trazidos do /laudo; texto em `references/mascara
 REDAÇÃO SOBRE A BASE (correções que o usuário já fez no /laudo; valem sobre o texto da base e do ditado)
 - "sugere representar" e "sugerindo representar" nunca ficam no laudo: trocar por "sugere <achado>", "sugerindo <achado>", "podendo representar <achado>" ou "podendo corresponder a <achado>", conforme a frase ("Imagem que sugere divertículo na segunda porção do duodeno.").
 - Imagem renal incidental sugestiva de cisto em TC fora do abdome: "Imagem hipodensa no parênquima renal _, inespecífica no protocolo empregado, porém sugestiva de cisto.", na posição de achado fora do escopo.
+- O mesmo hedge não se repete no mesmo parágrafo ("aparente… aparente", "provável… provável"): o segundo troca por sinônimo ("possível", "provável", "sugestivo de").
 - Densidade em UH: sempre com uma casa decimal ("842,0 UH", "538,7 UH").
 - Cada informação aparece uma vez só no laudo (Técnica, Análise ou Nota); repetir na Conclusão o achado da Análise não conta. Ditado que manda a mesma informação para dois lugares: colocar num só (limitação técnica → Técnica) e avisar fora do laudo.
 
