@@ -439,16 +439,16 @@ const REPO_BRANCH  = 'main';
 // Edite esta lista conforme o repo crescer.
 // Formato: entradas diretas (arquivo .yml) ou pastas (terminando em /).
 const ALLOWED_PATHS = [
-  'match/geral.yml',       // descomente se quiser incluir
+  'match/geral.yml',       // frases gerais, sem modalidade
   'match/rx.yml',
-  'match/us.yml',            // exemplo de pasta futura
+  'match/us.yml',
   'match/tc.yml',
   'match/rm.yml',
   'match/mmg.yml',
   'match/do.yml',          // densitometria óssea (DXA)
   'match/legado.yml',
-  'match/tc_abd.yml',        // lote novo de TC de abdome, em avaliação antes do merge no tc.yml
-  'match/angio.yml',         // achados de angiotomografia (tórax)
+  'match/tc_abd.yml',        // achados de TC de abdome (arquivo permanente, separado do tc.yml)
+  'match/angio.yml',         // achados de angiotomografia (tórax, encéfalo, abdome, membros, cervical)
   'match/malu.yml',          // máscaras de laudo importadas de outra radiologista (MSK), redação preservada
 ];
 // ─────────────────────────────────────────────────────────────────────────────

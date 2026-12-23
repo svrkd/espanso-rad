@@ -13,7 +13,25 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 MATCH_DIR = REPO / "match"
-SECTIONED_FILES = {"rx.yml", "tc.yml", "us.yml", "rm.yml"}
+# Taxonomia de banners de seção (CONVENTIONS.md, "Seções temáticas"), em ordem.
+# Cada posição aceita os nomes listados; o rm.yml usa as formas curtas.
+TAXONOMIA = [
+    {"TÉCNICA"},
+    {"CRÂNIO / ENCÉFALO / SNC"},
+    {"FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM"},
+    {"COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA)", "COLUNA"},
+    {"TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS)", "TÓRAX"},
+    {"ABDOME / PELVE"},
+    {"MEMBROS SUPERIORES"},
+    {"MEMBROS INFERIORES"},
+    {"MUSCULOESQUELÉTICO (GERAL)"},
+    {"VASCULAR"},
+    {"TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS"},
+    {"GERAIS / DIVERSOS"},
+]
+# Arquivos cujos banners seguem a taxonomia acima. Nos demais (us.yml tem
+# taxonomia própria por órgão), só se checa banner repetido.
+SECTIONED_FILES = {"rx.yml", "tc.yml", "rm.yml"}
 LEGADO_FILE = "legado.yml"
 
 
@@ -51,6 +69,57 @@ def parse_entries(path):
             "line_no": starts[k] + 1,
         })
     return entries
+
+
+BANNER_RULE = re.compile(r"^\s*#\s*={10,}\s*$")
+
+
+def parse_banners(path):
+    """Retorna (banners, linha_da_primeira_entrada): banners = [(nome, linha)].
+
+    Banner é uma caixa de comentário entre duas linhas `# ====`; o nome é a
+    primeira linha de dentro (caixas de índice com várias linhas contam pelo nome).
+    """
+    lines = path.read_text(encoding="utf-8").split("\n")
+    banners, first_entry, i = [], None, 0
+    while i < len(lines):
+        if BANNER_RULE.match(lines[i]):
+            j = i + 1
+            while j < len(lines) and lines[j].lstrip().startswith("#") and not BANNER_RULE.match(lines[j]):
+                j += 1
+            if j < len(lines) and BANNER_RULE.match(lines[j]) and j > i + 1:
+                banners.append((re.sub(r"^\s*#\s*", "", lines[i + 1]).strip(), i + 2))
+                i = j + 1
+                continue
+        if first_entry is None and re.match(r'^  - trigger: "', lines[i]):
+            first_entry = i + 1
+        i += 1
+    return banners, first_entry
+
+
+def check_banners(path):
+    fname = path.name
+    banners, first_entry = parse_banners(path)
+    problems = []
+    vistos = {}
+    for nome, n in banners:
+        if nome in vistos:
+            problems.append(f"{fname}:{n}: banner {nome!r} repetido (primeiro na linha {vistos[nome]})")
+        vistos.setdefault(nome, n)
+    if fname not in SECTIONED_FILES:
+        return problems
+    if not banners or (first_entry is not None and first_entry < banners[0][1]):
+        problems.append(f"{fname}:{first_entry}: entrada antes do primeiro banner de seção")
+    ultima = -1
+    for nome, n in banners:
+        pos = next((k for k, nomes in enumerate(TAXONOMIA) if nome in nomes), None)
+        if pos is None:
+            problems.append(f"{fname}:{n}: banner {nome!r} fora da taxonomia do CONVENTIONS.md")
+        elif pos < ultima:
+            problems.append(f"{fname}:{n}: banner {nome!r} fora da ordem da taxonomia")
+        else:
+            ultima = pos
+    return problems
 
 
 def is_ascii_lower(trigger):
@@ -92,6 +161,9 @@ def main():
                     f"{fname}:{e['line_no']}: trigger {t!r} fora do charset [a-z0-9] "
                     f"fora de match/{LEGADO_FILE}"
                 )
+
+        if fname != LEGADO_FILE:
+            problems.extend(check_banners(path))
 
         dups = {t: lines for t, lines in seen_in_file.items() if len(lines) > 1}
         for t, lines in dups.items():

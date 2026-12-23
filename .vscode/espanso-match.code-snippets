@@ -3,9 +3,10 @@
     "prefix": "ematch",
     "body": [
       "  - trigger: \"$1\"",
-      "    replace: \"$2\"",
+      "    label: \"$2\"",
+      "    replace: \"$3\"",
       "    word: true"
     ],
-    "description": "Novo match para o Espanso"
+    "description": "Novo match para o Espanso (ordem canônica: trigger, label, replace, word)"
   }
 }
