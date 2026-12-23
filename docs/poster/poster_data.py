@@ -44,6 +44,13 @@ BLOCOS = [
             ("1", "incipiente"), ("2", "cirrose"), ("3", "fibrose periportal"), ("4", "congestivo"),
         ]),
         ("escada", "eh", "esteatose", [("1", "grau I"), ("2", "grau II"), ("3", "grau III")]),
+        ("escada", "elasto", "elastografia (SRU 2020)", [
+            ("1", "≤ 5 kPa normal"), ("2", "< 9 kPa afasta DHCAc"), ("3", "9–13 kPa sugestivo"),
+            ("4", "> 13 kPa DHCAc"), ("5", "> 17 kPa hipertensão portal"),
+        ]),
+        ("triggers", ["elastotec"], "elastografia", "técnica"),
+        ("triggers", ["elastoesteatose"], "elastografia", "ressalva esteatose (7–9 kPa)"),
+        ("triggers", ["elastoinval"], "elastografia", "IQR/mediana > 30%"),
         ("escada", "fh", "fígado focal", [
             ("1", "cisto"), ("2", "cistos múltiplos"), ("3", "hemangioma?"),
             ("4", "nódulo indeterminado"), ("5", "secundários?"),

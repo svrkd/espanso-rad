@@ -1,0 +1,47 @@
+name: Checagens
+
+# Roda os lints de leitura em todo PR e push no main, para que um erro de
+# convenção apareça no PR e não só quando o release (manual) aborta.
+# Não regenera nada: comboList.json e as contagens do CLAUDE.md são
+# atualizados pelo próprio release.yml.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar pyyaml
+        run: pip install pyyaml -q
+
+      - name: YAML válido
+        run: |
+          for f in match/*.yml config/*.yml; do
+            python3 -c "import sys, yaml; yaml.safe_load(open(sys.argv[1], encoding='utf-8'))" "$f" || { echo "YAML inválido: $f"; exit 1; }
+          done
+
+      - name: Convenções (check_matches.py)
+        run: python3 scripts/check_matches.py
+
+      - name: Cobertura do pôster (check_poster_coverage.py)
+        run: python3 scripts/check_poster_coverage.py
+
+      - name: Índices do /laude em dia (gen_laude_index.py --check)
+        run: python3 scripts/gen_laude_index.py --check
+
+      - name: Cheatsheet de US em dia (gen_cheatsheet.py)
+        run: |
+          python3 scripts/gen_cheatsheet.py
+          git diff --exit-code docs/cheatsheet-us.md || { echo "docs/cheatsheet-us.md desatualizado: rode scripts/gen_cheatsheet.py"; exit 1; }

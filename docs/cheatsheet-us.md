@@ -49,6 +49,19 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | eh2c | Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito moderada (grau II) |
 | eh3 | Fígado (esteatose): Sinais ecográficos sugestivos de esteatose hepática acentuada (grau III) (achado descritivo) |
 | eh3c | Fígado (esteatose): Sinais ecográficos sugestivos de hepatopatia de depósito acentuada (grau III) |
+| elastotec | Fígado (elastografia): técnica por ondas de cisalhamento |
+| elasto1 | Fígado (elastografia): rigidez normal (≤ 5 kPa, SRU 2020) |
+| elasto1c | Fígado (elastografia): rigidez normal (conclusão) |
+| elasto2 | Fígado (elastografia): afasta DHCAc (< 9 kPa, SRU 2020) |
+| elasto2c | Fígado (elastografia): sem sinais de DHCAc (conclusão) |
+| elasto3 | Fígado (elastografia): sugestivo de DHCAc (9 a 13 kPa, SRU 2020) |
+| elasto3c | Fígado (elastografia): sugestivo de DHCAc (conclusão) |
+| elasto4 | Fígado (elastografia): altamente sugestivo de DHCAc (> 13 kPa, SRU 2020) |
+| elasto4c | Fígado (elastografia): altamente sugestivo de DHCAc (conclusão) |
+| elasto5 | Fígado (elastografia): DHCAc com hipertensão portal (> 17 kPa, SRU 2020) |
+| elasto5c | Fígado (elastografia): DHCAc com hipertensão portal (conclusão) |
+| elastoesteatose | Fígado (elastografia): ressalva na doença hepática esteatótica (7 a 9 kPa) |
+| elastoinval | Fígado (elastografia): medidas não confiáveis (IQR/mediana > 30%) |
 | esteatose1 | Fígado com forma, dimensões e contornos normais — ecogenicidade aumentada |
 | esteatose2 | Fígado com forma, dimensões e contornos normais — com atenuação do feixe |
 | esteatose3 | Fígado com forma, dimensões e contornos normais — com atenuação, vasos e vias biliares não visualizados |

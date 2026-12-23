@@ -48,6 +48,37 @@ matches:
     replace: "* Exame de características subótimas para laudo"
     word: true
 
+  - trigger: "urgen"
+    label: "Exame realizado em caráter de urgência"
+    replace: Exame realizado em caráter de urgência.
+    word: true
+
+  - trigger: "semfx"
+    label: "Ausência de fratura (exame de urgência)"
+    replace: |
+      Exame realizado em caráter de urgência.
+
+      Ausência de imagem sugestiva de fratura nas incidências realizadas.
+    word: true
+
+  - trigger: "semfx1"
+    label: "Ausência de fratura em uma incidência (urgência)"
+    replace: |
+      Exame realizado em caráter de urgência em apenas uma incidência.
+
+      Ausência de imagem sugestiva de fratura na incidência realizada.
+    word: true
+
+  - trigger: "deavali"
+    label: "de avaliação limitada"
+    replace: de avaliação limitada.
+    word: true
+
+  - trigger: "deest"
+    label: "de estudo prejudicado"
+    replace: de estudo prejudicado.
+    word: true
+
   # ==========================================================================
   # CRÂNIO / ENCÉFALO / SNC
   # ==========================================================================
@@ -63,9 +94,6 @@ matches:
       Análise:
       Clinoides anterior, posterior, dorso selar e assoalho da sela túrcica de morfologia normal.
       Ausência de imagens radiológicas sugestivas de calcificações patológicas.
-
-      Conclusão:
-      Sela túrcica radiologicamente normal.
     word: true
 
   - trigger: "craniofratura"
@@ -472,6 +500,10 @@ matches:
     replace: |
       ESTUDO RADIOGRÁFICO PANORÂMICO DA COLUNA VERTEBRAL
 
+      Técnica:
+      Realizada radiografia panorâmica da coluna vertebral em aparelho digital.
+
+      Análise:
       Textura óssea preservada.
       Não há desvios significativos da coluna vertebral.
       Equilíbrio sagital neutro.
@@ -483,6 +515,10 @@ matches:
     replace: |
       ESTUDO RADIOGRÁFICO PANORÂMICO DA COLUNA VERTEBRAL
 
+      Técnica:
+      Realizada radiografia panorâmica da coluna vertebral em aparelho digital.
+
+      Análise:
       Textura óssea preservada.
       Não há desvios significativos da coluna vertebral.
       Equilíbrio sagital neutro.
@@ -498,6 +534,11 @@ matches:
       - Alterações degenerativas da coluna vertebral.
       - Redução em cerca de 50% da altura do corpo vertebral de L1.
       - Corpos vertebrais com alinhamento posterior preservado.
+    word: true
+
+  - trigger: "falhaf"
+    label: "Falha de fusão do arco posterior"
+    replace: Falha de fusão do arco posterior
     word: true
 
   # ==========================================================================
@@ -1049,6 +1090,56 @@ matches:
     replace: "Cateter arterial umbilical com trajeto inicial descendente até a pelve e ascendente pela aorta, com extremidade projetada ao nível de _ (posição alta recomendada entre T6 e T9; posição baixa entre L3 e L5)."
     word: true
 
+  - trigger: "rxdreno"
+    label: "Dreno torácico com enfisema de partes moles"
+    replace: Dreno torácico com extremidade distal no terço superior do pulmão direito. Associa-se enfisema de partes moles adjacentes.
+    word: true
+
+  - trigger: "enf1d"
+    label: "Enfisema de partes moles torácico à direita"
+    replace: Enfisema de partes moles em parede torácica direita.
+    word: true
+
+  - trigger: "enf1e"
+    label: "Enfisema de partes moles torácico à esquerda"
+    replace: Enfisema de partes moles em parede torácica esquerda.
+    word: true
+
+  - trigger: "enf2e"
+    label: "Enfisema de partes moles cervical e torácico à esquerda"
+    replace: Enfisema de partes moles em região cervical e em parede torácica esquerda.
+    word: true
+
+  - trigger: "rxfiss"
+    label: "Espessamento da fissura horizontal (pleura)"
+    replace: Espessamento da fissura horizontal.
+    word: true
+
+  - trigger: "retd"
+    label: "Retificação do diafragma"
+    replace: Retificação do diafragma.
+    word: true
+
+  - trigger: "fioesterno"
+    label: "Fios metálicos de esternorrafia"
+    replace: Fios metálicos de esternorrafia.
+    word: true
+
+  - trigger: "msv"
+    label: "Materiais de suporte à vida"
+    replace: Materiais de suporte à vida.
+    word: true
+
+  - trigger: "mmsv"
+    label: "Materiais de suporte à vida"
+    replace: Materiais de suporte à vida.
+    word: true
+
+  - trigger: "adao"
+    label: "Alterações degenerativas do arcabouço ósseo"
+    replace: Alterações degenerativas do arcabouço ósseo.
+    word: true
+
   # ==========================================================================
   # ABDOME / PELVE
   # ==========================================================================
@@ -1310,6 +1401,43 @@ matches:
     replace: Sonda entérica em projeção da câmara gástrica.
     word: true
 
+  - trigger: "rxbolsa"
+    label: "Ostomia"
+    replace: Sinais de ostomia à direita.
+    word: true
+
+  - trigger: "coco"
+    label: "Coprostase"
+    replace: Coprostase.
+    word: true
+
+  - trigger: "dgai1"
+    label: "Aumento da distribuição gasosa"
+    replace: Aumento da distribuição gasosa habitual.
+    word: true
+
+  - trigger: "agr"
+    label: "Ausência de gás no reto"
+    replace: Ausência de gás no reto.
+    word: true
+
+  - trigger: "cu"
+    label: "Cateter umbilical"
+    replace: Cateter umbilical.
+    word: true
+
+  - trigger: "rxabd"
+    label: "Abdome normal (bloco de achados)"
+    replace: |
+      Textura e morfologia óssea preservada.
+      Visualização parcial das vísceras abdominais por interposição gasosa.
+      Psoas visíveis bilateralmente.
+      Ausência de sinais de visceromegalia.
+      Distribuição gasosa de aspecto habitual.
+      Presença de gás no reto.
+      Não há evidência de calcificações patológicas.
+    word: true
+
   # ==========================================================================
   # MEMBROS SUPERIORES
   # ==========================================================================
@@ -1501,6 +1629,10 @@ matches:
     replace: |
       ESTUDO RADIOGRÁFICO PANORÂMICO DOS MEMBROS INFERIORES
 
+      Técnica:
+      Realizada radiografia panorâmica dos membros inferiores em aparelho digital.
+
+      Análise:
       Textura óssea preservada.
       Membros inferiores simétricos.
       Estruturas ósseas e espaços articulares preservados.
@@ -1512,6 +1644,10 @@ matches:
     replace: |
       ESTUDO RADIOGRÁFICO PANORÂMICO DOS MEMBROS INFERIORES
 
+      Técnica:
+      Realizada radiografia panorâmica dos membros inferiores em aparelho digital.
+
+      Análise:
       Textura óssea preservada.
       Membros inferiores simétricos.
       Estruturas ósseas e espaços articulares preservados.
@@ -1523,6 +1659,81 @@ matches:
     replace: Traço radiolucente _ podendo corresponder a fratura em contexto de trauma.
     word: true
 
+  - trigger: "asub"
+    label: "Subluxação inferior do ombro"
+    replace: "Acentuação do espaço subacromial, podendo representar subluxação inferior."
+    word: true
+
+  - trigger: "bankart"
+    label: "Lesão de Bankart"
+    replace: "Fratura/irregularidade cortical do aspecto anteroinferior da glenoide, sugerindo lesão de Bankart."
+    word: true
+
+  - trigger: "calcsub"
+    label: "Tendinopatia calcárea subacromial"
+    replace: "Calcificação de partes moles no espaço subacromial, sugerindo certo grau de tendinopatia, melhor avaliada por estudo ultrassonográfico."
+    word: true
+
+  - trigger: "canoa"
+    label: "Coalizão lunotriquetral"
+    replace: Coalizão lunotriquetral.
+    word: true
+
+  - trigger: "clavi1"
+    label: "Fratura cominutiva de clavícula"
+    replace: |
+      Textura óssea preservada.
+      Fratura cominutiva no terço médio da clavícula com desvios entre os fragmentos.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "ett"
+    label: "Artropatia escafotrapeziotrapezoidea"
+    replace: Artropatia escafotrapeziotrapezoidea.
+    word: true
+
+  - trigger: "hill"
+    label: "Lesão de Hill-Sachs — RX, sequela"
+    replace: "Fratura/irregularidade cortical do aspecto posterolateral do terço superior da cabeça umeral, sugerindo sequela de lesão de Hill-Sachs."
+    word: true
+
+  - trigger: "ossosupra"
+    label: "Tendinopatia calcárea do supraespinhal"
+    replace: "Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea."
+    word: true
+
+  - trigger: "pato"
+    label: "Fratura por avulsão do piramidal"
+    replace: |
+      Textura óssea preservada.
+      Fratura com avulsão do osso piramidal.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rsub"
+    label: "Redução do espaço subacromial"
+    replace: Redução do espaço subacromial.
+    word: true
+
+  - trigger: "terry"
+    label: "Aumento do espaço escafolunar (lesão ligamentar)"
+    replace: Aumento do espaço escafolunar sugerindo lesão/ruptura ligamentar.
+    word: true
+
+  - trigger: "msd"
+    label: "Membro superior direito"
+    replace: membro superior direito.
+    word: true
+
+  - trigger: "mse"
+    label: "Membro superior esquerdo"
+    replace: membro superior esquerdo.
+    word: true
+
   # ==========================================================================
   # MEMBROS INFERIORES
   # ==========================================================================
@@ -1530,6 +1741,46 @@ matches:
   - trigger: "artrojoe"
     label: "Artropatia degenerativa tricompartimental do joelho"
     replace: "Artropatia degenerativa tricompartimental do joelho, caracterizada por osteofitose marginal, redução dos espaços articulares femorotibiais e patelotroclear, sobretudo no compartimento femorotibial medial com esclerose do platô tibial."
+    word: true
+
+  - trigger: "klj1"
+    label: "Osteoartrite do joelho — Kellgren-Lawrence grau 1"
+    replace: "Redução duvidosa do espaço articular e possível osteófito marginal incipiente no joelho _ (direito / esquerdo), grau 1 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klj2"
+    label: "Osteoartrite do joelho — Kellgren-Lawrence grau 2"
+    replace: "Osteófitos marginais definidos, com possível redução do espaço articular do joelho _ (direito / esquerdo), grau 2 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klj3"
+    label: "Osteoartrite do joelho — Kellgren-Lawrence grau 3"
+    replace: "Osteófitos marginais moderados, redução definida do espaço articular e esclerose subcondral no joelho _ (direito / esquerdo), com possível deformidade das extremidades ósseas, grau 3 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klj4"
+    label: "Osteoartrite do joelho — Kellgren-Lawrence grau 4"
+    replace: "Osteófitos volumosos, acentuada redução do espaço articular, esclerose subcondral acentuada e deformidade das extremidades ósseas do joelho _ (direito / esquerdo), grau 4 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klq1"
+    label: "Osteoartrite do quadril — Kellgren-Lawrence grau 1"
+    replace: "Redução duvidosa do espaço articular e possível osteófito marginal incipiente no quadril _ (direito / esquerdo), grau 1 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klq2"
+    label: "Osteoartrite do quadril — Kellgren-Lawrence grau 2"
+    replace: "Osteófitos marginais definidos, com possível redução do espaço articular do quadril _ (direito / esquerdo), grau 2 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klq3"
+    label: "Osteoartrite do quadril — Kellgren-Lawrence grau 3"
+    replace: "Osteófitos marginais moderados, redução definida do espaço articular e esclerose subcondral no quadril _ (direito / esquerdo), com possível deformidade das extremidades ósseas, grau 3 de Kellgren-Lawrence."
+    word: true
+
+  - trigger: "klq4"
+    label: "Osteoartrite do quadril — Kellgren-Lawrence grau 4"
+    replace: "Osteófitos volumosos, acentuada redução do espaço articular, esclerose subcondral acentuada e deformidade das extremidades ósseas do quadril _ (direito / esquerdo), grau 4 de Kellgren-Lawrence."
     word: true
 
   - trigger: "artroq"
@@ -1966,1411 +2217,97 @@ matches:
       Lesão na metáfise distal do fêmur com sinais de baixa agressividade. A possibilidade de fibroma não ossificante pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
-  # ==========================================================================
-  # TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS
-  # ==========================================================================
-
-  - trigger: "ccu"
-    label: "Cateter umbilical (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de cateter umbilical, prejudicando estudo detalhado do tórax devido à técnica empregada."
-    word: true
-
-  - trigger: "cdreno"
-    label: "Dreno torácico (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de dreno torácico com extremidade distal no terço superior do pulmão direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
-    word: true
-
-  - trigger: "cmarcap"
-    label: "Marca-passo cardíaco (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de marca-passo cardíaco em hemitórax direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
-    word: true
-
-  - trigger: "picc"
-    label: "Cateter PICC"
-    replace: "Radiografia realizada para visualização de cateter venoso central de inserção periférica à direita, prejudicando estudo detalhado do tórax devido à técnica empregada."
-    word: true
-
-  - trigger: "poli1"
-    label: "Laudo combinado — bacia e tórax normais"
+  - trigger: "come"
+    label: "Fratura cominutiva do maléolo medial"
     replace: |
-      (204060095) RX - RADIOGRAFIA DE BACIA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares dos quadris e articulações sacroilíacas preservados.
-      Ausência de calcificações de partes moles periarticulares.
-
-      (204030137) RX - RADIOGRAFIA DE TÓRAX (AP)
-
-      Textura e morfologia óssea preservada.
-      Hilos e trama vascular pulmonar normais.
-      Pulmões hipoexpandidos, prejudicando a avaliação.
-      Seios costofrênicos livres.
-      Silhueta cardíaca com área normal.
-    word: true
-
-  - trigger: "roux"
-    label: "Trânsito contrastado — cirurgia bariátrica (Y de Roux)"
-    replace: |
-      A radiografia simples realizada previamente não evidencia alterações radiológicas dignas de nota.
-      Alterações anatômicas sugestivas de cirurgia gastrointestinal, caracterizadas por pequeno reservatório gástrico proximal comunicando-se com alça jejunal, formando anastomose gastrojejunal.
-      O contraste hidrossolúvel preenche adequadamente o reservatório gástrico e progride pela alça eferente sem evidência de extravasamento ou obstrução mecânica.
-      O trânsito se processa em tempos fisiológicos.
-      Íleo terminal e ceco sem anormalidade.
-    word: true
-
-  - trigger: "rxbacia3"
-    label: "Radiografia de bacia — template completo, degenerativo"
-    replace: |
-      RADIOGRAFIA DE BACIA
-
       Textura óssea preservada.
-      Espondilopatia degenerativa lombar.
-      Entesopatia nos ísquios, trocânteres maiores e crista ilíaca.
-      Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
-      Concavidade da cabeça-colo femoral preservada bilateralmente.
-      Ausência de calcificações de partes moles periarticulares.
+      Fratura cominutiva no maléolo medial com extensão para articulação tibiotalar.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Demais espaços articulares preservados.
+      Ausência de calcificações de partes moles.
     word: true
 
-  - trigger: "rxcat"
-    label: "Cateter de infusão (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de dispositivo de infusão medicamentosa localizado no hemitórax direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
+  - trigger: "fafa"
+    label: "Fabela"
+    replace: Presença de fabela.
     word: true
 
-  - trigger: "rxct"
-    label: "Cânula traqueal (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de cânula traqueal, prejudicando estudo detalhado do tórax devido à técnica empregada."
+  - trigger: "navi1"
+    label: "Osso navicular acessório tipo 1"
+    replace: Osso navicular acessório tipo 1.
     word: true
 
-  - trigger: "rxcvc1"
-    label: "Cateter venoso central à direita (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de cateter venoso central à direita, prejudicando estudo detalhado do tórax devido à técnica empregada."
+  - trigger: "navi2"
+    label: "Osso navicular acessório tipo 2"
+    replace: Osso navicular acessório tipo 2.
     word: true
 
-  - trigger: "rxcvc2"
-    label: "Cateter venoso central à esquerda (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de cateter venoso central à esquerda, prejudicando estudo detalhado do tórax devido à técnica empregada."
+  - trigger: "navi3"
+    label: "Osso navicular acessório tipo 3"
+    replace: Osso navicular acessório tipo 3.
     word: true
 
-  - trigger: "rxcvc3"
-    label: "Cateter venoso central (avaliação limitada)"
-    replace: "Radiografia realizada para visualização de cateter venoso central, prejudicando estudo detalhado do tórax devido à técnica empregada."
+  - trigger: "omtri"
+    label: "Osteofitose marginal tricompartimental"
+    replace: Osteofitose marginal tricompartimental.
     word: true
 
-  - trigger: "rxsifilis"
-    label: "Sífilis congênita — controle radiográfico dos membros"
+  - trigger: "ostri"
+    label: "Os trigonum — termo isolado"
+    replace: Os trigonum.
+    word: true
+
+  - trigger: "pirineu"
+    label: "Ossículo acessório do cuboide"
+    replace: Ossículo acessório adjacente ao cuboide.
+    word: true
+
+  - trigger: "pirineus"
+    label: "Ossículos acessórios do cuboide"
+    replace: Ossículos acessórios adjacentes ao cuboide.
+    word: true
+
+  - trigger: "mid"
+    label: "Membro inferior direito"
+    replace: membro inferior direito.
+    word: true
+
+  - trigger: "mie"
+    label: "Membro inferior esquerdo"
+    replace: membro inferior esquerdo.
+    word: true
+
+  - trigger: "controleartro"
+    label: "Controle de artroplastia tricompartimental sem soltura"
+    replace: "Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise."
+    word: true
+
+  - trigger: "rxb"
+    label: "Bacia normal (bloco de achados)"
     replace: |
-      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO DIREITO
-
-      Transparência em metáfises proximais e distais do rádio e ulna. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
-
-      Transparência em metáfises proximais e distais do rádio e ulna. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040051) RX - RADIOGRAFIA DE BRAÇO DIREITO
-
-      Transparência em metáfises proximal e distal do úmero. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040051) RX - RADIOGRAFIA DE BRAÇO ESQUERDO
-
-      Transparência em metáfises proximal e distal do úmero. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060117) RX - RADIOGRAFIA DE COXA DIREITA
-
-      Transparência em metáfises proximal e distal do fêmur. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060117) RX - RADIOGRAFIA DE COXA ESQUERDA
-
-      Transparência em metáfises proximal e distal do fêmur. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060168) RX - RADIOGRAFIA DE PERNA DIREITA
-
-      Exame de avaliação limitada devido à técnica empregada.
-      Transparência em metáfises proximais e distais da tíbia e fíbula. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060168) RX - RADIOGRAFIA DE PERNA ESQUERDA
-
-      Exame de avaliação limitada devido à técnica empregada.
-      Transparência em metáfises proximais e distais da tíbia e fíbula. Sugere-se controle.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "sifilisnormal"
-    label: "Sífilis congênita — membros normais"
-    replace: |
-      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO DIREITO
-
-      Exame de avaliação limitada devido à técnica empregada.
       Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
-
-      Exame de avaliação limitada devido à técnica empregada.
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040051) RX - RADIOGRAFIA DE BRAÇO DIREITO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204040051) RX - RADIOGRAFIA DE BRAÇO ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060117) RX - RADIOGRAFIA DE COXA DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060117) RX - RADIOGRAFIA DE COXA ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060168) RX - RADIOGRAFIA DE PERNA DIREITA
-
-      Exame de avaliação limitada devido à técnica empregada.
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-
-      (204060168) RX - RADIOGRAFIA DE PERNA ESQUERDA
-
-      Exame de avaliação limitada devido à técnica empregada.
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "maozuada"
-    label: "Radiografia de mão — artropatia deformante"
-    replace: |
-      RADIOGRAFIA DE MÃO
-
-      Textura óssea reduzida.
-      Redução dos espaços articulares radiocárpicos, intercárpicos, carpometacárpicos, metacarpofalangeanos e interfalangeanos. Associam-se esclerose das margens apostas, osteofitose marginal e perda da morfologia habitual das cabeças das falanges distais.
-    word: true
-
-  - trigger: "rxcavum3"
-    label: "Radiografia de cavum — adenoides normais"
-    replace: |
-      RADIOGRAFIA DE CAVUM
-
-      Estruturas ósseas visualizadas íntegras.
-      Transparência normal da coluna aérea da rinofaringe.
-      Adenoides radiologicamente normais.
-    word: true
-
-  - trigger: "rxombro1"
-    label: "Radiografia de ombro — normal, com título"
-    replace: |
-      RADIOGRAFIA DO OMBRO DIREITO / ESQUERDO
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxsonda"
-    label: "Radiografia de tórax — visualização de sonda entérica"
-    replace: |
-      RADIOGRAFIA DE TÓRAX
-
-      Radiografia realizada para visualização de sonda entérica, prejudicando estudo detalhado do tórax devido à técnica empregada.
-    word: true
-
-  - trigger: "rxsonda2"
-    label: "Sonda entérica — avaliação prejudicada do tórax"
-    replace: Radiografia realizada para visualização de sonda entérica, prejudicando estudo detalhado do tórax devido à técnica empregada.
-    word: true
-
-  - trigger: "rxabd2"
-    label: "Radiografia de abdome — template completo"
-    replace: |
-      RADIOGRAFIA DE ABDOME
-
-      Partes moles sem alterações.
-      Textura e morfologia óssea preservada.
-      - Espondilopatia degenerativa lombar.
-      - Desvio lateral da coluna lombar para _.
-      Visualização parcial das vísceras abdominais por interposição gasosa.
-      Ausência de sinais de visceromegalia.
-      Distribuição gasosa de aspecto habitual.
-      Não há evidência de calcificações patológicas.
-      - Imagem calculosa medindo cerca de _ mm, em projeção da sombra renal.
-      - Flebólitos em topografia pélvica.
-    word: true
-
-  - trigger: "rxagudo"
-    label: "Radiografia de tórax e abdome — normal, com interposição gasosa"
-    replace: |
-      RADIOGRAFIA DE TÓRAX
-
-      Textura e morfologia óssea preservada.
-      Hilos e trama vascular pulmonar normais.
-      Parênquima pulmonar com densidade preservada.
-      Seios costofrênicos livres.
-      Silhueta cardíaca com área normal.
-
-      RADIOGRAFIA DE ABDOME
-
-      Textura e morfologia óssea preservada.
-      Visualização parcial das vísceras abdominais por interposição gasosa.
-      Psoas visíveis bilateralmente.
-      Ausência de sinais de visceromegalia.
-      Distribuição gasosa de aspecto habitual.
-      Presença de gás no reto.
-      Não há evidência de calcificações patológicas.
-    word: true
-
-  - trigger: "rxantebraco1"
-    label: "Radiografia de antebraço — normal"
-    replace: |
-      RADIOGRAFIA DE ANTEBRAÇO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxantebraco2"
-    label: "Radiografia de antebraço — template completo"
-    replace: |
-      RADIOGRAFIA DE ANTEBRAÇO DIREITO / ESQUERDO
-
-      Partes moles sem alterações significativas.
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      - Redução do espaço articular
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxantebracod"
-    label: "Radiografia de antebraço direito — normal"
-    replace: |
-      RADIOGRAFIA DE ANTEBRAÇO DIREITO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxantebracoe"
-    label: "Radiografia de antebraço esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxarcos1"
-    label: "Radiografia de arcos costais — normal"
-    replace: |
-      RADIOGRAFIA DE ARCOS COSTAIS
-
-      Textura óssea preservada.
-      Arcos costais visualizados íntegros.
-    word: true
-
-  - trigger: "rxatm1"
-    label: "Radiografia de ATM — normal"
-    replace: |
-      RADIOGRAFIA DE ARTICULAÇÕES TEMPOROMANDIBULARES
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Cavidades glenoides com concavidade preservada.
-      Côndilos mandibulares com morfologia e contornos normais.
-      Espaços articulares preservados.
-      Excursão normal dos côndilos mandibulares com a abertura da boca.
-    word: true
-
-  - trigger: "rxatm2"
-    label: "Radiografia de ATM — template completo"
-    replace: |
-      RADIOGRAFIA DE ARTICULAÇÕES TEMPOROMANDIBULARES
-
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      Estruturas ósseas preservadas.
-      Cavidades glenoides com concavidade preservada.
-      - Cavidades glenoides rasas.
-      Côndilos mandibulares com morfologia e contornos normais.
-      Espaços articulares preservados.
-      - Redução do espaço articular temporomandibular.
-      Excursão normal dos côndilos mandibulares com a abertura da boca.
-      - Hipoexcursão dos côndilos mandibulares com a abertura da boca, posicionando-se atrás das eminências articulares.
-      - Hiperexcursão dos côndilos mandibulares com a abertura da boca, posicionando-se à frente das eminências articulares.
-    word: true
-
-  - trigger: "rxbacia1"
-    label: "Radiografia de bacia — normal"
-    replace: |
-      RADIOGRAFIA DE BACIA
-
-      Textura e morfologia óssea preservada.
+      Morfologia óssea preservada.
       Espaços articulares dos quadris e articulações sacroilíacas preservados.
       Ausência de calcificações de partes moles periarticulares.
     word: true
 
-  - trigger: "rxbacia2"
-    label: "Radiografia de bacia — template completo, com osteossíntese transtrocantérica"
-    replace: |
-      RADIOGRAFIA DE BACIA
-
-      Textura e morfologia óssea preservada.
-      - Espondilopatia degenerativa lombar.
-      - Desvio lateral da coluna lombar para
-      - Flebólitos em topografia pélvica.
-      Espaços articulares dos quadris e articulações sacroilíacas preservados.
-      - Osteofitose da porção inferior das articulações sacroilíacas.
-      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
-      Ausência de calcificações de partes moles periarticulares.
-      - Artropatia degenerativa dos quadris, caracterizada por redução predominante do espaço articular superior, esclerose do teto acetabular e osteófitos marginais no acetábulo e circunferenciais na cabeça femoral.
-      - Entesopatia nos ísquios, trocânteres maiores e crista ilíaca.
-      - Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
-      - Flebólitos na pelve.
-      - Concavidade da cabeça-colo femoral preservada bilateralmente.
-      - Retificação da porção anterior / anterossuperior da transição da cabeça – colo femoral.
-      - Controle de osteossíntese de fratura transtrocantérica fixada por haste cefalomedular bloqueada, sem sinais de soltura / reabsorção óssea.
-      - Calcificações heterotópicas peritrocantéricas.
-    word: true
-
-  - trigger: "rxbraco1"
-    label: "Radiografia de braço — normal"
-    replace: |
-      RADIOGRAFIA DE BRAÇO DIREITO / ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxbraco2"
-    label: "Radiografia de braço — template completo"
-    replace: |
-      RADIOGRAFIA DE BRAÇO DIREITO / ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      Espaços articulares preservados.
-      - Redução do espaço articular
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxbracod"
-    label: "Radiografia de braço direito — normal"
-    replace: |
-      RADIOGRAFIA DE BRAÇO DIREITO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxbracoe"
-    label: "Radiografia de braço esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE BRAÇO ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxcalcaneo1"
-    label: "Radiografia de calcâneo — normal"
-    replace: |
-      RADIOGRAFIA DE CALCÂNEO DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxcalcaneo2"
-    label: "Radiografia de calcâneo — template completo"
-    replace: |
-      RADIOGRAFIA DE CALCÂNEO DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular.
-      - Esporão do calcâneo.
-      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxcalcaneod"
-    label: "Radiografia de calcâneo direito — normal"
-    replace: |
-      RADIOGRAFIA DE CALCÂNEO DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxcalcaneoe"
-    label: "Radiografia de calcâneo esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE CALCÂNEO ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxcavum1"
-    label: "Radiografia de cavum — normal"
-    replace: |
-      RADIOGRAFIA DE CAVUM
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Partes moles sem alterações significativas.
-    word: true
-
-  - trigger: "rxcavum2"
-    label: "Radiografia de cavum — template completo"
-    replace: |
-      RADIOGRAFIA DE CAVUM
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Aumento de partes moles da parede posterior da rinofaringe, determinando redução da coluna aérea.
-      - Aumento de partes moles na projeção das tonsilas palatinas.
-      Partes moles sem alterações significativas.
-    word: true
-
-  - trigger: "rxcervical1"
-    label: "Radiografia de coluna cervical — normal"
-    replace: |
-      RADIOGRAFIA DE COLUNA CERVICAL
-
-      Textura óssea preservada.
-      Transição craniovertebral preservada.
-      Bom alinhamento dos corpos vertebrais cervicais.
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      Articulações interapofisárias e uncovertebrais sem alterações significativas.
-      Espaços discais preservados.
-      Ausência de costela cervical acessória.
-    word: true
-
-  - trigger: "rxcervical2"
-    label: "Radiografia de coluna cervical — template completo"
-    replace: |
-      RADIOGRAFIA DE COLUNA CERVICAL
-
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      Transição craniovertebral preservada.
-      Bom alinhamento dos corpos vertebrais cervicais.
-      - Acentuação da lordose cervical.
-      - Inversão da curvatura cervical.
-      - Desvio lateral da coluna cervical com convexidade para _
-      - Anterolistese grau I de
-      - Retrolistese de
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      - Osteofitose marginal nos corpos vertebrais cervicais.
-      - Uncoartrose cervical bilateral.
-      Articulações interapofisárias e uncovertebrais sem alterações significativas.
-      Espaços discais preservados.
-      - Redução dos espaços discais _
-      - Demais espaços discais preservados.
-      - Ápice do processo odontoide encontra-se cerca de _ mm acima da linha de Chamberlain, sugerindo invaginação basilar.
-      Ausência de costela cervical acessória.
-    word: true
-
-  - trigger: "rxclavi1"
-    label: "Radiografia de clavícula — normal"
-    replace: |
-      RADIOGRAFIA DA CLAVÍCULA DIREITA / ESQUERDA
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxclavid"
-    label: "Radiografia de clavícula direita — normal"
-    replace: |
-      RADIOGRAFIA DA CLAVÍCULA DIREITA
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-    word: true
-
-  - trigger: "rxclavie"
-    label: "Radiografia de clavícula esquerda — normal"
-    replace: |
-      RADIOGRAFIA DA CLAVÍCULA ESQUERDA
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-    word: true
-
-  - trigger: "rxcoto1"
-    label: "Radiografia de cotovelo — normal"
-    replace: |
-      RADIOGRAFIA DE COTOVELO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxcoto2"
-    label: "Radiografia de cotovelo — template completo"
-    replace: |
-      RADIOGRAFIA DE COTOVELO DIREITO / ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      - Osteofitose marginal.
-      Espaços articulares preservados.
-      - Redução do espaço articular.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxcotod"
-    label: "Radiografia de cotovelo direito — normal"
-    replace: |
-      RADIOGRAFIA DE COTOVELO DIREITO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxcotoe"
-    label: "Radiografia de cotovelo esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE COTOVELO ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxcoxa1"
-    label: "Radiografia de coxa — normal"
-    replace: |
-      RADIOGRAFIA DA COXA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxcranio1"
-    label: "Radiografia de crânio — normal"
-    replace: |
-      RADIOGRAFIA DE CRÂNIO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Sela túrcica com morfologia e dimensões preservadas.
-      Seios paranasais com aeração preservada.
-      Mastoides com aeração preservada.
-    word: true
-
-  - trigger: "rxcranio2"
-    label: "Radiografia de crânio — template completo"
-    replace: |
-      RADIOGRAFIA DE CRÂNIO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      Sela túrcica com morfologia e dimensões preservadas.
-      Seios paranasais com aeração preservada.
-      Mastoides com aeração preservada.
-    word: true
-
-  - trigger: "rxdedo0"
-    label: "Radiografia de dedo da mão — normal"
-    replace: |
-      RADIOGRAFIA DO _ DEDO DA MÃO DIREITA / ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo1d"
-    label: "Radiografia do 1º dedo da mão direita — normal"
-    replace: |
-      RADIOGRAFIA DO PRIMEIRO DEDO DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo1e"
-    label: "Radiografia do 1º dedo da mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DO PRIMEIRO DEDO DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo2d"
-    label: "Radiografia do 2º dedo da mão direita — normal"
-    replace: |
-      RADIOGRAFIA DO SEGUNDO DEDO DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo2e"
-    label: "Radiografia do 2º dedo da mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DO SEGUNDO DEDO DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo3d"
-    label: "Radiografia do 3º dedo da mão direita — normal"
-    replace: |
-      RADIOGRAFIA DO TERCEIRO DEDO DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo3e"
-    label: "Radiografia do 3º dedo da mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DO TERCEIRO DEDO DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo4d"
-    label: "Radiografia do 4º dedo da mão direita — normal"
-    replace: |
-      RADIOGRAFIA DO QUARTO DEDO DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo4e"
-    label: "Radiografia do 4º dedo da mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DO QUARTO DEDO DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo5d"
-    label: "Radiografia do 5º dedo da mão direita — normal"
-    replace: |
-      RADIOGRAFIA DO QUINTO DEDO DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdedo5e"
-    label: "Radiografia do 5º dedo da mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DO QUINTO DEDO DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxdorsal2"
-    label: "Radiografia de coluna torácica — template completo"
-    replace: |
-      RADIOGRAFIA DE COLUNA TORÁCICA
-
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      Bom alinhamento dos corpos vertebrais torácicos.
-      - Acentuação da cifose torácica.
-      - Desvio lateral da coluna torácica com convexidade para
-      - Anterolistese grau I de _
-      - Retrolistese de _
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      Articulações interapofisárias sem alterações significativas.
-      - Osteofitose marginal nos corpos vertebrais torácicos
-      Espaços discais preservados.
-      - Redução dos espaços discais
-      - Demais espaços discais preservados.
-    word: true
-
-  - trigger: "rxfemur2"
-    label: "Radiografia de fêmur — template completo"
-    replace: |
-      RADIOGRAFIA DE FÊMUR DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
-      - Redução do espaço articular femorotibial medial.
-      - Osteofitose femorotibial.
-      - Entesófito na inserção do tendão do quadríceps.
-      Patela centrada.
-      - Patela lateralizada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxfemurd"
-    label: "Radiografia de fêmur direito — normal"
-    replace: |
-      RADIOGRAFIA DE FÊMUR DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxfemure"
-    label: "Radiografia de fêmur esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE FÊMUR ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxjoelho1"
-    label: "Radiografia de joelho — normal, com título"
-    replace: |
-      RADIOGRAFIA DO JOELHO DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxjoelho2"
-    label: "Radiografia de joelho — template completo"
-    replace: |
-      RADIOGRAFIA DO JOELHO DIREITO/ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular femorotibial medial.
-      - Osteofitose femorotibial
-      - Entesófito na inserção patelar do tendão do quadríceps.
-      Patela centrada.
-      - Patela lateralizada.
-      - Presença de fabela.
-      Ausência de calcificações de partes moles periarticulares.
-      - Artropatia degenerativa tricompartimental dos joelhos, caracterizada por redução do espaço articular femorotibial medial, esclerose do platô tibial medial e osteofitose marginal femorotibial e retropatelar.
-      - Obliteração da gordura suprapatelar, por provável derrame articular.
-      - Entesófito no polo superior da patela.
-      - Calcificações vasculares.
-      - Patelas normoposicionadas em relação ao índice de Caton-Deschamps, sem sinais de inclinação/subluxação lateral.
-      - Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise.
-    word: true
-
-  - trigger: "rxjoelhod"
-    label: "Radiografia de joelho direito — normal"
-    replace: |
-      RADIOGRAFIA DO JOELHO DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxjoelhoe"
-    label: "Radiografia de joelho esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DO JOELHO ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Patela centrada.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxlombar1"
-    label: "Radiografia de coluna lombar — normal, com título"
-    replace: |
-      RADIOGRAFIA DE COLUNA LOMBAR
-
-      Textura óssea preservada.
-      Bom alinhamento dos corpos vertebrais lombares.
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      Articulações interapofisárias sem alterações significativas.
-      Espaços discais preservados.
-    word: true
-
-  - trigger: "rxlombar2"
-    label: "Radiografia de coluna lombar — template completo"
-    replace: |
-      RADIOGRAFIA DE COLUNA LOMBAR
-
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      Bom alinhamento dos corpos vertebrais lombares.
-      - Acentuação da lordose lombar.
-      - Desvio lateral da coluna lombar com convexidade para
-      - Anterolistese grau I de _
-      - Retrolistese de _
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      Articulações interapofisárias sem alterações significativas.
-      - Osteofitose marginal nos corpos vertebrais lombares.
-      - Sinais de artrose interfacetária em _
-      Espaços discais preservados.
-      - Redução dos espaços discais _.
-      - Demais espaços discais preservados.
-    word: true
-
-  - trigger: "rxmao1"
-    label: "Radiografia de mão — normal"
-    replace: |
-      RADIOGRAFIA DA MÃO DIREITA / ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxmao2"
-    label: "Radiografia de mão — template completo"
-    replace: |
-      RADIOGRAFIA DA MÃO DIREITA / ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      Espaços articulares preservados.
-      - Redução do espaço articular interfalangeano distal
-      - Redução do espaço articular interfalangeano, associada a irregularidade, osteofitose, esclerose e cistos subcorticais.
-      - Sinais de rizoartrose.
-      Ausência de calcificações de partes moles.
-      - Distensão de partes moles.
-    word: true
-
-  - trigger: "rxmaod"
-    label: "Radiografia de mão direita — normal"
-    replace: |
-      RADIOGRAFIA DA MÃO DIREITA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxmaoe"
-    label: "Radiografia de mão esquerda — normal"
-    replace: |
-      RADIOGRAFIA DA MÃO ESQUERDA
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxmastoide1"
-    label: "Radiografia de mastoides — normal"
-    replace: |
-      RADIOGRAFIA DE MASTÓIDES
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Aeração normal das mastoides.
-    word: true
-
-  - trigger: "rxmastoide2"
-    label: "Radiografia de mastoides — template completo"
-    replace: |
-      RADIOGRAFIA DE MASTÓIDES
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      Aeração normal das mastoides.
-      - Mastoides hipoaeradas.
-      - Hipopneumatização da mastoide.
-    word: true
-
-  - trigger: "rxombro2"
-    label: "Radiografia de ombro — template completo"
-    replace: |
-      RADIOGRAFIA DO OMBRO DIREITO/ESQUERDO
-
-      Textura óssea preservada.
-      - Redução da densidade óssea.
-      - Acrômio curvo (tipo II de Bigliani).
-      - Demais estruturas ósseas preservadas.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-      - Demais espaços articulares preservados.
-      - Redução do espaço articular.
-      - Redução do espaço subacromial.
-      - Sinais de artrose acromioclavicular.
-      Ausência de calcificações de partes moles.
-      - Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea.
-    word: true
-
-  - trigger: "rxombrod"
-    label: "Radiografia de ombro direito — normal"
-    replace: |
-      RADIOGRAFIA DO OMBRO DIREITO
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-    word: true
-
-  - trigger: "rxombroe"
-    label: "Radiografia de ombro esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DO OMBRO ESQUERDO
-
-      Textura óssea preservada.
-      Articulação acromioclavicular sem alterações significativas.
-      Relação e espaço articular glenoumeral preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxpanclavi"
-    label: "Radiografia panorâmica de clavículas — normal"
-    replace: |
-      RADIOGRAFIA PANORÂMICA DAS CLAVÍCULAS
-
-      Textura óssea preservada.
-      Articulações acromioclaviculares sem alterações significativas.
-      Relação e espaços articulares glenoumerais preservados.
-    word: true
-
-  - trigger: "rxpe1"
-    label: "Radiografia de pé — normal"
-    replace: |
-      RADIOGRAFIA DO PÉ DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxpe2"
-    label: "Radiografia de pé — template completo"
-    replace: |
-      RADIOGRAFIA DO PÉ DIREITO / ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular
-      - Hálux valgo.
-      - Esporão do calcâneo.
-      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
-      - Osteofitose nas superfícies articulares interfalangeanas distais.
-      Ausência de calcificações de partes moles periarticulares.
-      - Proeminência do processo posterior do tálus.
-      - Hálux valgo.
-      - Artropatia degenerativa na I metatarsofalangeana e glenossesamoidea.
-      - Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
-      - Esporão plantar bilateral.
-      - Entesófito na tuberosidade posterior do calcâneo, bilateralmente.
-    word: true
-
-  - trigger: "rxped"
-    label: "Radiografia de pé direito — normal"
-    replace: |
-      RADIOGRAFIA DO PÉ DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxpee"
-    label: "Radiografia de pé esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DO PÉ ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxperna1"
-    label: "Radiografia de perna — normal"
-    replace: |
-      RADIOGRAFIA DE PERNA DIREITA / ESQUERDA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxperna2"
-    label: "Radiografia de perna — template completo"
-    replace: |
-      RADIOGRAFIA DE PERNA DIREITA / ESQUERDA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular femorotibial medial.
-      - Osteofitose femorotibial.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxpernad"
-    label: "Radiografia de perna direita — normal"
-    replace: |
-      RADIOGRAFIA DE PERNA DIREITA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxpernae"
-    label: "Radiografia de perna esquerda — normal"
-    replace: |
-      RADIOGRAFIA DE PERNA ESQUERDA
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxpunho1"
-    label: "Radiografia de punho — normal"
-    replace: |
-      RADIOGRAFIA DE PUNHO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "rxpunho2"
-    label: "Radiografia de punho — template completo"
-    replace: |
-      RADIOGRAFIA DE PUNHO DIREITO / ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      - Redução da densidade óssea.
-      Espaços articulares preservados.
-      - Redução do espaço articular
-      Ausência de calcificações de partes moles.
-      - Calcificação de partes moles na topografia da cartilagem triangular do punho.
-    word: true
-
-  - trigger: "rxpunhod"
-    label: "Radiografia de punho direito — normal"
-    replace: |
-      RADIOGRAFIA DE PUNHO DIREITO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxpunhoe"
-    label: "Radiografia de punho esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE PUNHO ESQUERDO
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxq1"
-    label: "Radiografia de quadril — normal"
-    replace: |
-      RADIOGRAFIA DO QUADRIL
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxq2"
-    label: "Radiografia de quadril — template completo"
-    replace: |
-      RADIOGRAFIA DO QUADRIL DIREITO / ESQUERDO / BILATERAL
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Espondilopatia degenerativa lombar.
-      - Desvio lateral da coluna lombar para
-      - Flebólitos em topografia pélvica.
-      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxquadrild"
-    label: "Radiografia de quadril direito — normal"
-    replace: |
-      RADIOGRAFIA DO QUADRIL DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxquadrile"
-    label: "Radiografia de quadril esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DO QUADRIL ESQUERDO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxquiro1"
-    label: "Radiografia de quirodáctilo — normal"
-    replace: |
-      RADIOGRAFIA DO QUIRODÁCTILO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxsacro"
-    label: "Radiografia de coluna sacrococcígea — fratura coccígea"
-    replace: |
-      RADIOGRAFIA DA COLUNA SACROCOCCÍGEA
-
-      Textura óssea normal.
-      Corpos vertebrais normais.
-      Angulação anterior das últimas peças coccígeas, com traço radiolucente, sugestivo de fratura.
-    word: true
-
-  - trigger: "rxseio1"
-    label: "Radiografia de seios da face — normal"
-    replace: |
-      RADIOGRAFIA DE SEIOS DA FACE
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Seios paranasais com aeração normal.
-      Septo nasal sem desvios expressivos.
-    word: true
-
-  - trigger: "rxseio2"
-    label: "Radiografia de seios da face — template completo"
-    replace: |
-      RADIOGRAFIA DE SEIOS DA FACE
-
-      Textura óssea preservada.
-      Estruturas ósseas preservadas.
-      Seios paranasais com aeração normal.
-      - Espessamento mucoso nos seios maxilares.
-      - Espessamento mucoso no
-      - Espessamento mucoso com contornos arredondados no seio, podendo corresponder a pólipo / cisto mucoso de retenção.
-      Septo nasal sem desvios expressivos.
-      - Desvio do septo nasal para
-      - Aumento de partes moles da parede posterior da rinofaringe.
-    word: true
-
-  - trigger: "rxtoabd"
-    label: "Radiografia de tórax e abdome — normal, com partes moles"
-    replace: |
-      RADIOGRAFIA DE TÓRAX
-
-      Textura e morfologia óssea preservada.
-      Hilos e trama vascular pulmonar normais.
-      Parênquima pulmonar com densidade preservada.
-      Seios costofrênicos livres.
-      Silhueta cardíaca com área normal.
-
-
-
-      RADIOGRAFIA DE ABDOME
-
-      Partes moles sem alterações.
-      Textura e morfologia óssea preservada.
-      Psoas visíveis bilateralmente.
-      Ausência de sinais de visceromegalia.
-      Distribuição gasosa de aspecto habitual.
-      Presença de gás no reto.
-    word: true
-
-  - trigger: "rxtoracica1"
-    label: "Radiografia de coluna torácica — normal"
-    replace: |
-      RADIOGRAFIA DE COLUNA TORÁCICA
-
-      Textura óssea preservada.
-      Bom alinhamento dos corpos vertebrais torácicos.
-      Corpos vertebrais com morfologia normal.
-      Pedículos, lâminas e processos transversos preservados.
-      Articulações interapofisárias sem alterações significativas.
-      Espaços discais preservados.
-    word: true
-
-  - trigger: "rxtorax1"
-    label: "Radiografia de tórax — normal"
-    replace: |
-      RADIOGRAFIA DE TÓRAX
-
-      Textura e morfologia óssea preservada.
-      Hilos e trama vascular pulmonar normais.
-      Parênquima pulmonar com densidade preservada.
-      Seios costofrênicos livres.
-      Silhueta cardíaca com área normal.
-    word: true
-
-  - trigger: "rxtorax2"
-    label: "Radiografia de tórax — template completo"
-    replace: |
-      RADIOGRAFIA DE TÓRAX
-
-      Textura e morfologia óssea preservada.
-      - Espondilopatia degenerativa torácica.
-      - Osteofitose marginal nos corpos vertebrais torácicos.
-      - Desvio lateral da coluna torácica para _
-      Parênquima pulmonar com densidade preservada.
-      Seios costofrênicos livres.
-      - Apagamento e elevação do seio costofrênico, devendo corresponder a derrame pleural.
-      - Estrias densas de aspecto fibroatelectásico
-      Silhueta cardíaca com área normal.
-      - Silhueta cardíaca com área no limite superior da normalidade.
-      - Área cardíaca aumentada.
-      - Demais contornos mediastinais preservados.
-      - Arco aórtico saliente.
-      - Arco aórtico alongado e tortuoso com calcificações parietais.
+  - trigger: "adss"
+    label: "Artropatia degenerativa das sacroilíacas e sínfise púbica"
+    replace: Artropatia degenerativa das sacroilíacas e da sínfise púbica.
     word: true
 
-  - trigger: "rxtorn1"
-    label: "Radiografia de tornozelo — normal"
-    replace: |
-      RADIOGRAFIA DE TORNOZELO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxtorn2"
-    label: "Radiografia de tornozelo — template completo"
-    replace: |
-      RADIOGRAFIA DE TORNOZELO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-      - Redução do espaço articular _
-      - Esporão do calcâneo.
-      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
-      Ausência de calcificações de partes moles periarticulares.
-      - Proeminência do processo posterior do tálus.
-      - Hálux valgo.
-      - Artropatia degenerativa na I metatarsofalangeana e glenossesamoidea.
-      - Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
-      - Esporão plantar bilateral.
-      - Entesófito na tuberosidade posterior do calcâneo, bilateralmente.
+  - trigger: "dadss"
+    label: "Discreta artropatia degenerativa sacroilíaca e sínfise púbica"
+    replace: Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
     word: true
-
-  - trigger: "rxtornd"
-    label: "Radiografia de tornozelo direito — normal"
-    replace: |
-      RADIOGRAFIA DE TORNOZELO DIREITO
-
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
-    word: true
-
-  - trigger: "rxtorne"
-    label: "Radiografia de tornozelo esquerdo — normal"
-    replace: |
-      RADIOGRAFIA DE TORNOZELO ESQUERDO
 
-      Textura e morfologia óssea preservada.
-      Espaços articulares preservados.
+  - trigger: "enteitc"
+    label: "Entesopatia em ísquios, trocânteres e crista ilíaca"
+    replace: "Entesopatia nos ísquios, trocânteres maiores e crista ilíaca."
     word: true
 
   # ==========================================================================
-  # GERAIS / DIVERSOS
+  # MUSCULOESQUELÉTICO (GERAL)
   # ==========================================================================
 
   - trigger: "11"
@@ -3418,51 +2355,6 @@ matches:
       Comparar com exames anteriores.
     word: true
 
-  - trigger: "ancora"
-    label: "Âncoras metálicas de reparo/reconstrução"
-    replace: Âncoras metálicas subcorticais no _ para provável reparo/reconstrução do
-    word: true
-
-  - trigger: "apma"
-    label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
-    word: true
-
-  - trigger: "apmm"
-    label: "Aumento de partes moles adjacente à fratura"
-    replace: Aumento de partes moles adjacentes ao sítio de fratura.
-    word: true
-
-  - trigger: "artro"
-    label: "Artropatia degenerativa"
-    replace: Artropatia degenerativa
-    word: true
-
-  - trigger: "asub"
-    label: "Subluxação inferior do ombro"
-    replace: "Acentuação do espaço subacromial, podendo representar subluxação inferior."
-    word: true
-
-  - trigger: "bankart"
-    label: "Lesão de Bankart"
-    replace: "Fratura/irregularidade cortical do aspecto anteroinferior da glenoide, sugerindo lesão de Bankart."
-    word: true
-
-  - trigger: "rxbolsa"
-    label: "Ostomia"
-    replace: Sinais de ostomia à direita.
-    word: true
-
-  - trigger: "calcsub"
-    label: "Tendinopatia calcárea subacromial"
-    replace: "Calcificação de partes moles no espaço subacromial, sugerindo certo grau de tendinopatia, melhor avaliada por estudo ultrassonográfico."
-    word: true
-
-  - trigger: "canoa"
-    label: "Coalizão lunotriquetral"
-    replace: Coalizão lunotriquetral.
-    word: true
-
   - trigger: "cef"
     label: "Controle evolutivo de fratura"
     replace: |
@@ -3478,34 +2370,42 @@ matches:
       Comparar com exames anteriores.
     word: true
 
-  - trigger: "clavi1"
-    label: "Fratura cominutiva de clavícula"
+  - trigger: "cee"
+    label: "Controle evolutivo — comparação com exames anteriores"
     replace: |
-      Textura óssea preservada.
-      Fratura cominutiva no terço médio da clavícula com desvios entre os fragmentos.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
+      Controle evolutivo evidencia:
+
+      Comparar com exames anteriores.
     word: true
 
-  - trigger: "coco"
-    label: "Coprostase"
-    replace: Coprostase.
+  - trigger: "ancora"
+    label: "Âncoras metálicas de reparo/reconstrução"
+    replace: Âncoras metálicas subcorticais no _ para provável reparo/reconstrução do
+    word: true
+
+  - trigger: "apma"
+    label: "Aumento de partes moles adjacente à lesão"
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
+    word: true
+
+  - trigger: "apmm"
+    label: "Aumento de partes moles adjacente à fratura"
+    replace: Aumento de partes moles adjacentes ao sítio de fratura.
+    word: true
+
+  - trigger: "partesmoles"
+    label: "Aumento de partes moles adjacente à lesão"
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
+    word: true
+
+  - trigger: "artro"
+    label: "Artropatia degenerativa"
+    replace: Artropatia degenerativa
     word: true
 
   - trigger: "comd"
     label: "Com desvios entre fragmentos"
     replace: com desvios entre os fragmentos.
-    word: true
-
-  - trigger: "come"
-    label: "Fratura cominutiva do maléolo medial"
-    replace: |
-      Textura óssea preservada.
-      Fratura cominutiva no maléolo medial com extensão para articulação tibiotalar.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Demais espaços articulares preservados.
-      Ausência de calcificações de partes moles.
     word: true
 
   - trigger: "come1"
@@ -3523,31 +2423,9 @@ matches:
     replace: Aparelho de Ilizarov estabilizando.
     word: true
 
-  - trigger: "cu"
-    label: "Cateter umbilical"
-    replace: Cateter umbilical.
-    word: true
-
   - trigger: "dd"
     label: "Diáfise distal"
     replace: diáfise distal
-    word: true
-
-  - trigger: "dedoid"
-    label: "Artropatia degenerativa interfalangeana"
-    replace: |
-      Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
-      Osteofitose nas superfícies articulares interfalangeanas distais.
-    word: true
-
-  - trigger: "dgai1"
-    label: "Aumento da distribuição gasosa"
-    replace: Aumento da distribuição gasosa habitual.
-    word: true
-
-  - trigger: "dir"
-    label: "Direito"
-    replace: DIREITO
     word: true
 
   - trigger: "dm"
@@ -3560,44 +2438,16 @@ matches:
     replace: diáfise proximal
     word: true
 
-  - trigger: "rxdreno"
-    label: "Dreno torácico com enfisema de partes moles"
-    replace: Dreno torácico com extremidade distal no terço superior do pulmão direito. Associa-se enfisema de partes moles adjacentes.
-    word: true
-
-  - trigger: "enf1d"
-    label: "Enfisema de partes moles torácico à direita"
-    replace: Enfisema de partes moles em parede torácica direita.
-    word: true
-
-  - trigger: "enf1e"
-    label: "Enfisema de partes moles torácico à esquerda"
-    replace: Enfisema de partes moles em parede torácica esquerda.
-    word: true
-
-  - trigger: "enf2e"
-    label: "Enfisema de partes moles cervical e torácico à esquerda"
-    replace: Enfisema de partes moles em região cervical e em parede torácica esquerda.
+  - trigger: "dedoid"
+    label: "Artropatia degenerativa interfalangeana"
+    replace: |
+      Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
+      Osteofitose nas superfícies articulares interfalangeanas distais.
     word: true
 
   - trigger: "enostose"
     label: "Enostose (ilha óssea)"
     replace: "Imagem esclerótica intramedular, medindo cerca de _ cm, sem sinais de agressividade (preservação cortical e ausência de reação periosteal), achado inespecífico, com aspecto sugestivo de alteração óssea benigna crônica, como enostose ou infarto ósseo crônico."
-    word: true
-
-  - trigger: "esq"
-    label: "Esquerdo"
-    replace: ESQUERDO
-    word: true
-
-  - trigger: "ett"
-    label: "Artropatia escafotrapeziotrapezoidea"
-    replace: Artropatia escafotrapeziotrapezoidea.
-    word: true
-
-  - trigger: "fafa"
-    label: "Fabela"
-    replace: Presença de fabela.
     word: true
 
   - trigger: "fc"
@@ -3608,6 +2458,16 @@ matches:
   - trigger: "fd"
     label: "Falange distal"
     replace: falange distal
+    word: true
+
+  - trigger: "fm"
+    label: "Falange média"
+    replace: falange média
+    word: true
+
+  - trigger: "fp"
+    label: "Falange proximal"
+    replace: falange proximal
     word: true
 
   - trigger: "fdesa"
@@ -3625,29 +2485,14 @@ matches:
     replace: Fios de Kirschner determinando osteossíntese em
     word: true
 
-  - trigger: "rxfiss"
-    label: "Espessamento da fissura horizontal (pleura)"
-    replace: Espessamento da fissura horizontal.
-    word: true
-
   - trigger: "fixador"
     label: "Fixador externo metálico"
     replace: Fixadores metálicos externos estabilizando o
     word: true
 
-  - trigger: "fm"
-    label: "Falange média"
-    replace: falange média
-    word: true
-
   - trigger: "fo"
     label: "Fratura oblíqua"
     replace: Fratura oblíqua
-    word: true
-
-  - trigger: "fp"
-    label: "Falange proximal"
-    replace: falange proximal
     word: true
 
   - trigger: "ft"
@@ -3660,16 +2505,6 @@ matches:
     replace: Grampos metálicos determinando _ (osteossíntese; artrodese; epifisiodese)
     word: true
 
-  - trigger: "grato"
-    label: "Fecho de pedido de associações"
-    replace: Favor fazer demais associações. Grato.
-    word: true
-
-  - trigger: "hill"
-    label: "Lesão de Hill-Sachs — RX, sequela"
-    replace: "Fratura/irregularidade cortical do aspecto posterolateral do terço superior da cabeça umeral, sugerindo sequela de lesão de Hill-Sachs."
-    word: true
-
   - trigger: "luxou"
     label: "Luxação articular"
     replace: Perda da congruência articular
@@ -3678,41 +2513,6 @@ matches:
   - trigger: "margensap"
     label: "Esclerose das margens apostas"
     replace: por vezes com esclerose óssea das margens apostas.
-    word: true
-
-  - trigger: "mid"
-    label: "Membro inferior direito"
-    replace: membro inferior direito.
-    word: true
-
-  - trigger: "mie"
-    label: "Membro inferior esquerdo"
-    replace: membro inferior esquerdo.
-    word: true
-
-  - trigger: "msd"
-    label: "Membro superior direito"
-    replace: membro superior direito.
-    word: true
-
-  - trigger: "mse"
-    label: "Membro superior esquerdo"
-    replace: membro superior esquerdo.
-    word: true
-
-  - trigger: "navi1"
-    label: "Osso navicular acessório tipo 1"
-    replace: Osso navicular acessório tipo 1.
-    word: true
-
-  - trigger: "navi2"
-    label: "Osso navicular acessório tipo 2"
-    replace: Osso navicular acessório tipo 2.
-    word: true
-
-  - trigger: "navi3"
-    label: "Osso navicular acessório tipo 3"
-    replace: Osso navicular acessório tipo 3.
     word: true
 
   - trigger: "nn"
@@ -3724,34 +2524,9 @@ matches:
       Ausência de calcificações de partes moles.
     word: true
 
-  - trigger: "omtri"
-    label: "Osteofitose marginal tricompartimental"
-    replace: Osteofitose marginal tricompartimental.
-    word: true
-
-  - trigger: "ossosupra"
-    label: "Tendinopatia calcárea do supraespinhal"
-    replace: "Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea."
-    word: true
-
   - trigger: "rxosteomielite"
     label: "Sinais de osteomielite"
     replace: "Irregularidades corticais nas _ associadas a aumento e densificação de partes moles adjacentes. Os achados sugerem processo inflamatório/infeccioso. Correlacionar com dados clínicos e laboratoriais."
-    word: true
-
-  - trigger: "ostri"
-    label: "Os trigonum — termo isolado"
-    replace: Os trigonum.
-    word: true
-
-  - trigger: "pato"
-    label: "Fratura por avulsão do piramidal"
-    replace: |
-      Textura óssea preservada.
-      Fratura com avulsão do osso piramidal.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
     word: true
 
   - trigger: "pcaf"
@@ -3764,16 +2539,6 @@ matches:
     replace: podendo corresponder a fratura no contexto de trauma
     word: true
 
-  - trigger: "pirineu"
-    label: "Ossículo acessório do cuboide"
-    replace: Ossículo acessório adjacente ao cuboide.
-    word: true
-
-  - trigger: "pirineus"
-    label: "Ossículos acessórios do cuboide"
-    replace: Ossículos acessórios adjacentes ao cuboide.
-    word: true
-
   - trigger: "osplaca"
     label: "Placa de osteossíntese"
     replace: Placa lâmina determinando osteossíntese da
@@ -3782,16 +2547,6 @@ matches:
   - trigger: "pontes"
     label: "Pontes ósseas"
     replace: por vezes formando pontes ósseas.
-    word: true
-
-  - trigger: "retd"
-    label: "Retificação do diafragma"
-    replace: Retificação do diafragma.
-    word: true
-
-  - trigger: "rsub"
-    label: "Redução do espaço subacromial"
-    replace: Redução do espaço subacromial.
     word: true
 
   - trigger: "semd"
@@ -3809,11 +2564,6 @@ matches:
     replace: ", sem sinais de soltura."
     word: true
 
-  - trigger: "terry"
-    label: "Aumento do espaço escafolunar (lesão ligamentar)"
-    replace: Aumento do espaço escafolunar sugerindo lesão/ruptura ligamentar.
-    word: true
-
   - trigger: "tor"
     label: "Textura óssea reduzida"
     replace: Textura óssea reduzida.
@@ -3829,87 +2579,9 @@ matches:
     replace: tuberosidade ungueal
     word: true
 
-  - trigger: "vaso"
-    label: "Calcificações vasculares"
-    replace: Calcificações vasculares.
-    word: true
-
-  - trigger: "adao"
-    label: "Alterações degenerativas do arcabouço ósseo"
-    replace: Alterações degenerativas do arcabouço ósseo.
-    word: true
-
-  - trigger: "adss"
-    label: "Artropatia degenerativa das sacroilíacas e sínfise púbica"
-    replace: Artropatia degenerativa das sacroilíacas e da sínfise púbica.
-    word: true
-
-  - trigger: "agr"
-    label: "Ausência de gás no reto"
-    replace: Ausência de gás no reto.
-    word: true
-
-  - trigger: "ausenciade"
-    label: "Ausência de calcificações periarticulares"
-    replace: Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "calciv"
-    label: "Calcificações vasculares"
-    replace: Calcificações vasculares.
-    word: true
-
-  - trigger: "cee"
-    label: "Controle evolutivo — comparação com exames anteriores"
-    replace: |
-      Controle evolutivo evidencia:
-
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "comdi"
-    label: "com dimensões aumentadas"
-    replace: com dimensões aumentadas.
-    word: true
-
-  - trigger: "controleartro"
-    label: "Controle de artroplastia tricompartimental sem soltura"
-    replace: "Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise."
-    word: true
-
-  - trigger: "dadss"
-    label: "Discreta artropatia degenerativa sacroilíaca e sínfise púbica"
-    replace: Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
-    word: true
-
-  - trigger: "deavali"
-    label: "de avaliação limitada"
-    replace: de avaliação limitada.
-    word: true
-
-  - trigger: "deest"
-    label: "de estudo prejudicado"
-    replace: de estudo prejudicado.
-    word: true
-
   - trigger: "entedifu"
     label: "Entesopatia difusa"
     replace: Entesopatia difusa.
-    word: true
-
-  - trigger: "enteitc"
-    label: "Entesopatia em ísquios, trocânteres e crista ilíaca"
-    replace: "Entesopatia nos ísquios, trocânteres maiores e crista ilíaca."
-    word: true
-
-  - trigger: "falhaf"
-    label: "Falha de fusão do arco posterior"
-    replace: Falha de fusão do arco posterior
-    word: true
-
-  - trigger: "fioesterno"
-    label: "Fios metálicos de esternorrafia"
-    replace: Fios metálicos de esternorrafia.
     word: true
 
   - trigger: "fx"
@@ -3920,21 +2592,6 @@ matches:
   - trigger: "mmos"
     label: "Materiais metálicos de osteossíntese"
     replace: Materiais metálicos de osteossíntese fixados
-    word: true
-
-  - trigger: "mmsv"
-    label: "Materiais de suporte à vida"
-    replace: Materiais de suporte à vida.
-    word: true
-
-  - trigger: "msv"
-    label: "Materiais de suporte à vida"
-    replace: Materiais de suporte à vida.
-    word: true
-
-  - trigger: "partesmoles"
-    label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
     word: true
 
   - trigger: "ppa"
@@ -3962,30 +2619,404 @@ matches:
     replace: "Redução do espaço articular interfalangeano, associada a irregularidade, osteofitose, esclerose e cistos subcorticais."
     word: true
 
-  - trigger: "semfx"
-    label: "Ausência de fratura (exame de urgência)"
+  - trigger: "rxgeral"
+    label: "Achados ósseos normais (bloco genérico)"
     replace: |
-      Exame realizado em caráter de urgência.
-
-      Ausência de imagem sugestiva de fratura nas incidências realizadas.
+      Textura óssea normal.
+      Estruturas ósseas visualizadas íntegras.
+      Espaços articulares conservados.
     word: true
 
-  - trigger: "semfx1"
-    label: "Ausência de fratura em uma incidência (urgência)"
-    replace: |
-      Exame realizado em caráter de urgência em apenas uma incidência.
-
-      Ausência de imagem sugestiva de fratura na incidência realizada.
+  - trigger: "ausenciade"
+    label: "Ausência de calcificações periarticulares"
+    replace: Ausência de calcificações de partes moles periarticulares.
     word: true
 
-  - trigger: "urgen"
-    label: "Exame realizado em caráter de urgência"
-    replace: Exame realizado em caráter de urgência.
+  # ==========================================================================
+  # TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS
+  # ==========================================================================
+
+  - trigger: "ccu"
+    label: "Cateter umbilical (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de cateter umbilical, prejudicando estudo detalhado do tórax devido à técnica empregada."
     word: true
 
-  - trigger: "rxabd"
-    label: "Abdome normal (bloco de achados)"
+  - trigger: "cdreno"
+    label: "Dreno torácico (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de dreno torácico com extremidade distal no terço superior do pulmão direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "cmarcap"
+    label: "Marca-passo cardíaco (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de marca-passo cardíaco em hemitórax direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "picc"
+    label: "Cateter PICC"
+    replace: "Radiografia realizada para visualização de cateter venoso central de inserção periférica à direita, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "poli1"
+    label: "Laudo combinado — bacia e tórax normais"
     replace: |
+      (204060095) RX - RADIOGRAFIA DE BACIA
+
+      Técnica:
+      Realizada radiografia da bacia em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares dos quadris e articulações sacroilíacas preservados.
+      Ausência de calcificações de partes moles periarticulares.
+
+      (204030137) RX - RADIOGRAFIA DE TÓRAX (AP)
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital, na incidência anteroposterior.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Hilos e trama vascular pulmonar normais.
+      Pulmões hipoexpandidos, prejudicando a avaliação.
+      Seios costofrênicos livres.
+      Silhueta cardíaca com área normal.
+    word: true
+
+  - trigger: "roux"
+    label: "Trânsito contrastado — cirurgia bariátrica (Y de Roux)"
+    replace: |
+      A radiografia simples realizada previamente não evidencia alterações radiológicas dignas de nota.
+      Alterações anatômicas sugestivas de cirurgia gastrointestinal, caracterizadas por pequeno reservatório gástrico proximal comunicando-se com alça jejunal, formando anastomose gastrojejunal.
+      O contraste hidrossolúvel preenche adequadamente o reservatório gástrico e progride pela alça eferente sem evidência de extravasamento ou obstrução mecânica.
+      O trânsito se processa em tempos fisiológicos.
+      Íleo terminal e ceco sem anormalidade.
+    word: true
+
+  - trigger: "rxbacia3"
+    label: "Radiografia de bacia — template completo, degenerativo"
+    replace: |
+      RADIOGRAFIA DE BACIA
+
+      Técnica:
+      Realizada radiografia da bacia em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Espondilopatia degenerativa lombar.
+      Entesopatia nos ísquios, trocânteres maiores e crista ilíaca.
+      Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
+      Concavidade da cabeça-colo femoral preservada bilateralmente.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxcat"
+    label: "Cateter de infusão (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de dispositivo de infusão medicamentosa localizado no hemitórax direito, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "rxct"
+    label: "Cânula traqueal (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de cânula traqueal, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "rxcvc1"
+    label: "Cateter venoso central à direita (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de cateter venoso central à direita, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "rxcvc2"
+    label: "Cateter venoso central à esquerda (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de cateter venoso central à esquerda, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "rxcvc3"
+    label: "Cateter venoso central (avaliação limitada)"
+    replace: "Radiografia realizada para visualização de cateter venoso central, prejudicando estudo detalhado do tórax devido à técnica empregada."
+    word: true
+
+  - trigger: "rxsifilis"
+    label: "Sífilis congênita — controle radiográfico dos membros"
+    replace: |
+      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do antebraço direito em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximais e distais do rádio e ulna. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do antebraço esquerdo em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximais e distais do rádio e ulna. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040051) RX - RADIOGRAFIA DE BRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do braço direito em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximal e distal do úmero. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040051) RX - RADIOGRAFIA DE BRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do braço esquerdo em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximal e distal do úmero. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060117) RX - RADIOGRAFIA DE COXA DIREITA
+
+      Técnica:
+      Realizada radiografia da coxa direita em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximal e distal do fêmur. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060117) RX - RADIOGRAFIA DE COXA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da coxa esquerda em aparelho digital.
+
+      Análise:
+      Transparência em metáfises proximal e distal do fêmur. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060168) RX - RADIOGRAFIA DE PERNA DIREITA
+
+      Técnica:
+      Realizada radiografia da perna direita em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Transparência em metáfises proximais e distais da tíbia e fíbula. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060168) RX - RADIOGRAFIA DE PERNA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da perna esquerda em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Transparência em metáfises proximais e distais da tíbia e fíbula. Sugere-se controle.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "sifilisnormal"
+    label: "Sífilis congênita — membros normais"
+    replace: |
+      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do antebraço direito em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040019) RX - RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do antebraço esquerdo em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040051) RX - RADIOGRAFIA DE BRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do braço direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204040051) RX - RADIOGRAFIA DE BRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do braço esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060117) RX - RADIOGRAFIA DE COXA DIREITA
+
+      Técnica:
+      Realizada radiografia da coxa direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060117) RX - RADIOGRAFIA DE COXA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da coxa esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060168) RX - RADIOGRAFIA DE PERNA DIREITA
+
+      Técnica:
+      Realizada radiografia da perna direita em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+
+      (204060168) RX - RADIOGRAFIA DE PERNA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da perna esquerda em aparelho digital.
+
+      Análise:
+      Exame de avaliação limitada devido à técnica empregada.
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "maozuada"
+    label: "Radiografia de mão — artropatia deformante"
+    replace: |
+      RADIOGRAFIA DE MÃO
+
+      Técnica:
+      Realizada radiografia da mão em aparelho digital.
+
+      Análise:
+      Textura óssea reduzida.
+      Redução dos espaços articulares radiocárpicos, intercárpicos, carpometacárpicos, metacarpofalangeanos e interfalangeanos. Associam-se esclerose das margens apostas, osteofitose marginal e perda da morfologia habitual das cabeças das falanges distais.
+    word: true
+
+  - trigger: "rxcavum3"
+    label: "Radiografia de cavum — adenoides normais"
+    replace: |
+      RADIOGRAFIA DE CAVUM
+
+      Técnica:
+      Realizada radiografia do cavum em aparelho digital.
+
+      Análise:
+      Estruturas ósseas visualizadas íntegras.
+      Transparência normal da coluna aérea da rinofaringe.
+      Adenoides radiologicamente normais.
+    word: true
+
+  - trigger: "rxombro1"
+    label: "Radiografia de ombro — normal, com título"
+    replace: |
+      RADIOGRAFIA DO OMBRO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do ombro direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxsonda"
+    label: "Radiografia de tórax — visualização de sonda entérica"
+    replace: |
+      RADIOGRAFIA DE TÓRAX
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital.
+
+      Análise:
+      Radiografia realizada para visualização de sonda entérica, prejudicando estudo detalhado do tórax devido à técnica empregada.
+    word: true
+
+  - trigger: "rxsonda2"
+    label: "Sonda entérica — avaliação prejudicada do tórax"
+    replace: Radiografia realizada para visualização de sonda entérica, prejudicando estudo detalhado do tórax devido à técnica empregada.
+    word: true
+
+  - trigger: "rxabd2"
+    label: "Radiografia de abdome — template completo"
+    replace: |
+      RADIOGRAFIA DE ABDOME
+
+      Técnica:
+      Realizada radiografia do abdome em aparelho digital.
+
+      Análise:
+      Partes moles sem alterações.
+      Textura e morfologia óssea preservada.
+      - Espondilopatia degenerativa lombar.
+      - Desvio lateral da coluna lombar para _.
+      Visualização parcial das vísceras abdominais por interposição gasosa.
+      Ausência de sinais de visceromegalia.
+      Distribuição gasosa de aspecto habitual.
+      Não há evidência de calcificações patológicas.
+      - Imagem calculosa medindo cerca de _ mm, em projeção da sombra renal.
+      - Flebólitos em topografia pélvica.
+    word: true
+
+  - trigger: "rxagudo"
+    label: "Radiografia de tórax e abdome — normal, com interposição gasosa"
+    replace: |
+      RADIOGRAFIA DE TÓRAX
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Hilos e trama vascular pulmonar normais.
+      Parênquima pulmonar com densidade preservada.
+      Seios costofrênicos livres.
+      Silhueta cardíaca com área normal.
+
+      RADIOGRAFIA DE ABDOME
+
+      Técnica:
+      Realizada radiografia do abdome em aparelho digital.
+
+      Análise:
       Textura e morfologia óssea preservada.
       Visualização parcial das vísceras abdominais por interposição gasosa.
       Psoas visíveis bilateralmente.
@@ -3995,19 +3026,1511 @@ matches:
       Não há evidência de calcificações patológicas.
     word: true
 
-  - trigger: "rxb"
-    label: "Bacia normal (bloco de achados)"
+  - trigger: "rxantebraco1"
+    label: "Radiografia de antebraço — normal"
     replace: |
+      RADIOGRAFIA DE ANTEBRAÇO
+
+      Técnica:
+      Realizada radiografia do antebraço em aparelho digital.
+
+      Análise:
       Textura óssea preservada.
-      Morfologia óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxantebraco2"
+    label: "Radiografia de antebraço — template completo"
+    replace: |
+      RADIOGRAFIA DE ANTEBRAÇO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do antebraço direito / esquerdo em aparelho digital.
+
+      Análise:
+      Partes moles sem alterações significativas.
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      - Redução do espaço articular
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxantebracod"
+    label: "Radiografia de antebraço direito — normal"
+    replace: |
+      RADIOGRAFIA DE ANTEBRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do antebraço direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxantebracoe"
+    label: "Radiografia de antebraço esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE ANTEBRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do antebraço esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxarcos1"
+    label: "Radiografia de arcos costais — normal"
+    replace: |
+      RADIOGRAFIA DE ARCOS COSTAIS
+
+      Técnica:
+      Realizada radiografia dos arcos costais em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Arcos costais visualizados íntegros.
+    word: true
+
+  - trigger: "rxatm1"
+    label: "Radiografia de ATM — normal"
+    replace: |
+      RADIOGRAFIA DE ARTICULAÇÕES TEMPOROMANDIBULARES
+
+      Técnica:
+      Realizada radiografia das articulações temporomandibulares em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Cavidades glenoides com concavidade preservada.
+      Côndilos mandibulares com morfologia e contornos normais.
+      Espaços articulares preservados.
+      Excursão normal dos côndilos mandibulares com a abertura da boca.
+    word: true
+
+  - trigger: "rxatm2"
+    label: "Radiografia de ATM — template completo"
+    replace: |
+      RADIOGRAFIA DE ARTICULAÇÕES TEMPOROMANDIBULARES
+
+      Técnica:
+      Realizada radiografia das articulações temporomandibulares em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      Estruturas ósseas preservadas.
+      Cavidades glenoides com concavidade preservada.
+      - Cavidades glenoides rasas.
+      Côndilos mandibulares com morfologia e contornos normais.
+      Espaços articulares preservados.
+      - Redução do espaço articular temporomandibular.
+      Excursão normal dos côndilos mandibulares com a abertura da boca.
+      - Hipoexcursão dos côndilos mandibulares com a abertura da boca, posicionando-se atrás das eminências articulares.
+      - Hiperexcursão dos côndilos mandibulares com a abertura da boca, posicionando-se à frente das eminências articulares.
+    word: true
+
+  - trigger: "rxbacia1"
+    label: "Radiografia de bacia — normal"
+    replace: |
+      RADIOGRAFIA DE BACIA
+
+      Técnica:
+      Realizada radiografia da bacia em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
       Espaços articulares dos quadris e articulações sacroilíacas preservados.
       Ausência de calcificações de partes moles periarticulares.
     word: true
 
-  - trigger: "rxgeral"
-    label: "Achados ósseos normais (bloco genérico)"
+  - trigger: "rxbacia2"
+    label: "Radiografia de bacia — template completo, com osteossíntese transtrocantérica"
     replace: |
+      RADIOGRAFIA DE BACIA
+
+      Técnica:
+      Realizada radiografia da bacia em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      - Espondilopatia degenerativa lombar.
+      - Desvio lateral da coluna lombar para
+      - Flebólitos em topografia pélvica.
+      Espaços articulares dos quadris e articulações sacroilíacas preservados.
+      - Osteofitose da porção inferior das articulações sacroilíacas.
+      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
+      Ausência de calcificações de partes moles periarticulares.
+      - Artropatia degenerativa dos quadris, caracterizada por redução predominante do espaço articular superior, esclerose do teto acetabular e osteófitos marginais no acetábulo e circunferenciais na cabeça femoral.
+      - Entesopatia nos ísquios, trocânteres maiores e crista ilíaca.
+      - Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
+      - Flebólitos na pelve.
+      - Concavidade da cabeça-colo femoral preservada bilateralmente.
+      - Retificação da porção anterior / anterossuperior da transição da cabeça – colo femoral.
+      - Controle de osteossíntese de fratura transtrocantérica fixada por haste cefalomedular bloqueada, sem sinais de soltura / reabsorção óssea.
+      - Calcificações heterotópicas peritrocantéricas.
+    word: true
+
+  - trigger: "rxbraco1"
+    label: "Radiografia de braço — normal"
+    replace: |
+      RADIOGRAFIA DE BRAÇO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do braço direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxbraco2"
+    label: "Radiografia de braço — template completo"
+    replace: |
+      RADIOGRAFIA DE BRAÇO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do braço direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      Espaços articulares preservados.
+      - Redução do espaço articular
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxbracod"
+    label: "Radiografia de braço direito — normal"
+    replace: |
+      RADIOGRAFIA DE BRAÇO DIREITO
+
+      Técnica:
+      Realizada radiografia do braço direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxbracoe"
+    label: "Radiografia de braço esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE BRAÇO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do braço esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxcalcaneo1"
+    label: "Radiografia de calcâneo — normal"
+    replace: |
+      RADIOGRAFIA DE CALCÂNEO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do calcâneo direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxcalcaneo2"
+    label: "Radiografia de calcâneo — template completo"
+    replace: |
+      RADIOGRAFIA DE CALCÂNEO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do calcâneo direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular.
+      - Esporão do calcâneo.
+      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxcalcaneod"
+    label: "Radiografia de calcâneo direito — normal"
+    replace: |
+      RADIOGRAFIA DE CALCÂNEO DIREITO
+
+      Técnica:
+      Realizada radiografia do calcâneo direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxcalcaneoe"
+    label: "Radiografia de calcâneo esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE CALCÂNEO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do calcâneo esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxcavum1"
+    label: "Radiografia de cavum — normal"
+    replace: |
+      RADIOGRAFIA DE CAVUM
+
+      Técnica:
+      Realizada radiografia do cavum em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Partes moles sem alterações significativas.
+    word: true
+
+  - trigger: "rxcavum2"
+    label: "Radiografia de cavum — template completo"
+    replace: |
+      RADIOGRAFIA DE CAVUM
+
+      Técnica:
+      Realizada radiografia do cavum em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Aumento de partes moles da parede posterior da rinofaringe, determinando redução da coluna aérea.
+      - Aumento de partes moles na projeção das tonsilas palatinas.
+      Partes moles sem alterações significativas.
+    word: true
+
+  - trigger: "rxcervical1"
+    label: "Radiografia de coluna cervical — normal"
+    replace: |
+      RADIOGRAFIA DE COLUNA CERVICAL
+
+      Técnica:
+      Realizada radiografia da coluna cervical em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Transição craniovertebral preservada.
+      Bom alinhamento dos corpos vertebrais cervicais.
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      Articulações interapofisárias e uncovertebrais sem alterações significativas.
+      Espaços discais preservados.
+      Ausência de costela cervical acessória.
+    word: true
+
+  - trigger: "rxcervical2"
+    label: "Radiografia de coluna cervical — template completo"
+    replace: |
+      RADIOGRAFIA DE COLUNA CERVICAL
+
+      Técnica:
+      Realizada radiografia da coluna cervical em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      Transição craniovertebral preservada.
+      Bom alinhamento dos corpos vertebrais cervicais.
+      - Acentuação da lordose cervical.
+      - Inversão da curvatura cervical.
+      - Desvio lateral da coluna cervical com convexidade para _
+      - Anterolistese grau I de
+      - Retrolistese de
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      - Osteofitose marginal nos corpos vertebrais cervicais.
+      - Uncoartrose cervical bilateral.
+      Articulações interapofisárias e uncovertebrais sem alterações significativas.
+      Espaços discais preservados.
+      - Redução dos espaços discais _
+      - Demais espaços discais preservados.
+      - Ápice do processo odontoide encontra-se cerca de _ mm acima da linha de Chamberlain, sugerindo invaginação basilar.
+      Ausência de costela cervical acessória.
+    word: true
+
+  - trigger: "rxclavi1"
+    label: "Radiografia de clavícula — normal"
+    replace: |
+      RADIOGRAFIA DA CLAVÍCULA DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia da clavícula direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxclavid"
+    label: "Radiografia de clavícula direita — normal"
+    replace: |
+      RADIOGRAFIA DA CLAVÍCULA DIREITA
+
+      Técnica:
+      Realizada radiografia da clavícula direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+    word: true
+
+  - trigger: "rxclavie"
+    label: "Radiografia de clavícula esquerda — normal"
+    replace: |
+      RADIOGRAFIA DA CLAVÍCULA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da clavícula esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+    word: true
+
+  - trigger: "rxcoto1"
+    label: "Radiografia de cotovelo — normal"
+    replace: |
+      RADIOGRAFIA DE COTOVELO
+
+      Técnica:
+      Realizada radiografia do cotovelo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxcoto2"
+    label: "Radiografia de cotovelo — template completo"
+    replace: |
+      RADIOGRAFIA DE COTOVELO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do cotovelo direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      - Osteofitose marginal.
+      Espaços articulares preservados.
+      - Redução do espaço articular.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxcotod"
+    label: "Radiografia de cotovelo direito — normal"
+    replace: |
+      RADIOGRAFIA DE COTOVELO DIREITO
+
+      Técnica:
+      Realizada radiografia do cotovelo direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxcotoe"
+    label: "Radiografia de cotovelo esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE COTOVELO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do cotovelo esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxcoxa1"
+    label: "Radiografia de coxa — normal"
+    replace: |
+      RADIOGRAFIA DA COXA
+
+      Técnica:
+      Realizada radiografia da coxa em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxcranio1"
+    label: "Radiografia de crânio — normal"
+    replace: |
+      RADIOGRAFIA DE CRÂNIO
+
+      Técnica:
+      Realizada radiografia do crânio em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Sela túrcica com morfologia e dimensões preservadas.
+      Seios paranasais com aeração preservada.
+      Mastoides com aeração preservada.
+    word: true
+
+  - trigger: "rxcranio2"
+    label: "Radiografia de crânio — template completo"
+    replace: |
+      RADIOGRAFIA DE CRÂNIO
+
+      Técnica:
+      Realizada radiografia do crânio em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      Sela túrcica com morfologia e dimensões preservadas.
+      Seios paranasais com aeração preservada.
+      Mastoides com aeração preservada.
+    word: true
+
+  - trigger: "rxdedo0"
+    label: "Radiografia de dedo da mão — normal"
+    replace: |
+      RADIOGRAFIA DO _ DEDO DA MÃO DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia do _ dedo da mão direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo1d"
+    label: "Radiografia do 1º dedo da mão direita — normal"
+    replace: |
+      RADIOGRAFIA DO PRIMEIRO DEDO DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia do primeiro dedo da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo1e"
+    label: "Radiografia do 1º dedo da mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DO PRIMEIRO DEDO DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia do primeiro dedo da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo2d"
+    label: "Radiografia do 2º dedo da mão direita — normal"
+    replace: |
+      RADIOGRAFIA DO SEGUNDO DEDO DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia do segundo dedo da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo2e"
+    label: "Radiografia do 2º dedo da mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DO SEGUNDO DEDO DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia do segundo dedo da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo3d"
+    label: "Radiografia do 3º dedo da mão direita — normal"
+    replace: |
+      RADIOGRAFIA DO TERCEIRO DEDO DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia do terceiro dedo da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo3e"
+    label: "Radiografia do 3º dedo da mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DO TERCEIRO DEDO DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia do terceiro dedo da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo4d"
+    label: "Radiografia do 4º dedo da mão direita — normal"
+    replace: |
+      RADIOGRAFIA DO QUARTO DEDO DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia do quarto dedo da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo4e"
+    label: "Radiografia do 4º dedo da mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DO QUARTO DEDO DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia do quarto dedo da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo5d"
+    label: "Radiografia do 5º dedo da mão direita — normal"
+    replace: |
+      RADIOGRAFIA DO QUINTO DEDO DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia do quinto dedo da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdedo5e"
+    label: "Radiografia do 5º dedo da mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DO QUINTO DEDO DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia do quinto dedo da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxdorsal2"
+    label: "Radiografia de coluna torácica — template completo"
+    replace: |
+      RADIOGRAFIA DE COLUNA TORÁCICA
+
+      Técnica:
+      Realizada radiografia da coluna torácica em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      Bom alinhamento dos corpos vertebrais torácicos.
+      - Acentuação da cifose torácica.
+      - Desvio lateral da coluna torácica com convexidade para
+      - Anterolistese grau I de _
+      - Retrolistese de _
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      Articulações interapofisárias sem alterações significativas.
+      - Osteofitose marginal nos corpos vertebrais torácicos
+      Espaços discais preservados.
+      - Redução dos espaços discais
+      - Demais espaços discais preservados.
+    word: true
+
+  - trigger: "rxfemur2"
+    label: "Radiografia de fêmur — template completo"
+    replace: |
+      RADIOGRAFIA DE FÊMUR DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do fêmur direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
+      - Redução do espaço articular femorotibial medial.
+      - Osteofitose femorotibial.
+      - Entesófito na inserção do tendão do quadríceps.
+      Patela centrada.
+      - Patela lateralizada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxfemurd"
+    label: "Radiografia de fêmur direito — normal"
+    replace: |
+      RADIOGRAFIA DE FÊMUR DIREITO
+
+      Técnica:
+      Realizada radiografia do fêmur direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxfemure"
+    label: "Radiografia de fêmur esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE FÊMUR ESQUERDO
+
+      Técnica:
+      Realizada radiografia do fêmur esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxjoelho1"
+    label: "Radiografia de joelho — normal, com título"
+    replace: |
+      RADIOGRAFIA DO JOELHO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do joelho direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxjoelho2"
+    label: "Radiografia de joelho — template completo"
+    replace: |
+      RADIOGRAFIA DO JOELHO DIREITO/ESQUERDO
+
+      Técnica:
+      Realizada radiografia do joelho direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular femorotibial medial.
+      - Osteofitose femorotibial
+      - Entesófito na inserção patelar do tendão do quadríceps.
+      Patela centrada.
+      - Patela lateralizada.
+      - Presença de fabela.
+      Ausência de calcificações de partes moles periarticulares.
+      - Artropatia degenerativa tricompartimental dos joelhos, caracterizada por redução do espaço articular femorotibial medial, esclerose do platô tibial medial e osteofitose marginal femorotibial e retropatelar.
+      - Obliteração da gordura suprapatelar, por provável derrame articular.
+      - Entesófito no polo superior da patela.
+      - Calcificações vasculares.
+      - Patelas normoposicionadas em relação ao índice de Caton-Deschamps, sem sinais de inclinação/subluxação lateral.
+      - Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise.
+    word: true
+
+  - trigger: "rxjoelhod"
+    label: "Radiografia de joelho direito — normal"
+    replace: |
+      RADIOGRAFIA DO JOELHO DIREITO
+
+      Técnica:
+      Realizada radiografia do joelho direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxjoelhoe"
+    label: "Radiografia de joelho esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DO JOELHO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do joelho esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Patela centrada.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxlombar1"
+    label: "Radiografia de coluna lombar — normal, com título"
+    replace: |
+      RADIOGRAFIA DE COLUNA LOMBAR
+
+      Técnica:
+      Realizada radiografia da coluna lombar em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Bom alinhamento dos corpos vertebrais lombares.
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      Articulações interapofisárias sem alterações significativas.
+      Espaços discais preservados.
+    word: true
+
+  - trigger: "rxlombar2"
+    label: "Radiografia de coluna lombar — template completo"
+    replace: |
+      RADIOGRAFIA DE COLUNA LOMBAR
+
+      Técnica:
+      Realizada radiografia da coluna lombar em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      Bom alinhamento dos corpos vertebrais lombares.
+      - Acentuação da lordose lombar.
+      - Desvio lateral da coluna lombar com convexidade para
+      - Anterolistese grau I de _
+      - Retrolistese de _
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      Articulações interapofisárias sem alterações significativas.
+      - Osteofitose marginal nos corpos vertebrais lombares.
+      - Sinais de artrose interfacetária em _
+      Espaços discais preservados.
+      - Redução dos espaços discais _.
+      - Demais espaços discais preservados.
+    word: true
+
+  - trigger: "rxmao1"
+    label: "Radiografia de mão — normal"
+    replace: |
+      RADIOGRAFIA DA MÃO DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia da mão direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxmao2"
+    label: "Radiografia de mão — template completo"
+    replace: |
+      RADIOGRAFIA DA MÃO DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia da mão direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      Espaços articulares preservados.
+      - Redução do espaço articular interfalangeano distal
+      - Redução do espaço articular interfalangeano, associada a irregularidade, osteofitose, esclerose e cistos subcorticais.
+      - Sinais de rizoartrose.
+      Ausência de calcificações de partes moles.
+      - Distensão de partes moles.
+    word: true
+
+  - trigger: "rxmaod"
+    label: "Radiografia de mão direita — normal"
+    replace: |
+      RADIOGRAFIA DA MÃO DIREITA
+
+      Técnica:
+      Realizada radiografia da mão direita em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxmaoe"
+    label: "Radiografia de mão esquerda — normal"
+    replace: |
+      RADIOGRAFIA DA MÃO ESQUERDA
+
+      Técnica:
+      Realizada radiografia da mão esquerda em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxmastoide1"
+    label: "Radiografia de mastoides — normal"
+    replace: |
+      RADIOGRAFIA DE MASTÓIDES
+
+      Técnica:
+      Realizada radiografia das mastoides em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Aeração normal das mastoides.
+    word: true
+
+  - trigger: "rxmastoide2"
+    label: "Radiografia de mastoides — template completo"
+    replace: |
+      RADIOGRAFIA DE MASTÓIDES
+
+      Técnica:
+      Realizada radiografia das mastoides em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      Aeração normal das mastoides.
+      - Mastoides hipoaeradas.
+      - Hipopneumatização da mastoide.
+    word: true
+
+  - trigger: "rxombro2"
+    label: "Radiografia de ombro — template completo"
+    replace: |
+      RADIOGRAFIA DO OMBRO DIREITO/ESQUERDO
+
+      Técnica:
+      Realizada radiografia do ombro direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      - Redução da densidade óssea.
+      - Acrômio curvo (tipo II de Bigliani).
+      - Demais estruturas ósseas preservadas.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+      - Demais espaços articulares preservados.
+      - Redução do espaço articular.
+      - Redução do espaço subacromial.
+      - Sinais de artrose acromioclavicular.
+      Ausência de calcificações de partes moles.
+      - Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea.
+    word: true
+
+  - trigger: "rxombrod"
+    label: "Radiografia de ombro direito — normal"
+    replace: |
+      RADIOGRAFIA DO OMBRO DIREITO
+
+      Técnica:
+      Realizada radiografia do ombro direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+    word: true
+
+  - trigger: "rxombroe"
+    label: "Radiografia de ombro esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DO OMBRO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do ombro esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulação acromioclavicular sem alterações significativas.
+      Relação e espaço articular glenoumeral preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxpanclavi"
+    label: "Radiografia panorâmica de clavículas — normal"
+    replace: |
+      RADIOGRAFIA PANORÂMICA DAS CLAVÍCULAS
+
+      Técnica:
+      Realizada radiografia panorâmica das clavículas em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Articulações acromioclaviculares sem alterações significativas.
+      Relação e espaços articulares glenoumerais preservados.
+    word: true
+
+  - trigger: "rxpe1"
+    label: "Radiografia de pé — normal"
+    replace: |
+      RADIOGRAFIA DO PÉ DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do pé direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxpe2"
+    label: "Radiografia de pé — template completo"
+    replace: |
+      RADIOGRAFIA DO PÉ DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do pé direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular
+      - Hálux valgo.
+      - Esporão do calcâneo.
+      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
+      - Osteofitose nas superfícies articulares interfalangeanas distais.
+      Ausência de calcificações de partes moles periarticulares.
+      - Proeminência do processo posterior do tálus.
+      - Hálux valgo.
+      - Artropatia degenerativa na I metatarsofalangeana e glenossesamoidea.
+      - Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
+      - Esporão plantar bilateral.
+      - Entesófito na tuberosidade posterior do calcâneo, bilateralmente.
+    word: true
+
+  - trigger: "rxped"
+    label: "Radiografia de pé direito — normal"
+    replace: |
+      RADIOGRAFIA DO PÉ DIREITO
+
+      Técnica:
+      Realizada radiografia do pé direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxpee"
+    label: "Radiografia de pé esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DO PÉ ESQUERDO
+
+      Técnica:
+      Realizada radiografia do pé esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxperna1"
+    label: "Radiografia de perna — normal"
+    replace: |
+      RADIOGRAFIA DE PERNA DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia da perna direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxperna2"
+    label: "Radiografia de perna — template completo"
+    replace: |
+      RADIOGRAFIA DE PERNA DIREITA / ESQUERDA
+
+      Técnica:
+      Realizada radiografia da perna direita / esquerda em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular femorotibial medial.
+      - Osteofitose femorotibial.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxpernad"
+    label: "Radiografia de perna direita — normal"
+    replace: |
+      RADIOGRAFIA DE PERNA DIREITA
+
+      Técnica:
+      Realizada radiografia da perna direita em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxpernae"
+    label: "Radiografia de perna esquerda — normal"
+    replace: |
+      RADIOGRAFIA DE PERNA ESQUERDA
+
+      Técnica:
+      Realizada radiografia da perna esquerda em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxpunho1"
+    label: "Radiografia de punho — normal"
+    replace: |
+      RADIOGRAFIA DE PUNHO
+
+      Técnica:
+      Realizada radiografia do punho em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxpunho2"
+    label: "Radiografia de punho — template completo"
+    replace: |
+      RADIOGRAFIA DE PUNHO DIREITO / ESQUERDO
+
+      Técnica:
+      Realizada radiografia do punho direito / esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      - Redução da densidade óssea.
+      Espaços articulares preservados.
+      - Redução do espaço articular
+      Ausência de calcificações de partes moles.
+      - Calcificação de partes moles na topografia da cartilagem triangular do punho.
+    word: true
+
+  - trigger: "rxpunhod"
+    label: "Radiografia de punho direito — normal"
+    replace: |
+      RADIOGRAFIA DE PUNHO DIREITO
+
+      Técnica:
+      Realizada radiografia do punho direito em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxpunhoe"
+    label: "Radiografia de punho esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE PUNHO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do punho esquerdo em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxq1"
+    label: "Radiografia de quadril — normal"
+    replace: |
+      RADIOGRAFIA DO QUADRIL
+
+      Técnica:
+      Realizada radiografia do quadril em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxq2"
+    label: "Radiografia de quadril — template completo"
+    replace: |
+      RADIOGRAFIA DO QUADRIL DIREITO / ESQUERDO / BILATERAL
+
+      Técnica:
+      Realizada radiografia do quadril direito / esquerdo / dos quadris em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Espondilopatia degenerativa lombar.
+      - Desvio lateral da coluna lombar para
+      - Flebólitos em topografia pélvica.
+      - Redução do espaço articular do quadril, associada a osteofitose e esclerose da borda acetabular.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxquadrild"
+    label: "Radiografia de quadril direito — normal"
+    replace: |
+      RADIOGRAFIA DO QUADRIL DIREITO
+
+      Técnica:
+      Realizada radiografia do quadril direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxquadrile"
+    label: "Radiografia de quadril esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DO QUADRIL ESQUERDO
+
+      Técnica:
+      Realizada radiografia do quadril esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxquiro1"
+    label: "Radiografia de quirodáctilo — normal"
+    replace: |
+      RADIOGRAFIA DO QUIRODÁCTILO
+
+      Técnica:
+      Realizada radiografia do quirodáctilo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxsacro"
+    label: "Radiografia de coluna sacrococcígea — fratura coccígea"
+    replace: |
+      RADIOGRAFIA DA COLUNA SACROCOCCÍGEA
+
+      Técnica:
+      Realizada radiografia da coluna sacrococcígea em aparelho digital.
+
+      Análise:
       Textura óssea normal.
-      Estruturas ósseas visualizadas íntegras.
-      Espaços articulares conservados.
+      Corpos vertebrais normais.
+      Angulação anterior das últimas peças coccígeas, com traço radiolucente, sugestivo de fratura.
+    word: true
+
+  - trigger: "rxseio1"
+    label: "Radiografia de seios da face — normal"
+    replace: |
+      RADIOGRAFIA DE SEIOS DA FACE
+
+      Técnica:
+      Realizada radiografia dos seios da face em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Seios paranasais com aeração normal.
+      Septo nasal sem desvios expressivos.
+    word: true
+
+  - trigger: "rxseio2"
+    label: "Radiografia de seios da face — template completo"
+    replace: |
+      RADIOGRAFIA DE SEIOS DA FACE
+
+      Técnica:
+      Realizada radiografia dos seios da face em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Estruturas ósseas preservadas.
+      Seios paranasais com aeração normal.
+      - Espessamento mucoso nos seios maxilares.
+      - Espessamento mucoso no
+      - Espessamento mucoso com contornos arredondados no seio, podendo corresponder a pólipo / cisto mucoso de retenção.
+      Septo nasal sem desvios expressivos.
+      - Desvio do septo nasal para
+      - Aumento de partes moles da parede posterior da rinofaringe.
+    word: true
+
+  - trigger: "rxtoabd"
+    label: "Radiografia de tórax e abdome — normal, com partes moles"
+    replace: |
+      RADIOGRAFIA DE TÓRAX
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Hilos e trama vascular pulmonar normais.
+      Parênquima pulmonar com densidade preservada.
+      Seios costofrênicos livres.
+      Silhueta cardíaca com área normal.
+
+      RADIOGRAFIA DE ABDOME
+
+      Técnica:
+      Realizada radiografia do abdome em aparelho digital.
+
+      Análise:
+      Partes moles sem alterações.
+      Textura e morfologia óssea preservada.
+      Psoas visíveis bilateralmente.
+      Ausência de sinais de visceromegalia.
+      Distribuição gasosa de aspecto habitual.
+      Presença de gás no reto.
+    word: true
+
+  - trigger: "rxtoracica1"
+    label: "Radiografia de coluna torácica — normal"
+    replace: |
+      RADIOGRAFIA DE COLUNA TORÁCICA
+
+      Técnica:
+      Realizada radiografia da coluna torácica em aparelho digital.
+
+      Análise:
+      Textura óssea preservada.
+      Bom alinhamento dos corpos vertebrais torácicos.
+      Corpos vertebrais com morfologia normal.
+      Pedículos, lâminas e processos transversos preservados.
+      Articulações interapofisárias sem alterações significativas.
+      Espaços discais preservados.
+    word: true
+
+  - trigger: "rxtorax1"
+    label: "Radiografia de tórax — normal"
+    replace: |
+      RADIOGRAFIA DE TÓRAX
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Hilos e trama vascular pulmonar normais.
+      Parênquima pulmonar com densidade preservada.
+      Seios costofrênicos livres.
+      Silhueta cardíaca com área normal.
+    word: true
+
+  - trigger: "rxtorax2"
+    label: "Radiografia de tórax — template completo"
+    replace: |
+      RADIOGRAFIA DE TÓRAX
+
+      Técnica:
+      Realizada radiografia do tórax em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      - Espondilopatia degenerativa torácica.
+      - Osteofitose marginal nos corpos vertebrais torácicos.
+      - Desvio lateral da coluna torácica para _
+      Parênquima pulmonar com densidade preservada.
+      Seios costofrênicos livres.
+      - Apagamento e elevação do seio costofrênico, devendo corresponder a derrame pleural.
+      - Estrias densas de aspecto fibroatelectásico
+      Silhueta cardíaca com área normal.
+      - Silhueta cardíaca com área no limite superior da normalidade.
+      - Área cardíaca aumentada.
+      - Demais contornos mediastinais preservados.
+      - Arco aórtico saliente.
+      - Arco aórtico alongado e tortuoso com calcificações parietais.
+    word: true
+
+  - trigger: "rxtorn1"
+    label: "Radiografia de tornozelo — normal"
+    replace: |
+      RADIOGRAFIA DE TORNOZELO
+
+      Técnica:
+      Realizada radiografia do tornozelo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "rxtorn2"
+    label: "Radiografia de tornozelo — template completo"
+    replace: |
+      RADIOGRAFIA DE TORNOZELO
+
+      Técnica:
+      Realizada radiografia do tornozelo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+      - Redução do espaço articular _
+      - Esporão do calcâneo.
+      - Entesófito na topografia da inserção da fáscia plantar no calcâneo.
+      Ausência de calcificações de partes moles periarticulares.
+      - Proeminência do processo posterior do tálus.
+      - Hálux valgo.
+      - Artropatia degenerativa na I metatarsofalangeana e glenossesamoidea.
+      - Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
+      - Esporão plantar bilateral.
+      - Entesófito na tuberosidade posterior do calcâneo, bilateralmente.
+    word: true
+
+  - trigger: "rxtornd"
+    label: "Radiografia de tornozelo direito — normal"
+    replace: |
+      RADIOGRAFIA DE TORNOZELO DIREITO
+
+      Técnica:
+      Realizada radiografia do tornozelo direito em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  - trigger: "rxtorne"
+    label: "Radiografia de tornozelo esquerdo — normal"
+    replace: |
+      RADIOGRAFIA DE TORNOZELO ESQUERDO
+
+      Técnica:
+      Realizada radiografia do tornozelo esquerdo em aparelho digital.
+
+      Análise:
+      Textura e morfologia óssea preservada.
+      Espaços articulares preservados.
+    word: true
+
+  # ==========================================================================
+  # GERAIS / DIVERSOS
+  # ==========================================================================
+
+  - trigger: "dir"
+    label: "Direito"
+    replace: DIREITO
+    word: true
+
+  - trigger: "esq"
+    label: "Esquerdo"
+    replace: ESQUERDO
+    word: true
+
+  - trigger: "grato"
+    label: "Fecho de pedido de associações"
+    replace: Favor fazer demais associações. Grato.
+    word: true
+
+  - trigger: "vaso"
+    label: "Calcificações vasculares"
+    replace: Calcificações vasculares.
+    word: true
+
+  - trigger: "calciv"
+    label: "Calcificações vasculares"
+    replace: Calcificações vasculares.
+    word: true
+
+  - trigger: "comdi"
+    label: "com dimensões aumentadas"
+    replace: com dimensões aumentadas.
     word: true

@@ -1,6 +1,35 @@
 matches:
 
   # ==========================================================================
+  # TÉCNICA
+  # ==========================================================================
+
+  - trigger: "comc"
+    label: "Antes e após a administração do meio"
+    replace: antes e após a administração do meio de contraste paramagnético
+    word: true
+
+  - trigger: "gad"
+    label: "Sem realce anômalo pelo gadolínio"
+    replace: Após a administração do gadolínio não foi observado realce anômalo.
+    word: true
+
+  - trigger: "posc"
+    label: "Sem realce anômalo pós-contraste"
+    replace: Após a administração do meio de contraste não foi observada área de realce anômalo.
+    word: true
+
+  - trigger: "semc"
+    label: "Sem realce anômalo pós-contraste"
+    replace: Após a administração do meio de contraste não houve realce anômalo.
+    word: true
+
+  - trigger: "rmartrm"
+    label: "Artefato de susceptibilidade por material de síntese"
+    replace: "Artefatos metálicos de susceptibilidade magnética _ (local), promovidos por material de síntese, degradando a análise das imagens."
+    word: true
+
+  # ==========================================================================
   # CRÂNIO / ENCÉFALO / SNC
   # ==========================================================================
 
@@ -434,19 +463,39 @@ matches:
     replace: "Lesão nodular medindo cerca de _ cm localizada centralmente no parênquima da adeno-hipófise, caracterizada por alto sinal na ponderação T1, sugerindo microadenoma com provável área de apoplexia."
     word: true
 
+  - trigger: "mta0"
+    label: "Escala visual MTA 0 (Scheltens) — hipocampos preservados"
+    replace: "Formações hipocampais com volume preservado, sem alargamento das fissuras coroideas ou dos cornos temporais (escala de Scheltens, MTA 0)."
+    word: true
+
   - trigger: "mta1"
     label: "Escala visual MTA 1"
     replace: "Hipocampos simétricos, com discreta proeminência da fissura coroide (escala visual MTA 1)."
     word: true
 
   - trigger: "mta2"
-    label: "Escala visual MTA 2"
-    replace: Leve redução volumétrica dos hipocampos (escala visual MTA 2).
+    label: "Escala visual MTA 2 (Scheltens) — atrofia hipocampal leve"
+    replace: "Alargamento das fissuras coroideas e discreta dilatação dos cornos temporais, com leve redução da altura das formações hipocampais _ (à direita / à esquerda / bilateralmente) (escala de Scheltens, MTA 2)."
     word: true
 
   - trigger: "mta3"
-    label: "Atrofia moderada a acentuada dos lobos temporais mediais"
-    replace: "Alargamento acentuado dos cornos temporais dos ventrículos laterais e das fissuras coroideas, associado à redução marcada do volume dos hipocampos e das estruturas adjacentes dos lobos temporais mediais. Os achados correspondem a MTA score 3, compatíveis com atrofia moderada a acentuada dos lobos temporais mediais."
+    label: "Escala visual MTA 3 (Scheltens) — atrofia hipocampal moderada"
+    replace: "Alargamento acentuado das fissuras coroideas e dilatação moderada dos cornos temporais, com redução moderada do volume das formações hipocampais _ (à direita / à esquerda / bilateralmente) (escala de Scheltens, MTA 3)."
+    word: true
+
+  - trigger: "mta4"
+    label: "Escala visual MTA 4 (Scheltens) — atrofia hipocampal acentuada"
+    replace: "Alargamento acentuado das fissuras coroideas e dos cornos temporais, com acentuada redução volumétrica e perda da arquitetura interna das formações hipocampais _ (à direita / à esquerda / bilateralmente) (escala de Scheltens, MTA 4)."
+    word: true
+
+  - trigger: "mtac"
+    label: "Atrofia temporal medial acima do esperado para a idade (conclusão)"
+    replace: "Atrofia temporal medial acima do esperado para a faixa etária (critério etário de Claus et al., 2017)."
+    word: true
+
+  - trigger: "mtaidade"
+    label: "Atrofia temporal medial compatível com a idade (conclusão)"
+    replace: "Atrofia temporal medial compatível com a faixa etária."
     word: true
 
   - trigger: "necrosecortical"
@@ -645,6 +694,36 @@ matches:
     replace: "Discreta redução volumétrica dos córtices entorrinais e dos giros para-hipocampais bilateralmente, compatível com ERICA 1."
     word: true
 
+  - trigger: "precuneo1"
+    label: "Atrofia parietal posterior — Koedam 1"
+    replace: "Discreto alargamento dos sulcos cingulados posteriores e parieto-occipitais, com leve redução volumétrica dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 1)."
+    word: true
+
+  - trigger: "precuneo2"
+    label: "Atrofia parietal posterior — Koedam 2"
+    replace: "Alargamento dos sulcos cingulados posteriores e parieto-occipitais, com redução volumétrica moderada dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 2)."
+    word: true
+
+  - trigger: "precuneo3"
+    label: "Atrofia parietal posterior — Koedam 3"
+    replace: "Alargamento acentuado dos sulcos cingulados posteriores e parieto-occipitais, com redução volumétrica acentuada dos lobos parietais e dos pré-cúneos (escala de Koedam, grau 3)."
+    word: true
+
+  - trigger: "atrofiaglobal1"
+    label: "Atrofia cortical global — Pasquier GCA 1"
+    replace: "Discreto alargamento difuso dos sulcos corticais (escala de atrofia cortical global de Pasquier, GCA 1)."
+    word: true
+
+  - trigger: "atrofiaglobal2"
+    label: "Atrofia cortical global — Pasquier GCA 2"
+    replace: "Alargamento difuso dos sulcos corticais, com redução volumétrica dos giros (escala de atrofia cortical global de Pasquier, GCA 2)."
+    word: true
+
+  - trigger: "atrofiaglobal3"
+    label: "Atrofia cortical global — Pasquier GCA 3"
+    replace: "Acentuado alargamento difuso dos sulcos corticais, com giros afilados (escala de atrofia cortical global de Pasquier, GCA 3)."
+    word: true
+
   - trigger: "neurogli"
     label: "Cisto porencefálico x cisto neuroglial"
     replace: "Lesão cística no lobo occipital esquerdo, medindo _ cm, com conteúdo de características semelhantes ao líquor e em íntima relação com o corno occipital do ventrículo lateral esquerdo. O aspecto é inespecífico, tendo como principais possibilidades diagnósticas cisto porencefálico e cisto neuroglial."
@@ -741,6 +820,39 @@ matches:
   - trigger: "embordac"
     label: "Esclerose múltipla (RM): lesão com borda paramagnética"
     replace: "Lesão com borda paramagnética, favorecendo esclerose múltipla (critérios de McDonald 2024)."
+    word: true
+
+  - trigger: "cistoplex"
+    label: "Lesões císticas nos átrios dos ventrículos laterais"
+    replace: "Lesões císticas nos átrios dos ventrículos laterais, que apresentaram restrição na sequência de difusão. Considerar as possibilidades de cistos de plexo coroide ou xantogranulomas."
+    word: true
+
+  - trigger: "epv"
+    label: "Com frequência achado incidental"
+    replace: "Espaços perivasculares de Virchow-Robin proeminentes em região sublenticular bilateralmente, na altura da comissura anterior (com frequência achado incidental, sem correlação clínica)."
+    word: true
+
+  - trigger: "virc"
+    label: "Com frequência achado incidental"
+    replace: "Espaços perivasculares de Virchow-Robin proeminentes em região sublenticular bilateralmente, na altura da comissura anterior (com frequência achado incidental, sem correlação clínica)."
+    word: true
+
+  - trigger: "evans"
+    label: "Ângulo calosal normal 100º a 120º"
+    replace: |-
+      (Índice de Evans normal 0,20 a 0,25).
+
+      (Ângulo calosal normal 100º a 120º).
+    word: true
+
+  - trigger: "heterotop"
+    label: "Heterotopia de substância cinzenta"
+    replace: Heterotopia de substância cinzenta nas regiões subependimárias dos cornos posteriores dos ventrículos laterais.
+    word: true
+
+  - trigger: "tuca"
+    label: "Extensa lesão com características expansivas e epicentro"
+    replace: "Extensa lesão com características expansivas e epicentro nos lobos frontal e parietal direitos, medindo cerca de _ cm, associada a importante edema vasogênico, determinando efeito de massa sobre as estruturas adjacentes, com apagamento dos sulcos corticais regionais e colabamento do ventrículo lateral desse lado, cursando com desvio contralateral das estruturas da linha média em cerca de _ cm."
     word: true
 
   # ==========================================================================
@@ -1630,7 +1742,6 @@ matches:
     replace: "Desvio sinuoso da coluna torácica."
     word: true
 
-
   - trigger: "rmfracolu"
     label: "Colapso parcial crônico de corpo vertebral (> 50%)"
     replace: "Sequela de colapso parcial do corpo vertebral de _, à custa de fratura/impactação do platô superior, de aspecto crônico, promovendo acunhamento anterior e redução da altura desta vértebra em mais de 50%."
@@ -1644,6 +1755,61 @@ matches:
   - trigger: "rmsacroileite"
     label: "Sacroileíte bilateral ativa (RM)"
     replace: "Áreas irregulares de edema da medular óssea subcondral das sacroilíacas, mais evidentes nos terços médio/inferior, sugerindo sacroileíte bilateral."
+    word: true
+
+  - trigger: "raiz1"
+    label: "Tocando as raízes descendentes de L"
+    replace: tocando as raízes descendentes de L
+    word: true
+
+  - trigger: "raiz2"
+    label: "Tocando as raízes emergentes de L"
+    replace: tocando as raízes emergentes de L
+    word: true
+
+  - trigger: "raiz3"
+    label: "Tocando as raízes correspondentes"
+    replace: tocando as raízes correspondentes.
+    word: true
+
+  - trigger: "raizd"
+    label: "Tocando a raiz emergente direita de L"
+    replace: tocando a raiz emergente direita de L
+    word: true
+
+  - trigger: "raize"
+    label: "Tocando a raiz emergente esquerda de L"
+    replace: tocando a raiz emergente esquerda de L
+    word: true
+
+  - trigger: "razi2"
+    label: "Tocando as raízes emergentes de L2"
+    replace: tocando as raízes emergentes de L2.
+    word: true
+
+  - trigger: "razid"
+    label: "Tocando a raiz emergente direita de L"
+    replace: tocando a raiz emergente direita de L
+    word: true
+
+  - trigger: "razie"
+    label: "Tocando a raiz emergente esquerda de L"
+    replace: tocando a raiz emergente esquerda de L
+    word: true
+
+  - trigger: "semdiscop"
+    label: "Ausência de protrusões discais significativas"
+    replace: Ausência de protrusões discais significativas.
+    word: true
+
+  - trigger: "trup"
+    label: "Injúria dos ligamentos interespinhosos (Baastrup)"
+    replace: Injúria dos ligamentos interespinhosos (Baastrup).
+    word: true
+
+  - trigger: "escara"
+    label: "Lesão escariforme complicada"
+    replace: "Coleção hidroaérea acompanhada de alteração do sinal dos planos mioadiposos adjacentes, localizada na região retrococcígea, com erosão/reabsorção óssea das últimas peças sacrais (S3 e S4) e coccígeas, sugerindo lesão escariforme complicada com abscesso de partes moles e osteomielite. Há trajeto fistuloso comunicando a coleção à pele e tecido celular subcutâneo na região glútea à esquerda. Aumento numérico de linfonodos inguinofemorais."
     word: true
 
   # ==========================================================================
@@ -1695,6 +1861,155 @@ matches:
     replace: "Múltiplas formações nodulares subcentimétricas, esparsamente distribuídas no tecido celular subcutâneo do couro cabeludo, de etiologia inespecífica. Recomenda-se correlação com o exame físico e dados clínicos."
     word: true
 
+  - trigger: "silh"
+    label: "Silhueta cardiotímica de aspecto normal"
+    replace: Silhueta cardiotímica de aspecto normal.
+    word: true
+
+  - trigger: "rmmama"
+    label: "RM das mamas — normal (BI-RADS 1)"
+    replace: |-
+      RESSONÂNCIA MAGNÉTICA DAS MAMAS
+
+      Técnica:
+      Exame realizado com bobina dedicada de mama, em decúbito ventral, com sequências ponderadas em T1, T2 e difusão, e estudo dinâmico antes e após a administração endovenosa de meio de contraste paramagnético.
+
+      Análise:
+      Pele, complexos areolopapilares e músculos peitorais preservados.
+      Tecido fibroglandular _ (quase inteiramente adiposo / disperso / heterogêneo / extremo).
+      Realce de fundo do parênquima _ (mínimo / leve / moderado / acentuado), simétrico.
+      Ausência de massas ou de realces não nodulares suspeitos.
+      Linfonodos axilares e mamários internos de aspecto habitual.
+
+      Conclusão:
+      Exame sem achados suspeitos.
+      Categoria 1 (negativo).
+    word: true
+
+  - trigger: "rmmamabpe"
+    label: "RM mama — realce de fundo assimétrico"
+    replace: "Realce de fundo do parênquima assimétrico, maior na mama _ (direita / esquerda)."
+    word: true
+
+  - trigger: "rmmamafibro"
+    label: "RM mama — massa sugestiva de fibroadenoma"
+    replace: "Massa oval, de margens circunscritas, com septações internas escuras e hiperintensa em T2, medindo _ cm, na mama _ (direita / esquerda), no _ (quadrante), sugerindo fibroadenoma."
+    word: true
+
+  - trigger: "rmmamasusp"
+    label: "RM mama — massa suspeita"
+    replace: "Massa irregular, de margens _ (espiculadas / indistintas), com realce _ (heterogêneo / periférico espesso), não hiperintensa em T2, medindo _ cm, na mama _ (direita / esquerda), no _ (quadrante), distando _ cm do mamilo."
+    word: true
+
+  - trigger: "rmmamarnn"
+    label: "RM mama — realce não nodular"
+    replace: "Realce não nodular _ (focal / linear / segmentar / regional / difuso), com padrão interno _ (homogêneo / heterogêneo / agrupado / em anéis agrupados), na mama _ (direita / esquerda), no _ (quadrante), com extensão de _ cm."
+    word: true
+
+  - trigger: "rmmamacinetica"
+    label: "RM mama — cinética de realce"
+    replace: "Cinética de realce com captação _ (lenta / média / rápida) na fase precoce e padrão _ (persistente / em platô / de lavagem) na fase tardia."
+    word: true
+
+  - trigger: "rmmamaedema"
+    label: "RM mama — edema peritumoral"
+    replace: "Associa-se edema peritumoral."
+    word: true
+
+  - trigger: "rmmamaacomete"
+    label: "RM mama — acometimento de pele, mamilo, peitoral ou parede"
+    replace: "Sinais de acometimento _ (da pele / do complexo areolopapilar / do músculo peitoral maior / da parede torácica) pela lesão."
+    word: true
+
+  - trigger: "rmmamalinfo"
+    label: "RM mama — linfonodo axilar anormal"
+    replace: "Linfonodo axilar _ (direito / esquerdo) com espessamento cortical _ (difuso / focal) e redução do hilo adiposo, medindo _ cm no menor eixo, de aspecto anormal."
+    word: true
+
+  - trigger: "rmmamacisto"
+    label: "RM mama — cisto simples"
+    replace: "Cisto simples na mama _ (direita / esquerda), no _ (quadrante), medindo _ cm, hiperintenso em T2 e sem realce."
+    word: true
+
+  - trigger: "rmmamat1"
+    label: "RM mama — ductos com hipersinal em T1"
+    replace: "Ductos com hipersinal em T1 na região retroareolar _ (direita / esquerda), sem realce associado, sugerindo conteúdo proteico ou hemático."
+    word: true
+
+  - trigger: "rmmamanecrose"
+    label: "RM mama — necrose gordurosa"
+    replace: "Lesão com conteúdo de sinal de gordura e realce periférico fino na mama _ (direita / esquerda), no _ (quadrante), sugerindo necrose gordurosa."
+    word: true
+
+  - trigger: "rmmamaimplante"
+    label: "RM mama — implantes de silicone íntegros"
+    replace: "Implantes mamários de silicone de lúmen único, em posição _ (retroglandular / retropeitoral), de contornos regulares, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamaprotese"
+    label: "RM mama — prótese pós-mastectomia íntegra"
+    replace: "Prótese mamária de silicone de lúmen único na mama _ (direita / esquerda), em posição retropeitoral, pós-mastectomia, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamapregas"
+    label: "RM mama — pregas radiais no implante"
+    replace: "Pregas radiais no implante _ (direito / esquerdo), achado habitual, sem sinais de rotura."
+    word: true
+
+  - trigger: "rmmamaruptura1"
+    label: "RM mama — rotura intracapsular do implante"
+    replace: "Múltiplas linhas curvilíneas hipointensas no interior do implante _ (direito / esquerdo), correspondendo ao envelope colabado, sem silicone além da cápsula fibrosa, sugerindo rotura intracapsular."
+    word: true
+
+  - trigger: "rmmamaruptura2"
+    label: "RM mama — rotura extracapsular do implante"
+    replace: "Silicone livre além da cápsula fibrosa, adjacente ao implante _ (direito / esquerdo), no _ (quadrante), sugerindo rotura extracapsular."
+    word: true
+
+  - trigger: "rmmamasilicone"
+    label: "RM mama — silicone em linfonodo axilar"
+    replace: "Linfonodo axilar _ (direito / esquerdo) com sinal de silicone, sugerindo migração de silicone."
+    word: true
+
+  - trigger: "rmmamabr0"
+    label: "RM mama — BI-RADS 0, imagem adicional"
+    replace: "Categoria 0 (avaliação incompleta): necessária avaliação complementar por imagem."
+    word: true
+
+  - trigger: "rmmamabr0comp"
+    label: "RM mama — BI-RADS 0, comparação com exames anteriores"
+    replace: "Categoria 0 (avaliação incompleta): necessária comparação com exames anteriores."
+    word: true
+
+  - trigger: "rmmamabr1"
+    label: "RM mama — BI-RADS 1"
+    replace: "Categoria 1 (negativo)."
+    word: true
+
+  - trigger: "rmmamabr2"
+    label: "RM mama — BI-RADS 2"
+    replace: "Categoria 2 (achado benigno)."
+    word: true
+
+  - trigger: "rmmamabr3"
+    label: "RM mama — BI-RADS 3"
+    replace: "Categoria 3 (achado provavelmente benigno): recomenda-se controle por ressonância magnética em intervalo reduzido (6 meses)."
+    word: true
+
+  - trigger: "rmmamabr4"
+    label: "RM mama — BI-RADS 4"
+    replace: "Categoria 4_ (A / B / C) (achado suspeito): recomenda-se avaliação histopatológica."
+    word: true
+
+  - trigger: "rmmamabr5"
+    label: "RM mama — BI-RADS 5"
+    replace: "Categoria 5 (achado altamente sugestivo de malignidade): recomenda-se avaliação histopatológica."
+    word: true
+
+  - trigger: "rmmamabr6"
+    label: "RM mama — BI-RADS 6"
+    replace: "Categoria 6 (malignidade comprovada por biópsia)."
+    word: true
 
   # ==========================================================================
   # ABDOME / PELVE
@@ -2777,6 +3092,181 @@ matches:
     replace: "Associam-se _ (hipersinal leve a moderado em T2; restrição à difusão; hipossinal na fase hepatobiliar; gordura intralesional; produtos de degradação da hemoglobina)."
     word: true
 
+  - trigger: "adenomiose"
+    label: "Adenomiose — zona juncional assimétrica com cistos"
+    replace: "Espessamento assimétrico da zona juncional, identificando-se algumas áreas císticas de permeio, achados sugestivos de adenomiose."
+    word: true
+
+  - trigger: "alarg"
+    label: "Alargamento dos canais inguinais"
+    replace: Alargamento dos canais inguinais por conteúdo adiposo.
+    word: true
+
+  - trigger: "cicat"
+    label: "Cicatriz de cesárea em região ístmica"
+    replace: Cicatriz de cesárea em região ístmica.
+    word: true
+
+  - trigger: "estrm"
+    label: "Queda do sinal do parênquima na sequência"
+    replace: "queda do sinal do parênquima na sequência out of phase, inferindo esteatose."
+    word: true
+
+  - trigger: "microcalc"
+    label: "Microcálculos calicilares em ambos os rins"
+    replace: Microcálculos calicilares em ambos os rins.
+    word: true
+
+  - trigger: "p4"
+    label: "Nódulo mal definido na zona periférica esquerda"
+    replace: "Nódulo mal definido na zona periférica esquerda, nas imagens ponderadas em T2, com restrição à difusão e correspondência no mapa de coeficiente de difusão aparente, exibindo hipervascularização precoce na sequência dinâmica pós-contraste, medindo _ cm."
+    word: true
+
+  - trigger: "psa"
+    label: "Correlacionar com PSA"
+    replace: Correlacionar com PSA.
+    word: true
+
+  - trigger: "rtu"
+    label: "Manipulação cirúrgica prostática (RTU)"
+    replace: "Alargamento do colo vesical, compatível com manipulação cirúrgica prostática (RTU)."
+    word: true
+
+  - trigger: "cibosd"
+    label: "Cistos corticais no rim direito"
+    replace: "Cistos corticais no rim direito."
+    word: true
+
+  - trigger: "cibose"
+    label: "Cistos corticais no rim esquerdo"
+    replace: "Cistos corticais no rim esquerdo."
+    word: true
+
+  - trigger: "ovd"
+    label: "Ovário direito (fragmento)"
+    replace: "Ovário direito"
+    word: true
+
+  - trigger: "ove"
+    label: "Ovário esquerdo (fragmento)"
+    replace: "Ovário esquerdo"
+    word: true
+
+  - trigger: "inguinofem"
+    label: "Aumento numérico dos linfonodos inguinofemorais"
+    replace: Aumento numérico dos linfonodos inguinofemorais.
+    word: true
+
+  - trigger: "ling"
+    label: "Linfonodos inguinofemorais reacionais"
+    replace: "Aumento numérico de linfonodos inguinofemorais, sem caracterizar linfonodomegalias."
+    word: true
+
+  - trigger: "cpre"
+    label: "Sugestão de USG endoscópica"
+    replace: "A critério clínico, sugere-se estudo anatomopatológico através de ultrassonografia endoscópica."
+    word: true
+
+  - trigger: "varizesgluteas"
+    label: "As varizes glúteas bilaterais são notadas, causando"
+    replace: "As varizes glúteas bilaterais são notadas, causando um efeito de massa nos nervos ciáticos bilaterais. Essas alterações são mais proeminentes no lado esquerdo."
+    word: true
+
+  - trigger: "rmquantificacao"
+    label: "RM: técnica de quantificação de gordura (PDFF) e ferro (R2*) hepáticos"
+    replace: "Incluída sequência multieco com codificação por desvio químico para quantificação da fração de gordura (PDFF) e do R2* hepáticos, com medidas em regiões de interesse nos segmentos hepáticos, evitando vasos e ductos biliares."
+    word: true
+
+  - trigger: "rmesteatose0"
+    label: "RM: PDFF hepática normal (< 5%)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, dentro dos limites da normalidade."
+    word: true
+
+  - trigger: "rmesteatose1"
+    label: "RM: esteatose hepática leve por PDFF (5 a < 15%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática leve."
+    word: true
+
+  - trigger: "rmesteatose1c"
+    label: "RM: esteatose hepática leve por PDFF (conclusão)"
+    replace: "Esteatose hepática leve."
+    word: true
+
+  - trigger: "rmesteatose2"
+    label: "RM: esteatose hepática moderada por PDFF (15 a < 25%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática moderada."
+    word: true
+
+  - trigger: "rmesteatose2c"
+    label: "RM: esteatose hepática moderada por PDFF (conclusão)"
+    replace: "Esteatose hepática moderada."
+    word: true
+
+  - trigger: "rmesteatose3"
+    label: "RM: esteatose hepática acentuada por PDFF (≥ 25%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática acentuada."
+    word: true
+
+  - trigger: "rmesteatose3c"
+    label: "RM: esteatose hepática acentuada por PDFF (conclusão)"
+    replace: "Esteatose hepática acentuada."
+    word: true
+
+  - trigger: "rmferro0"
+    label: "RM: ferro hepático normal (LIC < 1,8 mg Fe/g)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, dentro dos limites da normalidade."
+    word: true
+
+  - trigger: "rmferro1"
+    label: "RM: sobrecarga hepática de ferro limítrofe (LIC 1,8 a 3,2 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro limítrofe."
+    word: true
+
+  - trigger: "rmferro1c"
+    label: "RM: sobrecarga hepática de ferro limítrofe (conclusão)"
+    replace: "Sobrecarga hepática de ferro limítrofe."
+    word: true
+
+  - trigger: "rmferro2"
+    label: "RM: sobrecarga hepática de ferro leve (LIC 3,2 a 7,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro leve."
+    word: true
+
+  - trigger: "rmferro2c"
+    label: "RM: sobrecarga hepática de ferro leve (conclusão)"
+    replace: "Sobrecarga hepática de ferro leve."
+    word: true
+
+  - trigger: "rmferro3"
+    label: "RM: sobrecarga hepática de ferro moderada (LIC 7,0 a 15,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro moderada."
+    word: true
+
+  - trigger: "rmferro3c"
+    label: "RM: sobrecarga hepática de ferro moderada (conclusão)"
+    replace: "Sobrecarga hepática de ferro moderada."
+    word: true
+
+  - trigger: "rmferro4"
+    label: "RM: sobrecarga hepática de ferro acentuada (LIC > 15,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro acentuada."
+    word: true
+
+  - trigger: "rmferro4c"
+    label: "RM: sobrecarga hepática de ferro acentuada (conclusão)"
+    replace: "Sobrecarga hepática de ferro acentuada."
+    word: true
+
+  - trigger: "rmferroparenquimatoso"
+    label: "RM: padrão parenquimatoso de deposição de ferro (fígado e pâncreas)"
+    replace: "Queda de sinal nas sequências com tempo de eco mais longo no fígado e no pâncreas, com baço de sinal preservado, padrão de deposição parenquimatosa de ferro, sugerindo hemocromatose hereditária."
+    word: true
+
+  - trigger: "rmferroreticulo"
+    label: "RM: padrão reticuloendotelial de deposição de ferro (fígado, baço e medula)"
+    replace: "Queda de sinal nas sequências com tempo de eco mais longo no fígado, no baço e na medula óssea, com pâncreas de sinal preservado, padrão de deposição reticuloendotelial de ferro, sugerindo sobrecarga secundária (transfusional)."
+    word: true
+
   # ==========================================================================
   # MEMBROS SUPERIORES
   # ==========================================================================
@@ -3045,6 +3535,21 @@ matches:
   - trigger: "tofo"
     label: "Depósito tofáceo olecraniano (gota)"
     replace: "Formação expansiva de sinal heterogêneo, localizada no plano subcutâneo da região olecraniana, em íntima relação com o tendão do tríceps braquial, medindo _ cm, com volume estimado em _ cm³. No contexto clínico e laboratorial adequado, o aspecto pode corresponder a depósito tofáceo, tendo gota como principal hipótese diagnóstica."
+    word: true
+
+  - trigger: "gotoso"
+    label: "Deposição de tecido"
+    replace: "Distensão líquida da bursa subcutânea do olécrano, que apresenta múltiplos pequenos focos com hipossinal na ponderação T2, medindo _ cm, com volume de _ cm³, sugerindo deposição de tecido com microcristais (relacionada a artropatia gotosa)."
+    word: true
+
+  - trigger: "rizartrose"
+    label: "Rizartrose — avançada"
+    replace: "Artropatia degenerativa avançada da trapeziometacarpiana, caracterizada por redução assimétrica do espaço articular, afilamento e irregularidade condral com cistos subcorticais e osteofitose nas margens apostas, além de espessamento sinovial e edema. Tais alterações determinam certo grau de incongruência articular por frouxidão/instabilidade capsuloligamentar. O conjunto de achados é compatível com rizartrose."
+    word: true
+
+  - trigger: "rizartrose1"
+    label: "Rizartrose — incipiente"
+    replace: "Sinais de artropatia degenerativa incipiente na articulação trapeziometacarpiana, com redução assimétrica do espaço articular e osteofitose nas margens articulares opostas. O conjunto de achados é compatível com rizartrose em estágio inicial."
     word: true
 
   # ==========================================================================
@@ -3752,6 +4257,175 @@ matches:
   - trigger: "rmpediabetico"
     label: "Pé diabético com abscesso e osteomielite do hálux (RM)"
     replace: "Edema dos planos mioadiposos do antepé, notadamente da região plantar, com coleção heterogênea sugestiva de abscesso, centrada no coxim adiposo sob a cabeça do primeiro metatarso, comunicando-se com a primeira bursa intermetatarsal e estendendo-se para a face extensora subcutânea, com trajeto fistuloso drenando para a pele na face medial, junto à falange proximal do primeiro dedo. Associam-se alteração de sinal da medular óssea das falanges proximal e distal, bem como irregularidade cortical no aspecto posterior da falange distal, achados sugestivos de processo inflamatório/infeccioso (osteomielite) relacionado à extensão do processo supracitado. O conjunto de achados, associado ao antecedente de diabetes, é compatível com processo inflamatório/infeccioso de partes moles associado a coleção subcutânea e osteomielite das falanges do hálux."
+    word: true
+
+  - trigger: "arbo"
+    label: "Lipoma arborescente — derrame acentuado"
+    replace: "Acentuado derrame articular com proliferação sinovial, contendo depósitos de gordura, achados sugestivos de lipoma arborescente."
+    word: true
+
+  - trigger: "cistra2"
+    label: "Alterações fibrocísticas intercondilares"
+    replace: "Alterações fibrocísticas na região intercondilar, relacionadas à tração crônica."
+    word: true
+
+  - trigger: "colateralagudo"
+    label: "Sinais de estiramento do ligamento colateral medial"
+    replace: "Sinais de estiramento do ligamento colateral medial, destacando-se fissura longitudinal das fibras proximais, associada a edema/hemorragia periligamentar, sem desinserções ou retrações."
+    word: true
+
+  - trigger: "colateralcronico"
+    label: "Lesão crônica"
+    replace: "Espessamento e alteração do sinal da origem do ligamento colateral medial, que mantém a orientação espacial, sugerindo lesão crônica, sem rotura."
+    word: true
+
+  - trigger: "edematoso"
+    label: "Lesão do ligamento colateral medial"
+    replace: "Borramento hiperintenso na ponderação T2, associado a má definição das fibras do ligamento colateral medial, associado a infiltrado edematoso periligamentar."
+    word: true
+
+  - trigger: "lcl"
+    label: "Ligamento colateral lateral"
+    replace: ligamento colateral lateral
+    word: true
+
+  - trigger: "lcm"
+    label: "Ligamento colateral medial"
+    replace: ligamento colateral medial
+    word: true
+
+  - trigger: "desmoidep"
+    label: "Desmoide periosteal"
+    replace: "Lesão óssea, sem sinais de agressividade, de alto sinal em T2, localizada no aspecto posteromedial da metáfise femoral distal, medindo cerca de _ cm, sugerindo desmoide periosteal."
+    word: true
+
+  - trigger: "desmoideperiosteal"
+    label: "Desmoide cortical"
+    replace: "Irregularidade metafisária encontrada na face posteromedial femoral distal, sugerindo desmoide cortical."
+    word: true
+
+  - trigger: "edemabi"
+    label: "Edema de partes moles bimaleolar"
+    replace: Edema de partes moles bimaleolar.
+    word: true
+
+  - trigger: "edma"
+    label: "Edema de partes moles bimaleolar"
+    replace: Edema de partes moles bimaleolar.
+    word: true
+
+  - trigger: "premal"
+    label: "Edema de partes moles adjacente ao maléolo lateral"
+    replace: Edema de partes moles adjacente ao maléolo lateral.
+    word: true
+
+  - trigger: "foss"
+    label: "Fosseta de herniação sinovial na transição cabeça/colo — fêmur direito"
+    replace: "Fosseta de herniação sinovial na transição cabeça/colo femoral direito, com frequência achado incidental, sem correlação clínica."
+    word: true
+
+  - trigger: "fosseta"
+    label: "Fosseta de herniação sinovial na transição cabeça/colo — sem lado"
+    replace: "Fosseta de herniação sinovial na transição cabeça/colo femoral, com frequência achado incidental, sem correlação clínica."
+    word: true
+
+  - trigger: "impactofa"
+    label: "Proeminência óssea na margem superior da transição"
+    replace: "Proeminência óssea na margem superior da transição entre o colo e a cabeça femoral, determinando perda da concavidade habitual, favorecendo impacto."
+    word: true
+
+  - trigger: "isquiofem"
+    label: "Impacto isquiofemoral"
+    replace: "Redução do espaço entre a tuberosidade isquiática e o trocânter femoral menor, associada a alteração do sinal do ventre muscular do quadrado femoral, sugerindo impacto isquiofemoral."
+    word: true
+
+  - trigger: "omt"
+    label: "Osteófitos marginais tricompartimentais"
+    replace: Osteófitos marginais tricompartimentais.
+    word: true
+
+  - trigger: "rasa"
+    label: "Incisura da tróclea rasa"
+    replace: Incisura da tróclea rasa.
+    word: true
+
+  - trigger: "tendglut"
+    label: "Tendinopatia e peritendinite glútea"
+    replace: "Tendinopatia dos glúteos médios e mínimos em suas respectivas inserções no trocânter maior. Associa-se edema dos planos adjacentes, compatível com peritendinite."
+    word: true
+
+  - trigger: "tendmi"
+    label: "Tendinopatia avançada — glúteo mínimo, com peritendinite"
+    replace: "Espessamento e elevação do sinal do tendão glúteo mínimo em sua inserção na faceta anterior do trocânter maior, compatível com tendinopatia avançada, destacando-se lesão parcial de suas fibras profundas, acometendo menos de 50% de sua espessura. Associa-se edema dos planos adjacentes, compatível com peritendinite."
+    word: true
+
+  - trigger: "tendmin"
+    label: "Tendinopatia avançada — glúteo mínimo, com peritendinite"
+    replace: "Espessamento e elevação do sinal do tendão glúteo mínimo em sua inserção na faceta anterior do trocânter maior, compatível com tendinopatia avançada, destacando-se lesão parcial de suas fibras profundas, acometendo menos de 50% de sua espessura. Associa-se edema dos planos adjacentes, compatível com peritendinite."
+    word: true
+
+  - trigger: "tendisquio1"
+    label: "Inflamação crônica e peritendinite"
+    replace: "Espessamento difuso e heterogêneo dos tendões proximais e corporais, associado a alteração do sinal em T1 e T2, com áreas de hipersinal em T2 compatíveis com edema e degeneração tendinosa crônica. Notam-se pequenos focos de descontinuidade fibrilar e microrrupturas, sem evidência de ruptura completa. Há moderada quantidade de líquido peritendíneo, sugerindo inflamação crônica e peritendinite."
+    word: true
+
+  # ==========================================================================
+  # MUSCULOESQUELÉTICO (GERAL)
+  # ==========================================================================
+
+  - trigger: "atropatia1"
+    label: "Artropatia degenerativa (fragmento)"
+    replace: "caracterizada por redução do espaço articular, osteofitose marginal e cistos/erosões subcondrais"
+    word: true
+
+  - trigger: "dtclb"
+    label: "Distensão líquida da bainha sinovial"
+    replace: distensão líquida da bainha sinovial.
+    word: true
+
+  - trigger: "tclbliq"
+    label: "Com distensão líquida da bainha sinovial"
+    replace: com distensão líquida da bainha sinovial.
+    word: true
+
+  - trigger: "hemartrose"
+    label: "Depósitos hemossideróticos e/ou fibróticos (hemartrose)"
+    replace: "Significativo derrame sinovial formando nível de fluido/fluido, sugerindo depósitos hemossideróticos e/ou fibróticos (hemartrose)."
+    word: true
+
+  - trigger: "microf"
+    label: "Sugerindo edema/hemorragia por microfraturas"
+    replace: sugerindo edema/hemorragia por microfraturas.
+    word: true
+
+  - trigger: "mulipo2"
+    label: "Lipossubstituição do ventre muscular"
+    replace: Associa-se lipossubstituição parcial do respectivo ventre muscular.
+    word: true
+
+  - trigger: "rmosteocondromatose"
+    label: "Osteocondromatose sinovial"
+    replace: "Derrame articular com sinais de sinovite associado a múltiplas imagens nodulares intra-articulares apresentando hipossinal em T1 e T2, de aspecto regular, sugestivas de osteocondromatose sinovial."
+    word: true
+
+  - trigger: "sinov"
+    label: "Derrame articular com sinais de sinovite, distendendo"
+    replace: "Derrame articular com sinais de sinovite, distendendo os recessos medial e lateral da bolsa sinovial."
+    word: true
+
+  - trigger: "tend50"
+    label: "Tendinopatia avançada — tendão e inserção a preencher"
+    replace: "Espessamento e elevação do sinal do tendão _ em sua inserção na _, compatível com tendinopatia avançada, associada a lesão parcial de suas fibras profundas, acometendo menos/mais de 50% de sua espessura."
+    word: true
+
+  - trigger: "veiera"
+    label: "Apresentando osteófitos marginais"
+    replace: apresentando osteófitos marginais.
+    word: true
+
+  - trigger: "adyzin"
+    label: "Acentuado edema de planos subcutâneos circunferencial"
+    replace: Acentuado edema de planos subcutâneos circunferencial.
     word: true
 
   # ==========================================================================
@@ -7884,7 +8558,6 @@ matches:
       Venorressonância magnética intracraniana sem evidências de trombose dos seios venosos durais.
     word: true
 
-
   - trigger: "primovist"
     label: "RM de abdome superior — contraste hepatobiliar (gadoxetato), normal"
     replace: |-
@@ -7908,7 +8581,6 @@ matches:
       Status pós-colecistectomia.
       Exame dentro dos limites da normalidade, sem evidências de lesões hepáticas focais ou alterações biliares, com adequada captação hepatocitária do meio de contraste hepatobiliar.
     word: true
-
 
   - trigger: "rmombid"
     label: "RM de ombro — rotura maciça crônica do manguito com artropatia acromioclavicular"
@@ -7937,7 +8609,6 @@ matches:
       Sinais sugestivos de rotura crônica da porção intra-articular do tendão do cabo longo do bíceps braquial.
       Pequeno derrame articular glenoumeral.
     word: true
-
 
   - trigger: "rmjoe1"
     label: "RM de joelho — normal, modelo curto"
@@ -8005,7 +8676,6 @@ matches:
       Deformidade em pé plano adquirido, associada a achados sugestivos de disfunção/insuficiência crônica do tendão tibial posterior, com sobrecarga mecânica do mediopé e artropatia degenerativa em atividade inflamatória.
     word: true
 
-
   # ==========================================================================
   # GERAIS / DIVERSOS
   # ==========================================================================
@@ -8020,34 +8690,9 @@ matches:
     replace: "A possibilidade de neoplasia residual/recidivada pode ser considerada, entretanto, a habilidade do exame de ressonância magnética na diferenciação com alterações actínicas é limitada, uma vez que a manifestação usual dessas patologias pode ser semelhante do ponto de vista de imagem."
     word: true
 
-  - trigger: "adenomiose"
-    label: "Adenomiose — zona juncional assimétrica com cistos"
-    replace: "Espessamento assimétrico da zona juncional, identificando-se algumas áreas císticas de permeio, achados sugestivos de adenomiose."
-    word: true
-
-  - trigger: "adyzin"
-    label: "Acentuado edema de planos subcutâneos circunferencial"
-    replace: Acentuado edema de planos subcutâneos circunferencial.
-    word: true
-
-  - trigger: "alarg"
-    label: "Alargamento dos canais inguinais"
-    replace: Alargamento dos canais inguinais por conteúdo adiposo.
-    word: true
-
   - trigger: "anc"
     label: "Comparativo com exame anterior — frase de abertura"
     replace: "A análise comparativa com o exame realizado no dia _ evidencia:"
-    word: true
-
-  - trigger: "arbo"
-    label: "Lipoma arborescente — derrame acentuado"
-    replace: "Acentuado derrame articular com proliferação sinovial, contendo depósitos de gordura, achados sugestivos de lipoma arborescente."
-    word: true
-
-  - trigger: "atropatia1"
-    label: "Artropatia degenerativa (fragmento)"
-    replace: "caracterizada por redução do espaço articular, osteofitose marginal e cistos/erosões subcondrais"
     word: true
 
   - trigger: "ceeh"
@@ -8058,127 +8703,9 @@ matches:
       Correlacionar com dados clínicos.
     word: true
 
-  - trigger: "cicat"
-    label: "Cicatriz de cesárea em região ístmica"
-    replace: Cicatriz de cesárea em região ístmica.
-    word: true
-
-  - trigger: "cistoplex"
-    label: "Lesões císticas nos átrios dos ventrículos laterais"
-    replace: "Lesões císticas nos átrios dos ventrículos laterais, que apresentaram restrição na sequência de difusão. Considerar as possibilidades de cistos de plexo coroide ou xantogranulomas."
-    word: true
-
-  - trigger: "cistra2"
-    label: "Alterações fibrocísticas intercondilares"
-    replace: "Alterações fibrocísticas na região intercondilar, relacionadas à tração crônica."
-    word: true
-
-  - trigger: "colateralagudo"
-    label: "Sinais de estiramento do ligamento colateral medial"
-    replace: "Sinais de estiramento do ligamento colateral medial, destacando-se fissura longitudinal das fibras proximais, associada a edema/hemorragia periligamentar, sem desinserções ou retrações."
-    word: true
-
-  - trigger: "colateralcronico"
-    label: "Lesão crônica"
-    replace: "Espessamento e alteração do sinal da origem do ligamento colateral medial, que mantém a orientação espacial, sugerindo lesão crônica, sem rotura."
-    word: true
-
-  - trigger: "comc"
-    label: "Antes e após a administração do meio"
-    replace: antes e após a administração do meio de contraste paramagnético
-    word: true
-
-  - trigger: "cpre"
-    label: "Sugestão de USG endoscópica"
-    replace: "A critério clínico, sugere-se estudo anatomopatológico através de ultrassonografia endoscópica."
-    word: true
-
-  - trigger: "desmoidep"
-    label: "Desmoide periosteal"
-    replace: "Lesão óssea, sem sinais de agressividade, de alto sinal em T2, localizada no aspecto posteromedial da metáfise femoral distal, medindo cerca de _ cm, sugerindo desmoide periosteal."
-    word: true
-
-  - trigger: "desmoideperiosteal"
-    label: "Desmoide cortical"
-    replace: "Irregularidade metafisária encontrada na face posteromedial femoral distal, sugerindo desmoide cortical."
-    word: true
-
   - trigger: "diri"
     label: "Recomenda-se prosseguir a investigação com estudo dirigido"
     replace: Recomenda-se prosseguir a investigação com estudo dirigido.
-    word: true
-
-  - trigger: "dtclb"
-    label: "Distensão líquida da bainha sinovial"
-    replace: distensão líquida da bainha sinovial.
-    word: true
-
-  - trigger: "edemabi"
-    label: "Edema de partes moles bimaleolar"
-    replace: Edema de partes moles bimaleolar.
-    word: true
-
-  - trigger: "edematoso"
-    label: "Lesão do ligamento colateral medial"
-    replace: "Borramento hiperintenso na ponderação T2, associado a má definição das fibras do ligamento colateral medial, associado a infiltrado edematoso periligamentar."
-    word: true
-
-  - trigger: "edma"
-    label: "Edema de partes moles bimaleolar"
-    replace: Edema de partes moles bimaleolar.
-    word: true
-
-  - trigger: "epv"
-    label: "Com frequência achado incidental"
-    replace: "Espaços perivasculares de Virchow-Robin proeminentes em região sublenticular bilateralmente, na altura da comissura anterior (com frequência achado incidental, sem correlação clínica)."
-    word: true
-
-  - trigger: "escara"
-    label: "Lesão escariforme complicada"
-    replace: "Coleção hidroaérea acompanhada de alteração do sinal dos planos mioadiposos adjacentes, localizada na região retrococcígea, com erosão/reabsorção óssea das últimas peças sacrais (S3 e S4) e coccígeas, sugerindo lesão escariforme complicada com abscesso de partes moles e osteomielite. Há trajeto fistuloso comunicando a coleção à pele e tecido celular subcutâneo na região glútea à esquerda. Aumento numérico de linfonodos inguinofemorais."
-    word: true
-
-  - trigger: "estrm"
-    label: "Queda do sinal do parênquima na sequência"
-    replace: "queda do sinal do parênquima na sequência out of phase, inferindo esteatose."
-    word: true
-
-  - trigger: "evans"
-    label: "Ângulo calosal normal 100º a 120º"
-    replace: |-
-      (Índice de Evans normal 0,20 a 0,25).
-
-      (Ângulo calosal normal 100º a 120º).
-    word: true
-
-  - trigger: "foss"
-    label: "Fosseta de herniação sinovial na transição cabeça/colo — fêmur direito"
-    replace: "Fosseta de herniação sinovial na transição cabeça/colo femoral direito, com frequência achado incidental, sem correlação clínica."
-    word: true
-
-  - trigger: "gad"
-    label: "Sem realce anômalo pelo gadolínio"
-    replace: Após a administração do gadolínio não foi observado realce anômalo.
-    word: true
-
-  - trigger: "gotoso"
-    label: "Deposição de tecido"
-    replace: "Distensão líquida da bursa subcutânea do olécrano, que apresenta múltiplos pequenos focos com hipossinal na ponderação T2, medindo _ cm, com volume de _ cm³, sugerindo deposição de tecido com microcristais (relacionada a artropatia gotosa)."
-    word: true
-
-  - trigger: "hemartrose"
-    label: "Depósitos hemossideróticos e/ou fibróticos (hemartrose)"
-    replace: "Significativo derrame sinovial formando nível de fluido/fluido, sugerindo depósitos hemossideróticos e/ou fibróticos (hemartrose)."
-    word: true
-
-  - trigger: "heterotop"
-    label: "Heterotopia de substância cinzenta"
-    replace: Heterotopia de substância cinzenta nas regiões subependimárias dos cornos posteriores dos ventrículos laterais.
-    word: true
-
-  - trigger: "impactofa"
-    label: "Proeminência óssea na margem superior da transição"
-    replace: "Proeminência óssea na margem superior da transição entre o colo e a cabeça femoral, determinando perda da concavidade habitual, favorecendo impacto."
     word: true
 
   - trigger: "infinf"
@@ -8186,124 +8713,14 @@ matches:
     replace: sinais de processo inflamatório/infeccioso
     word: true
 
-  - trigger: "inguinofem"
-    label: "Aumento numérico dos linfonodos inguinofemorais"
-    replace: Aumento numérico dos linfonodos inguinofemorais.
-    word: true
-
-  - trigger: "isquiofem"
-    label: "Impacto isquiofemoral"
-    replace: "Redução do espaço entre a tuberosidade isquiática e o trocânter femoral menor, associada a alteração do sinal do ventre muscular do quadrado femoral, sugerindo impacto isquiofemoral."
-    word: true
-
-  - trigger: "lcl"
-    label: "Ligamento colateral lateral"
-    replace: ligamento colateral lateral
-    word: true
-
-  - trigger: "lcm"
-    label: "Ligamento colateral medial"
-    replace: ligamento colateral medial
-    word: true
-
-  - trigger: "ling"
-    label: "Linfonodos inguinofemorais reacionais"
-    replace: "Aumento numérico de linfonodos inguinofemorais, sem caracterizar linfonodomegalias."
-    word: true
-
   - trigger: "metainfla"
     label: "As possibilidades de metástases e, de forma"
     replace: "As possibilidades de metástases e, de forma mais remota, lesões de natureza inflamatória/infecciosa podem ser consideradas. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
-  - trigger: "microcalc"
-    label: "Microcálculos calicilares em ambos os rins"
-    replace: Microcálculos calicilares em ambos os rins.
-    word: true
-
-  - trigger: "microf"
-    label: "Sugerindo edema/hemorragia por microfraturas"
-    replace: sugerindo edema/hemorragia por microfraturas.
-    word: true
-
-  - trigger: "mulipo2"
-    label: "Lipossubstituição do ventre muscular"
-    replace: Associa-se lipossubstituição parcial do respectivo ventre muscular.
-    word: true
-
-  - trigger: "omt"
-    label: "Osteófitos marginais tricompartimentais"
-    replace: Osteófitos marginais tricompartimentais.
-    word: true
-
-  - trigger: "p4"
-    label: "Nódulo mal definido na zona periférica esquerda"
-    replace: "Nódulo mal definido na zona periférica esquerda, nas imagens ponderadas em T2, com restrição à difusão e correspondência no mapa de coeficiente de difusão aparente, exibindo hipervascularização precoce na sequência dinâmica pós-contraste, medindo _ cm."
-    word: true
-
   - trigger: "part"
     label: "Sem particularidades"
     replace: sem particularidades.
-    word: true
-
-  - trigger: "posc"
-    label: "Sem realce anômalo pós-contraste"
-    replace: Após a administração do meio de contraste não foi observada área de realce anômalo.
-    word: true
-
-  - trigger: "premal"
-    label: "Edema de partes moles adjacente ao maléolo lateral"
-    replace: Edema de partes moles adjacente ao maléolo lateral.
-    word: true
-
-  - trigger: "psa"
-    label: "Correlacionar com PSA"
-    replace: Correlacionar com PSA.
-    word: true
-
-  - trigger: "raiz1"
-    label: "Tocando as raízes descendentes de L"
-    replace: tocando as raízes descendentes de L
-    word: true
-
-  - trigger: "raiz2"
-    label: "Tocando as raízes emergentes de L"
-    replace: tocando as raízes emergentes de L
-    word: true
-
-  - trigger: "raiz3"
-    label: "Tocando as raízes correspondentes"
-    replace: tocando as raízes correspondentes.
-    word: true
-
-  - trigger: "raizd"
-    label: "Tocando a raiz emergente direita de L"
-    replace: tocando a raiz emergente direita de L
-    word: true
-
-  - trigger: "raize"
-    label: "Tocando a raiz emergente esquerda de L"
-    replace: tocando a raiz emergente esquerda de L
-    word: true
-
-  - trigger: "rasa"
-    label: "Incisura da tróclea rasa"
-    replace: Incisura da tróclea rasa.
-    word: true
-
-  - trigger: "razi2"
-    label: "Tocando as raízes emergentes de L2"
-    replace: tocando as raízes emergentes de L2.
-    word: true
-
-  - trigger: "razid"
-    label: "Tocando a raiz emergente direita de L"
-    replace: tocando a raiz emergente direita de L
-    word: true
-
-  - trigger: "razie"
-    label: "Tocando a raiz emergente esquerda de L"
-    replace: tocando a raiz emergente esquerda de L
     word: true
 
   - trigger: "rec"
@@ -8316,124 +8733,14 @@ matches:
     replace: "- Recomenda-se controle com mamografia em 12 meses."
     word: true
 
-  - trigger: "rizartrose"
-    label: "Rizartrose — avançada"
-    replace: "Artropatia degenerativa avançada da trapeziometacarpiana, caracterizada por redução assimétrica do espaço articular, afilamento e irregularidade condral com cistos subcorticais e osteofitose nas margens apostas, além de espessamento sinovial e edema. Tais alterações determinam certo grau de incongruência articular por frouxidão/instabilidade capsuloligamentar. O conjunto de achados é compatível com rizartrose."
-    word: true
-
-  - trigger: "rizartrose1"
-    label: "Rizartrose — incipiente"
-    replace: "Sinais de artropatia degenerativa incipiente na articulação trapeziometacarpiana, com redução assimétrica do espaço articular e osteofitose nas margens articulares opostas. O conjunto de achados é compatível com rizartrose em estágio inicial."
-    word: true
-
-  - trigger: "rmosteocondromatose"
-    label: "Osteocondromatose sinovial"
-    replace: "Derrame articular com sinais de sinovite associado a múltiplas imagens nodulares intra-articulares apresentando hipossinal em T1 e T2, de aspecto regular, sugestivas de osteocondromatose sinovial."
-    word: true
-
-  - trigger: "rtu"
-    label: "Manipulação cirúrgica prostática (RTU)"
-    replace: "Alargamento do colo vesical, compatível com manipulação cirúrgica prostática (RTU)."
-    word: true
-
-  - trigger: "semc"
-    label: "Sem realce anômalo pós-contraste"
-    replace: Após a administração do meio de contraste não houve realce anômalo.
-    word: true
-
-  - trigger: "semdiscop"
-    label: "Ausência de protrusões discais significativas"
-    replace: Ausência de protrusões discais significativas.
-    word: true
-
   - trigger: "sempa"
     label: "Sem particularidades"
     replace: sem particularidades.
     word: true
 
-  - trigger: "sinov"
-    label: "Derrame articular com sinais de sinovite, distendendo"
-    replace: "Derrame articular com sinais de sinovite, distendendo os recessos medial e lateral da bolsa sinovial."
-    word: true
-
-  - trigger: "tcalceu"
-    label: "Deu certo"
-    replace: deu certo
-    word: true
-
-  - trigger: "tclbliq"
-    label: "Com distensão líquida da bainha sinovial"
-    replace: com distensão líquida da bainha sinovial.
-    word: true
-
-  - trigger: "tend50"
-    label: "Tendinopatia avançada — tendão e inserção a preencher"
-    replace: "Espessamento e elevação do sinal do tendão _ em sua inserção na _, compatível com tendinopatia avançada, associada a lesão parcial de suas fibras profundas, acometendo menos/mais de 50% de sua espessura."
-    word: true
-
-  - trigger: "tendglut"
-    label: "Tendinopatia e peritendinite glútea"
-    replace: "Tendinopatia dos glúteos médios e mínimos em suas respectivas inserções no trocânter maior. Associa-se edema dos planos adjacentes, compatível com peritendinite."
-    word: true
-
-  - trigger: "tendisquio1"
-    label: "Inflamação crônica e peritendinite"
-    replace: "Espessamento difuso e heterogêneo dos tendões proximais e corporais, associado a alteração do sinal em T1 e T2, com áreas de hipersinal em T2 compatíveis com edema e degeneração tendinosa crônica. Notam-se pequenos focos de descontinuidade fibrilar e microrrupturas, sem evidência de ruptura completa. Há moderada quantidade de líquido peritendíneo, sugerindo inflamação crônica e peritendinite."
-    word: true
-
-  - trigger: "tendmi"
-    label: "Tendinopatia avançada — glúteo mínimo, com peritendinite"
-    replace: "Espessamento e elevação do sinal do tendão glúteo mínimo em sua inserção na faceta anterior do trocânter maior, compatível com tendinopatia avançada, destacando-se lesão parcial de suas fibras profundas, acometendo menos de 50% de sua espessura. Associa-se edema dos planos adjacentes, compatível com peritendinite."
-    word: true
-
-  - trigger: "tendmin"
-    label: "Tendinopatia avançada — glúteo mínimo, com peritendinite"
-    replace: "Espessamento e elevação do sinal do tendão glúteo mínimo em sua inserção na faceta anterior do trocânter maior, compatível com tendinopatia avançada, destacando-se lesão parcial de suas fibras profundas, acometendo menos de 50% de sua espessura. Associa-se edema dos planos adjacentes, compatível com peritendinite."
-    word: true
-
-  - trigger: "tn"
-    label: "Translucência nucal: _ cm (normal < 0,2 cm)"
-    replace: "Translucência nucal: _ cm (normal < 0,2 cm)"
-    word: true
-
-  - trigger: "trup"
-    label: "Injúria dos ligamentos interespinhosos (Baastrup)"
-    replace: Injúria dos ligamentos interespinhosos (Baastrup).
-    word: true
-
-  - trigger: "tuca"
-    label: "Extensa lesão com características expansivas e epicentro"
-    replace: "Extensa lesão com características expansivas e epicentro nos lobos frontal e parietal direitos, medindo cerca de _ cm, associada a importante edema vasogênico, determinando efeito de massa sobre as estruturas adjacentes, com apagamento dos sulcos corticais regionais e colabamento do ventrículo lateral desse lado, cursando com desvio contralateral das estruturas da linha média em cerca de _ cm."
-    word: true
-
   - trigger: "vara"
     label: "(variação anatômica)"
     replace: (variação anatômica).
-    word: true
-
-  - trigger: "varizesgluteas"
-    label: "As varizes glúteas bilaterais são notadas, causando"
-    replace: "As varizes glúteas bilaterais são notadas, causando um efeito de massa nos nervos ciáticos bilaterais. Essas alterações são mais proeminentes no lado esquerdo."
-    word: true
-
-  - trigger: "veiera"
-    label: "Apresentando osteófitos marginais"
-    replace: apresentando osteófitos marginais.
-    word: true
-
-  - trigger: "virc"
-    label: "Com frequência achado incidental"
-    replace: "Espaços perivasculares de Virchow-Robin proeminentes em região sublenticular bilateralmente, na altura da comissura anterior (com frequência achado incidental, sem correlação clínica)."
-    word: true
-
-  - trigger: "fosseta"
-    label: "Fosseta de herniação sinovial na transição cabeça/colo — sem lado"
-    replace: "Fosseta de herniação sinovial na transição cabeça/colo femoral, com frequência achado incidental, sem correlação clínica."
-    word: true
-
-  - trigger: "silh"
-    label: "Silhueta cardiotímica de aspecto normal"
-    replace: Silhueta cardiotímica de aspecto normal.
     word: true
 
   - trigger: "tt89"
@@ -8449,34 +8756,9 @@ matches:
     replace: "Em comparação com o exame de _/201_ não se observam alterações significativas. Persistem:"
     word: true
 
-  - trigger: "rmartrm"
-    label: "Artefato de susceptibilidade por material de síntese"
-    replace: "Artefatos metálicos de susceptibilidade magnética _ (local), promovidos por material de síntese, degradando a análise das imagens."
-    word: true
-
   - trigger: "rmpinfe2"
     label: "Doença metastática x processo inflamatório/infeccioso"
     replace: "Embora inespecíficos, os achados acima descritos admitem inicialmente as possibilidades de doença metastática ou processo inflamatório/infeccioso. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
-    word: true
-
-  - trigger: "cibosd"
-    label: "Cistos corticais no rim direito"
-    replace: "Cistos corticais no rim direito."
-    word: true
-
-  - trigger: "cibose"
-    label: "Cistos corticais no rim esquerdo"
-    replace: "Cistos corticais no rim esquerdo."
-    word: true
-
-  - trigger: "ovd"
-    label: "Ovário direito (fragmento)"
-    replace: "Ovário direito"
-    word: true
-
-  - trigger: "ove"
-    label: "Ovário esquerdo (fragmento)"
-    replace: "Ovário esquerdo"
     word: true
 
   - trigger: "pinfec"
