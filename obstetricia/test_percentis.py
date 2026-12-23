@@ -294,21 +294,22 @@ class TextoDoppler(unittest.TestCase):
         self.assertIn(" IR = 0,82. IP = 1,95 (percentil 44).", d["analise"])
         self.assertIn("Artérias uterinas com índice de pulsatilidade médio de 0,80 (percentil 65; normal abaixo "
                       "do percentil 95).", d["analise"])
-        self.assertEqual(d["conclusao"], ["Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."])
+        self.assertEqual(d["conclusao"], "Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação.")
 
     def test_alterado_usa_frases_do_us_yml(self):
         s = p.calcular("36s0d", {"ip_au": "1,25", "ip_acm": "1,05", "ip_ut": "1,10"})
         d = s["laudo_doppler"]
-        self.assertEqual(d["conclusao"], ["Redução da resistência ao fluxo nas artérias cerebrais médias.",
-                                          "Aumento da resistência ao fluxo nas artérias uterinas.",
-                                          "Centralização hemodinâmica fetal."])
+        self.assertEqual(d["conclusao"], "Aumento da resistência ao fluxo nas artérias uterinas e redução da "
+                                         "resistência ao fluxo nas artérias cerebrais médias, com centralização "
+                                         "hemodinâmica fetal.")
         self.assertTrue(any(l.endswith("caracterizando redistribuição do fluxo sanguíneo fetal.") for l in d["analise"]))
 
     def test_umbilical_e_anemia(self):
         s = p.calcular("30s0d", {"ip_au": "1,60", "pvs_acm": "75"})
         d = s["laudo_doppler"]
-        self.assertIn("Aumento da resistência ao fluxo nas artérias umbilicais.", d["conclusao"])
-        self.assertTrue(d["conclusao"][-1].startswith("Pico de velocidade sistólica da artéria cerebral média aumentado"))
+        self.assertEqual(d["conclusao"], "Aumento da resistência ao fluxo nas artérias umbilicais. Pico de "
+                                         "velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia "
+                                         "fetal moderada a grave (critério de Mari).")
 
 
 if __name__ == "__main__":

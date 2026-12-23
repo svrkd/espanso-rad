@@ -980,7 +980,7 @@ def texto(saida: dict) -> str:
         linhas += ["", "Análise (biometria):"] + bio
     dp = saida.get("laudo_doppler")
     if dp:
-        linhas += ["", "Análise (Doppler):"] + dp["analise"] + ["Conclusão (Doppler):"] + dp["conclusao"]
+        linhas += ["", "Análise (Doppler):"] + dp["analise"] + ["Conclusão (Doppler):", dp["conclusao"]]
         linhas += [f"NOTA: {n}" for n in dp["notas"]]
     ll = saida.get("laudo_liquido")
     if ll:
@@ -1190,13 +1190,14 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
         return None
     ir = ir or {}
     irt = lambda m: _num(ir[m]) if ir.get(m) is not None else "_"
-    an, co, notas = [], [], []
+    an, notas, aum, red = [], [], [], []
+    central = anemia = False
     r = por.get("ip_acm")
     if r:
         if _abaixo(r, 5):
             an.append("As artérias cerebrais médias apresentam redução da resistência ao fluxo, com:")
             an.append(f" IR = {irt('ip_acm')}. IP = {_num(r['valor'])} {_pct_paren(r, 'abaixo do percentil 5')}.")
-            co.append("Redução da resistência ao fluxo nas artérias cerebrais médias.")
+            red.append("cerebrais médias")
             notas.append("Frase nova para IP da ACM abaixo do P5 (não existe no us.yml).")
         else:
             an.append("As artérias cerebrais médias apresentam fluxo de padrão habitual para a fase da gestação, com:")
@@ -1206,7 +1207,7 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
         if _acima(r, 95):
             an.append(f"Artérias umbilicais com índice de pulsatilidade de {_num(r['valor'])} "
                       f"{_pct_paren(r, 'acima do percentil 95')}, com fluxo diastólico presente.")
-            co.append("Aumento da resistência ao fluxo nas artérias umbilicais.")
+            aum.append("umbilicais")
             notas.append("Confira o fluxo diastólico: com diástole zero ou reversa, use umbilicalzero/umbilicalreversa.")
         else:
             an.append("Artérias umbilicais com onda de padrão normal e adequado fluxo diastólico para a fase da gestação:")
@@ -1216,7 +1217,7 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
         if _acima(r, 95):
             an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
                       f"{_pct_paren(r, 'acima do percentil 95')}.")
-            co.append("Aumento da resistência ao fluxo nas artérias uterinas.")
+            aum.append("uterinas")
         else:
             an.append(f"Artérias uterinas com índice de pulsatilidade médio de {_num(r['valor'])} "
                       f"{_pct_paren(r, 'normal abaixo do percentil 95')}.")
@@ -1225,7 +1226,7 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
         if _abaixo(r, 5):
             an.append(f"Relação cérebro-umbilical (IPC / IPU) de {_num(r['valor'])} "
                       f"{_pct_paren(r, 'abaixo do percentil 5')}, caracterizando redistribuição do fluxo sanguíneo fetal.")
-            co.append("Centralização hemodinâmica fetal.")
+            central = True
         else:
             an.append("A relação cérebro-umbilical não evidencia fenômeno de centralização hemodinâmica fetal:")
             an.append(f" IPC / IPU = {_num(r['valor'])} {_pct_paren(r)}.")
@@ -1236,16 +1237,36 @@ def laudo_doppler(saida: dict, ir: dict | None = None) -> dict | None:
         if r["mom"] >= 1.5:
             an.append(f"Artéria cerebral média com pico de velocidade sistólica de {v} cm/s, correspondendo a {mom} "
                       "múltiplos da mediana para a idade gestacional (igual ou superior a 1,5 MoM).")
-            co.append("Pico de velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia fetal "
-                      "moderada a grave (critério de Mari).")
+            anemia = True
         else:
             an.append(f"Artéria cerebral média com pico de velocidade sistólica de {v} cm/s, correspondendo a {mom} "
                       "múltiplos da mediana para a idade gestacional (abaixo de 1,5 MoM).")
             notas.append("Frase nova para PVS da ACM abaixo de 1,5 MoM (não existe no us.yml).")
             if r["mom"] >= 1.29:
                 notas.append("PVS entre 1,29 e 1,5 MoM: faixa de anemia leve em Mari 2000; o texto não a nomeia.")
-    conclusao = co or ["Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."]
-    return {"analise": ["Doppler obstétrico:"] + an, "conclusao": conclusao, "notas": notas}
+    return {"analise": ["Doppler obstétrico:"] + an,
+            "conclusao": _conclusao_doppler(aum, red, central, anemia), "notas": notas}
+
+
+def _conclusao_doppler(aum: list, red: list, central: bool, anemia: bool) -> str:
+    """Um parágrafo corrido: resistência (aumento/redução) e centralização numa
+    frase; anemia, achado independente, em frase própria."""
+    partes = []
+    if aum:
+        partes.append("aumento da resistência ao fluxo nas artérias " + " e ".join(aum))
+    if red:
+        partes.append("redução da resistência ao fluxo nas artérias " + " e ".join(red))
+    frases = []
+    if partes:
+        f = " e ".join(partes)
+        f = f[0].upper() + f[1:]
+        frases.append(f + (", com centralização hemodinâmica fetal." if central else "."))
+    elif central:
+        frases.append("Centralização hemodinâmica fetal.")
+    if anemia:
+        frases.append("Pico de velocidade sistólica da artéria cerebral média aumentado, sugerindo anemia fetal "
+                      "moderada a grave (critério de Mari).")
+    return " ".join(frases) or "Estudo Doppler-sonográfico dentro da normalidade para a fase da gestação."
 
 
 def main(argv=None) -> int:
