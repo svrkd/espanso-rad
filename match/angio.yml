@@ -999,7 +999,7 @@ matches:
   # ==========================================================================
   - trigger: "seiotrombosado"
     label: "Trombose de seio dural"
-    replace: "Falha de enchimento intraluminal no seio _, estendendo-se a _, com realce periférico das paredes durais (sinal do delta vazio), compatível com trombose venosa."
+    replace: "Falha de enchimento intraluminal no seio _, estendendo-se a _, com realce periférico das paredes durais, compatível com trombose venosa."
     word: true
 
   - trigger: "seiotrombosadoc"
@@ -1167,7 +1167,7 @@ matches:
 
   - trigger: "aortainstavel"
     label: "Aneurisma com sinal do crescente hiperatenuante (rotura iminente)"
-    replace: "Área em crescente espontaneamente hiperatenuante na fase sem contraste, na periferia do trombo mural do aneurisma da aorta abdominal, sugerindo sangramento intramural agudo (sinal do crescente hiperatenuante). Associa-se descontinuidade focal da calcificação circunferencial na parede _ do aneurisma."
+    replace: "Área em crescente espontaneamente hiperatenuante na fase sem contraste, na periferia do trombo mural do aneurisma da aorta abdominal, sugerindo sangramento intramural agudo. Associa-se descontinuidade focal da calcificação circunferencial na parede _ do aneurisma."
     word: true
 
   - trigger: "aortainstavelc"
@@ -1177,7 +1177,7 @@ matches:
 
   - trigger: "aortadrapeada"
     label: "Sinal da aorta drapeada (rotura contida)"
-    replace: "Parede posterior do aneurisma da aorta abdominal mal definida, moldando-se ao contorno anterior do corpo vertebral de _ (sinal da aorta drapeada), sugerindo rotura contida."
+    replace: "Parede posterior do aneurisma da aorta abdominal mal definida, moldando-se ao contorno anterior do corpo vertebral de _, sugerindo rotura contida."
     word: true
 
   - trigger: "aortadrapeadac"
@@ -1383,7 +1383,7 @@ matches:
 
   - trigger: "veiamesenterica"
     label: "Trombose da veia mesentérica superior — com espessamento de alças"
-    replace: "Falha de enchimento na veia mesentérica superior, estendendo-se de _ a _, com aumento do calibre do vaso, compatível com trombose. Associa-se espessamento parietal circunferencial de alças de _, com edema submucoso (sinal do alvo), bem como densificação do mesentério e líquido livre."
+    replace: "Falha de enchimento na veia mesentérica superior, estendendo-se de _ a _, com aumento do calibre do vaso, compatível com trombose. Associa-se espessamento parietal circunferencial de alças de _, com edema submucoso, bem como densificação do mesentério e líquido livre."
     word: true
 
   - trigger: "veiamesentericac"
@@ -1510,7 +1510,7 @@ matches:
 
   - trigger: "quebranozes"
     label: "Compressão aortomesentérica da veia renal esquerda (quebra-nozes)"
-    replace: "Compressão da veia renal esquerda no seu trajeto entre a aorta e a artéria mesentérica superior, com afilamento abrupto (sinal do bico) e dilatação do segmento pré-estenótico, com razão entre os diâmetros da veia no hilo renal e no segmento aortomesentérico de _ (≥ 4,9) e ângulo aortomesentérico de _°, sugerindo fenômeno de quebra-nozes (nutcracker). Associa-se dilatação da veia gonadal esquerda, bem como varizes pélvicas."
+    replace: "Compressão da veia renal esquerda no seu trajeto entre a aorta e a artéria mesentérica superior, com afilamento abrupto e dilatação do segmento pré-estenótico, com razão entre os diâmetros da veia no hilo renal e no segmento aortomesentérico de _ (≥ 4,9) e ângulo aortomesentérico de _°, sugerindo fenômeno de quebra-nozes (nutcracker). Associa-se dilatação da veia gonadal esquerda, bem como varizes pélvicas."
     word: true
 
   - trigger: "quebranozesc"
@@ -2349,7 +2349,7 @@ matches:
 
   - trigger: "quaseoclusao2"
     label: "Quase oclusão carotídea com colapso completo (sinal do barbante)"
-    replace: "Estenose crítica da artéria carótida interna _ junto à origem, com carótida interna distal pérvia, porém de calibre filiforme (sinal do barbante), com diâmetro de _ cm e relação de _ com a carótida interna distal contralateral, compatível com quase oclusão. Na quase oclusão, o percentual de estenose pelo método NASCET não se aplica."
+    replace: "Estenose crítica da artéria carótida interna _ junto à origem, com carótida interna distal pérvia, porém de calibre filiforme, com diâmetro de _ cm e relação de _ com a carótida interna distal contralateral, compatível com quase oclusão. Na quase oclusão, o percentual de estenose pelo método NASCET não se aplica."
     word: true
 
   - trigger: "quaseoclusao2c"
@@ -2397,7 +2397,7 @@ matches:
 
   - trigger: "placaespessac"
     label: "Conclusão — placa carotídea espessa (Plaque-RADS 3)"
-    replace: "Placa carotídea _ com espessura igual ou superior a 0,3 cm, sem ulceração (Carotid Plaque-RADS 3). A critério clínico, a ressonância magnética pode avaliar hemorragia intraplaca."
+    replace: "Placa carotídea _ sem ulceração (Carotid Plaque-RADS 3). A critério clínico, a ressonância magnética pode avaliar hemorragia intraplaca."
     word: true
 
   - trigger: "placaulcerada"
@@ -2594,7 +2594,7 @@ matches:
   # ==========================================================================
   - trigger: "glomocarotideo"
     label: "Paraganglioma do corpo carotídeo (sinal da lira, Shamblin)"
-    replace: "Formação expansiva sólida, ovalada, de contornos bem definidos, na bifurcação carotídea _, medindo _ cm, com intenso realce pelo meio de contraste na fase arterial, afastando as artérias carótidas interna e externa (sinal da lira) e mantendo contato com cerca de _° da circunferência da artéria carótida interna, sugerindo paraganglioma do corpo carotídeo. Grupo de Shamblin pelo contato com a carótida interna: I (≤ 180°), II (> 180° e < 270°) e III (≥ 270°)."
+    replace: "Formação expansiva sólida, ovalada, de contornos bem definidos, na bifurcação carotídea _, medindo _ cm, com intenso realce pelo meio de contraste na fase arterial, afastando as artérias carótidas interna e externa e mantendo contato com cerca de _° da circunferência da artéria carótida interna, sugerindo paraganglioma do corpo carotídeo. Grupo de Shamblin pelo contato com a carótida interna: I (≤ 180°), II (> 180° e < 270°) e III (≥ 270°)."
     word: true
 
   - trigger: "glomocarotideoc"

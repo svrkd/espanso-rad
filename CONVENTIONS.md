@@ -80,6 +80,11 @@ O `tc.yml` tem duas seções além dessas dez. `TÉCNICA`, no topo do arquivo, r
 
 O `rx.yml` também tem `TÉCNICA` no topo do arquivo (2026-12-10): técnica do exame (`rxtec1`, `rxtec2`) e limitações técnicas do exame como um todo (uma incidência só, avaliação limitada pela técnica, exame subótimo). Limitação que nomeia a estrutura prejudicada (pulmões hipoexpandidos, silhueta cardíaca, sobreposição na cabeça do rádio, radiografia para cateter ou sonda) fica na seção da região.
 
+## Texto de achado e de conclusão
+
+- **Nome de sinal fica fora da frase de achado.** Nada de "(sinal do …)" entre parênteses no achado; o nome do sinal só aparece na conclusão que o nomeia (2026-10-27). Exceção: quando o sinal é o próprio nome do achado (`fragmentocaido`, `zebra`). O label pode citar o sinal, para a busca.
+- **Conclusão sem medida**, em todo arquivo e método (2026-10-21): diagnóstico, localização, lado e categoria de classificação, sem valor em cm/mm nem razão medida. Exceção (2026-12-23): distância a um marco anatômico usada no planejamento cirúrgico, como a distância à borda anal ou à confluência biliar (`neoreto4`, `endomet10`, `lesaocoledoco`).
+
 ## Cabeçalhos de seção nos templates de laudo
 
 Todo template multi-linha que representa um laudo completo usa os mesmos três cabeçalhos, em Title Case e nesta ordem:
