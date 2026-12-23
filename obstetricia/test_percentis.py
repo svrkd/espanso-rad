@@ -235,8 +235,8 @@ class LiquidoAmniotico(unittest.TestCase):
     def test_texto_normal(self):
         t = p.laudo_liquido((32, 0), 12.3, 4.8)
         self.assertTrue(t["analise"].startswith("Líquido amniótico com aspecto e quantidade normais, com "
-                                                "índice de líquido amniótico de 12,3 cm (percentil 40"))
-        self.assertIn("oligoâmnio abaixo de 2 cm; polidrâmnio a partir de 8 cm", t["analise"])
+                                                "índice de líquido amniótico de 12,3 cm (percentil 40) e "
+                                                "maior bolsão vertical de 4,8 cm (percentil 50)."))
         self.assertIsNone(t["conclusao"])
 
     def test_texto_oligo_e_poli(self):

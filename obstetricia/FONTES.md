@@ -53,7 +53,7 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 
 ## Texto do líquido amniótico
 
-`laudo_liquido()` (e a CLI, com `--ila` e/ou `--mbv`) devolve a frase de Análise e, quando cabe, a de Conclusão, com o texto das máscaras do `us.yml` (`usobd`, `oligoamnio`, `polidramnio`). A classificação segue os cortes absolutos das máscaras; o percentil entra entre parênteses com a referência.
+`laudo_liquido()` (e a CLI, com `--ila` e/ou `--mbv`) devolve a frase de Análise e, quando cabe, a de Conclusão, com o texto das máscaras do `us.yml` (`usobd`, `oligoamnio`, `polidramnio`). A classificação segue os cortes absolutos das máscaras; no texto, só o percentil entra entre parênteses ("índice de líquido amniótico de 6,5 cm (percentil 22)"), sem citar a curva nem repetir os cortes, a pedido do usuário.
 
 | Critério | Corte | Fonte |
 |---|---|---|

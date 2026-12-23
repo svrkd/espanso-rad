@@ -981,19 +981,17 @@ def texto(saida: dict) -> str:
 # --------------------------------------------------------------------------
 # Texto de laudo para o líquido amniótico (gestação única).
 # Cortes absolutos, os mesmos das máscaras do us.yml (usobd, oligoamnio,
-# polidramnio): oligoâmnio com MBV < 2 cm ou ILA ≤ 5 cm (Chamberlain 1984;
+# polidramnio), sem repetir os cortes no texto: oligoâmnio com MBV < 2 cm ou ILA ≤ 5 cm (Chamberlain 1984;
 # Moore 1990/Magann 2000 para o ILA); polidrâmnio com MBV ≥ 8 cm ou ILA ≥ 24 cm
-# (SMFM Consult Series #46, 2018). O percentil entra entre parênteses e só vira
+# (SMFM Consult Series #46, 2018). Só o percentil entra entre parênteses, sem
+# citar a curva (pedido do usuário); ele só vira
 # conclusão quando passa do P5/P95 com os cortes absolutos normais.
 # --------------------------------------------------------------------------
 CORTES_LIQUIDO = {
-    "ila": {"oligo": lambda v: v <= 5, "poli": lambda v: v >= 24,
-            "texto": "oligoâmnio até 5 cm; polidrâmnio a partir de 24 cm"},
-    "mbv": {"oligo": lambda v: v < 2, "poli": lambda v: v >= 8,
-            "texto": "oligoâmnio abaixo de 2 cm; polidrâmnio a partir de 8 cm"},
+    "ila": {"oligo": lambda v: v <= 5, "poli": lambda v: v >= 24},
+    "mbv": {"oligo": lambda v: v < 2, "poli": lambda v: v >= 8},
 }
 _TERMO = {"ila": "índice de líquido amniótico", "mbv": "maior bolsão vertical"}
-_AUTOR = {"magann2000": "Magann et al., 2000", "moore1990": "Moore e Cayle, 1990"}
 
 
 def _cm(v: float) -> str:
@@ -1050,8 +1048,7 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
             continue
         r = res.get(m)
         pct = _pct_texto(r)
-        ref = f"{pct} para a idade gestacional, segundo {_AUTOR[r['curva']]}; " if pct else ""
-        partes.append(f"{_TERMO[m]} de {_cm(medidas[m])} cm ({ref}{CORTES_LIQUIDO[m]['texto']})")
+        partes.append(f"{_TERMO[m]} de {_cm(medidas[m])} cm" + (f" ({pct})" if pct else ""))
     medidas_txt = " e ".join(partes)
     if oligo:
         analise = f"Líquido amniótico em quantidade reduzida, com {medidas_txt}."
