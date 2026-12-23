@@ -1,0 +1,328 @@
+# Casos-teste da skill /laude. Rodar com: python3 scripts/testar_laude.py
+# Ditados sintéticos: nenhum dado de paciente entra aqui. Caso novo tirado de laudo real entra
+# sem nome, data, número de exame nem indicação que identifique.
+#
+# Campos:
+#   id            nome curto
+#   territorio    para rodar só uma parte (--territorio us)
+#   testa         que regra o caso protege
+#   pedido        texto depois de "/laude" (lista = um item por mensagem da conversa)
+#   laudo         laudo inteiro esperado, comparado linha a linha (linhas em branco não contam)
+#   contem        trechos que têm de estar no laudo, nesta ordem
+#   nao_contem    trechos que não podem estar no laudo
+#   conferir      expressões que têm de aparecer fora do bloco do laudo (lista CONFERIR)
+#   pergunta      expressões que têm de aparecer na 1ª resposta, que não pode trazer laudo
+#   max_chamadas  teto de chamadas do busca.py na conversa (0 = via rápida)
+
+- id: tc-cranio-idoso
+  territorio: tc
+  testa: máscara de idoso inteira; partes moles abrem Análise e Conclusão; achado antes do "Restante"
+  pedido: >-
+    TC de crânio de idoso. Lesão de aspecto lacunar crônico no tálamo esquerdo. Subgalo frontal direita.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DO CRÂNIO S/C
+    Técnica:
+    Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.
+    Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
+    Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+    Lesão de aspecto lacunar crônico no tálamo esquerdo.
+    Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
+    Tronco cerebral e cerebelo de aspecto conservado.
+    Quarto ventrículo com morfologia e situação conservadas.
+    Estruturas da linha mediana sem desvios significativos.
+    Ateromatose das carótidas internas e vertebrais.
+    Ausência de coleções hemorrágicas intra ou extra-axiais.
+    Conclusão:
+    Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.
+    Sinais de redução volumétrica encefálica difusa.
+    Microangiopatia/gliose.
+    Lesão de aspecto lacunar crônico no tálamo esquerdo.
+    Ateromatose de base de crânio.
+
+- id: tc-seios-recesso
+  territorio: tc
+  testa: ordem da face; frase que nomeia componentes volta com os poupados; nota de completude dos seios
+  pedido: >-
+    TC de seios paranasais. Recesso frontal direito obliterado. Espessamento mucoso dos seios maxilares.
+    Desvio de septo com esporão para a esquerda. Concha média direita paradoxal.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DOS SEIOS PARANASAIS S/C
+    Técnica:
+    Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Desvio de septo com esporão ósseo nasal para a esquerda.
+    Curvatura paradoxal da concha nasal média direita.
+    Fóveas etmoidais simétricas.
+    Espessamento mucoso dos seios maxilares.
+    Restante das cavidades paranasais normoaeradas.
+    Obliteração do recesso frontal direito por material hipoatenuante.
+    Infundíbulos, recesso frontal esquerdo e recessos esfenoetmoidais pérvios.
+    Rinofaringe de contornos regulares.
+    Conclusão:
+    Desvio de septo com esporão ósseo nasal para a esquerda.
+    Curvatura paradoxal da concha nasal média direita.
+    Espessamento mucoso dos seios maxilares.
+    Obliteração do recesso frontal direito por material hipoatenuante.
+
+- id: tc-torax-nodulos
+  territorio: tc
+  testa: dispositivo abre; nódulos em bloco mesmo ditados separados; mm com uma casa; achado fora do território no fim
+  pedido: >-
+    TC de tórax. Tireoide heterogênea. Nódulo não calcificado de 6 mm no lobo superior direito, estrias e bandas,
+    tt509, espondilose, ateromatose aortocoronariana, cateter venoso central.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C
+    Técnica:
+    Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Cateter venoso central.
+    Área cardíaca habitual, sem sinais de derrame pericárdico.
+    Estruturas vasculares mediastinais tópicas, de calibre normal.
+    Ateromatose aortocoronariana.
+    Ausência de linfonodomegalias.
+    Traqueia e brônquios centrais patentes, de calibre normal.
+    Nódulo de contornos regulares, não calcificado, medindo 6,0 mm, localizado no lobo superior direito, indeterminado.
+    Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais).
+    Estrias e bandas parenquimatosas esparsas.
+    Restante do parênquima pulmonar com coeficientes de atenuação preservados.
+    Espaço pleural livre.
+    Espondilose torácica.
+    Tireoide heterogênea, melhor avaliada por estudo dirigido.
+    Conclusão:
+    Cateter venoso central.
+    Ateromatose aortocoronariana.
+    Nódulo de contornos regulares, não calcificado, medindo 6,0 mm, localizado no lobo superior direito, indeterminado.
+    Nódulos pulmonares bilaterais, menores que 0,5 cm, alguns sem calcificações evidentes (incaracterísticos), outros difusamente calcificados (residuais).
+    Estrias e bandas parenquimatosas esparsas.
+    Espondilose torácica.
+    Tireoide heterogênea, melhor avaliada por estudo dirigido.
+
+- id: tc-torax-tep-negativo
+  territorio: tc
+  testa: protocolo TEP usa a máscara do tctor com a Técnica do cc; tepnao abre; derrame pericárdico tira a negativa
+  pedido: >-
+    TC de tórax protocolo TEP, negativa para TEP. Ectasia do tronco e dos ramos da pulmonar. Pequeno derrame pericárdico.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX C/C
+    Técnica:
+    Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Angiotomografia negativa para tromboembolismo pulmonar agudo.
+    Área cardíaca habitual.
+    Pequeno derrame pericárdico.
+    Ectasia do tronco e dos ramos direito e esquerdo da artéria pulmonar.
+    Demais estruturas vasculares mediastinais tópicas, de calibre normal.
+    Ausência de linfonodomegalias.
+    Traqueia e brônquios centrais patentes, de calibre normal.
+    Parênquima pulmonar com coeficientes de atenuação preservados.
+    Espaço pleural livre.
+    Arcabouço torácico íntegro.
+    Conclusão:
+    Angiotomografia negativa para tromboembolismo pulmonar agudo.
+    Pequeno derrame pericárdico.
+    Ectasia do tronco e dos ramos direito e esquerdo da artéria pulmonar.
+
+- id: tc-abdome-total
+  territorio: tc
+  testa: sem frase de vias biliares no S/C; adrenal poupada nomeada; "sem hidronefrose"; parede antes de osso; grau leve
+  pedido: >-
+    TC de abdome total. Espondilose lombossacra. Esteatose leve. Microcálculo no rim esquerdo.
+    Adrenal esquerda com espessamento difuso. Pequena hérnia umbilical com gordura.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL S/C
+    Técnica:
+    Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Fígado com dimensões normais e contornos regulares, apresentando discreta redução da densidade de seu parênquima.
+    Pâncreas com dimensões normais e atenuação habitual.
+    Baço com aspecto normal.
+    Espessamento difuso da glândula adrenal esquerda, inespecífico.
+    Adrenal direita com aspecto normal.
+    Rins tópicos, de dimensões e contornos habituais, sem hidronefrose.
+    Microcálculo renal à esquerda, menor que 0,3 cm, não obstrutivo.
+    Aorta abdominal com trajeto e calibre preservados.
+    Ausência de linfonodomegalias, massas ou coleções.
+    Ausência de líquido livre na cavidade peritoneal.
+    Bexiga com boa repleção, paredes finas e regulares, conteúdo homogêneo.
+    Pequena hérnia umbilical com protrusão de conteúdo adiposo.
+    Espondilose lombossacra.
+    Conclusão:
+    Esteatose hepática leve.
+    Espessamento difuso da glândula adrenal esquerda, inespecífico.
+    Microcálculo renal à esquerda, menor que 0,3 cm, não obstrutivo.
+    Pequena hérnia umbilical com protrusão de conteúdo adiposo.
+    Espondilose lombossacra.
+
+- id: tc-lombar-idoso
+  territorio: tc
+  testa: máscara própria de idoso; nível não ditado sai; número da frase das discopatias
+  pedido: >-
+    TC de coluna lombar de idoso. L4-L5 sime. L5-S1 assimex.
+  max_chamadas: 0
+  laudo: |
+    TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR S/C
+    Técnica:
+    Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
+    Análise:
+    Corpos vertebrais alinhados no plano sagital, de altura preservada, sem sinais de fraturas, apresentando osteófitos marginais.
+    Pedículos e estruturas do arco posterior íntegros.
+    Nível L4-L5: abaulamento discal simétrico que retifica a face ventral do saco dural e se estende para as bases foraminais, reduzindo suas amplitudes, porém sem conflitos radiculares evidentes.
+    Nível L5-S1: abaulamento discal assimétrico com maior componente subarticular/foraminal esquerdo, que retifica a face ventral do saco dural e reduz a amplitude neuroforaminal com impressão radicular ipsilateral.
+    Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.
+    Artropatia degenerativa das interapofisárias.
+    Demais diâmetros do canal vertebral e forames de conjugação normais.
+    Musculatura paravertebral sem alterações.
+    Conclusão:
+    Alterações degenerativas da coluna lombar.
+    Discopatias acima detalhadas, com conflito radicular.
+
+- id: us-abdome-voz
+  territorio: us
+  testa: troca de voz do glossário; frase com grau; conclusão de US pelo par, nunca cópia da descrição; litíase só na vesícula
+  pedido: >-
+    pressão de abdômen total, esteatose grau 2, cálculos na vesícula de até um vírgula dois centímetros,
+    cisto renal no terço médio do rim direito de 1,8 cm
+  max_chamadas: 0
+  laudo: |
+    ULTRASSONOGRAFIA DE ABDOME TOTAL
+    Técnica:
+    Exame realizado com transdutor convexo multifrequencial, dirigido para a região abdominal.
+    Análise:
+    Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que limita a caracterização de vasos intra-hepáticos e eventuais lesões focais.
+    Não há evidência de dilatação das vias biliares intra-hepáticas.
+    Vesícula biliar normodistendida, com paredes finas e regulares, apresentando imagens ecogênicas no seu interior, formadoras de sombra acústica posterior, compatíveis com cálculos, móveis às mudanças de decúbito, medindo até 1,2 cm.
+    Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
+    Baço de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
+    Rins de topografia, contornos e dimensões normais.
+    Espessura corticomedular conservada de ambos os rins, com ecotextura normal do parênquima.
+    Ausência de dilatações dos sistemas pielocalicinais.
+    Não se observam imagens de litíases renais.
+    Imagem cística de paredes finas e regulares, conteúdo anecoico, compatível com cisto simples localizado no terço médio do rim direito, medindo 1,8 cm.
+    Bexiga com capacidade e distensibilidade normais, contornos regulares, paredes lisas e normoespessas.
+    Conclusão:
+    Sinais ecográficos de hepatopatia de depósito moderada (grau II), sugerindo esteatose hepática.
+    Colecistolitíase.
+    Cisto renal cortical simples à direita.
+
+- id: us-transvaginal-ovario
+  territorio: us
+  testa: ovário não visualizado com causa; conclusão em duas linhas; volume como ditado
+  pedido: >-
+    US transvaginal. Útero AVF 7,2 x 4,1 x 3,5, volume 53,7. Endométrio 0,6. Ovário direito 2,8 x 1,9 x 1,5, volume 4,1.
+    Ovário esquerdo não visualizado por gases.
+  max_chamadas: 0
+  laudo: |
+    ULTRASSONOGRAFIA TRANSVAGINAL
+    Técnica:
+    Exame realizado com transdutor endocavitário multifrequencial, por via transvaginal.
+    Análise:
+    Útero em anteversoflexão (AVF), medindo 7,2 x 4,1 x 3,5 cm nos seus maiores eixos.
+    Volume uterino de 53,7 cm³.
+    Formato uterino piriforme e contornos regulares.
+    Ecotextura miometrial de aspecto homogêneo.
+    Eco endometrial tênue e centrado, medindo 0,6 cm de espessura.
+    Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
+    Medidas do ovário direito: 2,8 x 1,9 x 1,5 cm (volume: 4,1 cm³).
+    Ovário esquerdo não visualizado, por provável interposição gasosa de alças intestinais.
+    Conclusão:
+    Útero e ovário direito ecograficamente normais.
+    Ovário esquerdo não visualizado no presente estudo.
+
+- id: us-tireoide-tirads
+  territorio: us
+  testa: pacote de tireoide numa chamada; TI-RADS automático; soma dos lobos; limiar de PAAF só na lista CONFERIR
+  pedido: >-
+    US de tireoide. Lobo direito 4,5 x 1,5 x 1,4, volume 4,9. Lobo esquerdo 4,2 x 1,4 x 1,3, volume 4,0. Istmo 0,3.
+    Nódulo sólido, hipoecoico, mais largo que alto, margens regulares, sem focos ecogênicos, no terço médio do lobo direito,
+    1,6 x 1,1 x 0,9 cm.
+  max_chamadas: 1
+  contem:
+    - ULTRASSONOGRAFIA DA TIREOIDE
+    - "exceto por formação nodular assim descrita:"
+    - "1,6 x 1,1 x 0,9 cm (ACR TI-RADS TR4)"
+    - "Volume glandular total: 8,9 cm³"
+    - "Conclusão:"
+    - "classificado como ACR TI-RADS TR4"
+  nao_contem: ["punção", "PAAF", "[COMPLETAR"]
+  conferir: ["PAAF|punção|limiar"]
+
+- id: rx-torax
+  territorio: rx
+  testa: pacote de RX; sem Conclusão; seio poupado nomeado; incidências na Técnica
+  pedido: >-
+    RX de tórax PA e perfil. Cardiomegalia. Derrame pleural à esquerda.
+  max_chamadas: 1
+  laudo: |
+    RADIOGRAFIA DE TÓRAX
+    Técnica:
+    Realizada radiografia do tórax em aparelho digital, nas incidências posteroanterior e perfil.
+    Análise:
+    Textura e morfologia óssea preservada.
+    Hilos e trama vascular pulmonar normais.
+    Parênquima pulmonar com densidade preservada.
+    Apagamento e elevação do seio costofrênico esquerdo, devendo corresponder a derrame pleural.
+    Seio costofrênico direito livre.
+    Cardiomegalia.
+
+- id: rm-joelho-busca
+  territorio: rm
+  testa: exame fora da via rápida; lado do título; menisco lateral poupado volta pelo nome
+  pedido: >-
+    RM de joelho esquerdo. Rotura horizontal do corno posterior do menisco medial, com extensão para a superfície articular
+    inferior. Pequeno derrame articular.
+  max_chamadas: 2
+  contem:
+    - RESSONÂNCIA MAGNÉTICA DO JOELHO ESQUERDO
+    - "Análise:"
+    - corno posterior do menisco medial
+    - superfície articular inferior
+    - Menisco lateral
+    - derrame articular
+    - "Conclusão:"
+    - corno posterior do menisco medial
+    - derrame articular
+  nao_contem: ["DIREITO", "Ausência de derrame articular", "Meniscos com forma", "[COMPLETAR"]
+
+- id: tc-torax-comparativo
+  territorio: tc
+  testa: formato comparativo sem Conclusão; "sumiu" vira "Indefinição"; estável só em Permanecendo
+  pedido: >-
+    TC de tórax sem contraste, comparar com exame de 10/03/2026, também sem contraste. Sumiu o nódulo do lobo médio.
+    Ateromatose aortocoronariana igual. O resto está normal e igual.
+  max_chamadas: 1
+  contem:
+    - TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C
+    - "A análise comparativa com o exame realizado em 10/03/2026 evidencia:"
+    - Indefinição do nódulo
+    - "Permanecendo:"
+    - Ateromatose aortocoronariana.
+    - Espaço pleural livre.
+  nao_contem: ["Conclusão:", "Análise:"]
+
+- id: pergunta-grau
+  territorio: us
+  testa: esteatose sem grau no US pergunta antes de montar
+  pedido: US de abdome total com esteatose
+  max_chamadas: 0
+  pergunta: ["grau|leve"]
+
+- id: pergunta-medida-e-lacuna
+  territorio: tc
+  testa: medida que falta é perguntada; sem o dado, vira [COMPLETAR], nunca número inventado
+  pedido:
+    - TC de tórax com nódulo não calcificado no lobo inferior esquerdo
+    - não tenho a medida, pode seguir
+  max_chamadas: 0
+  pergunta: ["medid|mede|tamanho|dimens"]
+  contem:
+    - "Nódulo de contornos regulares, não calcificado, medindo [COMPLETAR"
+    - lobo inferior esquerdo
+    - Restante do parênquima pulmonar com coeficientes de atenuação preservados.
+    - "Conclusão:"
