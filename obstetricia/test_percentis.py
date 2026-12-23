@@ -239,9 +239,25 @@ class LiquidoAmniotico(unittest.TestCase):
                                                 "maior bolsão vertical de 4,8 cm (percentil 50)."))
         self.assertIsNone(t["conclusao"])
 
+    def test_divergencia_entre_criterios(self):
+        t = p.laudo_liquido((40, 0), 6.0, 1.8)
+        self.assertTrue(t["analise"].startswith("Líquido amniótico em quantidade reduzida pelo critério do "
+                                                "maior bolsão vertical, que mede 1,8 cm ("))
+        self.assertIn("porém dentro da normalidade pelo critério do índice de líquido amniótico, "
+                      "que mede 6,0 cm (", t["analise"])
+        self.assertEqual(t["conclusao"], "Oligoâmnio pelo critério do maior bolsão vertical, porém com "
+                                         "índice de líquido amniótico dentro da normalidade.")
+        t = p.laudo_liquido((30, 0), 18.0, 8.2)
+        self.assertEqual(t["conclusao"], "Polidrâmnio pelo critério do maior bolsão vertical, porém com "
+                                         "índice de líquido amniótico dentro da normalidade.")
+        t = p.laudo_liquido((34, 0), 4.5, 2.6)
+        self.assertEqual(t["conclusao"], "Oligoâmnio pelo critério do índice de líquido amniótico, sem atingir "
+                                         "o critério pelo maior bolsão vertical, que se encontra abaixo do "
+                                         "percentil 5 para a idade gestacional.")
+
     def test_texto_oligo_e_poli(self):
-        self.assertEqual(p.laudo_liquido((40, 0), 6.0, 1.8)["conclusao"], "Oligoâmnio.")
-        self.assertIn("quantidade reduzida", p.laudo_liquido((40, 0), 6.0, 1.8)["analise"])
+        self.assertEqual(p.laudo_liquido((40, 0), 4.5, 1.8)["conclusao"], "Oligoâmnio.")
+        self.assertIn("quantidade reduzida", p.laudo_liquido((40, 0), 4.5, 1.8)["analise"])
         self.assertEqual(p.laudo_liquido((30, 0), 25, 8.5)["conclusao"], "Polidrâmnio.")
         self.assertEqual(p.laudo_liquido((30, 0), None, 8.0)["conclusao"], "Polidrâmnio.")
         self.assertEqual(p.laudo_liquido((30, 0), 24.0, None)["conclusao"], "Polidrâmnio.")

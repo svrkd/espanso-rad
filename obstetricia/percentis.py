@@ -1115,7 +1115,36 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
         pct = _pct_texto(r)
         partes.append(f"{_TERMO[m]} de {_cm(medidas[m])} cm" + (f" ({pct})" if pct else ""))
     medidas_txt = " e ".join(partes)
-    if oligo:
+    um_so = len(medidas) == 2 and len(oligo) + len(poli) == 1
+    if um_so:
+        # Divergência entre critérios (pedido do usuário, 2026-12-23): descreve
+        # qual critério cruzou o corte e qual mantém a normalidade.
+        alt = (oligo or poli)[0]
+        nl = "mbv" if alt == "ila" else "ila"
+        def _med(m):
+            pct = _pct_texto(res.get(m))
+            return f"que mede {_cm(medidas[m])} cm" + (f" ({pct})" if pct else "")
+        qtd, dx = ("reduzida", "Oligoâmnio") if oligo else ("aumentada", "Polidrâmnio")
+        # Se a medida "normal" pelo corte estiver além do P5/P95 da curva, não
+        # se escreve "dentro da normalidade": diz-se só que não atinge o corte.
+        rn = res.get(nl) or {}
+        fx = rn.get("faixa_percentil") or ""
+        pn = rn.get("percentil")
+        extremo = (("abaixo do percentil 5" if oligo else None)
+                   if ((pn is not None and pn < 5) or fx.startswith("<")) else
+                   ("acima do percentil 95" if poli else None)
+                   if ((pn is not None and pn > 95) or fx.startswith(">")) else None)
+        if extremo:
+            analise = (f"Líquido amniótico em quantidade {qtd} pelo critério do {_TERMO[alt]}, {_med(alt)}, "
+                       f"sem atingir o critério de {dx.lower()} pelo {_TERMO[nl]}, {_med(nl)}.")
+            conclusao = (f"{dx} pelo critério do {_TERMO[alt]}, sem atingir o critério pelo {_TERMO[nl]}, "
+                         f"que se encontra {extremo} para a idade gestacional.")
+        else:
+            analise = (f"Líquido amniótico em quantidade {qtd} pelo critério do {_TERMO[alt]}, {_med(alt)}, "
+                       f"porém dentro da normalidade pelo critério do {_TERMO[nl]}, {_med(nl)}.")
+            conclusao = (f"{dx} pelo critério do {_TERMO[alt]}, porém com {_TERMO[nl]} "
+                         "dentro da normalidade.")
+    elif oligo:
         analise = f"Líquido amniótico em quantidade reduzida, com {medidas_txt}."
         conclusao = "Oligoâmnio."
     elif poli:
@@ -1139,10 +1168,6 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
                 nome = " e ".join(ms)
                 frases.append(f"{nome[0].upper() + nome[1:]} {lado} para a idade gestacional.")
         conclusao = " ".join(frases) or None
-    if oligo and len(medidas) == 2 and len(oligo) == 1:
-        notas.append("Só uma das medidas cruza o corte de oligoâmnio; o texto segue o critério que cruzou.")
-    if poli and len(medidas) == 2 and len(poli) == 1:
-        notas.append("Só uma das medidas cruza o corte de polidrâmnio; o texto segue o critério que cruzou.")
     r = res.get("ila")
     if "ila" in oligo and r and r["percentil"] is not None and r["percentil"] >= 5:
         notas.append(f"O ILA cruza o corte absoluto de 5 cm, mas fica no {_pct_texto(r)} da curva; "
