@@ -48,6 +48,37 @@ matches:
     replace: "* Exame de características subótimas para laudo"
     word: true
 
+  - trigger: "urgen"
+    label: "Exame realizado em caráter de urgência"
+    replace: Exame realizado em caráter de urgência.
+    word: true
+
+  - trigger: "semfx"
+    label: "Ausência de fratura (exame de urgência)"
+    replace: |
+      Exame realizado em caráter de urgência.
+
+      Ausência de imagem sugestiva de fratura nas incidências realizadas.
+    word: true
+
+  - trigger: "semfx1"
+    label: "Ausência de fratura em uma incidência (urgência)"
+    replace: |
+      Exame realizado em caráter de urgência em apenas uma incidência.
+
+      Ausência de imagem sugestiva de fratura na incidência realizada.
+    word: true
+
+  - trigger: "deavali"
+    label: "de avaliação limitada"
+    replace: de avaliação limitada.
+    word: true
+
+  - trigger: "deest"
+    label: "de estudo prejudicado"
+    replace: de estudo prejudicado.
+    word: true
+
   # ==========================================================================
   # CRÂNIO / ENCÉFALO / SNC
   # ==========================================================================
@@ -503,6 +534,11 @@ matches:
       - Alterações degenerativas da coluna vertebral.
       - Redução em cerca de 50% da altura do corpo vertebral de L1.
       - Corpos vertebrais com alinhamento posterior preservado.
+    word: true
+
+  - trigger: "falhaf"
+    label: "Falha de fusão do arco posterior"
+    replace: Falha de fusão do arco posterior
     word: true
 
   # ==========================================================================
@@ -1054,6 +1090,56 @@ matches:
     replace: "Cateter arterial umbilical com trajeto inicial descendente até a pelve e ascendente pela aorta, com extremidade projetada ao nível de _ (posição alta recomendada entre T6 e T9; posição baixa entre L3 e L5)."
     word: true
 
+  - trigger: "rxdreno"
+    label: "Dreno torácico com enfisema de partes moles"
+    replace: Dreno torácico com extremidade distal no terço superior do pulmão direito. Associa-se enfisema de partes moles adjacentes.
+    word: true
+
+  - trigger: "enf1d"
+    label: "Enfisema de partes moles torácico à direita"
+    replace: Enfisema de partes moles em parede torácica direita.
+    word: true
+
+  - trigger: "enf1e"
+    label: "Enfisema de partes moles torácico à esquerda"
+    replace: Enfisema de partes moles em parede torácica esquerda.
+    word: true
+
+  - trigger: "enf2e"
+    label: "Enfisema de partes moles cervical e torácico à esquerda"
+    replace: Enfisema de partes moles em região cervical e em parede torácica esquerda.
+    word: true
+
+  - trigger: "rxfiss"
+    label: "Espessamento da fissura horizontal (pleura)"
+    replace: Espessamento da fissura horizontal.
+    word: true
+
+  - trigger: "retd"
+    label: "Retificação do diafragma"
+    replace: Retificação do diafragma.
+    word: true
+
+  - trigger: "fioesterno"
+    label: "Fios metálicos de esternorrafia"
+    replace: Fios metálicos de esternorrafia.
+    word: true
+
+  - trigger: "msv"
+    label: "Materiais de suporte à vida"
+    replace: Materiais de suporte à vida.
+    word: true
+
+  - trigger: "mmsv"
+    label: "Materiais de suporte à vida"
+    replace: Materiais de suporte à vida.
+    word: true
+
+  - trigger: "adao"
+    label: "Alterações degenerativas do arcabouço ósseo"
+    replace: Alterações degenerativas do arcabouço ósseo.
+    word: true
+
   # ==========================================================================
   # ABDOME / PELVE
   # ==========================================================================
@@ -1315,6 +1401,43 @@ matches:
     replace: Sonda entérica em projeção da câmara gástrica.
     word: true
 
+  - trigger: "rxbolsa"
+    label: "Ostomia"
+    replace: Sinais de ostomia à direita.
+    word: true
+
+  - trigger: "coco"
+    label: "Coprostase"
+    replace: Coprostase.
+    word: true
+
+  - trigger: "dgai1"
+    label: "Aumento da distribuição gasosa"
+    replace: Aumento da distribuição gasosa habitual.
+    word: true
+
+  - trigger: "agr"
+    label: "Ausência de gás no reto"
+    replace: Ausência de gás no reto.
+    word: true
+
+  - trigger: "cu"
+    label: "Cateter umbilical"
+    replace: Cateter umbilical.
+    word: true
+
+  - trigger: "rxabd"
+    label: "Abdome normal (bloco de achados)"
+    replace: |
+      Textura e morfologia óssea preservada.
+      Visualização parcial das vísceras abdominais por interposição gasosa.
+      Psoas visíveis bilateralmente.
+      Ausência de sinais de visceromegalia.
+      Distribuição gasosa de aspecto habitual.
+      Presença de gás no reto.
+      Não há evidência de calcificações patológicas.
+    word: true
+
   # ==========================================================================
   # MEMBROS SUPERIORES
   # ==========================================================================
@@ -1534,6 +1657,81 @@ matches:
   - trigger: "traco"
     label: "Traço radiolucente sugestivo de fratura"
     replace: Traço radiolucente _ podendo corresponder a fratura em contexto de trauma.
+    word: true
+
+  - trigger: "asub"
+    label: "Subluxação inferior do ombro"
+    replace: "Acentuação do espaço subacromial, podendo representar subluxação inferior."
+    word: true
+
+  - trigger: "bankart"
+    label: "Lesão de Bankart"
+    replace: "Fratura/irregularidade cortical do aspecto anteroinferior da glenoide, sugerindo lesão de Bankart."
+    word: true
+
+  - trigger: "calcsub"
+    label: "Tendinopatia calcárea subacromial"
+    replace: "Calcificação de partes moles no espaço subacromial, sugerindo certo grau de tendinopatia, melhor avaliada por estudo ultrassonográfico."
+    word: true
+
+  - trigger: "canoa"
+    label: "Coalizão lunotriquetral"
+    replace: Coalizão lunotriquetral.
+    word: true
+
+  - trigger: "clavi1"
+    label: "Fratura cominutiva de clavícula"
+    replace: |
+      Textura óssea preservada.
+      Fratura cominutiva no terço médio da clavícula com desvios entre os fragmentos.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "ett"
+    label: "Artropatia escafotrapeziotrapezoidea"
+    replace: Artropatia escafotrapeziotrapezoidea.
+    word: true
+
+  - trigger: "hill"
+    label: "Lesão de Hill-Sachs — RX, sequela"
+    replace: "Fratura/irregularidade cortical do aspecto posterolateral do terço superior da cabeça umeral, sugerindo sequela de lesão de Hill-Sachs."
+    word: true
+
+  - trigger: "ossosupra"
+    label: "Tendinopatia calcárea do supraespinhal"
+    replace: "Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea."
+    word: true
+
+  - trigger: "pato"
+    label: "Fratura por avulsão do piramidal"
+    replace: |
+      Textura óssea preservada.
+      Fratura com avulsão do osso piramidal.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rsub"
+    label: "Redução do espaço subacromial"
+    replace: Redução do espaço subacromial.
+    word: true
+
+  - trigger: "terry"
+    label: "Aumento do espaço escafolunar (lesão ligamentar)"
+    replace: Aumento do espaço escafolunar sugerindo lesão/ruptura ligamentar.
+    word: true
+
+  - trigger: "msd"
+    label: "Membro superior direito"
+    replace: membro superior direito.
+    word: true
+
+  - trigger: "mse"
+    label: "Membro superior esquerdo"
+    replace: membro superior esquerdo.
     word: true
 
   # ==========================================================================
@@ -1977,6 +2175,421 @@ matches:
 
       Conclusão:
       Lesão na metáfise distal do fêmur com sinais de baixa agressividade. A possibilidade de fibroma não ossificante pode ser considerada dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "come"
+    label: "Fratura cominutiva do maléolo medial"
+    replace: |
+      Textura óssea preservada.
+      Fratura cominutiva no maléolo medial com extensão para articulação tibiotalar.
+      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
+      Demais espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "fafa"
+    label: "Fabela"
+    replace: Presença de fabela.
+    word: true
+
+  - trigger: "navi1"
+    label: "Osso navicular acessório tipo 1"
+    replace: Osso navicular acessório tipo 1.
+    word: true
+
+  - trigger: "navi2"
+    label: "Osso navicular acessório tipo 2"
+    replace: Osso navicular acessório tipo 2.
+    word: true
+
+  - trigger: "navi3"
+    label: "Osso navicular acessório tipo 3"
+    replace: Osso navicular acessório tipo 3.
+    word: true
+
+  - trigger: "omtri"
+    label: "Osteofitose marginal tricompartimental"
+    replace: Osteofitose marginal tricompartimental.
+    word: true
+
+  - trigger: "ostri"
+    label: "Os trigonum — termo isolado"
+    replace: Os trigonum.
+    word: true
+
+  - trigger: "pirineu"
+    label: "Ossículo acessório do cuboide"
+    replace: Ossículo acessório adjacente ao cuboide.
+    word: true
+
+  - trigger: "pirineus"
+    label: "Ossículos acessórios do cuboide"
+    replace: Ossículos acessórios adjacentes ao cuboide.
+    word: true
+
+  - trigger: "mid"
+    label: "Membro inferior direito"
+    replace: membro inferior direito.
+    word: true
+
+  - trigger: "mie"
+    label: "Membro inferior esquerdo"
+    replace: membro inferior esquerdo.
+    word: true
+
+  - trigger: "controleartro"
+    label: "Controle de artroplastia tricompartimental sem soltura"
+    replace: "Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise."
+    word: true
+
+  - trigger: "rxb"
+    label: "Bacia normal (bloco de achados)"
+    replace: |
+      Textura óssea preservada.
+      Morfologia óssea preservada.
+      Espaços articulares dos quadris e articulações sacroilíacas preservados.
+      Ausência de calcificações de partes moles periarticulares.
+    word: true
+
+  - trigger: "adss"
+    label: "Artropatia degenerativa das sacroilíacas e sínfise púbica"
+    replace: Artropatia degenerativa das sacroilíacas e da sínfise púbica.
+    word: true
+
+  - trigger: "dadss"
+    label: "Discreta artropatia degenerativa sacroilíaca e sínfise púbica"
+    replace: Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
+    word: true
+
+  - trigger: "enteitc"
+    label: "Entesopatia em ísquios, trocânteres e crista ilíaca"
+    replace: "Entesopatia nos ísquios, trocânteres maiores e crista ilíaca."
+    word: true
+
+  # ==========================================================================
+  # MUSCULOESQUELÉTICO (GERAL)
+  # ==========================================================================
+
+  - trigger: "11"
+    label: "Controle evolutivo ortopédico"
+    replace: |
+      Controle evolutivo ortopédico segundo história clínica fornecida.
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "1q"
+    label: "Controle evolutivo genérico"
+    replace: |
+      Controle evolutivo segundo história clínica fornecida.
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "22"
+    label: "Controle evolutivo de fratura"
+    replace: |
+      Controle evolutivo de fratura.
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "2q"
+    label: "Controle evolutivo de fratura com gesso"
+    replace: |
+      Controle evolutivo de fratura.
+      Material gessado de imobilização contendo estruturas do
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "33"
+    label: "Controle evolutivo com imobilização gessada"
+    replace: |
+      Controle evolutivo evidencia:
+      Material gessado de imobilização contendo estruturas do
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "44"
+    label: "Controle evolutivo de osteossíntese"
+    replace: |
+      Controle evolutivo evidencia:
+      Materiais metálicos de osteossíntese fixados.
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "cef"
+    label: "Controle evolutivo de fratura"
+    replace: |
+      Controle evolutivo de fratura.
+
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "ceh"
+    label: "Controle evolutivo ortopédico"
+    replace: |
+      Controle evolutivo ortopédico segundo história clínica fornecida.
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "cee"
+    label: "Controle evolutivo — comparação com exames anteriores"
+    replace: |
+      Controle evolutivo evidencia:
+
+      Comparar com exames anteriores.
+    word: true
+
+  - trigger: "ancora"
+    label: "Âncoras metálicas de reparo/reconstrução"
+    replace: Âncoras metálicas subcorticais no _ para provável reparo/reconstrução do
+    word: true
+
+  - trigger: "apma"
+    label: "Aumento de partes moles adjacente à lesão"
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
+    word: true
+
+  - trigger: "apmm"
+    label: "Aumento de partes moles adjacente à fratura"
+    replace: Aumento de partes moles adjacentes ao sítio de fratura.
+    word: true
+
+  - trigger: "partesmoles"
+    label: "Aumento de partes moles adjacente à lesão"
+    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
+    word: true
+
+  - trigger: "artro"
+    label: "Artropatia degenerativa"
+    replace: Artropatia degenerativa
+    word: true
+
+  - trigger: "comd"
+    label: "Com desvios entre fragmentos"
+    replace: com desvios entre os fragmentos.
+    word: true
+
+  - trigger: "come1"
+    label: "Com extensão articular"
+    replace: com extensão para a articulação
+    word: true
+
+  - trigger: "come2"
+    label: "Com extensão para articulações"
+    replace: com extensão para as articulações
+    word: true
+
+  - trigger: "coroa"
+    label: "Fixador de Ilizarov"
+    replace: Aparelho de Ilizarov estabilizando.
+    word: true
+
+  - trigger: "dd"
+    label: "Diáfise distal"
+    replace: diáfise distal
+    word: true
+
+  - trigger: "dm"
+    label: "Diáfise média"
+    replace: diáfise média
+    word: true
+
+  - trigger: "dp"
+    label: "Diáfise proximal"
+    replace: diáfise proximal
+    word: true
+
+  - trigger: "dedoid"
+    label: "Artropatia degenerativa interfalangeana"
+    replace: |
+      Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
+      Osteofitose nas superfícies articulares interfalangeanas distais.
+    word: true
+
+  - trigger: "enostose"
+    label: "Enostose (ilha óssea)"
+    replace: "Imagem esclerótica intramedular, medindo cerca de _ cm, sem sinais de agressividade (preservação cortical e ausência de reação periosteal), achado inespecífico, com aspecto sugestivo de alteração óssea benigna crônica, como enostose ou infarto ósseo crônico."
+    word: true
+
+  - trigger: "fc"
+    label: "Fratura cominutiva"
+    replace: Fratura cominutiva
+    word: true
+
+  - trigger: "fd"
+    label: "Falange distal"
+    replace: falange distal
+    word: true
+
+  - trigger: "fm"
+    label: "Falange média"
+    replace: falange média
+    word: true
+
+  - trigger: "fp"
+    label: "Falange proximal"
+    replace: falange proximal
+    word: true
+
+  - trigger: "fdesa"
+    label: "Fratura desalinhada"
+    replace: Fratura desalinhada
+    word: true
+
+  - trigger: "ferula"
+    label: "Férula metálica"
+    replace: Férula metálica no
+    word: true
+
+  - trigger: "fios"
+    label: "Fios de Kirschner (osteossíntese)"
+    replace: Fios de Kirschner determinando osteossíntese em
+    word: true
+
+  - trigger: "fixador"
+    label: "Fixador externo metálico"
+    replace: Fixadores metálicos externos estabilizando o
+    word: true
+
+  - trigger: "fo"
+    label: "Fratura oblíqua"
+    replace: Fratura oblíqua
+    word: true
+
+  - trigger: "ft"
+    label: "Fratura transversa"
+    replace: Fratura transversa
+    word: true
+
+  - trigger: "rxgrampo"
+    label: "Grampos metálicos (osteossíntese)"
+    replace: Grampos metálicos determinando _ (osteossíntese; artrodese; epifisiodese)
+    word: true
+
+  - trigger: "luxou"
+    label: "Luxação articular"
+    replace: Perda da congruência articular
+    word: true
+
+  - trigger: "margensap"
+    label: "Esclerose das margens apostas"
+    replace: por vezes com esclerose óssea das margens apostas.
+    word: true
+
+  - trigger: "nn"
+    label: "Radiografia — normal (template genérico)"
+    replace: |
+      Textura e morfologia óssea preservada.
+      Estruturas ósseas preservadas.
+      Espaços articulares preservados.
+      Ausência de calcificações de partes moles.
+    word: true
+
+  - trigger: "rxosteomielite"
+    label: "Sinais de osteomielite"
+    replace: "Irregularidades corticais nas _ associadas a aumento e densificação de partes moles adjacentes. Os achados sugerem processo inflamatório/infeccioso. Correlacionar com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "pcaf"
+    label: "Podendo corresponder a fratura"
+    replace: podendo corresponder a fratura no contexto de trauma
+    word: true
+
+  - trigger: "pcfx"
+    label: "Podendo corresponder a fratura"
+    replace: podendo corresponder a fratura no contexto de trauma
+    word: true
+
+  - trigger: "osplaca"
+    label: "Placa de osteossíntese"
+    replace: Placa lâmina determinando osteossíntese da
+    word: true
+
+  - trigger: "pontes"
+    label: "Pontes ósseas"
+    replace: por vezes formando pontes ósseas.
+    word: true
+
+  - trigger: "semd"
+    label: "Sem desvios significativos"
+    replace: sem desvios significativos.
+    word: true
+
+  - trigger: "fxsequela"
+    label: "Sequela de fratura"
+    replace: Alteração da morfologia óssea no _, sugerindo sequela de fratura prévia. Correlacionar com dados clínicos.
+    word: true
+
+  - trigger: "sss"
+    label: "sem sinais de soltura"
+    replace: ", sem sinais de soltura."
+    word: true
+
+  - trigger: "tor"
+    label: "Textura óssea reduzida"
+    replace: Textura óssea reduzida.
+    word: true
+
+  - trigger: "txnl"
+    label: "Textura e morfologia óssea preservada"
+    replace: Textura e morfologia óssea preservada.
+    word: true
+
+  - trigger: "unha"
+    label: "Tuberosidade ungueal"
+    replace: tuberosidade ungueal
+    word: true
+
+  - trigger: "entedifu"
+    label: "Entesopatia difusa"
+    replace: Entesopatia difusa.
+    word: true
+
+  - trigger: "fx"
+    label: "fratura"
+    replace: fratura
+    word: true
+
+  - trigger: "mmos"
+    label: "Materiais metálicos de osteossíntese"
+    replace: Materiais metálicos de osteossíntese fixados
+    word: true
+
+  - trigger: "ppa"
+    label: "Placa e parafusos — artrodese"
+    replace: Placa e parafusos metálicos determinando artrodese da
+    word: true
+
+  - trigger: "ppos"
+    label: "Placa e parafusos — osteossíntese"
+    replace: Placa e parafusos metálicos determinando osteossíntese de
+    word: true
+
+  - trigger: "rdo"
+    label: "Redução da densidade óssea"
+    replace: Redução da densidade óssea.
+    word: true
+
+  - trigger: "reduid"
+    label: "Redução do espaço interfalangeano distal"
+    replace: Redução do espaço articular interfalangeano distal.
+    word: true
+
+  - trigger: "reduii"
+    label: "Redução articular interfalangeana com osteoartrose"
+    replace: "Redução do espaço articular interfalangeano, associada a irregularidade, osteofitose, esclerose e cistos subcorticais."
+    word: true
+
+  - trigger: "rxgeral"
+    label: "Achados ósseos normais (bloco genérico)"
+    replace: |
+      Textura óssea normal.
+      Estruturas ósseas visualizadas íntegras.
+      Espaços articulares conservados.
+    word: true
+
+  - trigger: "ausenciade"
+    label: "Ausência de calcificações periarticulares"
+    replace: Ausência de calcificações de partes moles periarticulares.
     word: true
 
   # ==========================================================================
@@ -3852,216 +4465,9 @@ matches:
   # GERAIS / DIVERSOS
   # ==========================================================================
 
-  - trigger: "11"
-    label: "Controle evolutivo ortopédico"
-    replace: |
-      Controle evolutivo ortopédico segundo história clínica fornecida.
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "1q"
-    label: "Controle evolutivo genérico"
-    replace: |
-      Controle evolutivo segundo história clínica fornecida.
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "22"
-    label: "Controle evolutivo de fratura"
-    replace: |
-      Controle evolutivo de fratura.
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "2q"
-    label: "Controle evolutivo de fratura com gesso"
-    replace: |
-      Controle evolutivo de fratura.
-      Material gessado de imobilização contendo estruturas do
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "33"
-    label: "Controle evolutivo com imobilização gessada"
-    replace: |
-      Controle evolutivo evidencia:
-      Material gessado de imobilização contendo estruturas do
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "44"
-    label: "Controle evolutivo de osteossíntese"
-    replace: |
-      Controle evolutivo evidencia:
-      Materiais metálicos de osteossíntese fixados.
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "ancora"
-    label: "Âncoras metálicas de reparo/reconstrução"
-    replace: Âncoras metálicas subcorticais no _ para provável reparo/reconstrução do
-    word: true
-
-  - trigger: "apma"
-    label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
-    word: true
-
-  - trigger: "apmm"
-    label: "Aumento de partes moles adjacente à fratura"
-    replace: Aumento de partes moles adjacentes ao sítio de fratura.
-    word: true
-
-  - trigger: "artro"
-    label: "Artropatia degenerativa"
-    replace: Artropatia degenerativa
-    word: true
-
-  - trigger: "asub"
-    label: "Subluxação inferior do ombro"
-    replace: "Acentuação do espaço subacromial, podendo representar subluxação inferior."
-    word: true
-
-  - trigger: "bankart"
-    label: "Lesão de Bankart"
-    replace: "Fratura/irregularidade cortical do aspecto anteroinferior da glenoide, sugerindo lesão de Bankart."
-    word: true
-
-  - trigger: "rxbolsa"
-    label: "Ostomia"
-    replace: Sinais de ostomia à direita.
-    word: true
-
-  - trigger: "calcsub"
-    label: "Tendinopatia calcárea subacromial"
-    replace: "Calcificação de partes moles no espaço subacromial, sugerindo certo grau de tendinopatia, melhor avaliada por estudo ultrassonográfico."
-    word: true
-
-  - trigger: "canoa"
-    label: "Coalizão lunotriquetral"
-    replace: Coalizão lunotriquetral.
-    word: true
-
-  - trigger: "cef"
-    label: "Controle evolutivo de fratura"
-    replace: |
-      Controle evolutivo de fratura.
-
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "ceh"
-    label: "Controle evolutivo ortopédico"
-    replace: |
-      Controle evolutivo ortopédico segundo história clínica fornecida.
-      Comparar com exames anteriores.
-    word: true
-
-  - trigger: "clavi1"
-    label: "Fratura cominutiva de clavícula"
-    replace: |
-      Textura óssea preservada.
-      Fratura cominutiva no terço médio da clavícula com desvios entre os fragmentos.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "coco"
-    label: "Coprostase"
-    replace: Coprostase.
-    word: true
-
-  - trigger: "comd"
-    label: "Com desvios entre fragmentos"
-    replace: com desvios entre os fragmentos.
-    word: true
-
-  - trigger: "come"
-    label: "Fratura cominutiva do maléolo medial"
-    replace: |
-      Textura óssea preservada.
-      Fratura cominutiva no maléolo medial com extensão para articulação tibiotalar.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Demais espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "come1"
-    label: "Com extensão articular"
-    replace: com extensão para a articulação
-    word: true
-
-  - trigger: "come2"
-    label: "Com extensão para articulações"
-    replace: com extensão para as articulações
-    word: true
-
-  - trigger: "coroa"
-    label: "Fixador de Ilizarov"
-    replace: Aparelho de Ilizarov estabilizando.
-    word: true
-
-  - trigger: "cu"
-    label: "Cateter umbilical"
-    replace: Cateter umbilical.
-    word: true
-
-  - trigger: "dd"
-    label: "Diáfise distal"
-    replace: diáfise distal
-    word: true
-
-  - trigger: "dedoid"
-    label: "Artropatia degenerativa interfalangeana"
-    replace: |
-      Discreta artropatia degenerativa nas interfalangeanas proximais e distais.
-      Osteofitose nas superfícies articulares interfalangeanas distais.
-    word: true
-
-  - trigger: "dgai1"
-    label: "Aumento da distribuição gasosa"
-    replace: Aumento da distribuição gasosa habitual.
-    word: true
-
   - trigger: "dir"
     label: "Direito"
     replace: DIREITO
-    word: true
-
-  - trigger: "dm"
-    label: "Diáfise média"
-    replace: diáfise média
-    word: true
-
-  - trigger: "dp"
-    label: "Diáfise proximal"
-    replace: diáfise proximal
-    word: true
-
-  - trigger: "rxdreno"
-    label: "Dreno torácico com enfisema de partes moles"
-    replace: Dreno torácico com extremidade distal no terço superior do pulmão direito. Associa-se enfisema de partes moles adjacentes.
-    word: true
-
-  - trigger: "enf1d"
-    label: "Enfisema de partes moles torácico à direita"
-    replace: Enfisema de partes moles em parede torácica direita.
-    word: true
-
-  - trigger: "enf1e"
-    label: "Enfisema de partes moles torácico à esquerda"
-    replace: Enfisema de partes moles em parede torácica esquerda.
-    word: true
-
-  - trigger: "enf2e"
-    label: "Enfisema de partes moles cervical e torácico à esquerda"
-    replace: Enfisema de partes moles em região cervical e em parede torácica esquerda.
-    word: true
-
-  - trigger: "enostose"
-    label: "Enostose (ilha óssea)"
-    replace: "Imagem esclerótica intramedular, medindo cerca de _ cm, sem sinais de agressividade (preservação cortical e ausência de reação periosteal), achado inespecífico, com aspecto sugestivo de alteração óssea benigna crônica, como enostose ou infarto ósseo crônico."
     word: true
 
   - trigger: "esq"
@@ -4069,243 +4475,9 @@ matches:
     replace: ESQUERDO
     word: true
 
-  - trigger: "ett"
-    label: "Artropatia escafotrapeziotrapezoidea"
-    replace: Artropatia escafotrapeziotrapezoidea.
-    word: true
-
-  - trigger: "fafa"
-    label: "Fabela"
-    replace: Presença de fabela.
-    word: true
-
-  - trigger: "fc"
-    label: "Fratura cominutiva"
-    replace: Fratura cominutiva
-    word: true
-
-  - trigger: "fd"
-    label: "Falange distal"
-    replace: falange distal
-    word: true
-
-  - trigger: "fdesa"
-    label: "Fratura desalinhada"
-    replace: Fratura desalinhada
-    word: true
-
-  - trigger: "ferula"
-    label: "Férula metálica"
-    replace: Férula metálica no
-    word: true
-
-  - trigger: "fios"
-    label: "Fios de Kirschner (osteossíntese)"
-    replace: Fios de Kirschner determinando osteossíntese em
-    word: true
-
-  - trigger: "rxfiss"
-    label: "Espessamento da fissura horizontal (pleura)"
-    replace: Espessamento da fissura horizontal.
-    word: true
-
-  - trigger: "fixador"
-    label: "Fixador externo metálico"
-    replace: Fixadores metálicos externos estabilizando o
-    word: true
-
-  - trigger: "fm"
-    label: "Falange média"
-    replace: falange média
-    word: true
-
-  - trigger: "fo"
-    label: "Fratura oblíqua"
-    replace: Fratura oblíqua
-    word: true
-
-  - trigger: "fp"
-    label: "Falange proximal"
-    replace: falange proximal
-    word: true
-
-  - trigger: "ft"
-    label: "Fratura transversa"
-    replace: Fratura transversa
-    word: true
-
-  - trigger: "rxgrampo"
-    label: "Grampos metálicos (osteossíntese)"
-    replace: Grampos metálicos determinando _ (osteossíntese; artrodese; epifisiodese)
-    word: true
-
   - trigger: "grato"
     label: "Fecho de pedido de associações"
     replace: Favor fazer demais associações. Grato.
-    word: true
-
-  - trigger: "hill"
-    label: "Lesão de Hill-Sachs — RX, sequela"
-    replace: "Fratura/irregularidade cortical do aspecto posterolateral do terço superior da cabeça umeral, sugerindo sequela de lesão de Hill-Sachs."
-    word: true
-
-  - trigger: "luxou"
-    label: "Luxação articular"
-    replace: Perda da congruência articular
-    word: true
-
-  - trigger: "margensap"
-    label: "Esclerose das margens apostas"
-    replace: por vezes com esclerose óssea das margens apostas.
-    word: true
-
-  - trigger: "mid"
-    label: "Membro inferior direito"
-    replace: membro inferior direito.
-    word: true
-
-  - trigger: "mie"
-    label: "Membro inferior esquerdo"
-    replace: membro inferior esquerdo.
-    word: true
-
-  - trigger: "msd"
-    label: "Membro superior direito"
-    replace: membro superior direito.
-    word: true
-
-  - trigger: "mse"
-    label: "Membro superior esquerdo"
-    replace: membro superior esquerdo.
-    word: true
-
-  - trigger: "navi1"
-    label: "Osso navicular acessório tipo 1"
-    replace: Osso navicular acessório tipo 1.
-    word: true
-
-  - trigger: "navi2"
-    label: "Osso navicular acessório tipo 2"
-    replace: Osso navicular acessório tipo 2.
-    word: true
-
-  - trigger: "navi3"
-    label: "Osso navicular acessório tipo 3"
-    replace: Osso navicular acessório tipo 3.
-    word: true
-
-  - trigger: "nn"
-    label: "Radiografia — normal (template genérico)"
-    replace: |
-      Textura e morfologia óssea preservada.
-      Estruturas ósseas preservadas.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "omtri"
-    label: "Osteofitose marginal tricompartimental"
-    replace: Osteofitose marginal tricompartimental.
-    word: true
-
-  - trigger: "ossosupra"
-    label: "Tendinopatia calcárea do supraespinhal"
-    replace: "Calcificação de partes moles adjacente ao tubérculo maior, na topografia da inserção do músculo supraespinhal, devendo corresponder a tendinopatia calcárea."
-    word: true
-
-  - trigger: "rxosteomielite"
-    label: "Sinais de osteomielite"
-    replace: "Irregularidades corticais nas _ associadas a aumento e densificação de partes moles adjacentes. Os achados sugerem processo inflamatório/infeccioso. Correlacionar com dados clínicos e laboratoriais."
-    word: true
-
-  - trigger: "ostri"
-    label: "Os trigonum — termo isolado"
-    replace: Os trigonum.
-    word: true
-
-  - trigger: "pato"
-    label: "Fratura por avulsão do piramidal"
-    replace: |
-      Textura óssea preservada.
-      Fratura com avulsão do osso piramidal.
-      Aumento e densificação de partes moles adjacentes ao sítio de fratura.
-      Espaços articulares preservados.
-      Ausência de calcificações de partes moles.
-    word: true
-
-  - trigger: "pcaf"
-    label: "Podendo corresponder a fratura"
-    replace: podendo corresponder a fratura no contexto de trauma
-    word: true
-
-  - trigger: "pcfx"
-    label: "Podendo corresponder a fratura"
-    replace: podendo corresponder a fratura no contexto de trauma
-    word: true
-
-  - trigger: "pirineu"
-    label: "Ossículo acessório do cuboide"
-    replace: Ossículo acessório adjacente ao cuboide.
-    word: true
-
-  - trigger: "pirineus"
-    label: "Ossículos acessórios do cuboide"
-    replace: Ossículos acessórios adjacentes ao cuboide.
-    word: true
-
-  - trigger: "osplaca"
-    label: "Placa de osteossíntese"
-    replace: Placa lâmina determinando osteossíntese da
-    word: true
-
-  - trigger: "pontes"
-    label: "Pontes ósseas"
-    replace: por vezes formando pontes ósseas.
-    word: true
-
-  - trigger: "retd"
-    label: "Retificação do diafragma"
-    replace: Retificação do diafragma.
-    word: true
-
-  - trigger: "rsub"
-    label: "Redução do espaço subacromial"
-    replace: Redução do espaço subacromial.
-    word: true
-
-  - trigger: "semd"
-    label: "Sem desvios significativos"
-    replace: sem desvios significativos.
-    word: true
-
-  - trigger: "fxsequela"
-    label: "Sequela de fratura"
-    replace: Alteração da morfologia óssea no _, sugerindo sequela de fratura prévia. Correlacionar com dados clínicos.
-    word: true
-
-  - trigger: "sss"
-    label: "sem sinais de soltura"
-    replace: ", sem sinais de soltura."
-    word: true
-
-  - trigger: "terry"
-    label: "Aumento do espaço escafolunar (lesão ligamentar)"
-    replace: Aumento do espaço escafolunar sugerindo lesão/ruptura ligamentar.
-    word: true
-
-  - trigger: "tor"
-    label: "Textura óssea reduzida"
-    replace: Textura óssea reduzida.
-    word: true
-
-  - trigger: "txnl"
-    label: "Textura e morfologia óssea preservada"
-    replace: Textura e morfologia óssea preservada.
-    word: true
-
-  - trigger: "unha"
-    label: "Tuberosidade ungueal"
-    replace: tuberosidade ungueal
     word: true
 
   - trigger: "vaso"
@@ -4313,180 +4485,12 @@ matches:
     replace: Calcificações vasculares.
     word: true
 
-  - trigger: "adao"
-    label: "Alterações degenerativas do arcabouço ósseo"
-    replace: Alterações degenerativas do arcabouço ósseo.
-    word: true
-
-  - trigger: "adss"
-    label: "Artropatia degenerativa das sacroilíacas e sínfise púbica"
-    replace: Artropatia degenerativa das sacroilíacas e da sínfise púbica.
-    word: true
-
-  - trigger: "agr"
-    label: "Ausência de gás no reto"
-    replace: Ausência de gás no reto.
-    word: true
-
-  - trigger: "ausenciade"
-    label: "Ausência de calcificações periarticulares"
-    replace: Ausência de calcificações de partes moles periarticulares.
-    word: true
-
   - trigger: "calciv"
     label: "Calcificações vasculares"
     replace: Calcificações vasculares.
     word: true
 
-  - trigger: "cee"
-    label: "Controle evolutivo — comparação com exames anteriores"
-    replace: |
-      Controle evolutivo evidencia:
-
-      Comparar com exames anteriores.
-    word: true
-
   - trigger: "comdi"
     label: "com dimensões aumentadas"
     replace: com dimensões aumentadas.
-    word: true
-
-  - trigger: "controleartro"
-    label: "Controle de artroplastia tricompartimental sem soltura"
-    replace: "Controle de artroplastia tricompartimental, cimentada, com componentes tópicos, sem sinais de soltura / osteólise."
-    word: true
-
-  - trigger: "dadss"
-    label: "Discreta artropatia degenerativa sacroilíaca e sínfise púbica"
-    replace: Discreta artropatia degenerativa nas sacroilíacas e sínfise púbica.
-    word: true
-
-  - trigger: "deavali"
-    label: "de avaliação limitada"
-    replace: de avaliação limitada.
-    word: true
-
-  - trigger: "deest"
-    label: "de estudo prejudicado"
-    replace: de estudo prejudicado.
-    word: true
-
-  - trigger: "entedifu"
-    label: "Entesopatia difusa"
-    replace: Entesopatia difusa.
-    word: true
-
-  - trigger: "enteitc"
-    label: "Entesopatia em ísquios, trocânteres e crista ilíaca"
-    replace: "Entesopatia nos ísquios, trocânteres maiores e crista ilíaca."
-    word: true
-
-  - trigger: "falhaf"
-    label: "Falha de fusão do arco posterior"
-    replace: Falha de fusão do arco posterior
-    word: true
-
-  - trigger: "fioesterno"
-    label: "Fios metálicos de esternorrafia"
-    replace: Fios metálicos de esternorrafia.
-    word: true
-
-  - trigger: "fx"
-    label: "fratura"
-    replace: fratura
-    word: true
-
-  - trigger: "mmos"
-    label: "Materiais metálicos de osteossíntese"
-    replace: Materiais metálicos de osteossíntese fixados
-    word: true
-
-  - trigger: "mmsv"
-    label: "Materiais de suporte à vida"
-    replace: Materiais de suporte à vida.
-    word: true
-
-  - trigger: "msv"
-    label: "Materiais de suporte à vida"
-    replace: Materiais de suporte à vida.
-    word: true
-
-  - trigger: "partesmoles"
-    label: "Aumento de partes moles adjacente à lesão"
-    replace: "Aumento do volume de partes moles adjacentes ao sítio de lesão."
-    word: true
-
-  - trigger: "ppa"
-    label: "Placa e parafusos — artrodese"
-    replace: Placa e parafusos metálicos determinando artrodese da
-    word: true
-
-  - trigger: "ppos"
-    label: "Placa e parafusos — osteossíntese"
-    replace: Placa e parafusos metálicos determinando osteossíntese de
-    word: true
-
-  - trigger: "rdo"
-    label: "Redução da densidade óssea"
-    replace: Redução da densidade óssea.
-    word: true
-
-  - trigger: "reduid"
-    label: "Redução do espaço interfalangeano distal"
-    replace: Redução do espaço articular interfalangeano distal.
-    word: true
-
-  - trigger: "reduii"
-    label: "Redução articular interfalangeana com osteoartrose"
-    replace: "Redução do espaço articular interfalangeano, associada a irregularidade, osteofitose, esclerose e cistos subcorticais."
-    word: true
-
-  - trigger: "semfx"
-    label: "Ausência de fratura (exame de urgência)"
-    replace: |
-      Exame realizado em caráter de urgência.
-
-      Ausência de imagem sugestiva de fratura nas incidências realizadas.
-    word: true
-
-  - trigger: "semfx1"
-    label: "Ausência de fratura em uma incidência (urgência)"
-    replace: |
-      Exame realizado em caráter de urgência em apenas uma incidência.
-
-      Ausência de imagem sugestiva de fratura na incidência realizada.
-    word: true
-
-  - trigger: "urgen"
-    label: "Exame realizado em caráter de urgência"
-    replace: Exame realizado em caráter de urgência.
-    word: true
-
-  - trigger: "rxabd"
-    label: "Abdome normal (bloco de achados)"
-    replace: |
-      Textura e morfologia óssea preservada.
-      Visualização parcial das vísceras abdominais por interposição gasosa.
-      Psoas visíveis bilateralmente.
-      Ausência de sinais de visceromegalia.
-      Distribuição gasosa de aspecto habitual.
-      Presença de gás no reto.
-      Não há evidência de calcificações patológicas.
-    word: true
-
-  - trigger: "rxb"
-    label: "Bacia normal (bloco de achados)"
-    replace: |
-      Textura óssea preservada.
-      Morfologia óssea preservada.
-      Espaços articulares dos quadris e articulações sacroilíacas preservados.
-      Ausência de calcificações de partes moles periarticulares.
-    word: true
-
-  - trigger: "rxgeral"
-    label: "Achados ósseos normais (bloco genérico)"
-    replace: |
-      Textura óssea normal.
-      Estruturas ósseas visualizadas íntegras.
-      Espaços articulares conservados.
     word: true
