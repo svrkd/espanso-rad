@@ -941,6 +941,9 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
         except (ErroIG, ErroEntrada) as e:
             erros.append({"medida": m, "erro": str(e)})
     saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
+    bio = laudo_biometria(saida, {m: v for m, v in vals.items() if m in ("dbp", "cc", "ca", "cf", "peso")})
+    if bio:
+        saida["laudo_biometria"] = bio
     if "ila" in vals or "mbv" in vals:
         try:
             ll = laudo_liquido(sem_dias, vals.get("ila"), vals.get("mbv"), curvas)
@@ -968,6 +971,9 @@ def texto(saida: dict) -> str:
         linhas.append(f"{r['nome']}: {v} = {pct} [{r['curva']}]{al}{av}")
         if r.get("formula_peso"):
             linhas.append(f"  fórmula do peso: {r['formula_peso']}")
+    bio = saida.get("laudo_biometria")
+    if bio:
+        linhas += ["", "Análise (biometria):"] + bio
     ll = saida.get("laudo_liquido")
     if ll:
         linhas += ["", "Análise (líquido amniótico):", ll["analise"]]
@@ -1084,6 +1090,55 @@ def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | No
                      "nessa IG o corte absoluto cai dentro da faixa normal da referência.")
     return {"analise": analise, "conclusao": conclusao, "notas": notas,
             "resultados": [r for r in res.values() if r]}
+
+
+# --------------------------------------------------------------------------
+# Texto de laudo da biometria (formato definido pelo usuário, 2026-12-23).
+# --------------------------------------------------------------------------
+_FRASE_BIO = {
+    "dbp": "Diâmetro biparietal medindo {v} cm",
+    "cc": "Circunferência cefálica medindo {v} cm",
+    "ca": "Circunferência abdominal medindo {v} cm",
+    "cf": "Comprimento femoral fetal medindo {v} cm",
+}
+
+
+def _pct_num(r: dict | None) -> str | None:
+    t = _pct_texto(r)
+    return t.replace("percentil ", "", 1) if t.startswith("percentil ") else (t or None)
+
+
+def laudo_biometria(saida: dict, valores: dict | None = None) -> list[str]:
+    """Linhas da biometria a partir da saída de calcular(). Medida sem percentil
+    (IG fora da curva) sai só com o valor."""
+    por = {r["medida"]: r for r in saida["resultados"]}
+    for m, v in (valores or {}).items():
+        por.setdefault(m, {"medida": m, "valor": v, "percentil": None, "faixa_percentil": None})
+    linhas = []
+    for m in ("dbp", "cc", "ca", "cf"):
+        r = por.get(m)
+        if not r:
+            continue
+        base = _FRASE_BIO[m].format(v=_cm(r["valor"]))
+        p = _pct_num(r)
+        if p is None:
+            linhas.append(base + ".")
+        elif p[0].isdigit():
+            linhas.append(f"{base}, no percentil {p}.")
+        else:
+            linhas.append(f"{base}, {p}.")
+    r = por.get("peso")
+    if r:
+        g = f"{round(r['valor']):,}".replace(",", ".")
+        base = f"Peso fetal estimado (Hadlock): {g} gramas (variação de +/- 15%)"
+        p = _pct_num(r)
+        if p is None:
+            linhas.append(base + ".")
+        elif p[0].isdigit():
+            linhas.append(f"{base}, no percentil {p} para a idade gestacional.")
+        else:
+            linhas.append(f"{base}, {p} para a idade gestacional.")
+    return linhas
 
 
 def main(argv=None) -> int:

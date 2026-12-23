@@ -266,5 +266,24 @@ class LiquidoAmniotico(unittest.TestCase):
             p.laudo_liquido((30, 0), 50, 2.5)
 
 
+
+class TextoBiometria(unittest.TestCase):
+    def test_formato(self):
+        s = p.calcular("36s0d", {"dbp": "8,4", "cc": "31", "ca": "28,8", "cf": "6,5"})
+        self.assertEqual(s["laudo_biometria"], [
+            "Diâmetro biparietal medindo 8,4 cm, no percentil 7.",
+            "Circunferência cefálica medindo 31,0 cm, no percentil 3.",
+            "Circunferência abdominal medindo 28,8 cm, no percentil 1.",
+            "Comprimento femoral fetal medindo 6,5 cm, no percentil 3.",
+            "Peso fetal estimado (Hadlock): 2.163 gramas (variação de +/- 15%), no percentil 3 para a "
+            "idade gestacional.",
+        ])
+
+    def test_fora_da_curva_sai_sem_percentil(self):
+        s = p.calcular("41s0d", {"cc": "34"})
+        self.assertEqual(s["laudo_biometria"], ["Circunferência cefálica medindo 34,0 cm."])
+        self.assertTrue(s["erros"])
+
+
 if __name__ == "__main__":
     unittest.main()

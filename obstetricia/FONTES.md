@@ -63,6 +63,10 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 
 Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a conclusão diz só isso ("… abaixo do percentil 5 para a idade gestacional."), sem nomear oligoâmnio ou polidrâmnio. Com quantidade normal e percentil dentro da faixa, não há frase de conclusão (as máscaras não trazem uma). O percentil do texto é arredondado para a cauda (piso abaixo da mediana, teto acima), para não cair do outro lado de um corte.
 
+## Texto da biometria
+
+`laudo_biometria()` (e a CLI) escreve DBP, CC, CA, CF e peso no formato definido pelo usuário: "Diâmetro biparietal medindo _ cm, no percentil _." … "Peso fetal estimado (Hadlock): _ gramas (variação de +/- 15%), no percentil _ para a idade gestacional.". Fora da faixa de IG da curva a linha sai só com o valor.
+
 ## Referências
 
 - Arduini D, Rizzo G. J Perinat Med 1990;18(3):165-172. doi:10.1515/jpme.1990.18.3.165
