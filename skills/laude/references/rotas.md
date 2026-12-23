@@ -169,8 +169,8 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | US | Tórax | TÓRAX | `us__torax` | 28 | 1 |
 | US | Crânio / Encéfalo / SNC | CRÂNIO / TRANSFONTANELA (NEONATAL) | `us__cranio-transfontanela-neonatal` | 25 | 1 |
 | US | Membros inferiores | QUADRIL INFANTIL (MÉTODO DE GRAF) | `us__quadril-infantil-metodo-de-graf` | 20 | 3 |
-| US | Vascular | VASCULAR — DUPLEX SCAN VENOSO DE MEMBROS | `us__vascular-duplex-scan-venoso-de-membros` | 6 | 6 |
-| US | Vascular | VASCULAR — MAPEAMENTO VENOSO DE MEMBROS INFERIORES | `us__vascular-duplex-scan-venoso-de-membros` | 46 | 0 |
+| US | Vascular | VASCULAR — DOPPLER VENOSO DE MEMBROS | `us__vascular-doppler-venoso-de-membros` | 6 | 6 |
+| US | Vascular | VASCULAR — MAPEAMENTO VENOSO DE MEMBROS INFERIORES | `us__vascular-doppler-venoso-de-membros` | 46 | 0 |
 | US | Vascular | VASCULAR — DOPPLER ARTERIAL DE MEMBROS SUPERIORES E INFERIORES | `us__vascular-doppler-arterial-de-membros-superiores-e-inferiores` | 42 | 1 |
 | US | Vascular | VASCULAR — DOPPLER DE ARTÉRIAS CERVICAIS (CARÓTIDAS E VERTEBRAIS) | `us__vascular-doppler-de-arterias-cervicais-carotidas-e-vertebrais__1` a `__2` | 81 | 1 |
 | US | Vascular | VASCULAR — DOPPLER DO ABDOME SUPERIOR (PORTAL, HEPÁTICO, ESPLÊNICO, MESENTÉRICO) | `us__vascular-doppler-do-abdome-superior-portal-hepatico-esplenico-mesenterico` | 47 | 0 |

@@ -68,7 +68,7 @@ matches:
   # VASCULAR
   #   dabd   = Doppler do abdome superior (porta, veias hepáticas, esplênica, mesentéricas, renal esquerda)
   #   carot = carótidas   vert = vertebral   ds = roubo subclávio   aorta = aorta abdominal
-  #   tvp/tvppaulo = TVP/duplex venoso MI
+  #   tvp/tvppaulo = TVP/Doppler venoso MI
   #   art = Doppler arterial de membros (MMSS/MMII), inclui art20 estenose ilíaca
   #         e art21 desfiladeiro torácico; ordem por frequência
   #   mapa = mapeamento venoso de MMII (mapaN achado · mapaNc conclusão)
@@ -2315,7 +2315,7 @@ matches:
       ULTRASSONOGRAFIA OBSTÉTRICA COM DOPPLER
 
       Técnica:
-      Exame realizado com transdutor convexo multifrequencial, por via transabdominal, em tempo real, com modo B, Doppler colorido e Doppler triplex.
+      Exame realizado com transdutor convexo multifrequencial, por via transabdominal, em tempo real, com modo B, Doppler colorido e espectral.
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
@@ -2367,7 +2367,7 @@ matches:
       ULTRASSONOGRAFIA OBSTÉTRICA COM DOPPLER
 
       Técnica:
-      Exame realizado com transdutor convexo multifrequencial, por via transabdominal, em tempo real, com modo B, Doppler colorido e Doppler triplex.
+      Exame realizado com transdutor convexo multifrequencial, por via transabdominal, em tempo real, com modo B, Doppler colorido e espectral.
 
       Análise:
       Feto único, em situação longitudinal, com apresentação _ e dorso à _ da linha média.
@@ -9827,13 +9827,13 @@ matches:
     word: true
 
   # ==============================================================================
-  # VASCULAR — DUPLEX SCAN VENOSO DE MEMBROS
+  # VASCULAR — DOPPLER VENOSO DE MEMBROS
   # ==============================================================================
 
   - trigger: "usvenosod"
-    label: Duplex venoso MID — normal
+    label: Doppler venoso MID — normal
     replace: |-
-      DUPLEX SCAN VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR DIREITO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR DIREITO
 
       Técnica:
       Realizada avaliação do sistema venoso superficial e profundo do membro inferior direito, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral.
@@ -9842,13 +9842,13 @@ matches:
       Veias compressíveis em toda sua extensão, sem trombos.
 
       Conclusão:
-      Duplex Scan venoso superficial e profundo do membro inferior direito dentro dos padrões da normalidade.
+      Estudo Doppler venoso superficial e profundo do membro inferior direito dentro dos padrões da normalidade.
     word: true
 
   - trigger: "usvenosoe"
-    label: Duplex venoso MIE — normal
+    label: Doppler venoso MIE — normal
     replace: |-
-      DUPLEX SCAN VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR ESQUERDO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR ESQUERDO
 
       Técnica:
       Realizada avaliação do sistema venoso superficial e profundo do membro inferior esquerdo, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral.
@@ -9857,13 +9857,13 @@ matches:
       Veias compressíveis em toda sua extensão, sem trombos.
 
       Conclusão:
-      Duplex Scan venoso superficial e profundo do membro inferior esquerdo dentro dos padrões da normalidade.
+      Estudo Doppler venoso superficial e profundo do membro inferior esquerdo dentro dos padrões da normalidade.
     word: true
 
   - trigger: "ustvpmid"
-    label: Duplex venoso MID completo — normal
+    label: Doppler venoso MID completo — normal
     replace: |-
-      DUPLEX SCAN VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR DIREITO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR DIREITO
 
       Técnica:
       Realizada avaliação do sistema venoso profundo e superficial do membro inferior direito, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
@@ -9873,13 +9873,13 @@ matches:
       Veias safenas magna e parva se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
-      Duplex Scan venoso superficial e profundo do membro inferior direito dentro dos padrões da normalidade.
+      Estudo Doppler venoso superficial e profundo do membro inferior direito dentro dos padrões da normalidade.
     word: true
 
   - trigger: "ustvpmie"
-    label: Duplex venoso MIE completo — normal
+    label: Doppler venoso MIE completo — normal
     replace: |-
-      DUPLEX SCAN VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR ESQUERDO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO SUPERFICIAL E PROFUNDO DO MEMBRO INFERIOR ESQUERDO
 
       Técnica:
       Realizada avaliação do sistema venoso profundo e superficial do membro inferior esquerdo, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
@@ -9889,13 +9889,13 @@ matches:
       Veias safenas magna e parva se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
-      Duplex Scan venoso superficial e profundo do membro inferior esquerdo dentro dos padrões da normalidade.
+      Estudo Doppler venoso superficial e profundo do membro inferior esquerdo dentro dos padrões da normalidade.
     word: true
 
   - trigger: "ustvpmsd"
-    label: Duplex venoso MSD — normal
+    label: Doppler venoso MSD — normal
     replace: |-
-      DUPLEX SCAN VENOSO DO MEMBRO SUPERIOR DIREITO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO DO MEMBRO SUPERIOR DIREITO
 
       Técnica:
       Realizada avaliação do sistema venoso profundo e superficial do membro superior direito, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
@@ -9905,13 +9905,13 @@ matches:
       Veias cefálica e basílica se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
-      Duplex Scan venoso do membro superior direito dentro dos padrões da normalidade.
+      Estudo Doppler venoso do membro superior direito dentro dos padrões da normalidade.
     word: true
 
   - trigger: "ustvpmse"
-    label: Duplex venoso MSE — normal
+    label: Doppler venoso MSE — normal
     replace: |-
-      DUPLEX SCAN VENOSO DO MEMBRO SUPERIOR ESQUERDO
+      ULTRASSONOGRAFIA COM DOPPLER VENOSO DO MEMBRO SUPERIOR ESQUERDO
 
       Técnica:
       Realizada avaliação do sistema venoso profundo e superficial do membro superior esquerdo, com transdutor linear multifrequencial, através do modo B, Doppler colorido e espectral, associado a manobras dinâmicas.
@@ -9921,7 +9921,7 @@ matches:
       Veias cefálica e basílica se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
 
       Conclusão:
-      Duplex Scan venoso do membro superior esquerdo dentro dos padrões da normalidade.
+      Estudo Doppler venoso do membro superior esquerdo dentro dos padrões da normalidade.
     word: true
 
   - trigger: "tvp1"
@@ -9935,7 +9935,7 @@ matches:
     word: true
 
   - trigger: "tvppaulo"
-    label: "Duplex venoso MI: veias pérvias, bloco descritivo"
+    label: "Doppler venoso MI: veias pérvias, bloco descritivo"
     replace: |-
       Foram avaliadas as veias femoral comum, femoral, femoral profunda, poplítea, tibiais anteriores e posteriores e fibulares que se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
       As veias safenas magna e parva se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.

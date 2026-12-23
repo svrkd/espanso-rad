@@ -1753,19 +1753,19 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | grafformula | Quadril infantil (Graf) — fórmula geral (fill-in) |
 | graflimit | Quadril infantil — limitação técnica (ossificação da epífise) |
 
-## Vascular — Duplex Scan Venoso De Membros
+## Vascular — Doppler Venoso De Membros
 
 | Trigger | Label |
 |---|---|
-| usvenosod | Duplex venoso MID — normal |
-| usvenosoe | Duplex venoso MIE — normal |
-| ustvpmid | Duplex venoso MID completo — normal |
-| ustvpmie | Duplex venoso MIE completo — normal |
-| ustvpmsd | Duplex venoso MSD — normal |
-| ustvpmse | Duplex venoso MSE — normal |
+| usvenosod | Doppler venoso MID — normal |
+| usvenosoe | Doppler venoso MIE — normal |
+| ustvpmid | Doppler venoso MID completo — normal |
+| ustvpmie | Doppler venoso MIE completo — normal |
+| ustvpmsd | Doppler venoso MSD — normal |
+| ustvpmse | Doppler venoso MSE — normal |
 | tvp1 | TVP (trombo agudo): Sinais de trombose venosa de origem recente (achado descritivo) |
 | ustvpc | TVP: trombose venosa profunda (conclusão genérica) |
-| tvppaulo | Duplex venoso MI: veias pérvias, bloco descritivo |
+| tvppaulo | Doppler venoso MI: veias pérvias, bloco descritivo |
 | tvp1c | TVP (trombo agudo): Sinais de trombose venosa de origem recente |
 | tvp2 | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica (achado descritivo) |
 | tvp2c | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica |
