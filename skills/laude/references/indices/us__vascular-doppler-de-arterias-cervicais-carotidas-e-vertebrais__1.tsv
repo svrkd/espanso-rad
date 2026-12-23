@@ -6,7 +6,7 @@ carot2c	Artéria carótida: Ateromatose carotídea à _, sem repercussão hemodi
 carot3	Artéria carótida: Placa com características de maior risco embólico à _ (achado descritivo)	achado	carot3c	3	sim	
 carot3c	Artéria carótida: Placa com características de maior risco embólico à _	conclusão	carot3	1	não	
 carot4	Artéria carótida: Estenose inferior a 50% da carótida interna à _ (achado descritivo)	achado	carot4c	3	sim	
-carot4c	Artéria carótida: Estenose inferior a 50%, sem repercussão hemodinâmica, em bifurcação carotídea à _	conclusão	carot4	1	não	
+carot4c	Carótida: estenose inferior a 50% na bifurcação (conclusão)	conclusão	carot4	1	não	
 carot5	Artéria carótida: Estenose entre 50 e 69% da carótida interna à _ (achado descritivo; decis 50–59/60–69%)	achado	carot5c	4	sim	
 carot5c	Artéria carótida: Estenose entre 50 e 69% da carótida interna à _	conclusão	carot5	1	não	
 carot6	Artéria carótida: Estenose entre 70 e 89% da carótida interna à _ (achado descritivo; decis 70–79/80–89%)	achado	carot6c	4	sim	
@@ -23,10 +23,10 @@ carot10	Artéria carótida: Estenose intrastent do stent carotídeo à _ (achado
 carot10c	Artéria carótida: Estenose intrastent do stent carotídeo à _	conclusão	carot10	1	não	
 carot11	Artéria carótida: Stent carotídeo à _ pérvio, sem estenose intrastent (achado descritivo)	achado	carot11c	1	não	
 carot11c	Artéria carótida: Stent carotídeo à _ pérvio, sem estenose intrastent	conclusão	carot11	1	não	
-carot12	Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _ (achado descritivo)	achado	carot12c	4	sim	
-carot12c	Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _	conclusão	carot12	1	não	
-carot13	Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica (achado descritivo)	achado	carot13c	1	não	
-carot13c	Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica	conclusão	carot13	1	não	
+carot12	Carótida: estenose superior a 90% na bifurcação (achado descritivo)	achado	carot12c	4	sim	
+carot12c	Carótida: estenose superior a 90% na bifurcação (conclusão)	conclusão	carot12	1	não	
+carot13	Carótida interna: acotovelamento sem repercussão hemodinâmica (achado descritivo)	achado	carot13c	1	não	
+carot13c	Carótida interna: acotovelamento sem repercussão hemodinâmica (conclusão)	conclusão	carot13	1	não	
 carot14	Artéria carótida: Bifurcação carotídea alta à _ limitando a avaliação da carótida interna (achado descritivo)	achado	carot14c	1	não	
 carot14c	Artéria carótida: Bifurcação carotídea alta à _ limitando a avaliação da carótida interna	conclusão	carot14	1	não	
 carot15	Artéria carótida: Extensas calcificações parietais impossibilitando graduar a estenose (achado descritivo)	achado	carot15c	0	não	
@@ -56,11 +56,11 @@ carot30c	Artéria carótida: Estenose proximal à carótida comum à _ (origem/t
 carot31	Artéria carótida: Displasia fibromuscular da carótida interna à _ (achado descritivo)	achado	carot31c	1	sim	
 carot31c	Artéria carótida: Displasia fibromuscular da carótida interna à _	conclusão	carot31	1	não	
 vert1	Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _ (achado descritivo) — diâmetro ≤ 0,2 cm em V2, índice de resistência > 0,75, vertebral contralateral > 0,4 cm	achado	vert1c	4	não	
-vert1c	Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _	conclusão	vert1	1	não	
+vert1c	Vertebral: hipoplasia (conclusão)	conclusão	vert1	1	não	
 vert2	Artéria vertebral: Fluxo retrógrado na artéria vertebral à _, roubo da subclávia completo (achado descritivo)	achado	vert2c	1	não	
 vert2c	Artéria vertebral: Fluxo retrógrado na artéria vertebral à _, roubo da subclávia completo	conclusão	vert2	1	não	
 vert3	Artéria vertebral: Oclusão da artéria vertebral à _, sem reabitação distal (achado descritivo)	achado	vert3c	1	não	
-vert3c	Artéria vertebral: Achados compatíveis com oclusão da artéria vertebral à _	conclusão	vert3	1	não	
+vert3c	Vertebral: oclusão (conclusão)	conclusão	vert3	1	não	
 vert4	Artéria vertebral: Artérias vertebrais normais, com fluxo anterógrado conservado	achado		0	não	
 vert5	Artéria vertebral: estenose na origem (achado descritivo) — velocidade máxima: < 50% ≥ 85 cm/s; 50–69% ≥ 140 cm/s; 70–99% ≥ 210 cm/s (DIC/CBR/SBACV 2023, Tabela 6; válida só para V0–V1)	achado	vert5c	3	não	
 vert5c	Artéria vertebral: estenose na origem (conclusão)	conclusão	vert5	2	não	
@@ -75,3 +75,5 @@ ds1c	Artéria subclávia: Roubo da subclávia tipo 3 (completo) à _	conclusão	
 ds2	Artéria subclávia: Roubo da subclávia tipo 1 (latente) à _, pico mesossistólico superior à VDF (achado descritivo)	achado	ds2c	1	não	
 ds2c	Artéria subclávia: Roubo da subclávia tipo 1 (latente) à _, pico mesossistólico superior à VDF	conclusão	ds2	1	não	
 ds3	Artéria subclávia: Roubo da subclávia tipo 1 (latente) à _, pico mesossistólico igual à VDF (achado descritivo)	achado	ds3c	1	não	
+ds3c	Artéria subclávia: Roubo da subclávia tipo 1 (latente) à _, pico mesossistólico igual à VDF	conclusão	ds3	1	não	
+ds4	Artéria subclávia: Roubo da subclávia tipo 1 (latente) à _, pico mesossistólico inferior à VDF (achado descritivo)	achado	ds4c	2	não	

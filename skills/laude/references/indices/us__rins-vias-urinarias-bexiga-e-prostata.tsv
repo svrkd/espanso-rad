@@ -1,11 +1,11 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-bx1	Bexiga: Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo...	achado		0	não	
+bx1	Bexiga: pouca repleção, avaliação limitada	achado		0	não	
 bx2	Bexiga: Sinais de bexiga de esforço (achado descritivo)	achado	bx2c	2	não	
 bx2c	Bexiga: Sinais de bexiga de esforço	conclusão	bx2	0	não	
 bx3	Bexiga: Neobexiga de aspecto habitual (achado descritivo)	achado	bx3c	0	não	
 bx3c	Bexiga: Neobexiga de aspecto habitual	conclusão	bx3	0	não	
-bx4	Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga (achado descritivo)	achado	bx4c	2	não	
-bx4c	Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga	conclusão	bx4	0	sim	
+bx4	Bexiga: material ecogênico imóvel e sem fluxo (achado descritivo)	achado	bx4c	2	não	
+bx4c	Bexiga: material ecogênico imóvel e sem fluxo (conclusão)	conclusão	bx4	0	sim	
 bx5	Bexiga: Massa com fluxo intravesical (achado descritivo)	achado	bx5c	2	não	
 bx5c	Bexiga: Massa com fluxo intravesical	conclusão	bx5	0	não	
 bx6	Bexiga: Conteúdo ecogênico intravesical de provável natureza hemática (achado descritivo)	achado	bx6c	0	não	
@@ -19,12 +19,12 @@ rv3c	Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente	con
 rv3p	Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — cálculos no mesmo grupamento, medindo até	achado	rv3pc	1	sim	
 rv3pc	Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente — cálculos no mesmo grupamento (conclusão)	conclusão	rv3p	1	não	
 rv4	Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — múltiplos cálculos	achado	rv4c	2	sim	
-usfocos	Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo)	achado	usfocosc	0	não	
-usfocosc	Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou...	conclusão	usfocos	0	não	
-rv16	Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo)	achado	rv16c	0	não	
-rv16c	Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou...	conclusão	rv16	0	não	
-usjuv1	Ureter (JUV direita): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção...	achado		1	não	
-usjuv2	Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção...	achado		1	não	
+usfocos	Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo)	achado	usfocosc	0	não	
+usfocosc	Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão)	conclusão	usfocos	0	não	
+rv16	Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo)	achado	rv16c	0	não	
+rv16c	Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão)	conclusão	rv16	0	não	
+usjuv1	Ureter: cálculo na JUV direita	achado		1	não	
+usjuv2	Ureter: cálculo na JUV esquerda	achado		1	não	
 rvjuv	Ureter: Cálculo na junção ureterovesical direita/ esquerda (achado descritivo) — sem qualificar obstrução	achado	rvjuvc	1	sim	
 rvjuvc	Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão)	conclusão	rvjuv	0	sim	
 fhptsap	Foco hiperrefringente produtor de tênue sombra acústica	achado		0	não	
@@ -32,16 +32,16 @@ fshspstsap	Focos hiperrefringentes produtores de tênue sombra acústica	achado	
 foca	Cálculo ou interface vascular	achado		0	não	
 focas	Microcálculos ou interface vascular — rim esquerdo	achado		1	não	
 focoss	Microcálculos ou interface vascular — ambos os rins	achado		1	não	
-prostn	Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com...	achado		1	não	
+prostn	Próstata: nota de aumento com impressão vesical	achado		1	não	
 rv1	Rim: Sinais de nefropatia parenquimatosa crônica (achado descritivo)	achado	rv1c	0	não	
 rv1c	Rim: Sinais de nefropatia parenquimatosa crônica	conclusão	rv1	0	não	
-rv2	Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas (achado descritivo)	achado	rv2c	0	não	
-rv2c	Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas	conclusão	rv2	0	não	
+rv2	Rim: nefropatia com dimensões preservadas (achado descritivo)	achado	rv2c	0	não	
+rv2c	Rim: nefropatia com dimensões preservadas (conclusão)	conclusão	rv2	0	não	
 rv4c	Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente	conclusão	rv4	1	não	
 rv5	Rim: Leve/ Moderada/ Acentuada dilatação do sistema coletor à direita/ esquerda (achado descritivo)	achado	rv5c	0	sim	
 rv5c	Rim: Leve/ Moderada/ Acentuada dilatação do sistema coletor à direita/ esquerda	conclusão	rv5	1	sim	
-rv6	Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _ (achado descritivo)	achado	rv6c	2	sim	
-rv6c	Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _	conclusão	rv6	1	sim	
+rv6	Rim: cálculo ureteral obstrutivo (achado descritivo)	achado	rv6c	2	sim	
+rv6c	Rim: cálculo ureteral obstrutivo (conclusão)	conclusão	rv6	1	sim	
 rv7	Rim: Cisto renal cortical simples à direita/ esquerda (achado descritivo)	achado	rv7c	1	sim	
 rv7c	Rim: Cisto renal cortical simples à direita/ esquerda	conclusão	rv7	1	não	
 rv8	Rim: Cistos renais corticais simples à direita/ esquerda/ bilaterais (achado descritivo)	achado	rv8c	1	sim	
@@ -58,8 +58,8 @@ rv13	Rim: Sinais de nefrocalcinose medular à direita/ esquerda/ bilateralmente 
 rv13c	Rim: Sinais de nefrocalcinose medular à direita/ esquerda/ bilateralmente	conclusão	rv13	1	não	
 rv14	Rim: Nódulo renal à direita/ esquerda (achado descritivo)	achado	rv14c	0	sim	
 rv14c	Rim: Nódulo renal à direita/ esquerda	conclusão	rv14	1	sim	
-rv15	Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda (achado descritivo)	achado	rv15c	1	não	
-rv15c	Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda	conclusão	rv15	1	não	
+rv15	Rim: acentuada dilatação pielocalicinal (achado descritivo)	achado	rv15c	1	não	
+rv15c	Rim: acentuada dilatação pielocalicinal (conclusão)	conclusão	rv15	1	não	
 rvutd	Rim (pediatria): dilatação do trato urinário, classificação UTD (achado descritivo) — P1: pelve ≥ 1,0 e < 1,5 cm ou dilatação calicinal central; P2: pelve ≥ 1,5 cm, dilatação calicinal periférica ou ureter dilatado; P3: alteração do parênquima ou da bexiga	achado	rvutdc	2	sim	
 rvutdc	Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão)	conclusão	rvutd	2	não	
 enxertoir	Enxerto renal: índice de resistência elevado (achado descritivo)	achado	enxertoirc	1	não	

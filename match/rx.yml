@@ -57,6 +57,10 @@ matches:
     replace: |
       SELA TÚRCICA
 
+      Técnica:
+      Realizada radiografia em aparelho digital.
+
+      Análise:
       Clinoides anterior, posterior, dorso selar e assoalho da sela túrcica de morfologia normal.
       Ausência de imagens radiológicas sugestivas de calcificações patológicas.
 
@@ -1178,6 +1182,9 @@ matches:
     replace: |
       ESÔFAGO - ESTÔMAGO E DUODENO
 
+      Técnica:
+      Realizadas radiografias após a administração oral de meio de contraste.
+
       Análise:
       Esôfago com forma, contornos e calibre normais, esvaziando-se em tempos fisiológicos.
 
@@ -1196,6 +1203,9 @@ matches:
     replace: |
       ENEMA OPACO
 
+      Técnica:
+      Realizada radiografia simples, seguida de radiografias após a administração retal de duplo meio de contraste.
+
       Análise:
       A radiografia simples realizada previamente não evidencia alterações dignas de nota.
       O trânsito retrógrado se processou sem obstáculos, determinando opacificação com duplo meio de contraste de todo o intestino grosso.
@@ -1203,20 +1213,32 @@ matches:
 
       Conclusão:
       Enema opaco dentro dos padrões normais.
+    word: true
 
-
+  - trigger: "enemaopaco2"
+    label: "Enema opaco — normal, clister com duplo contraste"
+    replace: |
       RADIOGRAFIA CLISTER OPACO COM DUPLO CONTRASTE
 
-      Após introdução do meio de contraste baritado diluído e insuflação com ar através de sonda retal, observou-se:
+      Técnica:
+      Realizadas radiografias após introdução do meio de contraste baritado diluído e insuflação com ar através de sonda retal.
+
+      Análise:
       Livre progressão do meio de contraste através dos diversos segmentos cólicos sem obstáculos orgânicos ou funcionais.
       Cólons apresentando calibre, contornos, haustrações e mucosa normais.
       Refluxo do meio de contraste para o íleo terminal de aspecto normal.
+
+      Conclusão:
+      Enema opaco dentro dos padrões normais.
     word: true
 
   - trigger: "histero"
     label: "Histerossalpingograma — template normal"
     replace: |
       HISTEROSSALPINGOGRAMA
+
+      Técnica:
+      Realizada radiografia simples, seguida de radiografias após a administração intrauterina de meio de contraste.
 
       Análise:
       A radiografia simples não mostra alterações significativas.
@@ -1233,6 +1255,9 @@ matches:
     replace: |
       TRÂNSITO INTESTINAL
 
+      Técnica:
+      Realizada radiografia simples, seguida de radiografias após a administração oral de meio de contraste.
+
       Análise:
       A radiografia simples realizada previamente não evidencia alterações radiológicas dignas de nota.
       O trânsito delgado mostra as alças jejunais e ileais com morfologia, topografia, calibre e relevo mucoso conservados.
@@ -1247,6 +1272,9 @@ matches:
     label: "Uretrocistografia — normal"
     replace: |
       URETROCISTOGRAFIA
+
+      Técnica:
+      Realizada radiografia simples, seguida de radiografias após a administração uretral de meio de contraste.
 
       Análise:
       A radiografia simples realizada previamente não evidencia alterações radiológicas dignas de nota.
@@ -1263,6 +1291,9 @@ matches:
     label: "Urografia excretora — normal"
     replace: |
       UROGRAFIA EXCRETORA
+
+      Técnica:
+      Realizada radiografia simples, seguida de radiografias após a administração intravenosa de meio de contraste.
 
       Análise:
       A radiografia simples realizada previamente não evidencia alterações radiológicas dignas de nota.
@@ -1442,6 +1473,9 @@ matches:
     label: "Idade óssea — mãos e punhos (template)"
     replace: |
       MÃOS E PUNHOS PARA IDADE ÓSSEA
+
+      Técnica:
+      Realizada radiografia em aparelho digital.
 
       Análise:
       Textura óssea normal.

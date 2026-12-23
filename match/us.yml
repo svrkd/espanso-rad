@@ -229,12 +229,12 @@ matches:
     word: true
 
   - trigger: "ca1"
-    label: "Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (achado descritivo)"
+    label: "Vias biliares: dilatação sem fator obstrutivo caracterizado (achado descritivo)"
     replace: "Dilatação das vias biliares intra-hepáticas, bem como das porções proximais do colédoco, configurando o \"sinal do duplo cano\" (calibre do colédoco de _ cm; normal menor que 0,6 cm). Não foi possível caracterizar o fator obstrutivo."
     word: true
 
   - trigger: "ca1c"
-    label: "Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (conclusão)"
+    label: "Vias biliares: dilatação sem fator obstrutivo caracterizado (conclusão)"
     replace: Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos. Sugere-se prosseguir a investigação diagnóstica com ressonância magnética de abdome.
     word: true
 
@@ -261,12 +261,12 @@ matches:
     word: true
 
   - trigger: "ca4"
-    label: "Vias biliares/colédoco: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia (achado descritivo)"
+    label: "Vias biliares: aerobilia (achado descritivo)"
     replace: Vias biliares intra-hepáticas sem dilatações, destacando-se focos ecogênicos lineares no seu interior que promovem artefatos de sombra suja posterior.
     word: true
 
   - trigger: "ca4c"
-    label: "Vias biliares/colédoco: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia"
+    label: "Vias biliares: aerobilia (conclusão)"
     replace: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia.
     word: true
 
@@ -281,14 +281,14 @@ matches:
     word: true
 
   - trigger: "ca6"
-    label: "Vias biliares/colédoco: Dilatação focal do colédoco, compatível com cisto de colédoco (achado descritivo)"
+    label: "Vias biliares: cisto de colédoco (achado descritivo)"
     replace: |-
       Vias biliares intra-hepáticas sem dilatações.
       Dilatação focal do colédoco, com calibre de até _ cm.
     word: true
 
   - trigger: "ca6c"
-    label: "Vias biliares/colédoco: Dilatação focal do colédoco, compatível com cisto de colédoco"
+    label: "Vias biliares: cisto de colédoco (conclusão)"
     replace: Dilatação focal do colédoco, compatível com cisto de colédoco.
     word: true
 
@@ -553,7 +553,7 @@ matches:
     word: true
 
   - trigger: "vb9"
-    label: "Vesícula biliar: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente..."
+    label: "Vesícula biliar: paredes espessadas por ascite"
     replace: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente relacionado à ascite do paciente), sem imagem compatível com cálculos.
     word: true
 
@@ -798,7 +798,7 @@ matches:
     word: true
 
   - trigger: "bx1"
-    label: "Bexiga: Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo..."
+    label: "Bexiga: pouca repleção, avaliação limitada"
     replace: Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo anecoico.
     word: true
 
@@ -823,12 +823,12 @@ matches:
     word: true
 
   - trigger: "bx4"
-    label: "Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga (achado descritivo)"
+    label: "Bexiga: material ecogênico imóvel e sem fluxo (achado descritivo)"
     replace: Bexiga com boa repleção, apresentando área ecogênica junto à sua parede _, sem fluxo vascular ao estudo Doppler colorido, imóvel às mudanças de decúbito, medindo _ cm. Restante de suas paredes finas. Associam-se ecos em suspensão.
     word: true
 
   - trigger: "bx4c"
-    label: "Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga"
+    label: "Bexiga: material ecogênico imóvel e sem fluxo (conclusão)"
     replace: Material ecogênico imóvel e sem fluxo no interior da bexiga. No diferencial inclui-se processo primário/material hemático aderido à parede vesical.
     word: true
 
@@ -901,32 +901,32 @@ matches:
     word: true
 
   - trigger: "usfocos"
-    label: "Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo)"
+    label: "Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo)"
     replace: Focos hiper-refringentes menores que 0,4 cm em ambos os rins, podendo corresponder a microcálculos ou interface vascular.
     word: true
 
   - trigger: "usfocosc"
-    label: "Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou..."
+    label: "Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão)"
     replace: Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou interface vascular.
     word: true
 
   - trigger: "rv16"
-    label: "Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo)"
+    label: "Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo)"
     replace: Focos hiper-refringentes menores que 0,4 cm em ambos os rins, podendo corresponder a microcálculos ou interface vascular.
     word: true
 
   - trigger: "rv16c"
-    label: "Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou..."
+    label: "Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão)"
     replace: Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou interface vascular.
     word: true
 
   - trigger: "usjuv1"
-    label: "Ureter (JUV direita): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção..."
+    label: "Ureter: cálculo na JUV direita"
     replace: Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção ureterovesical à direita, medindo até _ cm.
     word: true
 
   - trigger: "usjuv2"
-    label: "Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção..."
+    label: "Ureter: cálculo na JUV esquerda"
     replace: Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção ureterovesical à esquerda, medindo até _ cm.
     word: true
 
@@ -966,7 +966,7 @@ matches:
     word: true
 
   - trigger: "prostn"
-    label: "Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com..."
+    label: "Próstata: nota de aumento com impressão vesical"
     replace: "NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com impressão no assoalho vesical."
     word: true
 
@@ -983,14 +983,14 @@ matches:
     word: true
 
   - trigger: "rv2"
-    label: "Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas (achado descritivo)"
+    label: "Rim: nefropatia com dimensões preservadas (achado descritivo)"
     replace: |-
       Rim tópico, com dimensões preservadas e contornos regulares.
       Parênquima renal afilado e hiperecogênico.
     word: true
 
   - trigger: "rv2c"
-    label: "Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas"
+    label: "Rim: nefropatia com dimensões preservadas (conclusão)"
     replace: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas.
     word: true
 
@@ -1010,12 +1010,12 @@ matches:
     word: true
 
   - trigger: "rv6"
-    label: "Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _ (achado descritivo)"
+    label: "Rim: cálculo ureteral obstrutivo (achado descritivo)"
     replace: Imagem ecogênica formadora de sombra acústica posterior, compatível com cálculo promovendo leve/ moderada/ acentuada dilatação a montante, localizado no segmento proximal/ médio/ distal do ureter _, distando _ cm da junção ureteropiélica (JUP)/ junção ureterovesical (JUV).
     word: true
 
   - trigger: "rv6c"
-    label: "Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _"
+    label: "Rim: cálculo ureteral obstrutivo (conclusão)"
     replace: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _.
     word: true
 
@@ -1106,12 +1106,12 @@ matches:
     word: true
 
   - trigger: "rv15"
-    label: "Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda (achado descritivo)"
+    label: "Rim: acentuada dilatação pielocalicinal (achado descritivo)"
     replace: Volumosa formação cística intercomunicante na topografia do rim _, com septos de permeio. Parênquima renal não caracterizado.
     word: true
 
   - trigger: "rv15c"
-    label: "Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda"
+    label: "Rim: acentuada dilatação pielocalicinal (conclusão)"
     replace: Considerar a hipótese de acentuada dilatação pielocalicinal à _.
     word: true
 
@@ -1380,12 +1380,12 @@ matches:
     word: true
 
   - trigger: "diu2"
-    label: "DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... (achado descritivo)"
+    label: "DIU: deslocado para o canal endocervical (achado descritivo)"
     replace: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
     word: true
 
   - trigger: "diu2c"
-    label: "DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o..."
+    label: "DIU: deslocado para o canal endocervical (conclusão)"
     replace: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o orifício interno do colo em direção ao canal endocervical.
     word: true
 
@@ -1848,62 +1848,62 @@ matches:
     word: true
 
   - trigger: "ov7"
-    label: "Ovário: Cisto de conteúdo espesso no ovário, mais comumente associado a endometrioma (achado descritivo)"
+    label: "Ovário: cisto espesso, provável endometrioma (achado descritivo)"
     replace: imagem cística de paredes finas e regulares, com conteúdo hipoecogênico homogêneo, sem fluxo vascular interno.
     word: true
 
   - trigger: "ov7c"
-    label: "Ovário: Cisto de conteúdo espesso no ovário, mais comumente associado a endometrioma"
+    label: "Ovário: cisto espesso, provável endometrioma (conclusão)"
     replace: Cisto de conteúdo espesso no ovário, mais comumente associado a endometrioma.
     word: true
 
   - trigger: "ov8"
-    label: "Ovário: Cisto ovariano com as características acima descritas, mais comumente associado a cisto... (achado descritivo)"
+    label: "Ovário: provável cisto hemorrágico (achado descritivo)"
     replace: imagem cística de paredes finas e regulares, com finos septos de permeio e conteúdo espesso heterogêneo, sem fluxo vascular interno.
     word: true
 
   - trigger: "ov8c"
-    label: "Ovário: Cisto ovariano com as características acima descritas, mais comumente associado a cisto..."
+    label: "Ovário: provável cisto hemorrágico (conclusão)"
     replace: Cisto ovariano com as características acima descritas, mais comumente associado a cisto hemorrágico.
     word: true
 
   - trigger: "bicorno"
-    label: "Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) (achado descritivo)"
+    label: "Útero: alteração mülleriana, provável septado ou bicorno (achado descritivo)"
     replace: Divisão do eco endometrial na porção fúndica do útero, achado comumente relacionado a alteração mülleriana (provável útero septado ou bicorno).
     word: true
 
   - trigger: "bicornoc"
-    label: "Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno)"
+    label: "Útero: alteração mülleriana, provável septado ou bicorno (conclusão)"
     replace: Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno). Sugere-se, a critério clínico, complementação com ressonância magnética.
     word: true
 
   - trigger: "ut7"
-    label: "Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) (achado descritivo)"
+    label: "Útero: alteração mülleriana, provável septado ou bicorno (achado descritivo)"
     replace: Divisão do eco endometrial na porção fúndica do útero, achado comumente relacionado a alteração mülleriana (provável útero septado ou bicorno).
     word: true
 
   - trigger: "ut7c"
-    label: "Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno)"
+    label: "Útero: alteração mülleriana, provável septado ou bicorno (conclusão)"
     replace: Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno). Sugere-se, a critério clínico, complementação com ressonância magnética.
     word: true
 
   - trigger: "utbicorno"
-    label: "Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo)"
+    label: "Útero: eco endometrial bipartido (achado descritivo)"
     replace: Eco endometrial apresentando-se aparentemente bipartido em suas porções corporais/fúndicas, com septação entre elas de ecogenicidade semelhante ao miométrio adjacente.
     word: true
 
   - trigger: "utbicornoc"
-    label: "Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração..."
+    label: "Útero: eco endometrial bipartido (conclusão)"
     replace: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração mülleriana.
     word: true
 
   - trigger: "ut8"
-    label: "Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo)"
+    label: "Útero: eco endometrial bipartido (achado descritivo)"
     replace: Eco endometrial apresentando-se aparentemente bipartido em suas porções corporais/fúndicas, com septação entre elas de ecogenicidade semelhante ao miométrio adjacente.
     word: true
 
   - trigger: "ut8c"
-    label: "Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração..."
+    label: "Útero: eco endometrial bipartido (conclusão)"
     replace: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração mülleriana.
     word: true
 
@@ -1918,7 +1918,7 @@ matches:
     word: true
 
   - trigger: "ovbnao"
-    label: "Ovário não caracterizado: Ovários não caracterizados no presente estudo (os ovários podem não ser caracterizados em..."
+    label: "Ovários não caracterizados, com explicação"
     replace: Ovários não caracterizados no presente estudo (os ovários podem não ser caracterizados em um exame ultrassonográfico isolado, por condições próprias do indivíduo, como interposição gasosa intestinal nas regiões anexiais, modificações próprias do período climatérico ou status pós-cirúrgico).
     word: true
 
@@ -1983,22 +1983,22 @@ matches:
     word: true
 
   - trigger: "istmocele1"
-    label: "Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de..."
+    label: "Útero: istmocele"
     replace: "Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de istmocele."
     word: true
 
   - trigger: "ut9"
-    label: "Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de..."
+    label: "Útero: istmocele"
     replace: "Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de istmocele."
     word: true
 
   - trigger: "uslamina"
-    label: "Cavidade endometrial: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou..."
+    label: "Cavidade endometrial: fina lâmina de muco/sangue"
     replace: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou sangue.
     word: true
 
   - trigger: "ut10"
-    label: "Cavidade endometrial: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou..."
+    label: "Cavidade endometrial: fina lâmina de muco/sangue"
     replace: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou sangue.
     word: true
 
@@ -2013,12 +2013,12 @@ matches:
     word: true
 
   - trigger: "terat1"
-    label: "Ovário (teratoma): Ovário com aumento de suas dimensões, às custas de formação cística com nível..."
+    label: "Ovário: teratoma"
     replace: Ovário com aumento de suas dimensões, às custas de formação cística com nível líquido-líquido e foco gorduroso no interior, sem fluxo ao estudo Doppler, medindo cerca de _ cm.
     word: true
 
   - trigger: "ov10"
-    label: "Ovário (teratoma): Ovário com aumento de suas dimensões, às custas de formação cística com nível..."
+    label: "Ovário: teratoma"
     replace: Ovário com aumento de suas dimensões, às custas de formação cística com nível líquido-líquido e foco gorduroso no interior, sem fluxo ao estudo Doppler, medindo cerca de _ cm.
     word: true
 
@@ -2068,12 +2068,12 @@ matches:
     word: true
 
   - trigger: "ut5"
-    label: "Útero/endométrio: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo)"
+    label: "Útero: eco endometrial bipartido (achado descritivo)"
     replace: Eco endometrial apresentando-se aparentemente bipartido em suas porções corporais/fúndicas, com septação entre elas de ecogenicidade semelhante ao miométrio adjacente.
     word: true
 
   - trigger: "ut5c"
-    label: "Útero/endométrio: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração..."
+    label: "Útero: eco endometrial bipartido (conclusão)"
     replace: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração mülleriana.
     word: true
 
@@ -2424,7 +2424,7 @@ matches:
     word: true
 
   - trigger: "usrestosc"
-    label: "Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos..."
+    label: "Cavidade uterina: restos ovulares/coágulos (conclusão)"
     replace: Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos ovulares e/ou coágulos.
     word: true
 
@@ -2434,7 +2434,7 @@ matches:
     word: true
 
   - trigger: "ob1c"
-    label: "Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos..."
+    label: "Cavidade uterina: restos ovulares/coágulos (conclusão)"
     replace: Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos ovulares e/ou coágulos.
     word: true
 
@@ -2444,7 +2444,7 @@ matches:
     word: true
 
   - trigger: "hretroc"
-    label: "Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma..."
+    label: "Obstétrica: hematoma retrocoriônico (conclusão)"
     replace: Imagem adjacente ao saco gestacional, com características sugestivas de hematoma retrocoriônico.
     word: true
 
@@ -2464,7 +2464,7 @@ matches:
     word: true
 
   - trigger: "ob2c"
-    label: "Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma..."
+    label: "Obstétrica: hematoma retrocoriônico (conclusão)"
     replace: Imagem adjacente ao saco gestacional, com características sugestivas de hematoma retrocoriônico.
     word: true
 
@@ -4494,7 +4494,7 @@ matches:
     word: true
 
   - trigger: "lmg1c"
-    label: "Lesão muscular: Sinais ecográficos de edema muscular, sugestivo de estiramento grau I (conclusão)"
+    label: "Lesão muscular: Grau I (edema, sem descontinuidade) (conclusão)"
     replace: Sinais ecográficos de edema muscular, sugestivo de estiramento grau I.
     word: true
 
@@ -4623,7 +4623,7 @@ matches:
     word: true
 
   - trigger: "lmrf4c"
-    label: "Lesão muscular: Rotura de alto grau do reto femoral (lesão em desenluvamento) (conclusão)"
+    label: "Lesão muscular: Rotura de alto grau do reto femoral (conclusão)"
     replace: Rotura de alto grau do reto femoral (lesão em desenluvamento).
     word: true
 
@@ -4703,7 +4703,7 @@ matches:
     word: true
 
   - trigger: "lmb2c"
-    label: "Lesão muscular: Rotura de alto grau da inserção distal do bíceps braquial (conclusão)"
+    label: "Lesão muscular: Rotura de alto grau do bíceps braquial distal (conclusão)"
     replace: Rotura de alto grau da inserção distal do bíceps braquial.
     word: true
 
@@ -5034,7 +5034,7 @@ matches:
     word: true
 
   - trigger: "ombi4c"
-    label: "Ombro: Subluxação / luxação medial do cabo longo do bíceps (conclusão)"
+    label: "Ombro: Subluxação / luxação medial do bíceps (conclusão)"
     replace: Subluxação / luxação medial do cabo longo do bíceps.
     word: true
 
@@ -5044,7 +5044,7 @@ matches:
     word: true
 
   - trigger: "ombi5c"
-    label: "Ombro: Rotura com desinserção proximal do cabo longo do bíceps (conclusão)"
+    label: "Ombro: Rotura com desinserção proximal do bíceps (conclusão)"
     replace: Rotura com desinserção proximal do cabo longo do bíceps.
     word: true
 
@@ -5064,7 +5064,7 @@ matches:
     word: true
 
   - trigger: "ombi7c"
-    label: "Ombro: Acentuado afilamento / rotura do cabo longo do bíceps (conclusão)"
+    label: "Ombro: Bíceps mal definido (afilamento / rotura) (conclusão)"
     replace: Acentuado afilamento / rotura do cabo longo do bíceps.
     word: true
 
@@ -5074,7 +5074,7 @@ matches:
     word: true
 
   - trigger: "ombi8c"
-    label: "Ombro: Cabo longo do bíceps não caracterizado (rotura ou tenotomia) (conclusão)"
+    label: "Ombro: Bíceps pós-operatório (rotura / tenotomia) (conclusão)"
     replace: Cabo longo do bíceps não caracterizado (rotura ou tenotomia).
     word: true
 
@@ -5153,7 +5153,7 @@ matches:
     word: true
 
   - trigger: "omr1c"
-    label: "Ombro: Finas roturas laminares intratendíneas de baixo grau do manguito rotador (conclusão)"
+    label: "Ombro: Rotura laminar de baixo grau (transição supra/infra) (conclusão)"
     replace: Finas roturas laminares intratendíneas de baixo grau do manguito rotador.
     word: true
 
@@ -5183,7 +5183,7 @@ matches:
     word: true
 
   - trigger: "omr4c"
-    label: "Ombro: Rotura transfixante do tendão do _ com retração acentuada (conclusão)"
+    label: "Ombro: Rotura transfixante com retração acentuada (conclusão)"
     replace: Rotura transfixante do tendão do _ com retração acentuada.
     word: true
 
@@ -5332,7 +5332,7 @@ matches:
     word: true
 
   - trigger: "omp2c"
-    label: "Ombro: Alterações pós-operatórias do supraespinhal com afilamento das fibras anteriores (conclusão)"
+    label: "Ombro: Pós-op do supraespinhal — afilamento (conclusão)"
     replace: Alterações pós-operatórias do supraespinhal com afilamento das fibras anteriores.
     word: true
 
@@ -5389,7 +5389,7 @@ matches:
     word: true
 
   - trigger: "oms4c"
-    label: "Ombro: Hipotrofia e lipossubstituição do redondo menor (provável neuropatia axilar) (conclusão)"
+    label: "Ombro: Lipossubstituição do redondo menor (neuropatia axilar) (conclusão)"
     replace: Hipotrofia e lipossubstituição do redondo menor (provável neuropatia axilar).
     word: true
 
@@ -5530,7 +5530,7 @@ matches:
     word: true
 
   - trigger: "omar3c"
-    label: "Ombro: Rotura completa do supraespinhal e infraespinhal com hipotrofia muscular (conclusão)"
+    label: "Ombro: Rotura completa supra + infra com hipotrofia (conclusão)"
     replace: Rotura completa do supraespinhal e infraespinhal com hipotrofia muscular.
     word: true
 
@@ -5734,7 +5734,7 @@ matches:
     word: true
 
   - trigger: "coe2c"
-    label: "Cotovelo: Discreta heterogeneidade da origem comum dos extensores, a correlacionar clinicamente (conclusão)"
+    label: "Cotovelo: Heterogeneidade incipiente dos extensores (conclusão)"
     replace: Discreta heterogeneidade da origem comum dos extensores, a correlacionar clinicamente.
     word: true
 
@@ -5784,7 +5784,7 @@ matches:
     word: true
 
   - trigger: "coe7c"
-    label: "Cotovelo: Epicondilopatia lateral com rotura de alto grau e lesão do complexo ligamentar lateral (conclusão)"
+    label: "Cotovelo: Epicondilopatia lateral com rotura de alto grau (conclusão)"
     replace: Epicondilopatia lateral com rotura de alto grau e lesão do complexo ligamentar lateral.
     word: true
 
@@ -5858,7 +5858,7 @@ matches:
     word: true
 
   - trigger: "cob3c"
-    label: "Cotovelo: Tendinopatia da inserção distal do bíceps braquial com degeneração intrassubstancial (conclusão)"
+    label: "Cotovelo: Tendinopatia do bíceps distal com degeneração (conclusão)"
     replace: Tendinopatia da inserção distal do bíceps braquial com degeneração intrassubstancial.
     word: true
 
@@ -5878,7 +5878,7 @@ matches:
     word: true
 
   - trigger: "cob5c"
-    label: "Cotovelo: Rotura de alto grau da inserção distal do bíceps braquial (conclusão)"
+    label: "Cotovelo: Rotura de alto grau do bíceps distal (conclusão)"
     replace: Rotura de alto grau da inserção distal do bíceps braquial.
     word: true
 
@@ -5888,7 +5888,7 @@ matches:
     word: true
 
   - trigger: "cob6c"
-    label: "Cotovelo: Rotura completa com desinserção distal do bíceps braquial (coto à tuberosidade radial) (conclusão)"
+    label: "Cotovelo: Rotura completa do bíceps distal (tuberosidade radial) (conclusão)"
     replace: Rotura completa com desinserção distal do bíceps braquial (coto à tuberosidade radial).
     word: true
 
@@ -5898,7 +5898,7 @@ matches:
     word: true
 
   - trigger: "cob7c"
-    label: "Cotovelo: Rotura completa com desinserção distal do bíceps braquial (coto à prega cubital) (conclusão)"
+    label: "Cotovelo: Rotura completa do bíceps distal (prega cubital) (conclusão)"
     replace: Rotura completa com desinserção distal do bíceps braquial (coto à prega cubital).
     word: true
 
@@ -5945,7 +5945,7 @@ matches:
     word: true
 
   - trigger: "cou3c"
-    label: "Cotovelo: Espessamento do nervo ulnar no túnel cubital, com área de secção transversa aumentada (conclusão)"
+    label: "Cotovelo: Espessamento do nervo ulnar com área de secção (conclusão)"
     replace: Espessamento do nervo ulnar no túnel cubital, com área de secção transversa aumentada.
     word: true
 
@@ -6024,7 +6024,7 @@ matches:
     word: true
 
   - trigger: "codi2c"
-    label: "Cotovelo: Linfonodopatia de provável origem infecciosa (considerar doença da arranhadura do gato) (conclusão)"
+    label: "Cotovelo: Linfonodopatia (doença da arranhadura do gato) (conclusão)"
     replace: Linfonodopatia de provável origem infecciosa (considerar doença da arranhadura do gato).
     word: true
 
@@ -6164,7 +6164,7 @@ matches:
     word: true
 
   - trigger: "moc1c"
-    label: "Mão: Cisto gangliônico junto à polia A2 do _ dedo (conclusão)"
+    label: "Mão: Cisto gangliônico junto à polia A2 (conclusão)"
     replace: Cisto gangliônico junto à polia A2 do _ dedo.
     word: true
 
@@ -6174,7 +6174,7 @@ matches:
     word: true
 
   - trigger: "moc2c"
-    label: "Mão: Cisto gangliônico dorsal da interfalângica distal do _ dedo (conclusão)"
+    label: "Mão: Cisto gangliônico dorsal (interfalângica) (conclusão)"
     replace: Cisto gangliônico dorsal da interfalângica distal do _ dedo.
     word: true
 
@@ -6186,7 +6186,7 @@ matches:
     word: true
 
   - trigger: "mot1c"
-    label: "Mão: Imagem nodular sólida; considerar tumor de células gigantes da bainha tendínea, não se podendo descartar outras hipóteses. Sugere-se prosseguimento da propedêutica e correlação histopatológica (conclusão)"
+    label: "Mão: Tumor de células gigantes da bainha tendínea (conclusão)"
     replace: Imagem nodular sólida; considerar tumor de células gigantes da bainha tendínea, não se podendo descartar outras hipóteses. Sugere-se prosseguimento da propedêutica e correlação histopatológica.
     word: true
 
@@ -6216,7 +6216,7 @@ matches:
     word: true
 
   - trigger: "mot5c"
-    label: "Mão: Imagem nodular no leito ungueal do _ dedo; considerar tumor glômico (conclusão)"
+    label: "Mão: Tumor glômico (conclusão)"
     replace: Imagem nodular no leito ungueal do _ dedo; considerar tumor glômico.
     word: true
 
@@ -6226,7 +6226,7 @@ matches:
     word: true
 
   - trigger: "mot6c"
-    label: "Mão: Irregularidade óssea da falange distal do _ dedo, não se podendo descartar diminuto tumor glômico (conclusão)"
+    label: "Mão: Tumor glômico oculto (conclusão)"
     replace: Irregularidade óssea da falange distal do _ dedo, não se podendo descartar diminuto tumor glômico.
     word: true
 
@@ -6324,7 +6324,7 @@ matches:
     word: true
 
   - trigger: "motn2c"
-    label: "Mão: Tenossinovite e tendinopatia dos flexores, sem sinais de rotura (conclusão)"
+    label: "Mão: Tenossinovite e tendinopatia dos flexores (conclusão)"
     replace: Tenossinovite e tendinopatia dos flexores, sem sinais de rotura.
     word: true
 
@@ -6336,7 +6336,7 @@ matches:
     word: true
 
   - trigger: "mop1c"
-    label: "Mão: Espessamento da polia A1 do segundo dedo. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão)"
+    label: "Mão: Espessamento da polia A1 (conclusão)"
     replace: Espessamento da polia A1 do segundo dedo. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico.
     word: true
 
@@ -6346,7 +6346,7 @@ matches:
     word: true
 
   - trigger: "mop2c"
-    label: "Mão: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão)"
+    label: "Mão: Dedo em gatilho (conclusão)"
     replace: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico.
     word: true
 
@@ -6356,7 +6356,7 @@ matches:
     word: true
 
   - trigger: "mop3c"
-    label: "Mão: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão)"
+    label: "Mão: Dedo em gatilho com tenossinovite estenosante (conclusão)"
     replace: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico.
     word: true
 
@@ -6388,7 +6388,7 @@ matches:
     word: true
 
   - trigger: "mol3c"
-    label: "Mão: Sinais de lesão de alto grau do ligamento colateral ulnar da metacarpofalângica do polegar. A relevância desse achado depende da correlação com os dados clínicos e exame físico (conclusão)"
+    label: "Mão: Lesão de alto grau do colateral ulnar do polegar (conclusão)"
     replace: Sinais de lesão de alto grau do ligamento colateral ulnar da metacarpofalângica do polegar. A relevância desse achado depende da correlação com os dados clínicos e exame físico.
     word: true
 
@@ -6398,7 +6398,7 @@ matches:
     word: true
 
   - trigger: "mol4c"
-    label: "Mão: Sinais de lesão de alto grau do ligamento colateral ulnar do polegar, com interposição parcial da aponeurose adutora (conclusão)"
+    label: "Mão: Lesão de alto grau com interposição da aponeurose (conclusão)"
     replace: Sinais de lesão de alto grau do ligamento colateral ulnar do polegar, com interposição parcial da aponeurose adutora.
     word: true
 
@@ -6408,7 +6408,7 @@ matches:
     word: true
 
   - trigger: "mol5c"
-    label: "Mão: Lesão de Stener (rotura do ligamento colateral ulnar do polegar) (conclusão)"
+    label: "Mão: Lesão de Stener (conclusão)"
     replace: Lesão de Stener (rotura do ligamento colateral ulnar do polegar).
     word: true
 
@@ -6450,7 +6450,7 @@ matches:
     word: true
 
   - trigger: "moe4c"
-    label: "Mão: Sinais de rotura completa do complexo extensor, com avulsão óssea (conclusão)"
+    label: "Mão: Rotura do complexo extensor com avulsão óssea (conclusão)"
     replace: Sinais de rotura completa do complexo extensor, com avulsão óssea.
     word: true
 
@@ -6462,7 +6462,7 @@ matches:
     word: true
 
   - trigger: "mofx1c"
-    label: "Mão: Sinais de rotura transfixante aguda do tendão flexor superficial do segundo dedo (conclusão)"
+    label: "Mão: Rotura aguda do flexor superficial (conclusão)"
     replace: Sinais de rotura transfixante aguda do tendão flexor superficial do segundo dedo.
     word: true
 
@@ -6472,7 +6472,7 @@ matches:
     word: true
 
   - trigger: "mofx2c"
-    label: "Mão: Sinais de rotura transfixante crônica do tendão flexor superficial do segundo dedo (conclusão)"
+    label: "Mão: Rotura crônica do flexor superficial (conclusão)"
     replace: Sinais de rotura transfixante crônica do tendão flexor superficial do segundo dedo.
     word: true
 
@@ -6494,7 +6494,7 @@ matches:
     word: true
 
   - trigger: "mopv2c"
-    label: "Mão: Rotura da placa volar da interfalângica do segundo dedo (conclusão)"
+    label: "Mão: Rotura da placa volar (conclusão)"
     replace: Rotura da placa volar da interfalângica do segundo dedo.
     word: true
 
@@ -6632,7 +6632,7 @@ matches:
     word: true
 
   - trigger: "pun3c"
-    label: "Punho: Aumento de calibre do nervo mediano pela diferença de área de secção, sugestivo de neuropatia (conclusão)"
+    label: "Punho: Neuropatia do mediano (diferença de área) (conclusão)"
     replace: Aumento de calibre do nervo mediano pela diferença de área de secção, sugestivo de neuropatia.
     word: true
 
@@ -6647,7 +6647,7 @@ matches:
     word: true
 
   - trigger: "pun5c"
-    label: "Punho: Nervo mediano bífido com persistência da artéria mediana (variante anatômica) (conclusão)"
+    label: "Punho: Mediano bífido com artéria mediana persistente (conclusão)"
     replace: Nervo mediano bífido com persistência da artéria mediana (variante anatômica).
     word: true
 
@@ -6689,7 +6689,7 @@ matches:
     word: true
 
   - trigger: "pupo1c"
-    label: "Punho: Alterações pós-operatórias com ressecção do retináculo dos flexores, sem complicações (conclusão)"
+    label: "Punho: Pós-op do túnel do carpo sem complicações (conclusão)"
     replace: Alterações pós-operatórias com ressecção do retináculo dos flexores, sem complicações.
     word: true
 
@@ -6699,7 +6699,7 @@ matches:
     word: true
 
   - trigger: "pupo2c"
-    label: "Punho: Espessamento fibrocicatricial do retináculo com compressão do nervo mediano (complicação tardia) (conclusão)"
+    label: "Punho: Pós-op — fibrose com compressão do mediano (tardia) (conclusão)"
     replace: Espessamento fibrocicatricial do retináculo com compressão do nervo mediano (complicação tardia).
     word: true
 
@@ -6709,7 +6709,7 @@ matches:
     word: true
 
   - trigger: "pupo3c"
-    label: "Punho: Compressão do nervo mediano no túnel do carpo (complicação recente) (conclusão)"
+    label: "Punho: Pós-op — compressão do mediano (recente) (conclusão)"
     replace: Compressão do nervo mediano no túnel do carpo (complicação recente).
     word: true
 
@@ -6847,7 +6847,7 @@ matches:
     word: true
 
   - trigger: "pus1c"
-    label: "Punho: Espessamento sinovial da articulação _, sem atividade ao Doppler (conclusão)"
+    label: "Punho: Espessamento sinovial sem Doppler (conclusão)"
     replace: Espessamento sinovial da articulação _, sem atividade ao Doppler.
     word: true
 
@@ -7013,7 +7013,7 @@ matches:
     word: true
 
   - trigger: "qdg5c"
-    label: "Quadril: Tendinopatia do glúteo mínimo e médio com provável rotura de alto grau (conclusão)"
+    label: "Quadril: Glúteos com provável rotura de alto grau (conclusão)"
     replace: Tendinopatia do glúteo mínimo e médio com provável rotura de alto grau.
     word: true
 
@@ -7258,7 +7258,7 @@ matches:
     word: true
 
   - trigger: "jod7"
-    label: "Joelho (derrame articular): Estudo direcionado para a pesquisa de derrame articular no joelho _ evidencia:"
+    label: "Joelho: estudo direcionado para derrame articular"
     replace: |-
       Estudo direcionado para a pesquisa de derrame articular no joelho _ evidencia:
       Pequena/Moderada/Acentuada quantidade de líquido livre anecoico no recesso suprapatelar.
@@ -7337,7 +7337,7 @@ matches:
     word: true
 
   - trigger: "joa8c"
-    label: "Joelho: Apofisite por tração da tuberosidade anterior da tíbia (Osgood-Schlatter) (conclusão)"
+    label: "Joelho: Osgood-Schlatter (conclusão)"
     replace: Apofisite por tração da tuberosidade anterior da tíbia (Osgood-Schlatter).
     word: true
 
@@ -7505,7 +7505,7 @@ matches:
     word: true
 
   - trigger: "jopo2c"
-    label: "Joelho: Lâmina líquida na bursa do gastrocnêmio medial / semimembranoso (conclusão)"
+    label: "Joelho: Lâmina líquida na bursa do gastrocnêmio / semimembranoso (conclusão)"
     replace: Lâmina líquida na bursa do gastrocnêmio medial / semimembranoso.
     word: true
 
@@ -7545,7 +7545,7 @@ matches:
     word: true
 
   - trigger: "jopo6c"
-    label: "Joelho: Rotura de cisto poplíteo com extravasamento para a perna (conclusão)"
+    label: "Joelho: Rotura de cisto poplíteo com extravasamento (conclusão)"
     replace: Rotura de cisto poplíteo com extravasamento para a perna.
     word: true
 
@@ -7565,7 +7565,7 @@ matches:
     word: true
 
   - trigger: "jopo8c"
-    label: "Joelho: Tendinopatia da origem do gastrocnêmio medial / inserção do semimembranoso (conclusão)"
+    label: "Joelho: Tendinopatia do gastrocnêmio medial / semimembranoso (conclusão)"
     replace: Tendinopatia da origem do gastrocnêmio medial / inserção do semimembranoso.
     word: true
 
@@ -7751,7 +7751,7 @@ matches:
     word: true
 
   - trigger: "tzc6c"
-    label: "Tornozelo: Tendinopatia insercional do calcâneo com bursite retrocalcaneana e Haglund (conclusão)"
+    label: "Tornozelo: Tendinopatia insercional com bursite e Haglund (conclusão)"
     replace: Tendinopatia insercional do calcâneo com bursite retrocalcaneana e Haglund.
     word: true
 
@@ -7841,7 +7841,7 @@ matches:
     word: true
 
   - trigger: "tzc16"
-    label: "Tendão calcâneo (rotura): Estudo direcionado para a avaliação do tendão calcâneo à _ evidencia:"
+    label: "Tendão calcâneo: estudo direcionado, rotura completa"
     replace: |-
       Estudo direcionado para a avaliação do tendão calcâneo à _ evidencia:
       Rotura completa do tendão calcâneo, com distância entre cotos (gap) de _ cm e distando _ cm da inserção distal do calcâneo. Associa-se conteúdo heterogêneo entre os cotos, de provável natureza hemática.
@@ -8004,7 +8004,7 @@ matches:
     word: true
 
   - trigger: "tzf8c"
-    label: "Tornozelo: Luxação dos fibulares por insuficiência do retináculo fibular superior (conclusão)"
+    label: "Tornozelo: Luxação dos fibulares (insuficiência do retináculo) (conclusão)"
     replace: Luxação dos fibulares por insuficiência do retináculo fibular superior.
     word: true
 
@@ -8279,7 +8279,7 @@ matches:
     word: true
 
   - trigger: "pdo3c"
-    label: "Pé: Irregularidades corticais da cabeça do segundo metatarsal (correlação radiográfica) (conclusão)"
+    label: "Pé: Irregularidades da cabeça do 2º metatarsal (conclusão)"
     replace: Irregularidades corticais da cabeça do segundo metatarsal (correlação radiográfica).
     word: true
 
@@ -8309,7 +8309,7 @@ matches:
     word: true
 
   - trigger: "pdo6c"
-    label: "Pé: Provável fratura por estresse / insuficiência do segundo metatarso (conclusão)"
+    label: "Pé: Fratura por estresse do 2º metatarso (conclusão)"
     replace: Provável fratura por estresse / insuficiência do segundo metatarso.
     word: true
 
@@ -8566,12 +8566,12 @@ matches:
     word: true
 
   - trigger: "te1"
-    label: "Testículo/bolsa escrotal: Ausência de fluxo vascular no testículo _, associada a alterações de textura parenquimatosa (achado descritivo)"
+    label: "Testículo: ausência de fluxo, hipótese de torção (achado descritivo)"
     replace: Testículo _ com dimensões aumentadas, rodado sobre seu eixo, com parênquima heterogêneo e hipoecogênico em relação ao contralateral, associado a espessamento do funículo espermático adjacente e ausência de fluxo vascular ao estudo Doppler colorido.
     word: true
 
   - trigger: "te1c"
-    label: "Testículo/bolsa escrotal: Ausência de fluxo vascular no testículo _, associada a alterações de textura parenquimatosa"
+    label: "Testículo: ausência de fluxo, hipótese de torção (conclusão)"
     replace: Ausência de fluxo vascular no testículo _, associada a alterações de textura parenquimatosa. Considerar a hipótese de torção testicular. Achado de urgência. Sugere-se correlação clínica imediata.
     word: true
 
@@ -8596,12 +8596,12 @@ matches:
     word: true
 
   - trigger: "te4"
-    label: "Testículo/bolsa escrotal: Hérnia inguinoescrotal à _, com sinais sugestivos de encarceramento (achado descritivo)"
+    label: "Bolsa escrotal: hérnia inguinoescrotal com encarceramento (achado descritivo)"
     replace: Herniação de conteúdo omental/intestinal através do canal inguinal _ até a bolsa escrotal, com pouca mobilidade às manobras de compressão e Valsalva, medindo cerca de _ cm.
     word: true
 
   - trigger: "te4c"
-    label: "Testículo/bolsa escrotal: Hérnia inguinoescrotal à _, com sinais sugestivos de encarceramento"
+    label: "Bolsa escrotal: hérnia inguinoescrotal com encarceramento (conclusão)"
     replace: Hérnia inguinoescrotal à _, com sinais sugestivos de encarceramento.
     word: true
 
@@ -8616,12 +8616,12 @@ matches:
     word: true
 
   - trigger: "te6"
-    label: "Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada (achado descritivo)"
+    label: "Bolsa escrotal: coleção com hematocele, hipótese de hematoma (achado descritivo)"
     replace: Imagem heterogênea, sem fluxo vascular ao estudo Doppler colorido, adjacente ao testículo _, associada a líquido livre na bolsa escrotal com debris de permeio.
     word: true
 
   - trigger: "te6c"
-    label: "Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada"
+    label: "Bolsa escrotal: coleção com hematocele, hipótese de hematoma (conclusão)"
     replace: Coleção heterogênea adjacente ao testículo _, com hematocele associada. Considerar a hipótese de hematoma pós-traumático.
     word: true
 
@@ -8812,12 +8812,12 @@ matches:
     word: true
 
   - trigger: "pm2"
-    label: "Parede abdominal/partes moles: Imagem nodular de limites parcialmente definidos e ecogenicidade semelhante ao tecido... (achado descritivo)"
+    label: "Parede abdominal/partes moles: lesão lipomatosa (achado descritivo)"
     replace: Imagem nodular no plano subcutâneo, de limites parcialmente definidos e ecogenicidade semelhante ao tecido adiposo adjacente, medindo _ cm, compatível com processo de natureza lipomatosa.
     word: true
 
   - trigger: "pm2c"
-    label: "Parede abdominal/partes moles: Imagem nodular de limites parcialmente definidos e ecogenicidade semelhante ao tecido..."
+    label: "Parede abdominal/partes moles: lesão lipomatosa (conclusão)"
     replace: Imagem nodular de limites parcialmente definidos e ecogenicidade semelhante ao tecido adiposo adjacente, compatível com processo de natureza lipomatosa.
     word: true
 
@@ -8830,7 +8830,7 @@ matches:
     word: true
 
   - trigger: "pm3c"
-    label: "Parede abdominal/partes moles: Imagem heterogênea, predominantemente hipoecogênica, de limites parcialmente definidos e..."
+    label: "Parede abdominal/partes moles: coleção com edema adjacente (conclusão)"
     replace: |-
       Imagem heterogênea, predominantemente hipoecogênica, de limites parcialmente definidos e contornos regulares, compatível com coleção.
       Hiperecogenicidade do tecido adiposo adjacente, sugerindo edema.
@@ -8857,22 +8857,22 @@ matches:
     word: true
 
   - trigger: "usedema"
-    label: "Partes moles (edema): Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas..."
+    label: "Partes moles: edema de pele e subcutâneo"
     replace: Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas anecoicas de permeio, sugerindo edema.
     word: true
 
   - trigger: "pm5"
-    label: "Parede abdominal/partes moles: Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas..."
+    label: "Partes moles: edema de pele e subcutâneo"
     replace: Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas anecoicas de permeio, sugerindo edema.
     word: true
 
   - trigger: "pm4"
-    label: "Parede abdominal/partes moles: Imagem cística de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler... (achado descritivo)"
+    label: "Parede abdominal/partes moles: cisto sebáceo (achado descritivo)"
     replace: Imagem cística no plano subcutâneo, de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler e aparente comunicação com a derme. Considerar a hipótese de cisto sebáceo.
     word: true
 
   - trigger: "pm4c"
-    label: "Parede abdominal/partes moles: Imagem cística de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler..."
+    label: "Parede abdominal/partes moles: cisto sebáceo (conclusão)"
     replace: Imagem cística de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler colorido e aparente comunicação com a derme. Considerar a hipótese de cisto sebáceo.
     word: true
 
@@ -9221,12 +9221,12 @@ matches:
     word: true
 
   - trigger: "tx2"
-    label: "Tórax (derrame pleural): Derrame pleural _ à _, com septações e atelectasia associada (achado descritivo)"
+    label: "Tórax: derrame pleural com septações e atelectasia (achado descritivo)"
     replace: Quantidade _ de líquido livre na cavidade pleural _, com debris e septações finas de permeio, associado a atelectasia passiva dos segmentos basais do lobo inferior adjacente.
     word: true
 
   - trigger: "tx2c"
-    label: "Tórax (derrame pleural): Derrame pleural _ à _, com septações e atelectasia associada"
+    label: "Tórax: derrame pleural com septações e atelectasia (conclusão)"
     replace: Derrame pleural _ à _, com septações e atelectasia associada.
     word: true
 
@@ -9502,7 +9502,7 @@ matches:
   # ==============================================================================
 
   - trigger: "graf1a"
-    label: Quadril infantil Graf Ia (quadril maduro)
+    label: "Quadril infantil Graf Ia (quadril maduro)"
     replace: |-
       Conformação do teto ósseo: boa.
       Margem óssea lateral do acetábulo: angulada.
@@ -9510,7 +9510,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo Ia (quadril maduro).
+      Conclusão:
+      Quadril tipo Ia (quadril maduro).
     word: true
 
   - trigger: "graf1ac"
@@ -9519,7 +9520,7 @@ matches:
     word: true
 
   - trigger: "graf1b"
-    label: Quadril infantil Graf Ib (quadril maduro)
+    label: "Quadril infantil Graf Ib (quadril maduro)"
     replace: |-
       Conformação do teto ósseo: boa.
       Margem óssea lateral do acetábulo: discretamente arredondada.
@@ -9527,7 +9528,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo Ib (quadril maduro).
+      Conclusão:
+      Quadril tipo Ib (quadril maduro).
     word: true
 
   - trigger: "graf1bc"
@@ -9536,7 +9538,7 @@ matches:
     word: true
 
   - trigger: "graf2ap"
-    label: Quadril infantil Graf IIa+ (apropriado para idade)
+    label: "Quadril infantil Graf IIa+ (apropriado para idade)"
     replace: |-
       Idade: _ semanas
       Conformação do teto ósseo: adequada.
@@ -9545,7 +9547,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIa+ (apropriado para idade).
+      Conclusão:
+      Quadril tipo IIa+ (apropriado para idade).
     word: true
 
   - trigger: "graf2apc"
@@ -9554,7 +9557,7 @@ matches:
     word: true
 
   - trigger: "graf2am"
-    label: Quadril infantil Graf IIa- (déficit de maturação)
+    label: "Quadril infantil Graf IIa- (déficit de maturação)"
     replace: |-
       Idade: _ semanas
       Conformação do teto ósseo: deficiente.
@@ -9563,7 +9566,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIa- (déficit de maturação).
+      Conclusão:
+      Quadril tipo IIa- (déficit de maturação).
     word: true
 
   - trigger: "graf2amc"
@@ -9572,7 +9576,7 @@ matches:
     word: true
 
   - trigger: "graf2b"
-    label: Quadril infantil Graf IIb (retardo de ossificação)
+    label: "Quadril infantil Graf IIb (retardo de ossificação)"
     replace: |-
       Idade: _ semanas
       Conformação do teto ósseo: deficiente.
@@ -9581,7 +9585,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIb (retardo de ossificação).
+      Conclusão:
+      Quadril tipo IIb (retardo de ossificação).
     word: true
 
   - trigger: "graf2bc"
@@ -9590,7 +9595,7 @@ matches:
     word: true
 
   - trigger: "graf2c"
-    label: Quadril infantil Graf IIc (faixa crítica)
+    label: "Quadril infantil Graf IIc (faixa crítica)"
     replace: |-
       Conformação do teto ósseo: acentuadamente deficiente.
       Margem óssea lateral do acetábulo: arredondada ou plana.
@@ -9598,7 +9603,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIc (faixa crítica para qualquer idade).
+      Conclusão:
+      Quadril tipo IIc (faixa crítica para qualquer idade).
     word: true
 
   - trigger: "graf2cc"
@@ -9607,7 +9613,7 @@ matches:
     word: true
 
   - trigger: "grafd"
-    label: Quadril infantil Graf D (vias de descentralização)
+    label: "Quadril infantil Graf D (vias de descentralização)"
     replace: |-
       Conformação do teto ósseo: acentuadamente deficiente.
       Margem óssea lateral do acetábulo: arredondada ou plana.
@@ -9615,7 +9621,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo D (quadril em vias de descentralização).
+      Conclusão:
+      Quadril tipo D (quadril em vias de descentralização).
     word: true
 
   - trigger: "grafdc"
@@ -9624,7 +9631,7 @@ matches:
     word: true
 
   - trigger: "graf3a"
-    label: Quadril infantil Graf IIIa (quadril excêntrico)
+    label: "Quadril infantil Graf IIIa (quadril excêntrico)"
     replace: |-
       Conformação do teto ósseo: pobre.
       Margem óssea lateral do acetábulo: plana.
@@ -9632,7 +9639,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIIa (quadril excêntrico).
+      Conclusão:
+      Quadril tipo IIIa (quadril excêntrico).
     word: true
 
   - trigger: "graf3ac"
@@ -9641,7 +9649,7 @@ matches:
     word: true
 
   - trigger: "graf3b"
-    label: Quadril infantil Graf IIIb (quadril excêntrico)
+    label: "Quadril infantil Graf IIIb (quadril excêntrico)"
     replace: |-
       Conformação do teto ósseo: pobre.
       Margem óssea lateral do acetábulo: plana.
@@ -9649,7 +9657,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IIIb (quadril excêntrico).
+      Conclusão:
+      Quadril tipo IIIb (quadril excêntrico).
     word: true
 
   - trigger: "graf3bc"
@@ -9658,7 +9667,7 @@ matches:
     word: true
 
   - trigger: "graf4"
-    label: Quadril infantil Graf IV (quadril luxado)
+    label: "Quadril infantil Graf IV (quadril luxado)"
     replace: |-
       Conformação do teto ósseo: pobre.
       Margem óssea lateral do acetábulo: plana.
@@ -9666,7 +9675,8 @@ matches:
       Ângulo do teto ósseo (alfa): _°
       Ângulo do teto cartilaginoso (beta): _°
 
-      Conclusão: Quadril tipo IV (quadril luxado).
+      Conclusão:
+      Quadril tipo IV (quadril luxado).
     word: true
 
   - trigger: "graf4c"
@@ -9860,7 +9870,7 @@ matches:
     word: true
 
   - trigger: "tvppaulo"
-    label: "Duplex venoso MI (bloco descritivo): Foram avaliadas as veias femoral comum, femoral, femoral profunda, poplítea, tibiais..."
+    label: "Duplex venoso MI: veias pérvias, bloco descritivo"
     replace: |-
       Foram avaliadas as veias femoral comum, femoral, femoral profunda, poplítea, tibiais anteriores e posteriores e fibulares que se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
       As veias safenas magna e parva se apresentam com trajeto, calibre, compressibilidade e fluxo preservados, sem sinais de trombose.
@@ -10431,7 +10441,7 @@ matches:
     word: true
 
   - trigger: "carot4c"
-    label: "Artéria carótida: Estenose inferior a 50%, sem repercussão hemodinâmica, em bifurcação carotídea à _"
+    label: "Carótida: estenose inferior a 50% na bifurcação (conclusão)"
     replace: Estenose inferior a 50%, sem repercussão hemodinâmica, em bifurcação carotídea à _, segundo a diretriz DIC/CBR/SBACV 2023.
     word: true
 
@@ -10522,22 +10532,22 @@ matches:
     word: true
 
   - trigger: "carot12"
-    label: "Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _ (achado descritivo)"
+    label: "Carótida: estenose superior a 90% na bifurcação (achado descritivo)"
     replace: "Bulbo carotídeo à _ com placa uniformemente hipoecogênica/predominantemente hipoecogênica/predominantemente hiperecogênica/uniformemente hiperecogênica/calcificada, estendendo-se até o terço proximal das artérias carótidas interna e externa, com importante turbulência espectral, velocidade de pico sistólico na artéria carótida interna de _ cm/s, velocidade diastólica final de _ cm/s e razão entre as velocidades de pico sistólico das artérias carótidas interna e comum de _, compatível com estenose superior a 90%."
     word: true
 
   - trigger: "carot12c"
-    label: "Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _"
+    label: "Carótida: estenose superior a 90% na bifurcação (conclusão)"
     replace: Estenose superior a 90% em bifurcação carotídea à _, segundo a diretriz DIC/CBR/SBACV 2023.
     word: true
 
   - trigger: "carot13"
-    label: "Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica (achado descritivo)"
+    label: "Carótida interna: acotovelamento sem repercussão hemodinâmica (achado descritivo)"
     replace: Acotovelamento no segmento proximal da artéria carótida interna à _, sem determinar estenose hemodinamicamente significativa.
     word: true
 
   - trigger: "carot13c"
-    label: "Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica"
+    label: "Carótida interna: acotovelamento sem repercussão hemodinâmica (conclusão)"
     replace: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica.
     word: true
 
@@ -10687,7 +10697,7 @@ matches:
     word: true
 
   - trigger: "vert1c"
-    label: "Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _"
+    label: "Vertebral: hipoplasia (conclusão)"
     replace: Achados compatíveis com hipoplasia da artéria vertebral à _.
     word: true
 
@@ -10707,7 +10717,7 @@ matches:
     word: true
 
   - trigger: "vert3c"
-    label: "Artéria vertebral: Achados compatíveis com oclusão da artéria vertebral à _"
+    label: "Vertebral: oclusão (conclusão)"
     replace: Achados compatíveis com oclusão da artéria vertebral à _.
     word: true
 
@@ -11206,17 +11216,17 @@ matches:
     word: true
 
   - trigger: "gordoo"
-    label: "Frase auxiliar (atenuação por panículo adiposo): Estudo de avaliação limitada devido à atenuação do feixe acústico em planos superficiais"
+    label: "Frase auxiliar: limitação por panículo adiposo"
     replace: Estudo de avaliação limitada devido à atenuação do feixe acústico em planos superficiais.
     word: true
 
   - trigger: "papv"
-    label: "Frase auxiliar (pâncreas/aorta): Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças..."
+    label: "Frase auxiliar: pâncreas/aorta parcialmente visualizados"
     replace: Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
     word: true
 
   - trigger: "limitgas"
-    label: "Frase auxiliar (limitação técnica): Estudo de avaliação prejudicada devido à interposição gasosa de alças intestinais"
+    label: "Frase auxiliar: limitação por interposição gasosa"
     replace: "Estudo de avaliação prejudicada devido à interposição gasosa de alças intestinais."
     word: true
 

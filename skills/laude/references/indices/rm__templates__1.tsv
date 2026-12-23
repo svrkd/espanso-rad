@@ -1,10 +1,6 @@
 # ATENÇÃO: rmcervicalc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
-dft	Doença degenerativa cortical	template		0	não	
-neurotoxo	Neurotoxoplasmose	template		2	não	
-charcot	Neuroartropatia de Charcot — RM, com osteomielite e microabscesso	template		0	sim	
-escara2	Escara glútea com abscesso	template		1	sim	
-poliporretal	Pólipo/adenoma retal	template		3	não	
+poliporretal	RM de pelve — masculina, pólipo/adenoma retal	template		3	não	RESSONÂNCIA MAGNÉTICA DA PELVE
 angioaortarenais	Angio-RM de artérias renais — com aorta e ramos viscerais	template		5	não	ANGIORRESSONÂNCIA MAGNÉTICA DA AORTA ABDOMINAL E ARTÉRIAS RENAIS
 angiocervical	Angio-RM de cervical — com contraste, normal	template		0	não	ANGIORRESSONÂNCIA ARTERIAL CERVICAL - C/C
 angiorenal	Angio-RM de artérias renais — com rins e vasos anômalos	template		5	não	ANGIORRESSONÂNCIA MAGNÉTICA DAS ARTÉRIAS RENAIS
@@ -40,11 +36,12 @@ neoanorretal	RM de pelve — neoplasia do reto baixo e canal anal	template		3	si
 neoreto4	RM de pelve feminina — com contraste, neoplasia retal infiltrativa	template		6	sim	RESSONÂNCIA MAGNÉTICA DE PELVE FEMININA – C/C
 neoreto7	RM de pelve — com contraste	template		4	não	RESSONÂNCIA MAGNÉTICA DA PELVE C/C
 neosigmoide2	RM de abdome inferior masculino — com contraste, estadiamento de neoplasia do sigmoide	template		5	não	RESSONÂNCIA MAGNÉTICA ABDOME INFERIOR MASCULINO – C/C
-ombbase	RM de ombro — sem contraste, direito, rotura completa com retração, sem conclusão	template		2	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
+ombbase	RM de ombro — sem contraste, direito, rotura completa com retração	template		2	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 ombroclassico	RM de ombro — sem contraste, direito, artropatia AC moderada	template		0	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 ombroroto	RM de ombro — sem contraste, direito, rotura maciça do manguito	template		0	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 ombrosupra	RM de ombro — sem contraste, direito, tendinopatia do supra e subescapular com esporão	template		0	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
-ombrovelho	RM de ombro — sem contraste, direito, artropatia AC acentuada com impacto	template		1	sim	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
+ombrovelho	RM de ombro — sem contraste, direito, artropatia AC acentuada com impacto	template		1	não	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
+ombrovelho2	RM de ombro — sem contraste, direito, rotura completa do supraespinhal com artropatia AC	template		0	sim	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 paget	RM de perna — com contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DA PERNA ESQUERDA C/C
 quadrildeg	RM de quadril — sem contraste	template		0	sim	RESSONÂNCIA MAGNÉTICA DO QUADRIL ESQUERDO S/C
 rmabdfem	RM de abdome total — com contraste, feminino, com ampola retal e líquido livre	template		3	não	RESSONÂNCIA MAGNÉTICA DO ABDOME SUPERIOR E INFERIOR C/C
@@ -72,3 +69,4 @@ rmclnl	RM de coluna lombar — sem contraste, normal	template		0	não	RESSONÂNC
 rmcolangio	Colangio-RM — sem contraste, normal	template		0	não	COLANGIORRESSONÂNCIA MAGNÉTICA - S/C
 rmcot	RM de cotovelo — sem contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DO COTOVELO ESQUERDO S/C
 rmcoxa	RM de coxa — sem contraste, esquerda, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DA COXA ESQUERDA S/C
+rmcoxad	RM de coxa — sem contraste, direita, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DA COXA DIREITA S/C
