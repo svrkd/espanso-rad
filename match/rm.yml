@@ -111,7 +111,6 @@ matches:
   - trigger: "dft"
     label: "Doença degenerativa cortical"
     replace: |-
-      Análise:
       Acentuada atrofia cortical dos hemisférios cerebrais, com predomínio nos lobos frontais e temporais, acompanhada de dilatação compensatória desproporcional dos prolongamentos frontais dos ventrículos laterais. Observa-se afilamento cortical acentuado e perda da diferenciação corticossubcortical.
 
       Conclusão:
@@ -495,7 +494,6 @@ matches:
   - trigger: "neurotoxo"
     label: "Neurotoxoplasmose"
     replace: |-
-      Análise:
       Múltiplas lesões expansivas nodulares esparsas com distribuição na transição corticossubcortical dos hemisférios cerebrais e cerebelares, bem como em núcleos da base e tálamo bilateralmente, com sinal heterogêneo em T1, hipersinal em T2 / FLAIR, apresentando impregnação anelar irregular pelo gadolínio, algumas com aspecto de “nódulo excêntrico”, as maiores localizadas nos lobos frontal esquerdo e occipital direito, medindo, respectivamente, _ cm e _ cm. Associa-se edema vasogênico perilesional, com efeito expansivo local, promovendo compressão nos ventrículos laterais e apagamento dos sulcos corticais regionais.
 
       Conclusão:
@@ -943,7 +941,6 @@ matches:
   - trigger: "charcot"
     label: "Neuroartropatia de Charcot — RM, com osteomielite e microabscesso"
     replace: |-
-      Análise:
       Perda da morfologia habitual, com fusão entre ossos do tarso e base dos metatarsos, associada a áreas de fragmentação/reabsorção óssea que determinam instabilidade/desarranjo da articulação tarsometatársica (articulação de Charcot).
       Reabsorção/rarefação óssea na região anterior do calcâneo, cuboide e cuneiforme medial.
       Alteração de sinal confluente em T1, com realce pelo meio de contraste paramagnético endovenoso da medular óssea dos cuneiformes intermédio/lateral, parte anterior do tálus e calcâneo, bem como das porções proximais do 4° e 5° metatarsos, podendo representar edema e/ou processo inflamatório/infeccioso.
@@ -1074,7 +1071,6 @@ matches:
   - trigger: "escara2"
     label: "Escara glútea com abscesso"
     replace: |-
-      Análise:
       Lesão de partes moles na região glútea direita, sob ponto de pressão junto à tuberosidade isquiática ipsilateral, medindo cerca de _ cm, constituída por tecido de granulação, conteúdo gasoso e líquido, associada a alteração do sinal dos planos gordurosos adjacentes. Esta lesão comunica-se com a superfície cutânea através de segmento fistuloso com abertura na região glútea inferior. Nota-se trajeto secundário para a fossa isquioanal ipsilateral, sem atingir o períneo ou o reto. Há espessamento e irregularidade da cortical óssea da tuberosidade isquiática, inferindo osteomielite crônica, bem como alteração do sinal da medular óssea do ramo inferior do púbis, sugerindo atividade do processo inflamatório/infeccioso glúteo para o ramo púbico (osteomielite aguda).
       Artropatia degenerativa coxofemoral, caracterizada por deformidade dos acetábulos e perda parcial da esfericidade das cabeças femorais.
       Afilamento das superfícies condrais femoroacetabulares.
@@ -1546,7 +1542,7 @@ matches:
     word: true
 
   - trigger: "uteross1"
-    label: "Espessamento da porção proximal dos ligamentos uterossacros — com septo retovaginal e tórus"
+    label: "Endometriose dos ligamentos uterossacros — com septo retovaginal e tórus"
     replace: "Espessamento da porção proximal dos ligamentos uterossacros e do septo retovaginal, associado a discreta formação tecidual no espaço retrocervical, estendendo-se ao tórus uterino, causando elevação da cúpula vaginal posterior. O conjunto de achados sugere endometriose comprometendo o compartimento pélvico posterior."
     word: true
 
@@ -2244,9 +2240,15 @@ matches:
     word: true
 
   - trigger: "poliporretal"
-    label: "Pólipo/adenoma retal"
+    label: "RM de pelve — masculina, pólipo/adenoma retal"
     replace: |-
-      Indicação: lesão retal.
+      RESSONÂNCIA MAGNÉTICA DA PELVE
+
+      Indicação:
+      Lesão retal.
+
+      Técnica:
+      Realizadas sequências multiplanares ponderadas em T1 e T2 e sequência de difusão, antes e após a administração do meio de contraste endovenoso.
 
       Análise:
       Lesão polipoide de base séssil localizada no reto baixo, com início junto à linha pectínea, situada aproximadamente _ cm da borda anal. A lesão projeta-se para a luz retal, medindo cerca de _ cm em extensão longitudinal, comprometendo aproximadamente 50% da circunferência luminal, sem evidência de estenose significativa. O ponto de implantação da lesão encontra-se na posição das 12 horas.
@@ -4661,7 +4663,7 @@ matches:
       Acompanhamento de doença desmielinizante.
 
       Técnica:
-      Exame de ressonância magnética de crânio, realizado pela técnica de spin-eco pesada em T1, técnica de Turbo spin-eco pesada em T2, gradiente S.W.I., difusão e técnica de FLAIR, com aquisições multiplanares.
+      Exame de ressonância magnética de crânio, realizado pela técnica de spin-eco pesada em T1, técnica de Turbo spin-eco pesada em T2, gradiente S.W.I., difusão e técnica de FLAIR, com aquisições multiplanares, antes e após a administração do meio de contraste endovenoso.
 
       Análise:
       Em comparação com o exame anterior de _, realizado em outro serviço, observa-se redução do número e da intensidade de sinal das pequenas lesões de alto sinal em T2 e FLAIR localizadas na substância branca periventricular e subcortical bilateral, sem restrição à difusão, algumas com orientação perpendicular à linha ependimária, sugestivas de lesões com substrato desmielinizante.
@@ -4746,7 +4748,9 @@ matches:
     label: "RM de pelve — neoplasia do reto baixo e canal anal"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DA PELVE
-      Técnica: cortes multiplanares adquiridos antes e após a injeção de meio de contraste intravenoso. Realizado protocolo dirigido para avaliação de tumor do reto / canal anal.
+
+      Técnica:
+      Cortes multiplanares adquiridos antes e após a injeção de meio de contraste intravenoso. Realizado protocolo dirigido para avaliação de tumor do reto / canal anal.
 
       Análise:
       Lesão sólida expansiva semi-anular no reto baixo e canal anal, projetando-se através da borda anal e estendendo-se superiormente até _ cm acima do anel anorretal, com extensão total de _ cm e borda proximal _ cm abaixo da reflexão peritoneal.
@@ -4845,7 +4849,7 @@ matches:
     word: true
 
   - trigger: "ombbase"
-    label: "RM de ombro — sem contraste, direito, rotura completa com retração, sem conclusão"
+    label: "RM de ombro — sem contraste, direito, rotura completa com retração"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 
@@ -4867,6 +4871,12 @@ matches:
       Ventres musculares com trofismo conservado.
 
       Conclusão:
+      Acentuada artropatia acromioclavicular.
+      Rotura completa do tendão supraespinhal, com retração.
+      Tendinopatia do subescapular e do infraespinhal.
+      Distensão líquida da bainha sinovial do tendão do cabo longo do bíceps braquial.
+      Líquido na bursa subacromial/subdeltoidea.
+      Pequeno derrame articular glenoumeral.
     word: true
 
   - trigger: "ombroclassico"
@@ -4977,8 +4987,7 @@ matches:
 
       Elevação da cabeça umeral, com redução do espaço subacromial.
 
-      Rotura transfixante em toda a extensão dos tendões supraespinhal, infraespinhal e subescapular com os cotos
-      retraídos na altura da glenoide. Associa-se atrofia gordurosa dos respectivos ventres musculares.
+      Rotura transfixante em toda a extensão dos tendões supraespinhal, infraespinhal e subescapular com os cotos retraídos na altura da glenoide. Associa-se atrofia gordurosa dos respectivos ventres musculares.
 
       Sulco biceptal vazio sugerindo rotura da porção intra-articular do tendão do cabo longo do bíceps braquial. Sua porção extra-articular apresenta fissura longitudinal intrassubstancial.
 
@@ -4996,8 +5005,7 @@ matches:
 
       Elevação da cabeça umeral, com redução do espaço subacromial.
 
-      Rotura transfixante em toda a extensão dos tendões supraespinhal, infraespinhal e subescapular com os cotos
-      retraídos na altura da glenoide. Associa-se atrofia gordurosa dos respectivos ventres musculares.
+      Rotura transfixante em toda a extensão dos tendões supraespinhal, infraespinhal e subescapular com os cotos retraídos na altura da glenoide. Associa-se atrofia gordurosa dos respectivos ventres musculares.
 
       Sulco biceptal vazio sugerindo rotura da porção intra-articular do tendão do cabo longo do bíceps braquial. Sua porção extra-articular apresenta fissura longitudinal intrassubstancial.
 
@@ -5006,7 +5014,11 @@ matches:
       Ausência de líquido na bursa subacromial / subdeltoidea.
 
       Bursopatia subacromial/subdeltoidea e subcoracoide.
+    word: true
 
+  - trigger: "ombrovelho2"
+    label: "RM de ombro — sem contraste, direito, rotura completa do supraespinhal com artropatia AC"
+    replace: |-
       RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
 
       Técnica:
@@ -5042,21 +5054,6 @@ matches:
   - trigger: "paget"
     label: "RM de perna — com contraste"
     replace: |-
-      RESSONÂNCIA MAGNÉTICA DA PERNA ESQUERDA C/C
-
-      Técnica:
-      Realizados cortes multiplanares com sequências ponderadas em T1, T2 e STIR, antes e após a administração do meio de contraste endovenoso.
-
-      Análise:
-      Padrão trabecular grosseiro com espessamento cortical, expansão óssea e alteração do sinal da medular (sinal relativamente baixo em T1 e alto em T2, com áreas de realce pós-contraste), envolvendo a tíbia esquerda, estendendo-se até a região diafisária média.
-      Restante das estruturas ósseas com morfologia e alinhamento dentro da normalidade.
-      Estruturas musculotendíneas com morfologia preservada.
-      Feixes neurovasculares sem alterações.
-
-      Conclusão:
-      Padrão trabecular grosseiro com espessamento cortical, expansão óssea e alteração do sinal da medular (sinal relativamente baixo em T1 e alto em T2 com áreas de realce pós-contraste), envolvendo a tíbia esquerda, estendendo-se até a região diafisária média. Admitem-se inicialmente as possibilidades de doença de Paget, displasia fibrosa e doença metastática diante do contexto clínico. Correlacionar com dados clínicos e laboratoriais.
-
-
       RESSONÂNCIA MAGNÉTICA DA PERNA ESQUERDA C/C
 
       Técnica:
@@ -5338,16 +5335,16 @@ matches:
     replace: |-
       RESSONÂNCIA MAGNÉTICA DO BRAÇO _
 
-      TÉCNICA
+      Técnica:
       Realizados cortes multiplanares com sequências ponderadas em T1 e T2.
 
-      ANÁLISE
+      Análise:
       Estruturas ósseas com morfologia e alinhamento dentro da normalidade.
       Estruturas musculotendíneas com morfologia preservada.
       Feixes neurovasculares sem alterações.
       Não há evidência de formações com efeito expansivo no segmento analisado.
 
-      OPINIÃO
+      Conclusão:
       Exame dentro dos limites da normalidade.
     word: true
 
@@ -5451,6 +5448,9 @@ matches:
       Musculatura paravertebral sem alterações.
 
       Conclusão:
+      Espondilose cervical.
+      Nódulo de Schmorl na placa inferior de C7.
+      Discopatias de C4-C5 e C5-C6 acima detalhadas, promovendo conflitos radiculares.
     word: true
 
   - trigger: "rmcervical"
@@ -5587,8 +5587,7 @@ matches:
     replace: |-
       RESSONÂNCIA MAGNÉTICA DE COLUNA CERVICAL - S/C
 
-
-      TÉCNICA
+      Técnica:
       Exame de Ressonância Magnética de coluna cervical, realizado com técnica de spin-eco e gradiente-eco, com sequências pesadas em T1, T2 e técnica STIR, com aquisições multiplanares.
 
       Análise:
@@ -6056,7 +6055,7 @@ matches:
       RESSONÂNCIA MAGNÉTICA DA COLUNA LOMBAR C/C
 
       Técnica:
-      Exame realizado pela técnica de fast spin echo com imagens obtidas predominantemente em T1 e T2, em aquisições multiplanares.
+      Exame realizado pela técnica de fast spin echo com imagens obtidas predominantemente em T1 e T2, em aquisições multiplanares, antes e após a administração do meio de contraste endovenoso.
 
       Análise:
       Lesões erosivas nas placas terminais apostas dos corpos vertebrais de T9 e T10, com importante alteração do sinal e realce pós-contraste da medular óssea adjacente, evidenciando-se pequena coleção preenchendo o respectivo espaço intervertebral, insinuando-se para a região perivertebral. Há espessamento paquimeníngeo reativo às alterações acima mencionadas. Considerar a possibilidade de espondilodiscite.
@@ -6151,21 +6150,21 @@ matches:
     word: true
 
   - trigger: "rminterosseo"
-    label: "RM de braço — sem contraste"
+    label: "RM de antebraço — sem contraste, síndrome do nervo interósseo posterior"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DO ANTEBRAÇO ESQUERDO S/C
 
-      TÉCNICA
+      Técnica:
       Realizados cortes multiplanares com sequências ponderadas em T1 e T2.
 
-      ANÁLISE
+      Análise:
       Padrão de edema/denervação muscular, caracterizado por alteração de sinal e discreta redução volumétrica dos músculos inervados pelo ramo interósseo posterior do nervo radial (extensores radiais curto e longo do carpo, supinador e músculos da região posterior do antebraço).
       Estruturas ósseas com morfologia e alinhamento dentro da normalidade.
       Restante das estruturas musculotendíneas com morfologia preservada.
       Demais feixes neurovasculares sem alterações.
       Não há evidência de formações com efeito expansivo no segmento analisado.
 
-      OPINIÃO
+      Conclusão:
       Padrão de edema/denervação muscular, caracterizado por alteração de sinal e discreta redução volumétrica dos músculos inervados pelo ramo interósseo posterior do nervo radial (extensores radiais curto e longo do carpo, supinador e músculos da região posterior do antebraço). O conjunto de achados sugere síndrome do nervo interósseo posterior.
     word: true
 
@@ -6466,9 +6465,11 @@ matches:
     replace: |-
       RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA
 
-      Sequências de alta resolução ponderadas em T2, difusão e perfusão em aparelho 1,5 Tesla.
+      Indicação:
+      [detecção de neoplasia prostática clinicamente significante]. [estadiamento de neoplasia da próstata] [pesquisa de recidiva local pós-prostatectomia].
 
-      Indicação: [detecção de neoplasia prostática clinicamente significante]. [estadiamento de neoplasia da próstata] [pesquisa de recidiva local pós-prostatectomia].
+      Técnica:
+      Sequências de alta resolução ponderadas em T2, difusão e perfusão em aparelho 1,5 Tesla.
 
       Análise:
       Dimensões da próstata: _ cm. Peso estimado em _ gramas.
@@ -6494,7 +6495,7 @@ matches:
     word: true
 
   - trigger: "rmomb1"
-    label: "RM de ombro — sem contraste, lado a preencher, sem conclusão"
+    label: "RM de ombro — sem contraste, lado a preencher, tendinopatia do manguito"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DO OMBRO _ S/C
 
@@ -6515,6 +6516,8 @@ matches:
       Ventres musculares com trofismo conservado.
 
       Conclusão:
+      Leve / moderada artropatia acromioclavicular.
+      Tendinopatia do supraespinhal, do infraespinhal e do subescapular, com pequenas fissuras laminares intrassubstanciais no subescapular.
     word: true
 
   - trigger: "rmombnl"
@@ -6707,7 +6710,7 @@ matches:
     word: true
 
   - trigger: "rmpelvemasc"
-    label: "RM de abdome inferior masculino — com contraste, normal sem conclusão"
+    label: "RM de abdome inferior masculino — com contraste, normal"
     replace: |-
       RESSONÂNCIA MAGNÉTICA ABDOME INFERIOR MASCULINO – C/C
 
@@ -6728,6 +6731,7 @@ matches:
       Após a injeção intravenosa do meio de contraste não observamos área de realce anormal.
 
       Conclusão:
+      Exame dentro dos padrões da normalidade.
     word: true
 
   - trigger: "rmperna"
@@ -7002,12 +7006,10 @@ matches:
     replace: |-
       RESSONÂNCIA MAGNÉTICA DE SEIOS DA FACE S/C
 
-      TÉCNICA
+      Técnica:
+      Exame de ressonância magnética da face realizado com aquisições multiplanares, pelas técnicas de spin-eco com sequências pesadas em T1 e técnica de fast spin-eco pesada em T2.
 
-      Exame de ressonância magnética da face realizado com aquisições multiplanares, pelas técnicas de spin-eco com sequências pesadas em T1 antes e após a administração endovenosa de contraste paramagnético e técnica de fast spin-eco pesada em T2.
-
-      RELATÓRIO
-
+      Análise:
       Cavidades paranasais com desenvolvimento e aeração dentro dos padrões da normalidade.
       Complexos ostiomeatais com aspectos anatômicos normais e permeáveis.
       Conchas nasais de forma e dimensões dentro da normalidade.
@@ -7102,9 +7104,10 @@ matches:
     replace: |-
       RESSONÂNCIA MAGNÉTICA DO TÓRAX
 
-      TÉCNICA
+      Técnica:
       Exame realizado com a técnica Spin-Eco e Turbo Spin-Eco com imagens multiplanares em T1 e T2. Realizadas sequências após a utilização intravenosa do meio de contraste paramagnético.
-      ANÁLISE
+
+      Análise:
       Heterogeneidade do parênquima mamário, compatível com a faixa etária da paciente, com predomínio glandular.
       Estruturas miotendíneas com trofismo preservado.
       Estruturas ósseas de morfologia habitual, cortical íntegra e intensidade de sinal da medular óssea conservada.
@@ -7114,7 +7117,7 @@ matches:
       Não há evidências de derrames ou outras anormalidades pleurais.
       Estruturas cardiovasculares mediastinais com morfologia e topografia normais.
 
-      OPINIÃO
+      Conclusão:
       Exame dentro dos limites da normalidade.
       Obs.: A RM apresenta baixa sensibilidade para a avaliação de anormalidades pulmonares. A critério clínico, sugere-se complementação com TC de tórax.
     word: true
@@ -7184,9 +7187,12 @@ matches:
     word: true
 
   - trigger: "rtxrm"
-    label: "RM de encéfalo — com contraste, simulação radioterápica, sem técnica"
+    label: "RM de encéfalo — com contraste, simulação radioterápica"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DE ENCÉFALO C/C
+
+      Técnica:
+      Realizadas sequências multiplanares antes e após a administração do meio de contraste endovenoso.
 
       Análise:
       Exame realizado para simulação de planejamento radioterápico.
@@ -7287,6 +7293,7 @@ matches:
       Técnica:
       Foram realizadas sequências multiplanares SE e FSE, ponderadas em T1 e T2, antes e após a injeção do meio de contraste paramagnético (gadolínio). Utilizado gel para distender o reto e o canal vaginal.
 
+      Análise:
       A análise comparativa com o exame de _ evidenciou:
       Antecedente de ooforoplastia bilateral.
       Lesão de natureza fibroaderencial na região retrouterina, promovendo aproximação dos ovários às estruturas retrocervicais, resultando em disposição medianizada. Os achados são inespecíficos, podendo representar alterações aderenciais pós-cirúrgicas ou foco de endometriose profunda.
@@ -7303,6 +7310,11 @@ matches:
       Ausência de linfonodomegalias na cavidade pélvica.
       Pequena quantidade de líquido livre na cavidade pélvica.
       Canal vaginal e ampola retal sem particularidades.
+
+      Conclusão:
+      Lesão de natureza fibroaderencial na região retrouterina, podendo representar alterações aderenciais pós-cirúrgicas ou foco de endometriose profunda.
+      Resolução do cisto com constituinte hemorrágico na região paraovariana direita.
+      Pequena hérnia umbilical.
     word: true
 
   - trigger: "venorm"
@@ -7379,10 +7391,8 @@ matches:
 
       Análise:
       Segmentos intracranianos das artérias carótidas internas, artérias cerebrais anteriores, artérias cerebrais médias, segmentos intracranianos das artérias vertebrais, artéria basilar e artérias cerebrais posteriores de trajeto, calibre e fluxo preservados.
-      -------- Padrão fetal da origem da artéria cerebral posterior
-      -------- Redução do sinal de fluxo nos ramos distais.
       Não há evidência de dilatação aneurismática ou estenose significativa.
-      --------- Demais artérias intracranianas detectadas por esta técnica apresentando trajeto, calibre e fluxo preservados.
+      Demais artérias intracranianas detectadas por esta técnica apresentando trajeto, calibre e fluxo preservados.
 
       Conclusão:
       Angiorressonância arterial intracraniana dentro dos limites da normalidade.
@@ -7395,7 +7405,7 @@ matches:
 
       Técnica:
       Exame realizado pelas técnicas TSE e GRE com imagens multiplanares ponderadas em T1 e T2 antes e após a administração intravenosa de meio de contraste paramagnético (gadolínio).
-      ############Utilizado gel para distensão do canal vaginal.
+      Utilizado gel para distensão do canal vaginal.
 
       Análise:
       Fígado com forma, contornos, dimensões e sinal normais.
@@ -7411,6 +7421,9 @@ matches:
       Regiões retrocervical uterina e do septo retovaginal e parede anterior do retossigmoide sem alterações.
       Não há ascite ou linfonodomegalias abdominopélvicas.
       Bexiga urinária com forma conservada, paredes de espessura normal e conteúdo homogêneo.
+
+      Conclusão:
+      Exame dentro dos padrões da normalidade.
     word: true
 
   - trigger: "rmbacia"
@@ -7471,6 +7484,9 @@ matches:
       Análise:
       Ausência de dilatação das vias biliares intra- e extra-hepáticas.
       Ausência de imagens sugestivas de cálculos ou processos expansivos nas vias biliares.
+
+      Conclusão:
+      Exame dentro dos padrões da normalidade.
     word: true
 
   - trigger: "rmhip"
@@ -7643,6 +7659,9 @@ matches:
       Ângulos pontocerebelares livres.
       Estruturas da fossa posterior sem alterações.
       Não se observam realces anômalos.
+
+      Conclusão:
+      Exame dentro dos padrões da normalidade.
     word: true
 
   - trigger: "rmpe"
@@ -7668,13 +7687,13 @@ matches:
     word: true
 
   - trigger: "rmpel"
-    label: "RM de pelve — feminina, sem conclusão"
+    label: "RM de pelve — feminina, com gel vaginal, normal"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DE PELVE
 
       Técnica:
       Exame realizado pelas técnicas TSE e GRE com imagens multiplanares ponderadas em T1 e T2 antes e após a administração intravenosa de meio de contraste paramagnético (gadolínio).
-      ############Utilizado gel para distensão do canal vaginal.
+      Utilizado gel para distensão do canal vaginal.
 
       Análise:
       Bexiga urinária com morfologia conservada, paredes de espessura normal e conteúdo homogêneo.
@@ -7684,10 +7703,13 @@ matches:
       Regiões retrocervical uterina e do septo retovaginal e parede anterior do retossigmoide sem alterações.
       Ausência de líquido livre na cavidade pélvica.
       Não há linfonodomegalias.
+
+      Conclusão:
+      Exame dentro dos padrões da normalidade.
     word: true
 
   - trigger: "rmpelve"
-    label: "RM de pelve — masculina, sem conclusão"
+    label: "RM de pelve — masculina, glândula central nodular"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DA PELVE
 
@@ -7702,6 +7724,10 @@ matches:
       Vesículas seminais e ângulos vesicosseminais sem alterações.
       Não há ascite ou linfonodomegalias abdominopélvicas.
       Bexiga urinária com forma conservada, paredes de espessura normal e conteúdo homogêneo.
+
+      Conclusão:
+      Padrão nodular da glândula central da próstata, sugerindo hiperplasia.
+      Restante do exame sem alterações significativas.
     word: true
 
   - trigger: "rmper"
@@ -7724,7 +7750,7 @@ matches:
     word: true
 
   - trigger: "rmprost"
-    label: "RM de pelve — masculina, sem conclusão"
+    label: "RM de pelve — masculina, glândula central nodular"
     replace: |-
       RESSONÂNCIA MAGNÉTICA DA PELVE
 
@@ -7740,6 +7766,10 @@ matches:
       Vesículas seminais e ângulos vesicosseminais sem alterações.
       Não há linfonodomegalias.
       Ausência de líquido livre na cavidade peritoneal.
+
+      Conclusão:
+      Padrão nodular da glândula central da próstata, sugerindo hiperplasia.
+      Restante do exame sem alterações significativas.
     word: true
 
   - trigger: "rmpun"
@@ -7901,6 +7931,11 @@ matches:
       Pequeno derrame articular glenoumeral.
 
       Conclusão:
+      Acentuada artropatia acromioclavicular.
+      Elevação da cabeça umeral, com redução do espaço subacromial.
+      Rotura maciça crônica dos tendões do manguito rotador, com retração até o nível da glenoide e lipossubstituição dos respectivos ventres musculares.
+      Sinais sugestivos de rotura crônica da porção intra-articular do tendão do cabo longo do bíceps braquial.
+      Pequeno derrame articular glenoumeral.
     word: true
 
 

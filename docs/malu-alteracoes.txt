@@ -416,3 +416,19 @@ rodadas 5 e 6.
         usabdome -> "Exame realizado com transdutor convexo multifrequencial,
               dirigido para a região abdominal." (novo) + cabeçalho "Análise:"
       usombro e usombro2 continuam sem "Conclusão:", como no caderno.
+
+8. RODADA DE 2026-12-22: CABEÇALHOS FORA DO PADRÃO E TCLOMBAR2
+------------------------------------------------------------
+
+Tabela RODADA_CABECALHOS em scripts/build_malu.py (anexada a RODADA_PADRAO,
+roda depois das outras regras). Aplicada à mão no YAML e no gerador, como as
+rodadas 5 a 7.
+
+ 17x  texto que vinha na linha de "Técnica:"/"Método:" passa para a linha seguinte
+  2x  "MÉTODO:" (rmmao4) e "Metodologia:" (rmlombar4) -> "Método:"
+ 28x  linha em branco inserida antes de "Técnica:"/"Método:"
+  5x  "Conclusão:" vazia no fim da máscara recebe "_" (rmperna3, rmperna5,
+      rmjoelho3, rmtor1, rmescapula)
+  1x  tclombar2 (TC sem contraste): sai "ou realce significativo pelo meio de
+      contraste"; "susceptibilidade magnética" -> "endurecimento de feixe";
+      "de C2 a C4" -> "de _ a _" (a máscara é de coluna lombar)

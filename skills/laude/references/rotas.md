@@ -91,27 +91,27 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | MMG | Mama | CASOS ESPECIAIS | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 21 | 0 |
 | MMG | Mama | CATEGORIAS BI-RADS E CONDUTA | `mmg__densidade-da-mama-bi-rads-v2025-ad` | 11 | 0 |
 | MMG | Templates completos | templates de mmg.yml | `mmg__templates` | 1 | 1 |
-| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 132 | 2 |
+| RM | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rm__cranio-encefalo-snc__1` a `__2` | 134 | 0 |
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
-| RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 145 | 2 |
+| RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 147 | 0 |
 | RM | Tórax | TÓRAX | `rm__torax` | 9 | 0 |
 | RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve__1` a `__2` | 186 | 1 |
 | RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 52 | 0 |
 | RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores` | 133 | 0 |
 | RM | Vascular | VASCULAR | `rm__vascular` | 15 | 0 |
 | RM | Gerais / Diversos | GERAIS / DIVERSOS | `rm__gerais-diversos` | 93 | 0 |
-| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 160 | 160 |
+| RM | Templates completos | templates de rm.yml | `rm__templates__1` a `__3` | 157 | 157 |
 | RX | Técnica | TÉCNICA | `rx__tecnica` | 8 | 0 |
 | RX | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `rx__cranio-encefalo-snc` | 15 | 1 |
 | RX | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rx__face-orbitas-seios-da-face-pescoco-atm` | 7 | 0 |
 | RX | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `rx__coluna-cervical-toracica-lombar-sacrococcigea` | 48 | 2 |
 | RX | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `rx__torax-pulmao-mediastino-coracao-arcos-costais` | 102 | 0 |
-| RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 22 | 6 |
+| RX | Abdome / Pelve | ABDOME / PELVE | `rx__abdome-pelve` | 22 | 7 |
 | RX | Membros superiores | MEMBROS SUPERIORES | `rx__membros-superiores` | 27 | 3 |
 | RX | Membros inferiores | MEMBROS INFERIORES | `rx__membros-inferiores` | 76 | 0 |
 | RX | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `rx__templates-completos-cabecalhos-de-exame-assinaturas` | 11 | 100 |
 | RX | Gerais / Diversos | GERAIS / DIVERSOS | `rx__gerais-diversos` | 115 | 0 |
-| RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 112 | 112 |
+| RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 113 | 113 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__2` | 269 | 0 |
 | TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__4` | 398 | 0 |

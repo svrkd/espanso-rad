@@ -786,6 +786,28 @@ RODADA_TECNICA_US = [
 ]
 RODADA_PADRAO += RODADA_TECNICA_US
 
+# --------------------------------------------------------------------------
+# Rodada de 2026-12-22: cabeçalhos fora do padrão e contradição de técnica em
+# tclombar2 (revisão do repositório pelas regras do CLAUDE.md). Conteúdo na
+# linha seguinte ao cabeçalho, uma linha em branco antes, "Método:" em Title
+# Case e "_" na conclusão que o caderno deixa vazia no fim da máscara.
+# --------------------------------------------------------------------------
+RODADA_CABECALHOS = [
+    (re.compile(r"(?m)^(Técnica|Método):[ ]*[eE]xame (?=realizado)"), r"\1:\nExame ", _CAB),
+    (re.compile(r"(?m)^Técnica: (?=Foram obtidas)"), "Técnica:\n", _CAB),
+    (re.compile(r"(?m)^(?:MÉTODO|Metodologia):$"), "Método:", _CAB),
+    (re.compile(r"(?<=[^\n])\n(Técnica|Método):\n"), r"\n\n\1:\n", _CAB),
+    (re.compile(r"\n\nConclusão:\s*\Z"), "\n\nConclusão:\n_", _LAC),
+    # tclombar2: TC de coluna lombar sem contraste
+    (re.compile(r"artrodese posterior de C2 a C4, com parafusos metálicos transpediculares, "
+                r"gerando artefatos de susceptibilidade magnética"),
+     "artrodese posterior de _ a _, com parafusos metálicos transpediculares, "
+     "gerando artefatos de endurecimento de feixe", "contradição com a técnica corrigida"),
+    (re.compile(r"coleções evidentes ou realce significativo pelo meio de contraste$", re.M),
+     "coleções evidentes", "contradição com a técnica corrigida"),
+]
+RODADA_PADRAO += RODADA_CABECALHOS
+
 
 def aplicar_padrao(texto: str, contador: dict) -> str:
     for padrao, novo_txt, nota in RODADA_PADRAO:

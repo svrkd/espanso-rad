@@ -23,18 +23,18 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ba3 | Baço: Baço de dimensões aumentadas com corpúsculos de Gamna-Gandy |
 | ba4 | Baço acessório |
 | ba4c | Baço acessório (conclusão) |
-| ca1 | Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (achado descritivo) |
-| ca1c | Dilatação das vias biliares intra e extra-hepáticas sem a caracterização de fatores obstrutivos (conclusão) |
+| ca1 | Vias biliares: dilatação sem fator obstrutivo caracterizado (achado descritivo) |
+| ca1c | Vias biliares: dilatação sem fator obstrutivo caracterizado (conclusão) |
 | ca2 | Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante (achado descritivo) |
 | ca2c | Vias biliares/colédoco: Cálculo no colédoco, promovendo dilatação a montante |
 | ca3 | Vias biliares/colédoco: Massa em topografia periampular, promovendo dilatação das vias biliares a montante (achado descritivo) |
 | ca3c | Vias biliares: massa periampular \| Dilatação biliar a montante |
-| ca4 | Vias biliares/colédoco: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia (achado descritivo) |
-| ca4c | Vias biliares/colédoco: Focos ecogênicos no interior das vias biliares, compatíveis com aerobilia |
+| ca4 | Vias biliares: aerobilia (achado descritivo) |
+| ca4c | Vias biliares: aerobilia (conclusão) |
 | ca5 | Vias biliares/colédoco: Pequenas imagens ecogênicas adjacentes às vias biliares (achado descritivo) |
 | ca5c | Vias biliares/colédoco: Pequenas imagens ecogênicas adjacentes às vias biliares |
-| ca6 | Vias biliares/colédoco: Dilatação focal do colédoco, compatível com cisto de colédoco (achado descritivo) |
-| ca6c | Vias biliares/colédoco: Dilatação focal do colédoco, compatível com cisto de colédoco |
+| ca6 | Vias biliares: cisto de colédoco (achado descritivo) |
+| ca6c | Vias biliares: cisto de colédoco (conclusão) |
 | ch1 | Fígado (hepatopatia difusa): Sinais incipientes de hepatopatia parenquimatosa (achado descritivo) |
 | ch1c | Fígado (hepatopatia difusa): Sinais incipientes de hepatopatia parenquimatosa |
 | ch2 | Fígado (hepatopatia difusa): Sinais de hepatopatia parenquimatosa (achado descritivo) |
@@ -87,7 +87,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | vb7c | Vesícula biliar: Interface ecogênica na topografia da vesícula biliar |
 | vb8 | Vesícula biliar: Paredes da vesícula biliar hiperecogênicas (achado descritivo) |
 | vb8c | Vesícula biliar: Paredes da vesícula biliar hiperecogênicas |
-| vb9 | Vesícula biliar: Vesícula biliar normodistendida, com paredes difusamente espessadas (achado provavelmente... |
+| vb9 | Vesícula biliar: paredes espessadas por ascite |
 | vbcole | Vesícula biliar: colecistolitíase com hidropsia \| Vias biliares: dilatação sem fator obstrutivo definido |
 | vb11 | Vesícula biliar: colecistolitíase com hidropsia \| Vias biliares: dilatação sem fator obstrutivo definido |
 | ab1 | Aorta abdominal: trajeto e calibre preservados (normal) |
@@ -113,13 +113,13 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usrvres | Rins e vias urinárias — normal, com volume pré-miccional e resíduo pós-miccional em ml |
 | usrvrn | Aparelho urinário neonatal — normal |
 | usprostata | Próstata via abdominal (modelo) |
-| bx1 | Bexiga: Bexiga com pequena repleção, o que prejudica a caracterização de suas paredes e conteúdo... |
+| bx1 | Bexiga: pouca repleção, avaliação limitada |
 | bx2 | Bexiga: Sinais de bexiga de esforço (achado descritivo) |
 | bx2c | Bexiga: Sinais de bexiga de esforço |
 | bx3 | Bexiga: Neobexiga de aspecto habitual (achado descritivo) |
 | bx3c | Bexiga: Neobexiga de aspecto habitual |
-| bx4 | Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga (achado descritivo) |
-| bx4c | Bexiga: Material ecogênico imóvel e sem fluxo no interior da bexiga |
+| bx4 | Bexiga: material ecogênico imóvel e sem fluxo (achado descritivo) |
+| bx4c | Bexiga: material ecogênico imóvel e sem fluxo (conclusão) |
 | bx5 | Bexiga: Massa com fluxo intravesical (achado descritivo) |
 | bx5c | Bexiga: Massa com fluxo intravesical |
 | bx6 | Bexiga: Conteúdo ecogênico intravesical de provável natureza hemática (achado descritivo) |
@@ -133,12 +133,12 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rv3p | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — cálculos no mesmo grupamento, medindo até |
 | rv3pc | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente — cálculos no mesmo grupamento (conclusão) |
 | rv4 | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente (achado descritivo) — múltiplos cálculos |
-| usfocos | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo) |
-| usfocosc | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... |
-| rv16 | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... (achado descritivo) |
-| rv16c | Rim (focos ecogênicos): Focos hiper-refringentes em ambos os rins, podendo corresponder a microcálculos ou... |
-| usjuv1 | Ureter (JUV direita): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção... |
-| usjuv2 | Ureter (JUV esquerda): Foco hiper-refringente produtor de tênue sombra acústica posterior, localizado em junção... |
+| usfocos | Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo) |
+| usfocosc | Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão) |
+| rv16 | Rim: focos hiper-refringentes, microcálculos ou interface vascular (achado descritivo) |
+| rv16c | Rim: focos hiper-refringentes, microcálculos ou interface vascular (conclusão) |
+| usjuv1 | Ureter: cálculo na JUV direita |
+| usjuv2 | Ureter: cálculo na JUV esquerda |
 | rvjuv | Ureter: Cálculo na junção ureterovesical direita/ esquerda (achado descritivo) — sem qualificar obstrução |
 | rvjuvc | Ureter: Cálculo na junção ureterovesical direita/ esquerda (conclusão) |
 | fhptsap | Foco hiperrefringente produtor de tênue sombra acústica |
@@ -146,16 +146,16 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | foca | Cálculo ou interface vascular |
 | focas | Microcálculos ou interface vascular — rim esquerdo |
 | focoss | Microcálculos ou interface vascular — ambos os rins |
-| prostn | Próstata: NOTA: Próstata com aumento de suas dimensões, e contornos lobulados, volume de _ cm³, com... |
+| prostn | Próstata: nota de aumento com impressão vesical |
 | rv1 | Rim: Sinais de nefropatia parenquimatosa crônica (achado descritivo) |
 | rv1c | Rim: Sinais de nefropatia parenquimatosa crônica |
-| rv2 | Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas (achado descritivo) |
-| rv2c | Rim: Sinais de nefropatia parenquimatosa em rins de dimensões preservadas |
+| rv2 | Rim: nefropatia com dimensões preservadas (achado descritivo) |
+| rv2c | Rim: nefropatia com dimensões preservadas (conclusão) |
 | rv4c | Rim: Nefrolitíase não obstrutiva à direita/ esquerda/ bilateralmente |
 | rv5 | Rim: Leve/ Moderada/ Acentuada dilatação do sistema coletor à direita/ esquerda (achado descritivo) |
 | rv5c | Rim: Leve/ Moderada/ Acentuada dilatação do sistema coletor à direita/ esquerda |
-| rv6 | Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _ (achado descritivo) |
-| rv6c | Rim: Cálculo obstrutivo no segmento proximal/ médio/ distal do ureter _ |
+| rv6 | Rim: cálculo ureteral obstrutivo (achado descritivo) |
+| rv6c | Rim: cálculo ureteral obstrutivo (conclusão) |
 | rv7 | Rim: Cisto renal cortical simples à direita/ esquerda (achado descritivo) |
 | rv7c | Rim: Cisto renal cortical simples à direita/ esquerda |
 | rv8 | Rim: Cistos renais corticais simples à direita/ esquerda/ bilaterais (achado descritivo) |
@@ -172,8 +172,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | rv13c | Rim: Sinais de nefrocalcinose medular à direita/ esquerda/ bilateralmente |
 | rv14 | Rim: Nódulo renal à direita/ esquerda (achado descritivo) |
 | rv14c | Rim: Nódulo renal à direita/ esquerda |
-| rv15 | Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda (achado descritivo) |
-| rv15c | Rim: Considerar a hipótese de acentuada dilatação pielocalicinal à direita/ esquerda |
+| rv15 | Rim: acentuada dilatação pielocalicinal (achado descritivo) |
+| rv15c | Rim: acentuada dilatação pielocalicinal (conclusão) |
 | rvutd | Rim (pediatria): dilatação do trato urinário, classificação UTD (achado descritivo) — P1: pelve ≥ 1,0 e < 1,5 cm ou dilatação calicinal central; P2: pelve ≥ 1,5 cm, dilatação calicinal periférica ou ureter dilatado; P3: alteração do parênquima ou da bexiga |
 | rvutdc | Rim (pediatria): dilatação do trato urinário, classificação UTD (conclusão) |
 | usenxertorenal | Doppler de enxerto renal — normal |
@@ -210,8 +210,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | an3c | Anexos/região anexial: Imagem na região anexial _ compatível com hidrossalpinge |
 | diu1 | DIU: Dispositivo intrauterino (DIU) em topografia habitual (achado descritivo) |
 | diu1c | DIU: Dispositivo intrauterino (DIU) em topografia habitual |
-| diu2 | DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... (achado descritivo) |
-| diu2c | DIU: Dispositivo intrauterino (DIU) localizado na cavidade uterina, atravessando o... |
+| diu2 | DIU: deslocado para o canal endocervical (achado descritivo) |
+| diu2c | DIU: deslocado para o canal endocervical (conclusão) |
 | mm1 | Miométrio (mioma): Nódulo miometrial mais comumente associado a leiomioma (achado descritivo) — FIGO: 0 pediculado intracavitário; 1 submucoso < 50% intramural; 2 submucoso ≥ 50% intramural; 3 intramural em contato com o endométrio; 4 intramural; 5 subseroso ≥ 50% intramural; 6 subseroso < 50% intramural; 7 subseroso pediculado; 8 outros |
 | mm1c | Miométrio (mioma): Nódulo miometrial mais comumente associado a leiomioma |
 | mm2 | Miométrio (mioma): Nódulos miometriais mais comumente associados a leiomiomas (achado descritivo) — FIGO: 0 pediculado intracavitário; 1 submucoso < 50% intramural; 2 submucoso ≥ 50% intramural; 3 intramural em contato com o endométrio; 4 intramural; 5 subseroso ≥ 50% intramural; 6 subseroso < 50% intramural; 7 subseroso pediculado; 8 outros |
@@ -302,21 +302,21 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | oradsascite5c | O-RADS US 5: ascite (líquido além do fundo de saco, acima do fundo uterino) (só se não houver outra causa; com lesão O-RADS 1–2, considerar antes outras causas) |
 | oradsimplantes | O-RADS US: nódulos peritoneais — 5, só se não houver outra causa; com lesão O-RADS 1–2, considerar antes outras causas (achado descritivo) |
 | oradsimplantes5c | O-RADS US 5: nódulos peritoneais (só se não houver outra causa; com lesão O-RADS 1–2, considerar antes outras causas) |
-| ov7 | Ovário: Cisto de conteúdo espesso no ovário, mais comumente associado a endometrioma (achado descritivo) |
-| ov7c | Ovário: Cisto de conteúdo espesso no ovário, mais comumente associado a endometrioma |
-| ov8 | Ovário: Cisto ovariano com as características acima descritas, mais comumente associado a cisto... (achado descritivo) |
-| ov8c | Ovário: Cisto ovariano com as características acima descritas, mais comumente associado a cisto... |
-| bicorno | Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) (achado descritivo) |
-| bicornoc | Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) |
-| ut7 | Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) (achado descritivo) |
-| ut7c | Útero (alteração mülleriana): Sinais ecográficos sugestivos de alteração mülleriana (provável útero septado ou bicorno) |
-| utbicorno | Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo) |
-| utbicornoc | Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... |
-| ut8 | Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo) |
-| ut8c | Útero (alteração mülleriana): Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... |
+| ov7 | Ovário: cisto espesso, provável endometrioma (achado descritivo) |
+| ov7c | Ovário: cisto espesso, provável endometrioma (conclusão) |
+| ov8 | Ovário: provável cisto hemorrágico (achado descritivo) |
+| ov8c | Ovário: provável cisto hemorrágico (conclusão) |
+| bicorno | Útero: alteração mülleriana, provável septado ou bicorno (achado descritivo) |
+| bicornoc | Útero: alteração mülleriana, provável septado ou bicorno (conclusão) |
+| ut7 | Útero: alteração mülleriana, provável septado ou bicorno (achado descritivo) |
+| ut7c | Útero: alteração mülleriana, provável septado ou bicorno (conclusão) |
+| utbicorno | Útero: eco endometrial bipartido (achado descritivo) |
+| utbicornoc | Útero: eco endometrial bipartido (conclusão) |
+| ut8 | Útero: eco endometrial bipartido (achado descritivo) |
+| ut8c | Útero: eco endometrial bipartido (conclusão) |
 | ovdnao | Ovário não caracterizado: Ovário esquerdo em topografia, morfologia, contornos e dimensões normais |
 | ovenao | Ovário não caracterizado: Ovário direito em topografia, morfologia, contornos e dimensões normais |
-| ovbnao | Ovário não caracterizado: Ovários não caracterizados no presente estudo (os ovários podem não ser caracterizados em... |
+| ovbnao | Ovários não caracterizados, com explicação |
 | diu3 | DIU não fúndico, acima do orifício interno |
 | diu3c | DIU não fúndico, acima do orifício interno (conclusão) |
 | diu4 | DIU não fúndico no segmento uterino inferior |
@@ -329,14 +329,14 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | diu7c | DIU com perfuração uterina (conclusão) |
 | diu8 | DIU não caracterizado na cavidade uterina |
 | diu8c | DIU não caracterizado na cavidade uterina (conclusão) |
-| istmocele1 | Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de... |
-| ut9 | Útero (istmocele): Área anecoica triangular na região da incisão cirúrgica, em \"cunha\", sugestiva de... |
-| uslamina | Cavidade endometrial: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou... |
-| ut10 | Cavidade endometrial: Fina lâmina anecoica no interior da cavidade uterina, podendo corresponder a muco e/ou... |
+| istmocele1 | Útero: istmocele |
+| ut9 | Útero: istmocele |
+| uslamina | Cavidade endometrial: fina lâmina de muco/sangue |
+| ut10 | Cavidade endometrial: fina lâmina de muco/sangue |
 | sop | Ovário: morfologia policística (achado descritivo, um ovário) |
 | ov9 | Ovário: morfologia policística (achado descritivo, um ovário) |
-| terat1 | Ovário (teratoma): Ovário com aumento de suas dimensões, às custas de formação cística com nível... |
-| ov10 | Ovário (teratoma): Ovário com aumento de suas dimensões, às custas de formação cística com nível... |
+| terat1 | Ovário: teratoma |
+| ov10 | Ovário: teratoma |
 | ut1 | Útero/endométrio: Eco endometrial espessado e heterogêneo (achado descritivo) |
 | ut1c | Útero/endométrio: Eco endometrial espessado e heterogêneo |
 | ut14 | Endométrio na pós-menopausa: espessura (achado descritivo) — limiar de 0,4 cm em paciente com sangramento |
@@ -346,8 +346,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ut3 | Útero (adenomiose): critérios MUSA (achado descritivo) — diagnóstico exige ao menos um critério direto: cistos, ilhas hiperecogênicas, linhas ou brotos subendometriais |
 | ut3c | Útero (adenomiose): alterações miometriais que podem estar associadas a adenomiose |
 | ut4 | Útero/endométrio: Ectasia de vasos venosos uterinos |
-| ut5 | Útero/endométrio: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... (achado descritivo) |
-| ut5c | Útero/endométrio: Aparente aspecto bipartido do eco endometrial, que pode estar relacionado a alteração... |
+| ut5 | Útero: eco endometrial bipartido (achado descritivo) |
+| ut5c | Útero: eco endometrial bipartido (conclusão) |
 | ut6 | Útero/endométrio: Exame realizado em paciente com antecedente de histerectomia parcial |
 | ut6c | Útero/endométrio: Exame realizado em paciente com antecedente de histerectomia parcial (conclusão) |
 | utnc | Útero não caracterizado: Útero não caracterizado no presente estudo (histerectomia prévia) |
@@ -369,15 +369,15 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usobd2 | Obstétrica com Doppler — normal, com medidas e valores de referência |
 | usmorf2t | Obstétrica, morfológica de 2º trimestre — normal |
 | usrestos | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
-| usrestosc | Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos... |
+| usrestosc | Cavidade uterina: restos ovulares/coágulos (conclusão) |
 | ob1 | Cavidade uterina: restos ovulares/coágulos (achado descritivo) |
-| ob1c | Cavidade uterina (restos ovulares): Material heterogêneo na transição do corpo e colo uterino, podendo corresponder a restos... |
+| ob1c | Cavidade uterina: restos ovulares/coágulos (conclusão) |
 | hretro | Obstétrica: hematoma retrocoriônico (achado descritivo) |
-| hretroc | Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma... |
+| hretroc | Obstétrica: hematoma retrocoriônico (conclusão) |
 | ob2 | Obstétrica: hematoma retrocoriônico (achado descritivo) |
 | colocurto | Obstétrica: colo uterino curto, até 2,5 cm no 2º trimestre (SMFM) (achado descritivo) |
 | colocurtoc | Obstétrica: colo uterino curto (SMFM) (conclusão) |
-| ob2c | Obstétrica (hematoma retrocoriônico): Imagem adjacente ao saco gestacional, com características sugestivas de hematoma... |
+| ob2c | Obstétrica: hematoma retrocoriônico (conclusão) |
 | pfebaixo | Obstétrica: peso fetal estimado/CA abaixo do percentil 10 (achado descritivo) |
 | pequenoigc | Obstétrica: feto pequeno para a idade gestacional, sem critérios de RCF (conclusão) — PFE ou CA < p10 |
 | rcfprecocec | Obstétrica: RCF precoce, abaixo de 32 semanas (conclusão) — PFE ou CA < p3, ou diástole zero na AU; ou PFE/CA < p10 com IP das uterinas e/ou da AU > p95 |
@@ -794,7 +794,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | mskt8c | MSK: Pós-operatório (conclusão) |
 | lmg0 | Lesão muscular: Exame normal (grau 0) |
 | lmg1 | Lesão muscular: Grau I (edema, sem descontinuidade) |
-| lmg1c | Lesão muscular: Sinais ecográficos de edema muscular, sugestivo de estiramento grau I (conclusão) |
+| lmg1c | Lesão muscular: Grau I (edema, sem descontinuidade) (conclusão) |
 | lmg2 | Lesão muscular: Grau I (estiramento) |
 | lmg2c | Lesão muscular: Estiramento muscular (grau I) (conclusão) |
 | lmg3 | Lesão muscular: Grau II (lesão parcial) |
@@ -819,7 +819,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | lmrf3 | Lesão muscular: Rotura parcial proximal do reto femoral |
 | lmrf3c | Lesão muscular: Rotura parcial proximal do reto femoral (conclusão) |
 | lmrf4 | Lesão muscular: Rotura de alto grau do reto femoral |
-| lmrf4c | Lesão muscular: Rotura de alto grau do reto femoral (lesão em desenluvamento) (conclusão) |
+| lmrf4c | Lesão muscular: Rotura de alto grau do reto femoral (conclusão) |
 | lmq1 | Lesão muscular: Rotura parcial de alto grau do quadríceps |
 | lmq1c | Lesão muscular: Rotura parcial de alto grau do tendão quadríceps (conclusão) |
 | lmis1 | Lesão muscular: Lesão completa da origem dos isquiotibiais |
@@ -833,7 +833,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | lmb1 | Lesão muscular: Rotura completa distal do bíceps braquial |
 | lmb1c | Lesão muscular: Rotura completa distal do bíceps braquial (conclusão) |
 | lmb2 | Lesão muscular: Rotura de alto grau do bíceps braquial distal |
-| lmb2c | Lesão muscular: Rotura de alto grau da inserção distal do bíceps braquial (conclusão) |
+| lmb2c | Lesão muscular: Rotura de alto grau do bíceps braquial distal (conclusão) |
 | lmb3 | Lesão muscular: Rotura parcial distal do bíceps braquial |
 | lmb3c | Lesão muscular: Rotura parcial distal do bíceps braquial (conclusão) |
 | lmb4 | Lesão muscular: Rotura da aponeurose bicipital |
@@ -893,15 +893,15 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ombi3 | Ombro: Tendinopatia acentuada do bíceps com derrame de bainha |
 | ombi3c | Ombro: Acentuada tendinopatia do cabo longo do bíceps (conclusão) |
 | ombi4 | Ombro: Subluxação / luxação medial do bíceps |
-| ombi4c | Ombro: Subluxação / luxação medial do cabo longo do bíceps (conclusão) |
+| ombi4c | Ombro: Subluxação / luxação medial do bíceps (conclusão) |
 | ombi5 | Ombro: Rotura com desinserção proximal do bíceps |
-| ombi5c | Ombro: Rotura com desinserção proximal do cabo longo do bíceps (conclusão) |
+| ombi5c | Ombro: Rotura com desinserção proximal do bíceps (conclusão) |
 | ombi6 | Ombro: Bíceps não caracterizado (rotura?) |
 | ombi6c | Ombro: Provável rotura do cabo longo do bíceps (conclusão) |
 | ombi7 | Ombro: Bíceps mal definido (afilamento / rotura) |
-| ombi7c | Ombro: Acentuado afilamento / rotura do cabo longo do bíceps (conclusão) |
+| ombi7c | Ombro: Bíceps mal definido (afilamento / rotura) (conclusão) |
 | ombi8 | Ombro: Bíceps pós-operatório (rotura / tenotomia) |
-| ombi8c | Ombro: Cabo longo do bíceps não caracterizado (rotura ou tenotomia) (conclusão) |
+| ombi8c | Ombro: Bíceps pós-operatório (rotura / tenotomia) (conclusão) |
 | omm1 | Ombro: Manguito rotador normal |
 | omm2 | Ombro: Heterogeneidade incipiente do supraespinhal |
 | omm2c | Ombro: Discreta heterogeneidade do supraespinhal, a correlacionar clinicamente (conclusão) |
@@ -916,13 +916,13 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | omm7 | Ombro: Demais tendões do manguito normais |
 | omm8 | Ombro: Redondo menor normal |
 | omr1 | Ombro: Rotura laminar de baixo grau (transição supra/infra) |
-| omr1c | Ombro: Finas roturas laminares intratendíneas de baixo grau do manguito rotador (conclusão) |
+| omr1c | Ombro: Rotura laminar de baixo grau (transição supra/infra) (conclusão) |
 | omr2 | Ombro: Rotura parcial do supraespinhal (% da espessura) |
 | omr2c | Ombro: Rotura parcial do supraespinhal (conclusão) |
 | omr3 | Ombro: Rotura transfixante — coto degenerado e retraído |
 | omr3c | Ombro: Rotura transfixante do tendão do _ (conclusão) |
 | omr4 | Ombro: Rotura transfixante — coto não caracterizado |
-| omr4c | Ombro: Rotura transfixante do tendão do _ com retração acentuada (conclusão) |
+| omr4c | Ombro: Rotura transfixante com retração acentuada (conclusão) |
 | omr5 | Ombro: Rotura mal definida — afilamento junto à inserção |
 | omr5c | Ombro: Rotura mal definida do supraespinhal (conclusão) |
 | omr6 | Ombro: Rotura parcial mal definida do supraespinhal |
@@ -951,7 +951,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | omp1 | Ombro: Pós-op do supraespinhal — heterogêneo |
 | omp1c | Ombro: Alterações pós-operatórias do supraespinhal (conclusão) |
 | omp2 | Ombro: Pós-op do supraespinhal — afilamento |
-| omp2c | Ombro: Alterações pós-operatórias do supraespinhal com afilamento das fibras anteriores (conclusão) |
+| omp2c | Ombro: Pós-op do supraespinhal — afilamento (conclusão) |
 | omp3 | Ombro: Pós-op do manguito — fios de sutura / âncora |
 | omp3c | Ombro: Alterações pós-operatórias do manguito rotador, sem rerrotura (conclusão) |
 | omp4 | Ombro: Pós-op do manguito — rerrotura |
@@ -962,7 +962,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | oms3 | Ombro: Hipotrofia e lipossubstituição (ventre _) |
 | oms3c | Ombro: Hipotrofia e lipossubstituição do ventre muscular do _ (conclusão) |
 | oms4 | Ombro: Lipossubstituição do redondo menor (neuropatia axilar) |
-| oms4c | Ombro: Hipotrofia e lipossubstituição do redondo menor (provável neuropatia axilar) (conclusão) |
+| oms4c | Ombro: Lipossubstituição do redondo menor (neuropatia axilar) (conclusão) |
 | oms5 | Ombro: Coleção cística intramuscular (infraespinhal) |
 | oms5c | Ombro: Coleção cística intramuscular no infraespinhal (conclusão) |
 | omd1 | Ombro: Sem derrame articular |
@@ -989,7 +989,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | omar2 | Ombro: Achatamento do sulco bicipital |
 | omar2c | Ombro: Remodelação da tuberosidade maior umeral (conclusão) |
 | omar3 | Ombro: Rotura completa supra + infra com hipotrofia |
-| omar3c | Ombro: Rotura completa do supraespinhal e infraespinhal com hipotrofia muscular (conclusão) |
+| omar3c | Ombro: Rotura completa supra + infra com hipotrofia (conclusão) |
 | omar4 | Ombro: Artropatia degenerativa acromioclavicular e glenoumeral |
 | omar4c | Ombro: Artropatia degenerativa acromioclavicular e glenoumeral (conclusão) |
 | omar5 | Ombro: Deltoide normal |
@@ -1026,7 +1026,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | cod4c | Cotovelo: Acentuado derrame articular com sinovite (conclusão) |
 | coe1 | Cotovelo: Extensores e flexores normais |
 | coe2 | Cotovelo: Heterogeneidade incipiente dos extensores |
-| coe2c | Cotovelo: Discreta heterogeneidade da origem comum dos extensores, a correlacionar clinicamente (conclusão) |
+| coe2c | Cotovelo: Heterogeneidade incipiente dos extensores (conclusão) |
 | coe3 | Cotovelo: Epicondilopatia lateral |
 | coe3c | Cotovelo: Epicondilopatia lateral (conclusão) |
 | coe4 | Cotovelo: Epicondilopatia lateral com fissuras |
@@ -1036,7 +1036,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | coe6 | Cotovelo: Epicondilopatia lateral com rotura parcial |
 | coe6c | Cotovelo: Epicondilopatia lateral com rotura parcial (conclusão) |
 | coe7 | Cotovelo: Epicondilopatia lateral com rotura de alto grau |
-| coe7c | Cotovelo: Epicondilopatia lateral com rotura de alto grau e lesão do complexo ligamentar lateral (conclusão) |
+| coe7c | Cotovelo: Epicondilopatia lateral com rotura de alto grau (conclusão) |
 | coe8 | Cotovelo: Epicondilopatia lateral crônica (entesopatia) |
 | coe8c | Cotovelo: Epicondilopatia lateral crônica com entesopatia (conclusão) |
 | coe9 | Cotovelo: Tendinopatia calcária dos extensores |
@@ -1050,15 +1050,15 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | cob2 | Cotovelo: Tendinopatia do bíceps distal |
 | cob2c | Cotovelo: Tendinopatia da inserção distal do bíceps braquial (conclusão) |
 | cob3 | Cotovelo: Tendinopatia do bíceps distal com degeneração |
-| cob3c | Cotovelo: Tendinopatia da inserção distal do bíceps braquial com degeneração intrassubstancial (conclusão) |
+| cob3c | Cotovelo: Tendinopatia do bíceps distal com degeneração (conclusão) |
 | cob4 | Cotovelo: Rotura parcial do bíceps distal |
 | cob4c | Cotovelo: Rotura parcial da inserção distal do bíceps braquial (conclusão) |
 | cob5 | Cotovelo: Rotura de alto grau do bíceps distal |
-| cob5c | Cotovelo: Rotura de alto grau da inserção distal do bíceps braquial (conclusão) |
+| cob5c | Cotovelo: Rotura de alto grau do bíceps distal (conclusão) |
 | cob6 | Cotovelo: Rotura completa do bíceps distal (tuberosidade radial) |
-| cob6c | Cotovelo: Rotura completa com desinserção distal do bíceps braquial (coto à tuberosidade radial) (conclusão) |
+| cob6c | Cotovelo: Rotura completa do bíceps distal (tuberosidade radial) (conclusão) |
 | cob7 | Cotovelo: Rotura completa do bíceps distal (prega cubital) |
-| cob7c | Cotovelo: Rotura completa com desinserção distal do bíceps braquial (coto à prega cubital) (conclusão) |
+| cob7c | Cotovelo: Rotura completa do bíceps distal (prega cubital) (conclusão) |
 | cob8 | Cotovelo: Rotura da aponeurose bicipital |
 | cob8c | Cotovelo: Rotura da aponeurose bicipital (conclusão) |
 | cob9 | Cotovelo: Bursite bicipitorradial |
@@ -1067,7 +1067,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | cou2 | Cotovelo: Espessamento do nervo ulnar (túnel cubital) |
 | cou2c | Cotovelo: Espessamento do nervo ulnar no túnel cubital (conclusão) |
 | cou3 | Cotovelo: Espessamento do nervo ulnar com área de secção |
-| cou3c | Cotovelo: Espessamento do nervo ulnar no túnel cubital, com área de secção transversa aumentada (conclusão) |
+| cou3c | Cotovelo: Espessamento do nervo ulnar com área de secção (conclusão) |
 | cou4 | Cotovelo: Ancôneo epitroclear |
 | cou4c | Cotovelo: Ancôneo epitroclear (conclusão) |
 | cobo1 | Cotovelo: Bursa olecraniana normal |
@@ -1082,7 +1082,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | codi1 | Cotovelo: Neuropatia do interósseo posterior |
 | codi1c | Cotovelo: Neuropatia compressiva do interósseo posterior (arcada do supinador) (conclusão) |
 | codi2 | Cotovelo: Linfonodopatia (doença da arranhadura do gato) |
-| codi2c | Cotovelo: Linfonodopatia de provável origem infecciosa (considerar doença da arranhadura do gato) (conclusão) |
+| codi2c | Cotovelo: Linfonodopatia (doença da arranhadura do gato) (conclusão) |
 | codi3 | Cotovelo: Lipoma |
 | codi3c | Cotovelo: Nódulo de aspecto lipomatoso (lipoma) (conclusão) |
 | codi4 | Cotovelo: Nódulo neural do nervo mediano |
@@ -1103,19 +1103,19 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | uspunhod | Punho direito — normal |
 | uspunhoe | Punho esquerdo — normal |
 | moc1 | Mão: Cisto gangliônico junto à polia A2 |
-| moc1c | Mão: Cisto gangliônico junto à polia A2 do _ dedo (conclusão) |
+| moc1c | Mão: Cisto gangliônico junto à polia A2 (conclusão) |
 | moc2 | Mão: Cisto gangliônico dorsal (interfalângica) |
-| moc2c | Mão: Cisto gangliônico dorsal da interfalângica distal do _ dedo (conclusão) |
+| moc2c | Mão: Cisto gangliônico dorsal (interfalângica) (conclusão) |
 | mot1 | Mão: Tumor de células gigantes da bainha tendínea |
-| mot1c | Mão: Imagem nodular sólida; considerar tumor de células gigantes da bainha tendínea, não se podendo descartar outras hipóteses. Sugere-se prosseguimento da propedêutica e correlação histopatológica (conclusão) |
+| mot1c | Mão: Tumor de células gigantes da bainha tendínea (conclusão) |
 | mot2 | Mão: Nódulo inespecífico |
 | mot2c | Mão: Imagem nodular sólida de características inespecíficas (conclusão) |
 | mot3 | Mão: Nódulo no trajeto do feixe neural (add-on) |
 | mot4 | Mão: Nódulo envolvendo o feixe vascular (add-on) |
 | mot5 | Mão: Tumor glômico |
-| mot5c | Mão: Imagem nodular no leito ungueal do _ dedo; considerar tumor glômico (conclusão) |
+| mot5c | Mão: Tumor glômico (conclusão) |
 | mot6 | Mão: Tumor glômico oculto |
-| mot6c | Mão: Irregularidade óssea da falange distal do _ dedo, não se podendo descartar diminuto tumor glômico (conclusão) |
+| mot6c | Mão: Tumor glômico oculto (conclusão) |
 | mof1 | Mão: Fibromatose palmar (Dupuytren) |
 | mof1c | Mão: Fibromatose palmar (Dupuytren) (conclusão) |
 | mof2 | Mão: Fibromatose palmar com retração |
@@ -1133,23 +1133,23 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | motn1 | Mão: Tenossinovite dos flexores |
 | motn1c | Mão: Tenossinovite dos flexores (conclusão) |
 | motn2 | Mão: Tenossinovite e tendinopatia dos flexores |
-| motn2c | Mão: Tenossinovite e tendinopatia dos flexores, sem sinais de rotura (conclusão) |
+| motn2c | Mão: Tenossinovite e tendinopatia dos flexores (conclusão) |
 | mop1 | Mão: Espessamento da polia A1 |
-| mop1c | Mão: Espessamento da polia A1 do segundo dedo. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão) |
+| mop1c | Mão: Espessamento da polia A1 (conclusão) |
 | mop2 | Mão: Dedo em gatilho |
-| mop2c | Mão: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão) |
+| mop2c | Mão: Dedo em gatilho (conclusão) |
 | mop3 | Mão: Dedo em gatilho com tenossinovite estenosante |
-| mop3c | Mão: Sinais ecográficos de dedo em gatilho. A relevância desse achado dependerá de correlação com os dados clínicos e exame físico (conclusão) |
+| mop3c | Mão: Dedo em gatilho com tenossinovite estenosante (conclusão) |
 | mop4 | Mão: Dedo em gatilho com atitude em flexão |
 | mop4c | Mão: Sinais ecográficos de dedo em gatilho (conclusão) |
 | mol1 | Mão: Estiramento do colateral ulnar do polegar |
 | mol2 | Mão: Lesão parcial do colateral ulnar do polegar |
 | mol3 | Mão: Lesão de alto grau do colateral ulnar do polegar |
-| mol3c | Mão: Sinais de lesão de alto grau do ligamento colateral ulnar da metacarpofalângica do polegar. A relevância desse achado depende da correlação com os dados clínicos e exame físico (conclusão) |
+| mol3c | Mão: Lesão de alto grau do colateral ulnar do polegar (conclusão) |
 | mol4 | Mão: Lesão de alto grau com interposição da aponeurose |
-| mol4c | Mão: Sinais de lesão de alto grau do ligamento colateral ulnar do polegar, com interposição parcial da aponeurose adutora (conclusão) |
+| mol4c | Mão: Lesão de alto grau com interposição da aponeurose (conclusão) |
 | mol5 | Mão: Lesão de Stener |
-| mol5c | Mão: Lesão de Stener (rotura do ligamento colateral ulnar do polegar) (conclusão) |
+| mol5c | Mão: Lesão de Stener (conclusão) |
 | moe1 | Mão: Estiramento do complexo extensor |
 | moe1c | Mão: Sinais de estiramento do complexo extensor (conclusão) |
 | moe2 | Mão: Rotura parcial do complexo extensor |
@@ -1157,15 +1157,15 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | moe3 | Mão: Rotura completa do complexo extensor |
 | moe3c | Mão: Sinais de rotura completa do complexo extensor (conclusão) |
 | moe4 | Mão: Rotura do complexo extensor com avulsão óssea |
-| moe4c | Mão: Sinais de rotura completa do complexo extensor, com avulsão óssea (conclusão) |
+| moe4c | Mão: Rotura do complexo extensor com avulsão óssea (conclusão) |
 | mofx1 | Mão: Rotura aguda do flexor superficial |
-| mofx1c | Mão: Sinais de rotura transfixante aguda do tendão flexor superficial do segundo dedo (conclusão) |
+| mofx1c | Mão: Rotura aguda do flexor superficial (conclusão) |
 | mofx2 | Mão: Rotura crônica do flexor superficial |
-| mofx2c | Mão: Sinais de rotura transfixante crônica do tendão flexor superficial do segundo dedo (conclusão) |
+| mofx2c | Mão: Rotura crônica do flexor superficial (conclusão) |
 | mopv1 | Mão: Rotura da polia A2 |
 | mopv1c | Mão: Rotura da polia A2 (conclusão) |
 | mopv2 | Mão: Rotura da placa volar |
-| mopv2c | Mão: Rotura da placa volar da interfalângica do segundo dedo (conclusão) |
+| mopv2c | Mão: Rotura da placa volar (conclusão) |
 | moce1 | Mão: Corpo estranho |
 | moce1c | Mão: Corpo estranho no tecido celular subcutâneo (conclusão) |
 | pue1 | Punho: Tendões extensores preservados |
@@ -1191,10 +1191,10 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | pun2 | Punho: Neuropatia do mediano (área de secção) |
 | pun2c | Punho: Sinais ecográficos de neuropatia do mediano (conclusão) |
 | pun3 | Punho: Neuropatia do mediano (diferença de área) |
-| pun3c | Punho: Aumento de calibre do nervo mediano pela diferença de área de secção, sugestivo de neuropatia (conclusão) |
+| pun3c | Punho: Neuropatia do mediano (diferença de área) (conclusão) |
 | pun4 | Punho: Túnel do carpo sem lesões / variações |
 | pun5 | Punho: Mediano bífido com artéria mediana persistente |
-| pun5c | Punho: Nervo mediano bífido com persistência da artéria mediana (variante anatômica) (conclusão) |
+| pun5c | Punho: Mediano bífido com artéria mediana persistente (conclusão) |
 | pun6 | Punho: Nervo mediano bífido (variante) |
 | pun6c | Punho: Nervo mediano bífido (variante anatômica) (conclusão) |
 | pun7 | Punho: Persistência da artéria mediana (variante) |
@@ -1202,11 +1202,11 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | pun8 | Punho: Hipotrofia da musculatura tenar |
 | pun8c | Punho: Hipotrofia e lipossubstituição da musculatura tenar (conclusão) |
 | pupo1 | Punho: Pós-op do túnel do carpo sem complicações |
-| pupo1c | Punho: Alterações pós-operatórias com ressecção do retináculo dos flexores, sem complicações (conclusão) |
+| pupo1c | Punho: Pós-op do túnel do carpo sem complicações (conclusão) |
 | pupo2 | Punho: Pós-op — fibrose com compressão do mediano (tardia) |
-| pupo2c | Punho: Espessamento fibrocicatricial do retináculo com compressão do nervo mediano (complicação tardia) (conclusão) |
+| pupo2c | Punho: Pós-op — fibrose com compressão do mediano (tardia) (conclusão) |
 | pupo3 | Punho: Pós-op — compressão do mediano (recente) |
-| pupo3c | Punho: Compressão do nervo mediano no túnel do carpo (complicação recente) (conclusão) |
+| pupo3c | Punho: Pós-op — compressão do mediano (recente) (conclusão) |
 | pug1 | Punho: Cisto gangliônico dorsal |
 | pug1c | Punho: Cisto gangliônico na região dorsal do punho (conclusão) |
 | pug2 | Punho: Cisto gangliônico dorsal (detalhado) |
@@ -1232,7 +1232,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | pur2 | Punho: Rizartrose acentuada |
 | pur2c | Punho: Rizartrose acentuada com sinovite (conclusão) |
 | pus1 | Punho: Espessamento sinovial sem Doppler |
-| pus1c | Punho: Espessamento sinovial da articulação _, sem atividade ao Doppler (conclusão) |
+| pus1c | Punho: Espessamento sinovial sem Doppler (conclusão) |
 | pus2 | Punho: Sinovite com atividade ao Doppler |
 | pus2c | Punho: Sinovite da articulação _ (com atividade ao Doppler) (conclusão) |
 | pus3 | Punho: Artropatia inflamatória com erosões |
@@ -1263,7 +1263,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | qdg4 | Quadril: Tendinopatia do glúteo mínimo e médio |
 | qdg4c | Quadril: Tendinopatia do glúteo mínimo e médio (conclusão) |
 | qdg5 | Quadril: Glúteos com provável rotura de alto grau |
-| qdg5c | Quadril: Tendinopatia do glúteo mínimo e médio com provável rotura de alto grau (conclusão) |
+| qdg5c | Quadril: Glúteos com provável rotura de alto grau (conclusão) |
 | qdg6 | Quadril: Tendinopatia calcária do glúteo mínimo |
 | qdg6c | Quadril: Tendinopatia calcária do glúteo mínimo (conclusão) |
 | qdg7 | Quadril: Entesófitos no trocânter maior (add-on) |
@@ -1307,7 +1307,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | jod5c | Joelho: Pequena quantidade de líquido articular, sem derrame significativo (conclusão) |
 | jod6 | Joelho: Derrame com corpo livre |
 | jod6c | Joelho: Derrame articular com sinovite e corpo livre intra-articular (conclusão) |
-| jod7 | Joelho (derrame articular): Estudo direcionado para a pesquisa de derrame articular no joelho _ evidencia: |
+| jod7 | Joelho: estudo direcionado para derrame articular |
 | joa1 | Joelho: Quadríceps e patelar íntegros |
 | joa2 | Joelho: Entesopatia do quadríceps |
 | joa2c | Joelho: Entesopatia do quadríceps (conclusão) |
@@ -1322,7 +1322,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | joa7 | Joelho: Ligamento patelar cicatricial (pós-cirúrgico) |
 | joa7c | Joelho: Alterações cicatriciais do ligamento patelar (manipulação cirúrgica pregressa) (conclusão) |
 | joa8 | Joelho: Osgood-Schlatter |
-| joa8c | Joelho: Apofisite por tração da tuberosidade anterior da tíbia (Osgood-Schlatter) (conclusão) |
+| joa8c | Joelho: Osgood-Schlatter (conclusão) |
 | joa9 | Joelho: Bursite pré-patelar |
 | joa9c | Joelho: Bursite pré-patelar (conclusão) |
 | joa10 | Joelho: Pós-operatório do patelar / quadríceps |
@@ -1354,7 +1354,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | jopa3c | Joelho: Bursite anserina (conclusão) |
 | jopo1 | Joelho: Sem cisto poplíteo |
 | jopo2 | Joelho: Lâmina líquida na bursa do gastrocnêmio / semimembranoso |
-| jopo2c | Joelho: Lâmina líquida na bursa do gastrocnêmio medial / semimembranoso (conclusão) |
+| jopo2c | Joelho: Lâmina líquida na bursa do gastrocnêmio / semimembranoso (conclusão) |
 | jopo3 | Joelho: Cisto de Baker |
 | jopo3c | Joelho: Cisto de Baker (conclusão) |
 | jopo4 | Joelho: Cisto de Baker com septações e sinovite |
@@ -1362,11 +1362,11 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | jopo5 | Joelho: Cisto de Baker laminar |
 | jopo5c | Joelho: Cisto de Baker laminar (conclusão) |
 | jopo6 | Joelho: Rotura de cisto poplíteo com extravasamento |
-| jopo6c | Joelho: Rotura de cisto poplíteo com extravasamento para a perna (conclusão) |
+| jopo6c | Joelho: Rotura de cisto poplíteo com extravasamento (conclusão) |
 | jopo7 | Joelho: Rotura parcial de cisto poplíteo |
 | jopo7c | Joelho: Rotura parcial de cisto poplíteo (conclusão) |
 | jopo8 | Joelho: Tendinopatia do gastrocnêmio medial / semimembranoso |
-| jopo8c | Joelho: Tendinopatia da origem do gastrocnêmio medial / inserção do semimembranoso (conclusão) |
+| jopo8c | Joelho: Tendinopatia do gastrocnêmio medial / semimembranoso (conclusão) |
 
 ## Músculo-Esquelético — Tornozelo E Pé
 
@@ -1395,7 +1395,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | tzc5 | Tornozelo: Tendinopatia insercional do calcâneo com fissuras |
 | tzc5c | Tornozelo: Tendinopatia insercional do calcâneo com fissuras (conclusão) |
 | tzc6 | Tornozelo: Tendinopatia insercional com bursite e Haglund |
-| tzc6c | Tornozelo: Tendinopatia insercional do calcâneo com bursite retrocalcaneana e Haglund (conclusão) |
+| tzc6c | Tornozelo: Tendinopatia insercional com bursite e Haglund (conclusão) |
 | tzc7 | Tornozelo: Degeneração extensa do calcâneo (add-on) |
 | tzc8 | Tornozelo: Tendinopatia não insercional do calcâneo |
 | tzc8c | Tornozelo: Tendinopatia não insercional do calcâneo (conclusão) |
@@ -1413,7 +1413,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | tzc14c | Tornozelo: Rotura crônica do tendão calcâneo (conclusão) |
 | tzc15 | Tornozelo: Pós-operatório do calcâneo |
 | tzc15c | Tornozelo: Alterações pós-operatórias do tendão calcâneo (conclusão) |
-| tzc16 | Tendão calcâneo (rotura): Estudo direcionado para a avaliação do tendão calcâneo à _ evidencia: |
+| tzc16 | Tendão calcâneo: estudo direcionado, rotura completa |
 | tzta1 | Tornozelo: Tibial anterior normal |
 | tzta2 | Tornozelo: Tendinopatia do tibial anterior |
 | tzta2c | Tornozelo: Tendinopatia do tibial anterior (conclusão) |
@@ -1444,7 +1444,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | tzf6c | Tornozelo: Rotura longitudinal com split do fibular curto (conclusão) |
 | tzf7 | Tornozelo: Sem luxação dos fibulares |
 | tzf8 | Tornozelo: Luxação dos fibulares (insuficiência do retináculo) |
-| tzf8c | Tornozelo: Luxação dos fibulares por insuficiência do retináculo fibular superior (conclusão) |
+| tzf8c | Tornozelo: Luxação dos fibulares (insuficiência do retináculo) (conclusão) |
 | tzf9 | Tornozelo: Hipertrofia do tubérculo dos fibulares |
 | tzf9c | Tornozelo: Hipertrofia do tubérculo dos fibulares (conclusão) |
 | tzfp1 | Tornozelo: Fáscia plantar normal |
@@ -1497,13 +1497,13 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | pdo2 | Pé: Alterações degenerativas do mediopé |
 | pdo2c | Pé: Alterações degenerativas do mediopé (conclusão) |
 | pdo3 | Pé: Irregularidades da cabeça do 2º metatarsal |
-| pdo3c | Pé: Irregularidades corticais da cabeça do segundo metatarsal (correlação radiográfica) (conclusão) |
+| pdo3c | Pé: Irregularidades da cabeça do 2º metatarsal (conclusão) |
 | pdo4 | Pé: Freiberg (fratura subcondral) |
 | pdo4c | Pé: Provável Freiberg (fratura subcondral) do segundo metatarsal (conclusão) |
 | pdo5 | Pé: Alteração por estresse do 2º metatarso |
 | pdo5c | Pé: Provável alteração por estresse do segundo metatarso (conclusão) |
 | pdo6 | Pé: Fratura por estresse do 2º metatarso |
-| pdo6c | Pé: Provável fratura por estresse / insuficiência do segundo metatarso (conclusão) |
+| pdo6c | Pé: Fratura por estresse do 2º metatarso (conclusão) |
 | pdf1 | Pé: Fáscia plantar normal |
 | pdf2 | Pé: Fasciíte plantar |
 | pdf2c | Pé: Fasciíte plantar (conclusão) |
@@ -1539,18 +1539,18 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usbolsad | Bolsa escrotal com Doppler — normal |
 | usbolsad2 | Bolsa escrotal com Doppler — normal, com medidas e valores de referência |
 | te7 | Testículo/bolsa escrotal: Testículo ectópico |
-| te1 | Testículo/bolsa escrotal: Ausência de fluxo vascular no testículo _, associada a alterações de textura parenquimatosa (achado descritivo) |
-| te1c | Testículo/bolsa escrotal: Ausência de fluxo vascular no testículo _, associada a alterações de textura parenquimatosa |
+| te1 | Testículo: ausência de fluxo, hipótese de torção (achado descritivo) |
+| te1c | Testículo: ausência de fluxo, hipótese de torção (conclusão) |
 | te2 | Testículo/bolsa escrotal: Sinais de varicocele à _ (achado descritivo) |
 | te2c | Testículo/bolsa escrotal: Sinais de varicocele à _ |
 | te3 | Testículo/bolsa escrotal: Sinais sugestivos de orquiepididimite à _ (achado descritivo) |
 | te3c | Testículo/bolsa escrotal: Sinais sugestivos de orquiepididimite à _ |
-| te4 | Testículo/bolsa escrotal: Hérnia inguinoescrotal à _, com sinais sugestivos de encarceramento (achado descritivo) |
-| te4c | Testículo/bolsa escrotal: Hérnia inguinoescrotal à _, com sinais sugestivos de encarceramento |
+| te4 | Bolsa escrotal: hérnia inguinoescrotal com encarceramento (achado descritivo) |
+| te4c | Bolsa escrotal: hérnia inguinoescrotal com encarceramento (conclusão) |
 | te5 | Testículo/bolsa escrotal: Microlitíase testicular à _ (achado descritivo) |
 | te5c | Testículo/bolsa escrotal: Microlitíase testicular à _ |
-| te6 | Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada (achado descritivo) |
-| te6c | Testículo/bolsa escrotal: Coleção heterogênea adjacente ao testículo _, com hematocele associada |
+| te6 | Bolsa escrotal: coleção com hematocele, hipótese de hematoma (achado descritivo) |
+| te6c | Bolsa escrotal: coleção com hematocele, hipótese de hematoma (conclusão) |
 | te8 | Testículo/bolsa escrotal: hidrocele à _ (achado descritivo) |
 | te8c | Testículo/bolsa escrotal: hidrocele à _ |
 | te9 | Testículo/bolsa escrotal: cisto na cabeça do epidídimo/espermatocele (achado descritivo) |
@@ -1582,18 +1582,18 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | usinguinale | Região inguinal esquerda — normal |
 | pm1 | Parede abdominal/partes moles: Hérnia abdominal (achado descritivo) |
 | pm1c | Parede abdominal/partes moles: Hérnia abdominal |
-| pm2 | Parede abdominal/partes moles: Imagem nodular de limites parcialmente definidos e ecogenicidade semelhante ao tecido... (achado descritivo) |
-| pm2c | Parede abdominal/partes moles: Imagem nodular de limites parcialmente definidos e ecogenicidade semelhante ao tecido... |
+| pm2 | Parede abdominal/partes moles: lesão lipomatosa (achado descritivo) |
+| pm2c | Parede abdominal/partes moles: lesão lipomatosa (conclusão) |
 | pm3 | Parede abdominal/partes moles: coleção com edema adjacente (achado descritivo) |
-| pm3c | Parede abdominal/partes moles: Imagem heterogênea, predominantemente hipoecogênica, de limites parcialmente definidos e... |
+| pm3c | Parede abdominal/partes moles: coleção com edema adjacente (conclusão) |
 | diastase1 | Parede abdominal (diástase de retos): Diástase do músculo reto abdominal (achado descritivo) |
 | diastase1c | Parede abdominal (diástase de retos): Diástase do músculo reto abdominal |
 | pm6 | Parede abdominal (diástase de retos): Diástase do músculo reto abdominal (achado descritivo) |
 | pm6c | Parede abdominal (diástase de retos): Diástase do músculo reto abdominal |
-| usedema | Partes moles (edema): Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas... |
-| pm5 | Parede abdominal/partes moles: Espessamento e hiperecogenicidade da pele e do tecido celular subcutâneo, com lâminas... |
-| pm4 | Parede abdominal/partes moles: Imagem cística de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler... (achado descritivo) |
-| pm4c | Parede abdominal/partes moles: Imagem cística de conteúdo hipoecogênico, sem fluxo vascular interno ao estudo Doppler... |
+| usedema | Partes moles: edema de pele e subcutâneo |
+| pm5 | Partes moles: edema de pele e subcutâneo |
+| pm4 | Parede abdominal/partes moles: cisto sebáceo (achado descritivo) |
+| pm4c | Parede abdominal/partes moles: cisto sebáceo (conclusão) |
 
 ## Tireoide E Região Cervical
 
@@ -1654,8 +1654,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ustorax | Tórax extracardíaco — normal |
 | tx1 | Tórax (derrame pleural): Derrame pleural _ à _ (achado descritivo) |
 | tx1c | Tórax (derrame pleural): Derrame pleural _ à _ |
-| tx2 | Tórax (derrame pleural): Derrame pleural _ à _, com septações e atelectasia associada (achado descritivo) |
-| tx2c | Tórax (derrame pleural): Derrame pleural _ à _, com septações e atelectasia associada |
+| tx2 | Tórax: derrame pleural com septações e atelectasia (achado descritivo) |
+| tx2c | Tórax: derrame pleural com septações e atelectasia (conclusão) |
 | tx3 | Tórax (consolidação): Consolidação com broncograma aéreo dinâmico (achado descritivo) |
 | tx3c | Tórax (consolidação): Consolidação com broncograma aéreo dinâmico |
 | tx4 | Tórax (consolidação): Consolidação com broncograma aéreo estático (achado descritivo) |
@@ -1752,7 +1752,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ustvpmse | Duplex venoso MSE — normal |
 | tvp1 | TVP (trombo agudo): Sinais de trombose venosa de origem recente (achado descritivo) |
 | ustvpc | TVP: trombose venosa profunda (conclusão genérica) |
-| tvppaulo | Duplex venoso MI (bloco descritivo): Foram avaliadas as veias femoral comum, femoral, femoral profunda, poplítea, tibiais... |
+| tvppaulo | Duplex venoso MI: veias pérvias, bloco descritivo |
 | tvp1c | TVP (trombo agudo): Sinais de trombose venosa de origem recente |
 | tvp2 | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica (achado descritivo) |
 | tvp2c | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica |
@@ -1868,7 +1868,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | carot3 | Artéria carótida: Placa com características de maior risco embólico à _ (achado descritivo) |
 | carot3c | Artéria carótida: Placa com características de maior risco embólico à _ |
 | carot4 | Artéria carótida: Estenose inferior a 50% da carótida interna à _ (achado descritivo) |
-| carot4c | Artéria carótida: Estenose inferior a 50%, sem repercussão hemodinâmica, em bifurcação carotídea à _ |
+| carot4c | Carótida: estenose inferior a 50% na bifurcação (conclusão) |
 | carot5 | Artéria carótida: Estenose entre 50 e 69% da carótida interna à _ (achado descritivo; decis 50–59/60–69%) |
 | carot5c | Artéria carótida: Estenose entre 50 e 69% da carótida interna à _ |
 | carot6 | Artéria carótida: Estenose entre 70 e 89% da carótida interna à _ (achado descritivo; decis 70–79/80–89%) |
@@ -1885,10 +1885,10 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | carot10c | Artéria carótida: Estenose intrastent do stent carotídeo à _ |
 | carot11 | Artéria carótida: Stent carotídeo à _ pérvio, sem estenose intrastent (achado descritivo) |
 | carot11c | Artéria carótida: Stent carotídeo à _ pérvio, sem estenose intrastent |
-| carot12 | Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _ (achado descritivo) |
-| carot12c | Artéria carótida: Estenose superior a 90% em bifurcação carotídea à _ |
-| carot13 | Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica (achado descritivo) |
-| carot13c | Artéria carótida: Acotovelamento da artéria carótida interna à _, sem repercussão hemodinâmica |
+| carot12 | Carótida: estenose superior a 90% na bifurcação (achado descritivo) |
+| carot12c | Carótida: estenose superior a 90% na bifurcação (conclusão) |
+| carot13 | Carótida interna: acotovelamento sem repercussão hemodinâmica (achado descritivo) |
+| carot13c | Carótida interna: acotovelamento sem repercussão hemodinâmica (conclusão) |
 | carot14 | Artéria carótida: Bifurcação carotídea alta à _ limitando a avaliação da carótida interna (achado descritivo) |
 | carot14c | Artéria carótida: Bifurcação carotídea alta à _ limitando a avaliação da carótida interna |
 | carot15 | Artéria carótida: Extensas calcificações parietais impossibilitando graduar a estenose (achado descritivo) |
@@ -1918,11 +1918,11 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | carot31 | Artéria carótida: Displasia fibromuscular da carótida interna à _ (achado descritivo) |
 | carot31c | Artéria carótida: Displasia fibromuscular da carótida interna à _ |
 | vert1 | Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _ (achado descritivo) — diâmetro ≤ 0,2 cm em V2, índice de resistência > 0,75, vertebral contralateral > 0,4 cm |
-| vert1c | Artéria vertebral: Achados compatíveis com hipoplasia da artéria vertebral à _ |
+| vert1c | Vertebral: hipoplasia (conclusão) |
 | vert2 | Artéria vertebral: Fluxo retrógrado na artéria vertebral à _, roubo da subclávia completo (achado descritivo) |
 | vert2c | Artéria vertebral: Fluxo retrógrado na artéria vertebral à _, roubo da subclávia completo |
 | vert3 | Artéria vertebral: Oclusão da artéria vertebral à _, sem reabitação distal (achado descritivo) |
-| vert3c | Artéria vertebral: Achados compatíveis com oclusão da artéria vertebral à _ |
+| vert3c | Vertebral: oclusão (conclusão) |
 | vert4 | Artéria vertebral: Artérias vertebrais normais, com fluxo anterógrado conservado |
 | vert5 | Artéria vertebral: estenose na origem (achado descritivo) — velocidade máxima: < 50% ≥ 85 cm/s; 50–69% ≥ 140 cm/s; 70–99% ≥ 210 cm/s (DIC/CBR/SBACV 2023, Tabela 6; válida só para V0–V1) |
 | vert5c | Artéria vertebral: estenose na origem (conclusão) |
@@ -2029,9 +2029,9 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 |---|---|
 | migue1 | Frase auxiliar (janela acústica): nas janelas acústicas disponíveis |
 | migue2 | Frase auxiliar (porção caracterizada): nas porções caracterizadas |
-| gordoo | Frase auxiliar (atenuação por panículo adiposo): Estudo de avaliação limitada devido à atenuação do feixe acústico em planos superficiais |
-| papv | Frase auxiliar (pâncreas/aorta): Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças... |
-| limitgas | Frase auxiliar (limitação técnica): Estudo de avaliação prejudicada devido à interposição gasosa de alças intestinais |
+| gordoo | Frase auxiliar: limitação por panículo adiposo |
+| papv | Frase auxiliar: pâncreas/aorta parcialmente visualizados |
+| limitgas | Frase auxiliar: limitação por interposição gasosa |
 | pcnv | Pâncreas não visualizado (gás intestinal) |
 | pnv | Pâncreas não visualizado (gás intestinal) |
 | panv | Pâncreas e aorta não visualizados (gás intestinal) |

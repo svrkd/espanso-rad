@@ -1,6 +1,5 @@
 # ATENÇÃO: rmcrc, rmcridc, rmcridcc terminam em "c" mas NÃO são conclusões (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
-rmcoxad	RM de coxa — sem contraste, direita, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DA COXA DIREITA S/C
 rmcr	RM de encéfalo — sem contraste, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO - S/C
 rmcrad	RM de encéfalo — sem contraste, redução volumétrica e microangiopatia	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO - S/C
 rmcradcc	RM de encéfalo — com contraste, redução volumétrica e microangiopatia	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO - C/C
@@ -17,7 +16,7 @@ rmespondilodiscite	RM de coluna lombar — com contraste	template		0	não	RESSON
 rmesterno	RM de esterno — sem contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DO ESTERNO S/C
 rmf1	RM de encéfalo — sem contraste, focos inespecíficos de alto sinal em T2	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO - S/C
 rmhipofise	RM de hipófise — com contraste, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DE HIPÓFISE - C/C
-rminterosseo	RM de braço — sem contraste	template		0	sim	RESSONÂNCIA MAGNÉTICA DO ANTEBRAÇO ESQUERDO S/C
+rminterosseo	RM de antebraço — sem contraste, síndrome do nervo interósseo posterior	template		0	sim	RESSONÂNCIA MAGNÉTICA DO ANTEBRAÇO ESQUERDO S/C
 rmjoe	RM de joelho — sem contraste, normal com banco de frases	template		0	sim	RESSONÂNCIA MAGNÉTICA DO JOELHO DIREITO / ESQUERDO S/C
 rmjoelho	RM de joelho — sem contraste, normal com banco de frases	template		0	sim	RESSONÂNCIA MAGNÉTICA DO JOELHO DIREITO / ESQUERDO S/C
 rmjoep	RM de joelho — sem contraste, esquerdo, osteoartrose com rotura do menisco medial	template		0	sim	RESSONÂNCIA MAGNÉTICA DO JOELHO ESQUERDO S/C
@@ -28,7 +27,7 @@ rmlombarid2	RM de coluna lombar — sem contraste, idoso, injúria interespinhos
 rmlombarjv	RM de coluna lombar — sem contraste, retificação e desvio do eixo	template		0	não	RESSONÂNCIA MAGNÉTICA DA COLUNA LOMBAR S/C
 rmmao	RM de mão — sem contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DA MÃO ESQUERDA S/C
 rmmulti	RM de próstata	template		2	sim	RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA
-rmomb1	RM de ombro — sem contraste, lado a preencher, sem conclusão	template		1	sim	RESSONÂNCIA MAGNÉTICA DO OMBRO _ S/C
+rmomb1	RM de ombro — sem contraste, lado a preencher, tendinopatia do manguito	template		1	sim	RESSONÂNCIA MAGNÉTICA DO OMBRO _ S/C
 rmombnl	RM de ombro — sem contraste, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DO OMBRO ESQUERDO S/C
 rmombp	RM de ombro — sem contraste, esquerdo, artropatia AC e glenoumeral	template		0	não	RESSONÂNCIA MAGNÉTICA DO OMBRO ESQUERDO S/C
 rmombro	RM de ombro — sem contraste, direito, normal com banco de frases	template		2	sim	RESSONÂNCIA MAGNÉTICA DO OMBRO DIREITO S/C
@@ -36,7 +35,7 @@ rmorb	RM de órbitas — com contraste, normal	template		0	não	RESSONÂNCIA MAG
 rmorbitas	RM de órbitas — com contraste, normal	template		0	não	RESSONÂNCIA MAGNÉTICA DAS ÓRBITAS C/C
 rmouvido	RM de ouvido — com contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DE OUVIDO C/C
 rmpelvefem	RM de pelve feminina — com contraste, normal	template		3	não	RESSONÂNCIA MAGNÉTICA DE PELVE FEMININA – C/C
-rmpelvemasc	RM de abdome inferior masculino — com contraste, normal sem conclusão	template		2	não	RESSONÂNCIA MAGNÉTICA ABDOME INFERIOR MASCULINO – C/C
+rmpelvemasc	RM de abdome inferior masculino — com contraste, normal	template		2	não	RESSONÂNCIA MAGNÉTICA ABDOME INFERIOR MASCULINO – C/C
 rmperna	RM de perna — sem contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DA PERNA ESQUERDA S/C
 rmpes	RM de pescoço — com contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DO PESCOÇO C/C
 rmpescoco	RM de pescoço — com contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DO PESCOÇO C/C
@@ -54,7 +53,7 @@ rmtoraid	RM de coluna torácica — sem contraste, idoso, retificação e discop
 rmtorax	RM de tórax	template		0	não	RESSONÂNCIA MAGNÉTICA DO TÓRAX
 rmtorn	RM de tornozelo — sem contraste, normal com banco de frases	template		0	não	RESSONÂNCIA MAGNÉTICA DO TORNOZELO - S/C
 rmveno	Veno-RM de encéfalo — com contraste	template		0	não	VENORRESSONÂNCIA MAGNÉTICA DO ENCÉFALO - C/C
-rtxrm	RM de encéfalo — com contraste, simulação radioterápica, sem técnica	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO C/C
+rtxrm	RM de encéfalo — com contraste, simulação radioterápica	template		0	não	RESSONÂNCIA MAGNÉTICA DE ENCÉFALO C/C
 rtxrm1	RM de encéfalo — com contraste, simulação de radioterapia, com técnica	template		0	não	RESSONÂNCIA MAGNÉTICA DO ENCÉFALO C/C
 rmantepe	RM de antepé — sem contraste	template		0	não	RESSONÂNCIA MAGNÉTICA DO ANTEPÉ DIREITO S/C
 tucarcinoide	RM de abdome total — com contraste, espessamento ileal com intussuscepção	template		3	não	RESSONÂNCIA MAGNÉTICA DO ABDOME SUPERIOR E INFERIOR C/C
@@ -74,7 +73,8 @@ rmomb	RM de ombro — sem contraste, esquerdo, normal com banco de frases	templa
 rmorb1	RM de órbitas	template		0	não	RESSONÂNCIA MAGNÉTICA DAS ÓRBITAS
 rmouv	RM de conduto auditivo interno	template		0	não	RESSONÂNCIA MAGNÉTICA DO CONDUTO AUDITIVO INTERNO
 rmpe	RM de antepé	template		1	não	RESSONÂNCIA MAGNÉTICA DO ANTEPÉ _
-rmpel	RM de pelve — feminina, sem conclusão	template		8	não	RESSONÂNCIA MAGNÉTICA DE PELVE
-rmpelve	RM de pelve — masculina, sem conclusão	template		2	não	RESSONÂNCIA MAGNÉTICA DA PELVE
+rmpel	RM de pelve — feminina, com gel vaginal, normal	template		8	não	RESSONÂNCIA MAGNÉTICA DE PELVE
+rmpelve	RM de pelve — masculina, glândula central nodular	template		2	não	RESSONÂNCIA MAGNÉTICA DA PELVE
 rmper	RM de perna	template		1	não	RESSONÂNCIA MAGNÉTICA DA PERNA _
-rmprost	RM de pelve — masculina, sem conclusão	template		2	não	RESSONÂNCIA MAGNÉTICA DA PELVE
+rmprost	RM de pelve — masculina, glândula central nodular	template		2	não	RESSONÂNCIA MAGNÉTICA DA PELVE
+rmpun	RM de punho	template		1	não	RESSONÂNCIA MAGNÉTICA DO PUNHO _
