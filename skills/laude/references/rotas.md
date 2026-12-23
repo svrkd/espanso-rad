@@ -96,7 +96,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RM | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `rm__face-orbitas-seios-da-face-pescoco-atm` | 13 | 0 |
 | RM | Coluna | COLUNA | `rm__coluna__1` a `__2` | 158 | 0 |
 | RM | Tórax | TÓRAX | `rm__torax` | 35 | 1 |
-| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve__1` a `__2` | 202 | 1 |
+| RM | Abdome / Pelve | ABDOME / PELVE | `rm__abdome-pelve__1` a `__2` | 221 | 1 |
 | RM | Membros superiores | MEMBROS SUPERIORES | `rm__membros-superiores` | 55 | 0 |
 | RM | Membros inferiores | MEMBROS INFERIORES | `rm__membros-inferiores__1` a `__2` | 155 | 0 |
 | RM | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `rm__musculoesqueletico-geral` | 11 | 0 |
@@ -133,7 +133,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | ESTÔMAGO / DUODENO | `tc_abd__neoplasias` | 44 | 0 |
 | TC | Abdome / Pelve | FÍGADO | `tc_abd__figado` | 74 | 0 |
 | TC | Abdome / Pelve | VESÍCULA BILIAR / VIAS BILIARES | `tc_abd__vesicula-biliar-vias-biliares` | 42 | 0 |
-| TC | Abdome / Pelve | PÂNCREAS | `tc_abd__pancreas` | 64 | 0 |
+| TC | Abdome / Pelve | PÂNCREAS | `tc_abd__pancreas` | 70 | 0 |
 | TC | Abdome / Pelve | ADRENAIS | `tc_abd__pancreas` | 7 | 0 |
 | TC | Abdome / Pelve | BAÇO | `tc_abd__pancreas` | 11 | 0 |
 | TC | Abdome / Pelve | RIM | `tc_abd__rim__1` a `__2` | 118 | 0 |

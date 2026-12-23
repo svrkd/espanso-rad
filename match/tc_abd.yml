@@ -1330,6 +1330,36 @@ matches:
     replace: "Lesão cística no _ (cabeça; colo; corpo; ou cauda) do pâncreas, medindo _ cm, com _ (componente sólido ou nódulo mural com realce igual ou superior a 0,5 cm; ou ducto pancreático principal igual ou superior a 1,0 cm), configurando estigma de alto risco segundo as diretrizes internacionais de Kyoto."
     word: true
 
+  - trigger: "cistopancreatico1"
+    label: "Cisto pancreático incidental simples, sem característica preocupante"
+    replace: "Imagem cística no _ (cabeça / colo / corpo / cauda) do pâncreas, medindo _ cm, de paredes finas, sem septos espessos, componente sólido ou realce parietal, sem dilatação do ducto pancreático principal."
+    word: true
+
+  - trigger: "cistopancreatico2"
+    label: "Cisto pancreático comunicante com o ducto principal (possível IPMN de ramo secundário)"
+    replace: "Imagem cística no _ (cabeça / colo / corpo / cauda) do pâncreas, medindo _ cm, de paredes finas, sem componente sólido ou realce parietal, comunicando-se com o ducto pancreático principal, este de calibre preservado, podendo corresponder a neoplasia mucinosa papilar intraductal de ramo secundário."
+    word: true
+
+  - trigger: "cistopancreatico3"
+    label: "Múltiplos cistos pancreáticos sem característica preocupante"
+    replace: "Múltiplas imagens císticas esparsas pelo pâncreas, a maior no _ (cabeça / colo / corpo / cauda), medindo _ cm, de paredes finas, sem componente sólido ou realce parietal, sem dilatação do ducto pancreático principal."
+    word: true
+
+  - trigger: "cistopancreaticoestavel"
+    label: "Cisto pancreático estável em relação a exame anterior"
+    replace: "Imagem cística no _ (cabeça / colo / corpo / cauda) do pâncreas, medindo _ cm, sem alteração significativa em relação ao exame de _ (data)."
+    word: true
+
+  - trigger: "cistopancreaticocresceu"
+    label: "Cisto pancreático com crescimento significativo (ACR 2017: ≥100% se < 0,5 cm; ≥50% se 0,5–1,4 cm; ≥20% se ≥ 1,5 cm)"
+    replace: "Imagem cística no _ (cabeça / colo / corpo / cauda) do pâncreas, medindo atualmente _ cm (_ cm no exame de _ (data)), configurando crescimento significativo pelos critérios do ACR (2017)."
+    word: true
+
+  - trigger: "cistopancreaticoacr"
+    label: "Conduta para cisto pancreático incidental (ACR 2017)"
+    replace: "Pelo algoritmo do ACR para cistos pancreáticos incidentais (2017), sugere-se controle por ressonância magnética em _ (6 meses / 1 ano / 2 anos)."
+    word: true
+
   - trigger: "pseudocistopancreas3"
     label: "Pseudocistos pancreáticos volumosos pancreatoduodenais"
     replace: Formação expansiva, predominantemente cística, multiloculada, localizada na região pancreatoduodenal, apresentando realce parietal pelo meio de contraste endovenoso e determinando leve dilatação das vias biliares intra-hepáticas. Tal lesão faz impressão sobre o fundo/corpo gástrico, o lobo caudado hepático, as estruturas vasculares do hilo hepático e a veia cava inferior, sem sinais de invasão dessas estruturas. Associam-se moderada quantidade de líquido livre peri-hepático, periesplênico, nas goteiras parietocólicas e na cavidade pélvica, densificação do tecido adiposo adjacente (peripancreático), bem como aumento do número e das dimensões dos linfonodos epifrênicos, retroperitoneais e mesentéricos, o maior junto à curvatura gástrica menor, medindo até _ cm no menor eixo axial. A possibilidade de pseudocistos secundários a processo inflamatório do pâncreas (pancreatite) pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, inclusive neoplasia e abscesso.

@@ -3172,6 +3172,101 @@ matches:
     replace: "As varizes glúteas bilaterais são notadas, causando um efeito de massa nos nervos ciáticos bilaterais. Essas alterações são mais proeminentes no lado esquerdo."
     word: true
 
+  - trigger: "rmquantificacao"
+    label: "RM: técnica de quantificação de gordura (PDFF) e ferro (R2*) hepáticos"
+    replace: "Incluída sequência multieco com codificação por desvio químico para quantificação da fração de gordura (PDFF) e do R2* hepáticos, com medidas em regiões de interesse nos segmentos hepáticos, evitando vasos e ductos biliares."
+    word: true
+
+  - trigger: "rmesteatose0"
+    label: "RM: PDFF hepática normal (< 5%)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, dentro dos limites da normalidade."
+    word: true
+
+  - trigger: "rmesteatose1"
+    label: "RM: esteatose hepática leve por PDFF (5 a < 15%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática leve."
+    word: true
+
+  - trigger: "rmesteatose1c"
+    label: "RM: esteatose hepática leve por PDFF (conclusão)"
+    replace: "Esteatose hepática leve."
+    word: true
+
+  - trigger: "rmesteatose2"
+    label: "RM: esteatose hepática moderada por PDFF (15 a < 25%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática moderada."
+    word: true
+
+  - trigger: "rmesteatose2c"
+    label: "RM: esteatose hepática moderada por PDFF (conclusão)"
+    replace: "Esteatose hepática moderada."
+    word: true
+
+  - trigger: "rmesteatose3"
+    label: "RM: esteatose hepática acentuada por PDFF (≥ 25%; Starekova 2021)"
+    replace: "Fração de gordura por densidade de prótons (PDFF) hepática média de _%, compatível com esteatose hepática acentuada."
+    word: true
+
+  - trigger: "rmesteatose3c"
+    label: "RM: esteatose hepática acentuada por PDFF (conclusão)"
+    replace: "Esteatose hepática acentuada."
+    word: true
+
+  - trigger: "rmferro0"
+    label: "RM: ferro hepático normal (LIC < 1,8 mg Fe/g)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, dentro dos limites da normalidade."
+    word: true
+
+  - trigger: "rmferro1"
+    label: "RM: sobrecarga hepática de ferro limítrofe (LIC 1,8 a 3,2 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro limítrofe."
+    word: true
+
+  - trigger: "rmferro1c"
+    label: "RM: sobrecarga hepática de ferro limítrofe (conclusão)"
+    replace: "Sobrecarga hepática de ferro limítrofe."
+    word: true
+
+  - trigger: "rmferro2"
+    label: "RM: sobrecarga hepática de ferro leve (LIC 3,2 a 7,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro leve."
+    word: true
+
+  - trigger: "rmferro2c"
+    label: "RM: sobrecarga hepática de ferro leve (conclusão)"
+    replace: "Sobrecarga hepática de ferro leve."
+    word: true
+
+  - trigger: "rmferro3"
+    label: "RM: sobrecarga hepática de ferro moderada (LIC 7,0 a 15,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro moderada."
+    word: true
+
+  - trigger: "rmferro3c"
+    label: "RM: sobrecarga hepática de ferro moderada (conclusão)"
+    replace: "Sobrecarga hepática de ferro moderada."
+    word: true
+
+  - trigger: "rmferro4"
+    label: "RM: sobrecarga hepática de ferro acentuada (LIC > 15,0 mg Fe/g; SAR/ESGAR 2023)"
+    replace: "R2* hepático médio de _ s⁻¹ (aquisição em _ T: 1,5 / 3,0), correspondendo a concentração de ferro hepático estimada em _ mg Fe/g de peso seco, compatível com sobrecarga hepática de ferro acentuada."
+    word: true
+
+  - trigger: "rmferro4c"
+    label: "RM: sobrecarga hepática de ferro acentuada (conclusão)"
+    replace: "Sobrecarga hepática de ferro acentuada."
+    word: true
+
+  - trigger: "rmferroparenquimatoso"
+    label: "RM: padrão parenquimatoso de deposição de ferro (fígado e pâncreas)"
+    replace: "Queda de sinal nas sequências com tempo de eco mais longo no fígado e no pâncreas, com baço de sinal preservado, padrão de deposição parenquimatosa de ferro, sugerindo hemocromatose hereditária."
+    word: true
+
+  - trigger: "rmferroreticulo"
+    label: "RM: padrão reticuloendotelial de deposição de ferro (fígado, baço e medula)"
+    replace: "Queda de sinal nas sequências com tempo de eco mais longo no fígado, no baço e na medula óssea, com pâncreas de sinal preservado, padrão de deposição reticuloendotelial de ferro, sugerindo sobrecarga secundária (transfusional)."
+    word: true
+
   # ==========================================================================
   # MEMBROS SUPERIORES
   # ==========================================================================
