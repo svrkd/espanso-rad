@@ -1,0 +1,74 @@
+# Curvas e fontes
+
+Gerado a partir do registro `CURVAS` de `percentis.py` (rode `python3 percentis.py --listar-curvas` para a lista resumida). Toda equação e tabela foi transcrita do artigo original, conferida contra as tabelas impressas pelos testes de `test_percentis.py`. Nenhum coeficiente veio de código de site ou de memória.
+
+Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `hadlock1984`, `cf` → `hadlock1984`, `peso` → `hadlock1991`, `umero` → `chitty2002`, `radio` → `chitty2002`, `ulna` → `chitty2002`, `tibia` → `chitty2002`, `fibula` → `chitty2002`, `cerebelo` → `snijders1994`, `cisterna` → `napolitano2020`, `atrio` → `napolitano2020`, `dio` → `jeanty1982`, `deo` → `jeanty1982`, `osso_nasal` → `sonek2003`, `ip_au` → `arduini1990`, `ip_acm` → `baschat2003`, `rcp` → `baschat2003`, `ip_ut` → `gomez2008`, `pvs_acm` → `mari2000`.
+
+| Medida | Curva | Unidade da equação | IG | Onde no artigo | Ressalva |
+|---|---|---|---|---|---|
+| atrio | `napolitano2020` (padrão) | mm | 15s a 36s | Tabela 3: média = 4,389214 + 38,10015·IG⁻¹ + 0,0000020063·IG³; DP = 0,6707227 + 0,034258·IG | — |
+| atrio | `snijders1994` | mm | 14s a 40s | Tabela 1: Vp = 5,5165990 + 0,0841459·IG; DP 1,022 | Snijders mede o ventrículo posterior (Vp); confira se a técnica é a mesma do átrio. |
+| ca | `hadlock1984` (padrão) | cm | 12s a 40s | Tabela III, rodapé: CA = −13,3 + 1,61·IG − 0,00998·IG²; DP 1,34 cm | DP fixo em toda a gestação (como no artigo). A equação do rodapé fica 0,08 a 0,17 cm abaixo da própria Tabela III do artigo (coeficientes arredondados). |
+| ca | `intergrowth2014` | mm | 14s a 40s | Tabela 2 (CA) | — |
+| ca | `snijders1994` | mm | 14s a 40s | Tabela 1: log10(CA+9) = 1,3257977 + 0,0552337·IG − 0,0006146·IG²; DP 0,02947 | — |
+| cc | `hadlock1984` (padrão) | cm | 12s a 40s | Tabela III, rodapé: CC = −11,48 + 1,56·IG − 0,0002548·IG³; DP 1 cm | DP fixo em toda a gestação (como no artigo). |
+| cc | `intergrowth2014` | mm | 14s a 40s | Tabela 2 (cabeça) | — |
+| cc | `snijders1994` | mm | 14s a 40s | Tabela 1: log10(CC+1) = 1,3369692 + 0,0596493·IG − 0,0007494·IG²; DP 0,01997 | — |
+| cerebelo | `snijders1994` (padrão) | mm | 14s a 40s | Tabela 1: log10(DTC+5) = 0,8129735 + 0,0367114·IG − 0,0003590·IG²; DP 0,02504 | — |
+| cf | `hadlock1984` (padrão) | cm | 12s a 40s | Tabela III, rodapé: CF = −3,91 + 0,427·IG − 0,0034·IG²; DP 0,3 cm | DP fixo em toda a gestação (como no artigo). |
+| cf | `intergrowth2014` | mm | 14s a 40s | Tabela 2 (CF) | — |
+| cf | `snijders1994` | mm | 14s a 40s | Tabela 1: CF^0,5 = −1,1132444 + 0,4263429·IG − 0,0045992·IG²; DP 0,1852 | — |
+| cisterna | `napolitano2020` (padrão) | mm | 15s a 36s | Tabela 3: média = EXP(2,098095 − 239,0659·IG⁻² − 0,0000001547·IG³); DP (escala ln) = 0,2297936 + 8,1872·IG⁻² | O artigo não diz que o DP está em escala log; isso foi deduzido da Tabela 2E, que só fecha assim. |
+| cisterna | `snijders1994` | mm | 14s a 40s | Tabela 1: log10(CM+9) = 0,9062872 + 0,0160853·IG − 0,0002059·IG²; DP 0,03625 | — |
+| dbp | `hadlock1984` (padrão) | cm | 12s a 40s | Tabela III, rodapé: DBP = −3,08 + 0,41·IG − 0,000061·IG³; DP 0,3 cm | DP fixo em toda a gestação (como no artigo). |
+| dbp | `intergrowth2014` | mm | 14s a 40s | Tabela 2 (DBP) | DBP do INTERGROWTH é externo-externo; Hadlock e Snijders usam outra técnica. |
+| dbp | `snijders1994` | mm | 14s a 40s | Tabela 1: log10(DBP+5) = 0,9446108 + 0,0509883·IG − 0,0006097·IG²; DP 0,02056 | — |
+| deo | `jeanty1982` (padrão) | mm | 12s a 40s | Tabela I: distância biocular = 3,3446277·W − 0,034041701·W² − 20,085293 | Só média: o artigo não publica DP nem percentis numéricos. Faixa de IG não declarada no texto (dados das figuras de ~12 a 40 semanas). Só valor de referência. |
+| dio | `jeanty1982` (padrão) | mm | 12s a 40s | Tabela I: distância interocular = 0,47266541·W + 3,3028424 | Só média: o artigo não publica DP nem percentis numéricos. Faixa de IG não declarada no texto (dados das figuras de ~12 a 40 semanas). Só valor de referência. |
+| fibula | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 13697/w² − 2458,0/w + 116,51; DP 0,053841w + 1,0451 | — |
+| ip_acm | `arduini1990` | adimensional | 20s a 42s | Tabela II (artéria cerebral média) | Tabela com P5/P50/P95 por semana, interpolada linearmente nos dias; percentis intermediários supõem normal com DP distinto abaixo e acima da mediana. |
+| ip_acm | `baschat2003` (padrão) | adimensional | 20s a 40s6d | Texto: IP ACM = −0,0058·IG² + 0,3335·IG − 2,7317; DP: parábola sobre a Tabela 1 | Média pela regressão do texto. O artigo não publica DP modelado, só o DP observado por semana (Tabela 1, 6 a 25 casos por semana); aqui o DP é uma parábola ajustada por mínimos quadrados a esses DPs semanais, o mesmo que o Fetalmed e o Barcelona fazem. |
+| ip_acm | `baschat2003bruto` | adimensional | 20s a 40s6d | Texto: IP ACM = −0,0058·IG² + 0,3335·IG − 2,7317; DP da semana na Tabela 1 | Média pela regressão do texto; DP observado na semana completa (Tabela 1), sem suavizar: oscila muito entre semanas vizinhas. |
+| ip_acm | `ebbing2007` | adimensional | 21s a 39s | Tabela 3 | Tabela longitudinal com 9 centis por semana (P2,5 a P97,5), interpolada nos dias e, entre centis, no escore z. Abaixo do P2,5 ou acima do P97,5 só informa a faixa. As equações estão em apêndice online não incluído no PDF. |
+| ip_au | `arduini1990` (padrão) | adimensional | 20s a 42s | Tabela II (artéria umbilical) | Tabela com P5/P50/P95 por semana, interpolada linearmente nos dias; percentis intermediários supõem normal com DP distinto abaixo e acima da mediana. |
+| ip_au | `baschat2003` | adimensional | 20s a 40s6d | Texto: IP AU = −0,0246·IG + 1,7791; DP: parábola sobre a Tabela 1 | Média pela regressão do texto. O artigo não publica DP modelado, só o DP observado por semana (Tabela 1, 6 a 25 casos por semana); aqui o DP é uma parábola ajustada por mínimos quadrados a esses DPs semanais, o mesmo que o Fetalmed e o Barcelona fazem. |
+| ip_au | `baschat2003bruto` | adimensional | 20s a 40s6d | Texto: IP AU = −0,0246·IG + 1,7791; DP da semana na Tabela 1 | Média pela regressão do texto; DP observado na semana completa (Tabela 1), sem suavizar: oscila muito entre semanas vizinhas. |
+| ip_ut | `gomez2008` (padrão) | adimensional | 11s a 41s | Resultados: ln(IP médio) = 1,39 − 0,012·IG + 0,0000198·IG²; DP(ln) = 0,272 − 0,000259·IG; IG em dias | 11 a 14 semanas por via transvaginal; 15 a 41 por via abdominal (como no artigo). O P95 das equações fica 0,01 a 0,02 acima da Tabela 2 do artigo (coeficientes arredondados). |
+| osso_nasal | `bunduki2003` | mm | 16s a 24s | Texto: ON = 0,27·IG + 1,41; DP dos resíduos 1,13 mm | Amostra brasileira (São Paulo), 16 a 24 semanas. |
+| osso_nasal | `sonek2003` (padrão) | mm | 11s a 40s6d | Tabela 1: P2,5/P5/P50/P95/P97,5 por semana | Tabela empírica por semana, sem modelo: só dá a faixa de percentil, não um percentil exato. Poucos casos no 3º trimestre (6 a 13 por semana após 37s). |
+| peso | `hadlock1991` (padrão) | g | 10s a 40s | Texto: ln(peso) = 0,578 + 0,332·IG − 0,00354·IG²; DP ±12,7% do previsto | A Tabela 1 do artigo implica DP ≈ 13,3% (P10 e P3 a 17% e 25% da mediana); o script usa os 12,7% do texto. |
+| pvs_acm | `mari2000` (padrão) | cm/s | 18s a 40s | Tabela 3: mediana por semana par, interpolada linearmente; cortes 1,29 / 1,50 / 1,55 MoM | MoM, não percentil. A equação do texto, e^(2,31 + 0,046·IG), fica 0,6% a 1,6% abaixo da Tabela 3; o padrão usa a tabela (curva mari2000eq usa a equação). Falsos-positivos aumentam após 35 semanas. |
+| pvs_acm | `mari2000eq` | cm/s | 18s a 40s | Métodos: mediana = e^(2,31 + 0,046·IG) | MoM pela equação do texto; fica 0,6% a 1,6% abaixo da Tabela 3. |
+| radio | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 7983/w² − 1698,6/w + 91,634; DP 0,046386w + 1,1933 | — |
+| rcp | `arduini1990` | adimensional | 20s a 42s | Tabela III (razão AU/ACM, invertida) | Tabela com P5/P50/P95 por semana, interpolada linearmente nos dias; percentis intermediários supõem normal com DP distinto abaixo e acima da mediana. RCP obtida invertendo a razão AU/ACM. |
+| rcp | `baschat2003` (padrão) | adimensional | 20s a 40s6d | Texto: RCP = −0,0059·IG² + 0,383·IG − 4,0636; DP: parábola sobre a Tabela 1 | Média pela regressão do texto. O artigo não publica DP modelado, só o DP observado por semana (Tabela 1, 6 a 25 casos por semana); aqui o DP é uma parábola ajustada por mínimos quadrados a esses DPs semanais, o mesmo que o Fetalmed e o Barcelona fazem. Na RCP, os dois sites usam DP 3% a 6% maior que essa parábola entre 30 e 37 semanas (deduzido dos percentis deles); a regra deles não sai da Tabela 1 e não foi copiada, por isso a RCP pode diferir deles em até ~2 pontos percentuais. |
+| rcp | `baschat2003bruto` | adimensional | 20s a 40s6d | Texto: RCP = −0,0059·IG² + 0,383·IG − 4,0636; DP da semana na Tabela 1 | Média pela regressão do texto; DP observado na semana completa (Tabela 1), sem suavizar: oscila muito entre semanas vizinhas. |
+| rcp | `ebbing2007` | adimensional | 21s a 39s | Tabela 5 | Tabela longitudinal com 9 centis por semana (P2,5 a P97,5), interpolada nos dias e, entre centis, no escore z. Abaixo do P2,5 ou acima do P97,5 só informa a faixa. As equações estão em apêndice online não incluído no PDF. |
+| tibia | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 14451/w² − 2553,2/w + 120,05; DP 0,049978w + 1,1102 | — |
+| ulna | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 11120/w² − 2146,3/w + 108,94; DP 0,049218w + 1,2021 | — |
+| umero | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 11,459w − 2,2362w·ln(w) − 63,704; DP 0,040292w + 1,3464 | — |
+
+## Referências
+
+- Arduini D, Rizzo G. J Perinat Med 1990;18(3):165-172. doi:10.1515/jpme.1990.18.3.165
+- Baschat AA, Gembruch U. Ultrasound Obstet Gynecol 2003;21(2):124-127. doi:10.1002/uog.20
+- Bunduki V et al. Ultrasound Obstet Gynecol 2003;21(2):156-160. doi:10.1002/uog.31
+- Chitty LS, Altman DG. BJOG 2002;109(8):919-929. doi:10.1111/j.1471-0528.2002.01022.x
+- Ebbing C, Rasmussen S, Kiserud T. Ultrasound Obstet Gynecol 2007;30(3):287-296. doi:10.1002/uog.4088
+- Gómez O et al. Ultrasound Obstet Gynecol 2008;32(2):128-132. doi:10.1002/uog.5315
+- Hadlock FP et al. Radiology 1984;152(2):497-501. doi:10.1148/radiology.152.2.6739822
+- Hadlock FP et al. Radiology 1991;181(1):129-133. doi:10.1148/radiology.181.1.1887021
+- Jeanty P et al. Radiology 1982;143(2):513-516. doi:10.1148/radiology.143.2.6803295
+- Mari G et al. N Engl J Med 2000;342(1):9-14. doi:10.1056/NEJM200001063420102
+- Napolitano R et al. Ultrasound Obstet Gynecol 2020;56(3):359-370. doi:10.1002/uog.21990
+- Papageorghiou AT et al. Lancet 2014;384(9946):869-879. doi:10.1016/S0140-6736(14)61490-2
+- Snijders RJM, Nicolaides KH. Ultrasound Obstet Gynecol 1994;4(1):34-48. doi:10.1046/j.1469-0705.1994.04010034.x
+- Sonek JD et al. Ultrasound Obstet Gynecol 2003;21(2):152-155. doi:10.1002/uog.41
+
+## Fora do script
+
+- Prega nucal: sem artigo-fonte com percentil por IG disponível; a medida ficou de fora.
+- Peso fetal INTERGROWTH-21st 2020 (Stirnemann): as equações LMS estão na Tabela S1 suplementar, que não está no PDF.
+- Cerebelo INTERGROWTH-21st (Rodriguez-Sibaja 2021): equações na Tabela S3 suplementar, ausente; usado Snijders 1994.
+- Peso Kato 2020 e González 2014: sem o PDF.
+- Peso customizado Figueras 2008 (Barcelona): exige dados maternos e a curva de proporcionalidade de Gardosi, que não está no artigo.
