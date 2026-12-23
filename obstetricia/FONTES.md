@@ -2,7 +2,7 @@
 
 Gerado a partir do registro `CURVAS` de `percentis.py` (rode `python3 percentis.py --listar-curvas` para a lista resumida). Toda equação e tabela foi transcrita do artigo original, conferida contra as tabelas impressas pelos testes de `test_percentis.py`. Nenhum coeficiente veio de código de site ou de memória.
 
-Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `hadlock1984`, `cf` → `hadlock1984`, `peso` → `hadlock1991`, `umero` → `chitty2002`, `radio` → `chitty2002`, `ulna` → `chitty2002`, `tibia` → `chitty2002`, `fibula` → `chitty2002`, `cerebelo` → `snijders1994`, `cisterna` → `napolitano2020`, `atrio` → `napolitano2020`, `dio` → `jeanty1982`, `deo` → `jeanty1982`, `osso_nasal` → `sonek2003`, `ip_au` → `arduini1990`, `ip_acm` → `baschat2003`, `rcp` → `baschat2003`, `ip_ut` → `gomez2008`, `pvs_acm` → `mari2000eq`.
+Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `hadlock1984`, `cf` → `hadlock1984`, `peso` → `hadlock1991`, `umero` → `chitty2002`, `radio` → `chitty2002`, `ulna` → `chitty2002`, `tibia` → `chitty2002`, `fibula` → `chitty2002`, `cerebelo` → `snijders1994`, `cisterna` → `napolitano2020`, `atrio` → `napolitano2020`, `dio` → `jeanty1982`, `deo` → `jeanty1982`, `osso_nasal` → `sonek2003`, `ip_au` → `arduini1990`, `ip_acm` → `baschat2003`, `rcp` → `baschat2003`, `ip_ut` → `gomez2008`, `pvs_acm` → `mari2000eq`, `ila` → `magann2000`, `mbv` → `magann2000`.
 
 | Medida | Curva | Unidade da equação | IG | Onde no artigo | Ressalva |
 |---|---|---|---|---|---|
@@ -26,6 +26,8 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 | deo | `jeanty1982` (padrão) | mm | 12s a 40s | Tabela I: distância biocular = 3,3446277·W − 0,034041701·W² − 20,085293 | Só média: o artigo não publica DP nem percentis numéricos. Faixa de IG não declarada no texto (dados das figuras de ~12 a 40 semanas). Só valor de referência. |
 | dio | `jeanty1982` (padrão) | mm | 12s a 40s | Tabela I: distância interocular = 0,47266541·W + 3,3028424 | Só média: o artigo não publica DP nem percentis numéricos. Faixa de IG não declarada no texto (dados das figuras de ~12 a 40 semanas). Só valor de referência. |
 | fibula | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 13697/w² − 2458,0/w + 116,51; DP 0,053841w + 1,0451 | — |
+| ila | `magann2000` (padrão) | cm | 14s a 41s | Tabela I: P5/P10/P50/P90/P95 por semana | Tabela por semana, interpolada nos dias e, entre centis, no escore z sobre log10 do valor (o artigo usa transformação log10). Fora do centil extremo só informa a faixa. Antes de 20 semanas o índice soma só os quadrantes inferiores (como no artigo). Na linha de 17 semanas o P10 impresso é menor que o P5 e foi descartado. As equações das figuras 1 e 2 têm sinais incoerentes e não foram usadas. |
+| ila | `moore1990` | mm | 16s a 42s | Tabela VI: P2,5/P5/P50/P95/P97,5 por semana | Tabela por semana, interpolada nos dias e, entre centis, no escore z sobre log10 do valor (o artigo usa transformação log10). Fora do centil extremo só informa a faixa. Em outra população, os limites de Moore classificaram 35% das gestações normais como oligoâmnio (Magann 2000). |
 | ip_acm | `arduini1990` | adimensional | 20s a 42s | Tabela II (artéria cerebral média) | Tabela com P5/P50/P95 por semana, interpolada linearmente nos dias; percentis intermediários supõem normal com DP distinto abaixo e acima da mediana. |
 | ip_acm | `baschat2003` (padrão) | adimensional | 20s a 40s6d | Texto: IP ACM = −0,0058·IG² + 0,3335·IG − 2,7317; DP: parábola sobre a Tabela 1 | Média pela regressão do texto. O artigo não publica DP modelado, só o DP observado por semana (Tabela 1, 6 a 25 casos por semana); aqui o DP é uma parábola ajustada por mínimos quadrados a esses DPs semanais, o mesmo que o Fetalmed e o Barcelona fazem. |
 | ip_acm | `baschat2003bruto` | adimensional | 20s a 40s6d | Texto: IP ACM = −0,0058·IG² + 0,3335·IG − 2,7317; DP da semana na Tabela 1 | Média pela regressão do texto; DP observado na semana completa (Tabela 1), sem suavizar: oscila muito entre semanas vizinhas. |
@@ -34,6 +36,7 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 | ip_au | `baschat2003` | adimensional | 20s a 40s6d | Texto: IP AU = −0,0246·IG + 1,7791; DP: parábola sobre a Tabela 1 | Média pela regressão do texto. O artigo não publica DP modelado, só o DP observado por semana (Tabela 1, 6 a 25 casos por semana); aqui o DP é uma parábola ajustada por mínimos quadrados a esses DPs semanais, o mesmo que o Fetalmed e o Barcelona fazem. |
 | ip_au | `baschat2003bruto` | adimensional | 20s a 40s6d | Texto: IP AU = −0,0246·IG + 1,7791; DP da semana na Tabela 1 | Média pela regressão do texto; DP observado na semana completa (Tabela 1), sem suavizar: oscila muito entre semanas vizinhas. |
 | ip_ut | `gomez2008` (padrão) | adimensional | 11s a 41s | Resultados: ln(IP médio) = 1,39 − 0,012·IG + 0,0000198·IG²; DP(ln) = 0,272 − 0,000259·IG; IG em dias | 11 a 14 semanas por via transvaginal; 15 a 41 por via abdominal (como no artigo). O P95 das equações fica 0,01 a 0,02 acima da Tabela 2 do artigo (coeficientes arredondados). |
+| mbv | `magann2000` (padrão) | cm | 14s a 41s | Tabela II: P5/P10/P50/P90/P95 por semana | Tabela por semana, interpolada nos dias e, entre centis, no escore z sobre log10 do valor (o artigo usa transformação log10). Fora do centil extremo só informa a faixa. |
 | osso_nasal | `bunduki2003` | mm | 16s a 24s | Texto: ON = 0,27·IG + 1,41; DP dos resíduos 1,13 mm | Amostra brasileira (São Paulo), 16 a 24 semanas. |
 | osso_nasal | `sonek2003` (padrão) | mm | 11s a 40s6d | Tabela 1: P2,5/P5/P50/P95/P97,5 por semana | Tabela empírica por semana, sem modelo: só dá a faixa de percentil, não um percentil exato. Poucos casos no 3º trimestre (6 a 13 por semana após 37s). |
 | peso | `hadlock1991` (padrão) | g | 10s a 40s | Texto: ln(peso) = 0,578 + 0,332·IG − 0,00354·IG²; DP ±12,7% do previsto | A Tabela 1 do artigo implica DP ≈ 13,3% (P10 e P3 a 17% e 25% da mediana); o script usa os 12,7% do texto. |
@@ -48,6 +51,18 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 | ulna | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 11120/w² − 2146,3/w + 108,94; DP 0,049218w + 1,2021 | — |
 | umero | `chitty2002` (padrão) | mm | 12s a 42s | Apêndice: 11,459w − 2,2362w·ln(w) − 63,704; DP 0,040292w + 1,3464 | — |
 
+## Texto do líquido amniótico
+
+`laudo_liquido()` (e a CLI, com `--ila` e/ou `--mbv`) devolve a frase de Análise e, quando cabe, a de Conclusão, com o texto das máscaras do `us.yml` (`usobd`, `oligoamnio`, `polidramnio`). A classificação segue os cortes absolutos das máscaras; o percentil entra entre parênteses com a referência.
+
+| Critério | Corte | Fonte |
+|---|---|---|
+| Oligoâmnio, maior bolsão vertical | < 2 cm | Chamberlain et al., Am J Obstet Gynecol 1984;150:245-249, doi:10.1016/s0002-9378(84)90359-4 (citado em Whittington et al., Int J Womens Health 2023;15:117-124) |
+| Oligoâmnio, índice de líquido amniótico | ≤ 5 cm | Magann 2000 (mesmo corte, na introdução e nos resultados); Whittington 2023 atribui o corte a Phelan 1987 e Morris 2003, que não conferi |
+| Polidrâmnio, maior bolsão vertical ou índice | ≥ 8 cm ou ≥ 24 cm | SMFM Consult Series #46 (Dashe et al.), Am J Obstet Gynecol 2018;219(4):B2-B8, doi:10.1016/j.ajog.2018.07.016 |
+
+Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a conclusão diz só isso ("… abaixo do percentil 5 para a idade gestacional."), sem nomear oligoâmnio ou polidrâmnio. Com quantidade normal e percentil dentro da faixa, não há frase de conclusão (as máscaras não trazem uma). O percentil do texto é arredondado para a cauda (piso abaixo da mediana, teto acima), para não cair do outro lado de um corte.
+
 ## Referências
 
 - Arduini D, Rizzo G. J Perinat Med 1990;18(3):165-172. doi:10.1515/jpme.1990.18.3.165
@@ -59,7 +74,9 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 - Hadlock FP et al. Radiology 1984;152(2):497-501. doi:10.1148/radiology.152.2.6739822
 - Hadlock FP et al. Radiology 1991;181(1):129-133. doi:10.1148/radiology.181.1.1887021
 - Jeanty P et al. Radiology 1982;143(2):513-516. doi:10.1148/radiology.143.2.6803295
+- Magann EF, Sanderson M, Martin JN, Chauhan S. Am J Obstet Gynecol 2000;182(6):1581-1588. doi:10.1067/mob.2000.107325
 - Mari G et al. N Engl J Med 2000;342(1):9-14. doi:10.1056/NEJM200001063420102
+- Moore TR, Cayle JE. Am J Obstet Gynecol 1990;162(5):1168-1173. doi:10.1016/0002-9378(90)90009-v
 - Napolitano R et al. Ultrasound Obstet Gynecol 2020;56(3):359-370. doi:10.1002/uog.21990
 - Papageorghiou AT et al. Lancet 2014;384(9946):869-879. doi:10.1016/S0140-6736(14)61490-2
 - Snijders RJM, Nicolaides KH. Ultrasound Obstet Gynecol 1994;4(1):34-48. doi:10.1046/j.1469-0705.1994.04010034.x
@@ -72,3 +89,4 @@ Padrão por medida: `dbp` → `hadlock1984`, `cc` → `hadlock1984`, `ca` → `h
 - Cerebelo INTERGROWTH-21st (Rodriguez-Sibaja 2021): equações na Tabela S3 suplementar, ausente; usado Snijders 1994.
 - Peso Kato 2020 e González 2014: sem o PDF.
 - Peso customizado Figueras 2008 (Barcelona): exige dados maternos e a curva de proporcionalidade de Gardosi, que não está no artigo.
+- Líquido amniótico: Owen 2019 (NICHD) e Peixoto 2015/2016 (população brasileira) sem PDF; gemelares fora (cortes diferentes).

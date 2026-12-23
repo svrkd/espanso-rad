@@ -66,7 +66,7 @@ Na RCP, o DP que os sites usam fica 3% a 6% acima dessa parábola entre 30 e 37 
 
 ## Medidas sem site de comparação
 
-Fetalmed e Barcelona não calculam úmero, rádio, ulna, tíbia, fíbula, cerebelo, cisterna magna, átrio, diâmetros orbitários nem osso nasal. Essas curvas foram validadas só contra as tabelas impressas dos próprios artigos (`test_percentis.py`): Chitty 2002 (Tabelas 1, 2, 3, 5 e 6, ≤ 0,11 mm), Snijders 1994 (Tabela 7, cerebelo, ≤ 0,6 mm no meio da semana), Napolitano 2020 (Tabelas 2D e 2E, ≤ 0,011 mm), Sonek 2003 (faixas da Tabela 1) e Bunduki 2003 (≤ 0,16 mm). Veredito: confiável com ressalva, por falta de uma segunda implementação independente.
+Fetalmed e Barcelona não calculam úmero, rádio, ulna, tíbia, fíbula, cerebelo, cisterna magna, átrio, diâmetros orbitários, osso nasal nem líquido amniótico. Essas curvas foram validadas só contra as tabelas impressas dos próprios artigos (`test_percentis.py`): Chitty 2002 (Tabelas 1, 2, 3, 5 e 6, ≤ 0,11 mm), Snijders 1994 (Tabela 7, cerebelo, ≤ 0,6 mm no meio da semana), Napolitano 2020 (Tabelas 2D e 2E, ≤ 0,011 mm), Sonek 2003 (faixas da Tabela 1), Bunduki 2003 (≤ 0,16 mm), Moore e Cayle 1990 (Tabela VI, exata) e Magann 2000 (Tabelas I e II, exatas). Veredito: confiável com ressalva, por falta de uma segunda implementação independente.
 
 Jeanty 1982 (diâmetros interorbitários) só publica a média: o script dá o valor de referência, sem percentil. Sonek 2003 é tabela empírica: o script dá a faixa (por exemplo, "entre P5 e P50"), não um percentil exato.
 

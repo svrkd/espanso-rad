@@ -203,5 +203,68 @@ class Seguranca(unittest.TestCase):
         self.assertEqual(d["resultados"][0]["curva"], "arduini1990")
 
 
+class LiquidoAmniotico(unittest.TestCase):
+    def test_moore_tabela6(self):
+        c = p.CURVAS["ila:moore1990"]
+        for g in (16, 27, 36, 42):
+            for pct, v in zip(p.MOORE_CENTIS, p.MOORE_ILA[g]):
+                r = c.calcular(g, v)
+                if r.percentil is not None:
+                    self.assertAlmostEqual(r.percentil, pct, places=6)
+        # entrada em cm: 14,7 cm a 24s = P50 (147 mm)
+        self.assertAlmostEqual(p.avaliar("ila", (24, 0), 14.7, "moore1990")["percentil"], 50, places=1)
+
+    def test_magann_tabelas(self):
+        for m, tab in (("ila", p.MAGANN_ILA), ("mbv", p.MAGANN_MBV)):
+            c = p.CURVAS[f"{m}:magann2000"]
+            for g in (14, 20, 30, 41):
+                for pct, v in zip(p.MAGANN_CENTIS, tab[g]):
+                    r = c.calcular(g, v)
+                    if r.percentil is not None:
+                        self.assertAlmostEqual(r.percentil, pct, places=6)
+
+    def test_magann_17_semanas_sem_p10(self):
+        c = p.CURVAS["ila:magann2000"]
+        r = c.calcular(17, 6.3)
+        self.assertAlmostEqual(r.percentil, 50, places=6)
+        self.assertNotIn("P10", r.limites)
+        r = c.calcular(17 + 3 / 7, 5.0)  # entre 17 e 18 semanas: P10 de 18 também sai
+        self.assertNotIn("P10", r.limites)
+        self.assertTrue(5 < r.percentil < 50)
+
+    def test_texto_normal(self):
+        t = p.laudo_liquido((32, 0), 12.3, 4.8)
+        self.assertTrue(t["analise"].startswith("Líquido amniótico com aspecto e quantidade normais, com "
+                                                "índice de líquido amniótico de 12,3 cm (percentil 40"))
+        self.assertIn("oligoâmnio abaixo de 2 cm; polidrâmnio a partir de 8 cm", t["analise"])
+        self.assertIsNone(t["conclusao"])
+
+    def test_texto_oligo_e_poli(self):
+        self.assertEqual(p.laudo_liquido((40, 0), 6.0, 1.8)["conclusao"], "Oligoâmnio.")
+        self.assertIn("quantidade reduzida", p.laudo_liquido((40, 0), 6.0, 1.8)["analise"])
+        self.assertEqual(p.laudo_liquido((30, 0), 25, 8.5)["conclusao"], "Polidrâmnio.")
+        self.assertEqual(p.laudo_liquido((30, 0), None, 8.0)["conclusao"], "Polidrâmnio.")
+        self.assertEqual(p.laudo_liquido((30, 0), 24.0, None)["conclusao"], "Polidrâmnio.")
+        self.assertEqual(p.laudo_liquido((30, 0), 5.0, None)["conclusao"], "Oligoâmnio.")
+        self.assertEqual(p.laudo_liquido((30, 0), None, 2.0)["conclusao"],
+                         "Maior bolsão vertical abaixo do percentil 5 para a idade gestacional.")
+
+    def test_texto_percentil_extremo(self):
+        t = p.laudo_liquido((36, 0), 20, 7.5)
+        self.assertEqual(t["conclusao"], "Índice de líquido amniótico e maior bolsão vertical acima do "
+                                         "percentil 95 para a idade gestacional.")
+
+    def test_fora_da_faixa_usa_corte_absoluto(self):
+        t = p.laudo_liquido((13, 0), None, 3)
+        self.assertNotIn("percentil", t["analise"])
+        self.assertTrue(any("não extrapolo" in n for n in t["notas"]))
+
+    def test_medidas_incoerentes(self):
+        with self.assertRaises(p.ErroEntrada):
+            p.laudo_liquido((30, 0), 3, 4)
+        with self.assertRaises(p.ErroEntrada):
+            p.laudo_liquido((30, 0), 50, 2.5)
+
+
 if __name__ == "__main__":
     unittest.main()

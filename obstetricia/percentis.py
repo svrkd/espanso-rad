@@ -631,6 +631,97 @@ _reg(Curva("mari2000eq", "pvs_acm", "cm/s", 18, 40, _MA, "Métodos: mediana = e^
            "0,6% a 1,6% abaixo da Tabela 3 (curva mari2000). Falsos-positivos aumentam após 35 semanas."))
 
 # Curva padrão por medida (pendente de aprovação do usuário onde os sites divergem).
+# --------------------------------------------------------------------------
+# Líquido amniótico: índice (ILA) e maior bolsão vertical (MBV).
+# Os dois artigos transformam em log10; aqui a interpolação entre centis é no
+# escore z sobre log10 do valor.
+# --------------------------------------------------------------------------
+
+def tabela_centis_log(centis: tuple, tab: dict, g: float, x: float) -> Resultado:
+    """Como tabela_centis, mas interpola em log10(x) e aceita centil ausente
+    (None) numa linha: ele sai da interpolação nas semanas vizinhas."""
+    s = int(g)
+    linhas = [tab[s]] + ([tab[s + 1]] if g > s and s + 1 in tab else [])
+    usar = [i for i in range(len(centis)) if all(l[i] is not None for l in linhas)]
+    cs = tuple(centis[i] for i in usar)
+    sub = {k: tuple(v[i] for i in usar) for k, v in tab.items() if all(v[i] is not None for i in usar)}
+    linha = _interp_semana(sub, g)
+    lim = {f"P{fmt_p(c)}": v for c, v in zip(cs, linha)}
+    med = linha[cs.index(50)]
+    if x < linha[0]:
+        return Resultado(faixa=f"<P{fmt_p(cs[0])}", esperado=med, limites=lim)
+    if x > linha[-1]:
+        return Resultado(faixa=f">P{fmt_p(cs[-1])}", esperado=med, limites=lim)
+    zs = [_inv_phi(c / 100) for c in cs]
+    lx = math.log10(x)
+    for j in range(len(linha) - 1):
+        a, b = math.log10(linha[j]), math.log10(linha[j + 1])
+        if a <= lx <= b:
+            z = zs[j] + (zs[j + 1] - zs[j]) * ((lx - a) / (b - a) if b > a else 0)
+            return Resultado(z=z, percentil=100 * phi(z), esperado=med, limites=lim)
+    raise ErroEntrada("tabela não monotônica")
+
+
+# Moore & Cayle 1990, Am J Obstet Gynecol 162:1168, Tabela VI (mm), 16-42 semanas.
+MOORE_CENTIS = (2.5, 5, 50, 95, 97.5)
+MOORE_ILA = {
+    16: (73, 79, 121, 185, 201), 17: (77, 83, 127, 194, 211), 18: (80, 87, 133, 202, 220),
+    19: (83, 90, 137, 207, 225), 20: (86, 93, 141, 212, 230), 21: (88, 95, 143, 214, 233),
+    22: (89, 97, 145, 216, 235), 23: (90, 98, 146, 218, 237), 24: (90, 98, 147, 219, 238),
+    25: (89, 97, 147, 221, 240), 26: (89, 97, 147, 223, 242), 27: (85, 95, 146, 226, 245),
+    28: (86, 94, 146, 228, 249), 29: (84, 92, 145, 231, 254), 30: (82, 90, 145, 234, 258),
+    31: (79, 88, 144, 238, 263), 32: (77, 86, 144, 242, 269), 33: (74, 83, 143, 245, 274),
+    34: (72, 81, 142, 248, 278), 35: (70, 79, 140, 249, 279), 36: (68, 77, 138, 249, 279),
+    37: (66, 75, 135, 244, 275), 38: (65, 73, 132, 239, 269), 39: (64, 72, 127, 226, 255),
+    40: (63, 71, 123, 214, 240), 41: (63, 70, 116, 194, 216), 42: (63, 69, 110, 175, 192),
+}
+# Magann et al. 2000, Am J Obstet Gynecol 182:1581, Tabelas I e II (cm), 14-41
+# semanas, centis 5/10/50/90/95. Na Tabela I, 17 semanas, o P10 impresso (4,0)
+# é menor que o P5 (4,1): erro de impressão evidente; o P10 dessa linha fica
+# fora (None) e não é corrigido por suposição.
+MAGANN_CENTIS = (5, 10, 50, 90, 95)
+MAGANN_ILA = {
+    14: (2.8, 3.1, 5.0, 8.0, 8.6), 15: (3.2, 3.6, 5.4, 8.2, 9.1), 16: (3.6, 4.1, 5.8, 8.5, 9.6),
+    17: (4.1, None, 6.3, 9.0, 10.3), 18: (4.6, 5.1, 6.8, 9.7, 11.1), 19: (5.1, 5.6, 7.4, 10.4, 12.0),
+    20: (5.5, 6.1, 8.0, 11.3, 12.9), 21: (5.9, 6.6, 8.7, 12.2, 13.9), 22: (6.3, 7.1, 9.3, 13.2, 14.9),
+    23: (6.7, 7.5, 10.0, 14.2, 15.9), 24: (7.0, 7.9, 10.7, 15.2, 16.9), 25: (7.3, 8.2, 11.4, 16.1, 17.8),
+    26: (7.5, 8.4, 12.0, 17.0, 18.7), 27: (7.6, 8.6, 12.6, 17.8, 19.4), 28: (7.6, 8.6, 13.0, 18.4, 19.9),
+    29: (7.6, 8.6, 13.4, 18.8, 20.4), 30: (7.5, 8.5, 13.6, 18.9, 20.6), 31: (7.3, 8.4, 13.6, 18.9, 20.6),
+    32: (7.1, 8.1, 13.6, 18.7, 20.4), 33: (6.8, 7.8, 13.3, 18.2, 20.0), 34: (6.4, 7.4, 12.9, 17.7, 19.4),
+    35: (6.0, 7.0, 12.4, 16.9, 18.7), 36: (5.6, 6.5, 11.8, 16.2, 17.9), 37: (5.1, 6.0, 11.1, 15.3, 16.9),
+    38: (4.7, 5.5, 10.3, 14.4, 15.9), 39: (4.2, 5.0, 9.4, 13.7, 14.9), 40: (3.7, 4.5, 8.6, 12.9, 13.9),
+    41: (3.3, 4.0, 7.8, 12.3, 12.9),
+}
+MAGANN_MBV = {
+    14: (1.7, 1.9, 2.9, 4.7, 5.0), 15: (2.0, 2.2, 3.4, 5.1, 5.5), 16: (2.3, 2.5, 3.6, 5.4, 5.9),
+    17: (2.5, 2.7, 3.9, 5.7, 6.2), 18: (2.7, 2.9, 4.1, 5.9, 6.4), 19: (2.8, 3.1, 4.3, 6.1, 6.6),
+    20: (2.9, 3.2, 4.4, 6.2, 6.7), 21: (2.9, 3.3, 4.5, 6.3, 6.8), 22: (3.0, 3.3, 4.6, 6.3, 6.8),
+    23: (3.0, 3.4, 4.6, 6.3, 6.8), 24: (3.1, 3.4, 4.7, 6.3, 6.8), 25: (3.0, 3.3, 4.7, 6.3, 6.8),
+    26: (3.0, 3.3, 4.8, 6.4, 6.8), 27: (3.0, 3.3, 4.8, 6.4, 6.9), 28: (3.0, 3.3, 4.8, 6.4, 6.9),
+    29: (2.9, 3.3, 4.8, 6.4, 6.9), 30: (2.9, 3.3, 4.8, 6.4, 6.9), 31: (2.9, 3.2, 4.8, 6.5, 7.0),
+    32: (2.9, 3.2, 4.8, 6.6, 7.1), 33: (2.9, 3.2, 4.82, 6.6, 7.2), 34: (2.8, 3.2, 4.8, 6.6, 7.2),
+    35: (2.8, 3.1, 4.7, 6.6, 7.2), 36: (2.7, 3.1, 4.7, 6.6, 7.1), 37: (2.6, 2.9, 4.5, 6.5, 7.0),
+    38: (2.4, 2.8, 4.4, 6.3, 6.8), 39: (2.3, 2.7, 4.2, 6.1, 6.6), 40: (2.1, 2.5, 3.9, 5.8, 6.2),
+    41: (1.9, 2.2, 3.7, 5.4, 5.7),
+}
+_MO = "Moore TR, Cayle JE. Am J Obstet Gynecol 1990;162(5):1168-1173. doi:10.1016/0002-9378(90)90009-v"
+_MG = ("Magann EF, Sanderson M, Martin JN, Chauhan S. Am J Obstet Gynecol 2000;182(6):1581-1588. "
+       "doi:10.1067/mob.2000.107325")
+_RES_LA = ("Tabela por semana, interpolada nos dias e, entre centis, no escore z sobre log10 do valor "
+           "(o artigo usa transformação log10). Fora do centil extremo só informa a faixa.")
+_reg(Curva("moore1990", "ila", "mm", 16, 42, _MO, "Tabela VI: P2,5/P5/P50/P95/P97,5 por semana",
+           lambda g, x: tabela_centis_log(MOORE_CENTIS, MOORE_ILA, g, x),
+           _RES_LA + " Em outra população, os limites de Moore classificaram 35% das gestações normais "
+           "como oligoâmnio (Magann 2000)."))
+_reg(Curva("magann2000", "ila", "cm", 14, 41, _MG, "Tabela I: P5/P10/P50/P90/P95 por semana",
+           lambda g, x: tabela_centis_log(MAGANN_CENTIS, MAGANN_ILA, g, x),
+           _RES_LA + " Antes de 20 semanas o índice soma só os quadrantes inferiores (como no artigo). "
+           "Na linha de 17 semanas o P10 impresso é menor que o P5 e foi descartado. As equações "
+           "das figuras 1 e 2 têm sinais incoerentes e não foram usadas."))
+_reg(Curva("magann2000", "mbv", "cm", 14, 41, _MG, "Tabela II: P5/P10/P50/P90/P95 por semana",
+           lambda g, x: tabela_centis_log(MAGANN_CENTIS, MAGANN_MBV, g, x), _RES_LA))
+
+
 PADRAO = {
     "dbp": "hadlock1984", "cc": "hadlock1984", "ca": "hadlock1984", "cf": "hadlock1984",
     "peso": "hadlock1991",
@@ -640,6 +731,7 @@ PADRAO = {
     "dio": "jeanty1982", "deo": "jeanty1982", "osso_nasal": "sonek2003",
     "ip_au": "arduini1990", "ip_acm": "baschat2003", "rcp": "baschat2003",
     "ip_ut": "gomez2008", "pvs_acm": "mari2000eq",
+    "ila": "magann2000", "mbv": "magann2000",
 }
 
 NOMES = {
@@ -652,6 +744,7 @@ NOMES = {
     "osso_nasal": "Osso nasal", "ip_au": "IP da artéria umbilical",
     "ip_acm": "IP da artéria cerebral média", "rcp": "Relação cérebro-placentária",
     "ip_ut": "IP médio das artérias uterinas", "pvs_acm": "Pico de velocidade sistólica da ACM",
+    "ila": "Índice de líquido amniótico", "mbv": "Maior bolsão vertical",
 }
 
 # Unidade em que o usuário digita cada medida (convertida para a da curva).
@@ -662,6 +755,7 @@ for _m in ("umero", "radio", "ulna", "tibia", "fibula", "cerebelo", "cisterna",
 for _m in ("ip_au", "ip_acm", "rcp", "ip_ut"):
     UNIDADE_ENTRADA[_m] = ""
 UNIDADE_ENTRADA["pvs_acm"] = "cm/s"
+UNIDADE_ENTRADA["ila"] = UNIDADE_ENTRADA["mbv"] = "cm"
 
 # Direção clínica do alerta: "baixo", "alto" ou "ambos".
 DIRECAO = {"ip_ut": "alto", "ip_au": "alto", "ip_acm": "baixo", "rcp": "baixo", "osso_nasal": "baixo",
@@ -728,7 +822,7 @@ def avaliar(medida: str, ig: tuple[int, int], valor: float, curva_id: str | None
     if r.z is not None and abs(r.z) > 4:
         sugestao = _sugerir_unidade(c, g, x, un_in)
         avisos.append(f"valor implausível (z = {r.z:.1f})" + (f"; {sugestao}" if sugestao else ""))
-    elif r.z is None and r.esperado and r.faixa is None:
+    elif r.z is None and r.esperado:
         razao = x / r.esperado
         if razao > 5 or razao < 0.2:
             avisos.append("valor muito distante do esperado; confira a unidade (mm/cm)")
@@ -846,7 +940,14 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
             res.append(r)
         except (ErroIG, ErroEntrada) as e:
             erros.append({"medida": m, "erro": str(e)})
-    return {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
+    saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
+    if "ila" in vals or "mbv" in vals:
+        try:
+            ll = laudo_liquido(sem_dias, vals.get("ila"), vals.get("mbv"), curvas)
+            saida["laudo_liquido"] = {k: ll[k] for k in ("analise", "conclusao", "notas")}
+        except ErroEntrada as e:
+            erros.append({"medida": "liquido", "erro": str(e)})
+    return saida
 
 
 def texto(saida: dict) -> str:
@@ -867,9 +968,125 @@ def texto(saida: dict) -> str:
         linhas.append(f"{r['nome']}: {v} = {pct} [{r['curva']}]{al}{av}")
         if r.get("formula_peso"):
             linhas.append(f"  fórmula do peso: {r['formula_peso']}")
+    ll = saida.get("laudo_liquido")
+    if ll:
+        linhas += ["", "Análise (líquido amniótico):", ll["analise"]]
+        linhas += ["Conclusão (líquido amniótico):", ll["conclusao"] or "(nada a acrescentar: quantidade normal)"]
+        linhas += [f"NOTA: {n}" for n in ll["notas"]]
     for e in saida["erros"]:
         linhas.append(f"ERRO {e['medida']}: {e['erro']}")
     return "\n".join(linhas)
+
+
+# --------------------------------------------------------------------------
+# Texto de laudo para o líquido amniótico (gestação única).
+# Cortes absolutos, os mesmos das máscaras do us.yml (usobd, oligoamnio,
+# polidramnio): oligoâmnio com MBV < 2 cm ou ILA ≤ 5 cm (Chamberlain 1984;
+# Moore 1990/Magann 2000 para o ILA); polidrâmnio com MBV ≥ 8 cm ou ILA ≥ 24 cm
+# (SMFM Consult Series #46, 2018). O percentil entra entre parênteses e só vira
+# conclusão quando passa do P5/P95 com os cortes absolutos normais.
+# --------------------------------------------------------------------------
+CORTES_LIQUIDO = {
+    "ila": {"oligo": lambda v: v <= 5, "poli": lambda v: v >= 24,
+            "texto": "oligoâmnio até 5 cm; polidrâmnio a partir de 24 cm"},
+    "mbv": {"oligo": lambda v: v < 2, "poli": lambda v: v >= 8,
+            "texto": "oligoâmnio abaixo de 2 cm; polidrâmnio a partir de 8 cm"},
+}
+_TERMO = {"ila": "índice de líquido amniótico", "mbv": "maior bolsão vertical"}
+_AUTOR = {"magann2000": "Magann et al., 2000", "moore1990": "Moore e Cayle, 1990"}
+
+
+def _cm(v: float) -> str:
+    return f"{v:.1f}".replace(".", ",")
+
+
+def _pct_texto(r: dict | None) -> str:
+    """'percentil 52' ou 'abaixo do percentil 5'. Arredonda para a cauda (piso
+    abaixo da mediana, teto acima) para o texto não cair do outro lado de um corte."""
+    if not r:
+        return ""
+    if r["percentil"] is not None:
+        p = r["percentil"]
+        n = math.floor(p) if p < 50 else math.ceil(p)
+        n = min(max(n, 1), 99)
+        return f"percentil {n}"
+    f = r["faixa_percentil"] or ""
+    if f.startswith("<"):
+        return f"abaixo do percentil {f[2:]}"
+    if f.startswith(">"):
+        return f"acima do percentil {f[2:]}"
+    return ""
+
+
+def laudo_liquido(ig: tuple[int, int], ila: float | None = None, mbv: float | None = None,
+                  curvas: dict[str, str] | None = None) -> dict:
+    """Frases de Análise e Conclusão a partir do ILA e/ou MBV (cm)."""
+    if ila is None and mbv is None:
+        raise ErroEntrada("informe o índice de líquido amniótico e/ou o maior bolsão vertical")
+    curvas = curvas or {}
+    medidas = {k: v for k, v in (("ila", ila), ("mbv", mbv)) if v is not None}
+    res, notas = {}, []
+    for m, v in medidas.items():
+        if v < 0:
+            raise ErroEntrada(f"{NOMES[m]}: valor negativo")
+        try:
+            res[m] = avaliar(m, ig, v, curvas.get(m)) if v > 0 else None
+        except ErroIG as e:
+            res[m] = None
+            notas.append(f"{e} O texto usa só os cortes absolutos.")
+    if ila is not None and mbv is not None:
+        if mbv > ila + 1e-9:
+            raise ErroEntrada("maior bolsão vertical maior que o ILA, que soma quatro bolsões: confira as medidas")
+        if ila > 4 * mbv + 1e-9:
+            raise ErroEntrada("ILA maior que 4 vezes o maior bolsão vertical, o que é impossível: "
+                              "confira as medidas e a unidade (cm)")
+    oligo = [m for m, v in medidas.items() if CORTES_LIQUIDO[m]["oligo"](v)]
+    poli = [m for m, v in medidas.items() if CORTES_LIQUIDO[m]["poli"](v)]
+    if oligo and poli:
+        raise ErroEntrada("ILA e MBV discordantes em sentidos opostos (oligoâmnio e polidrâmnio); confira as medidas")
+    partes = []
+    for m in ("ila", "mbv"):
+        if m not in medidas:
+            continue
+        r = res.get(m)
+        pct = _pct_texto(r)
+        ref = f"{pct} para a idade gestacional, segundo {_AUTOR[r['curva']]}; " if pct else ""
+        partes.append(f"{_TERMO[m]} de {_cm(medidas[m])} cm ({ref}{CORTES_LIQUIDO[m]['texto']})")
+    medidas_txt = " e ".join(partes)
+    if oligo:
+        analise = f"Líquido amniótico em quantidade reduzida, com {medidas_txt}."
+        conclusao = "Oligoâmnio."
+    elif poli:
+        analise = f"Líquido amniótico em quantidade aumentada, com {medidas_txt}."
+        conclusao = "Polidrâmnio."
+    else:
+        analise = f"Líquido amniótico com aspecto e quantidade normais, com {medidas_txt}."
+        extremos = {"abaixo do percentil 5": [], "acima do percentil 95": []}
+        for m in ("ila", "mbv"):
+            r = res.get(m)
+            if not r:
+                continue
+            f = r["faixa_percentil"] or ""
+            if (r["percentil"] is not None and r["percentil"] < 5) or f.startswith("<"):
+                extremos["abaixo do percentil 5"].append(_TERMO[m])
+            elif (r["percentil"] is not None and r["percentil"] > 95) or f.startswith(">"):
+                extremos["acima do percentil 95"].append(_TERMO[m])
+        frases = []
+        for lado, ms in extremos.items():
+            if ms:
+                nome = " e ".join(ms)
+                frases.append(f"{nome[0].upper() + nome[1:]} {lado} para a idade gestacional.")
+        conclusao = " ".join(frases) or None
+    if oligo and len(medidas) == 2 and len(oligo) == 1:
+        notas.append("Só uma das medidas cruza o corte de oligoâmnio; o texto segue o critério que cruzou.")
+    if poli and len(medidas) == 2 and len(poli) == 1:
+        notas.append("Só uma das medidas cruza o corte de polidrâmnio; o texto segue o critério que cruzou.")
+    r = res.get("ila")
+    if "ila" in oligo and r and r["percentil"] is not None and r["percentil"] >= 5:
+        notas.append(f"O ILA cruza o corte absoluto de 5 cm, mas fica no {_pct_texto(r)} da curva; "
+                     "nessa IG o corte absoluto cai dentro da faixa normal da referência.")
+    return {"analise": analise, "conclusao": conclusao, "notas": notas,
+            "resultados": [r for r in res.values() if r]}
 
 
 def main(argv=None) -> int:
