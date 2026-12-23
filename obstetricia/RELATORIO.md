@@ -31,7 +31,7 @@ Casos em `validacao/casos_validacao.csv` (896 linhas) e `validacao/casos_validac
 | RCP | Baschat 2003 | Barcelona | 43 | 0,43 | 1,8 | 6 | confiável com ressalva |
 | IP médio uterinas | Gómez 2008 | Fetalmed | 43 | 0,18 | 0,5 | 0 | confiável |
 | IP médio uterinas | Gómez 2008 | Barcelona | 43 | 0,19 | 0,5 | 0 | confiável |
-| PVS ACM (MoM) | Mari 2000 | Barcelona | 40 | ver abaixo | 0,02 MoM | 1 | confiável com ressalva |
+| PVS ACM (MoM) | Mari 2000, equação | Barcelona | 40 | ver abaixo | 0,01 MoM | 1 | confiável com ressalva |
 
 \* Troca só de arredondamento: o escore z do script e o do site coincidem até a 3ª casa (CC Snijders 33s3d: z 1,251 × 1,25, percentil 89,5 × 89; peso 34s4d, 1.962 g: percentil 4,5 × 4). Não é divergência de curva.
 
@@ -45,7 +45,7 @@ Na RCP, o DP que os sites usam fica 3% a 6% acima dessa parábola entre 30 e 37 
 
 **IP AU (Arduini 1990).** O artigo dá só P5/P50/P95 por semana. Os sites interpolam por dia, e o script também. O erro de 1,0 pp é um caso exatamente na mediana (0,99 a 32s0d: script P50, Fetalmed P49), sem efeito em corte.
 
-**PVS ACM (Mari 2000).** O Barcelona fecha com a equação do texto, e^(2,31 + 0,046·IG), com diferença ≤ 0,01 MoM (arredondamento). A mediana pela Tabela 3 do artigo, padrão atual do script, fica 0,6% a 1,6% acima da equação: MoM até 0,02 menor. A troca de lado em 1,5 MoM é um caso no limite exato (85,2 cm/s a 37s4d: equação 1,502, Barcelona "1,50 Normal"), sinal de que o site usa "> 1,5" ou arredonda antes de comparar.
+**PVS ACM (Mari 2000).** O Barcelona fecha com a equação do texto, e^(2,31 + 0,046·IG), com diferença ≤ 0,01 MoM (arredondamento). Por decisão do usuário, a equação é o padrão do script (`mari2000eq`); a mediana pela Tabela 3 do artigo fica 0,6% a 1,6% acima da equação (MoM até 0,02 menor) e segue disponível como `mari2000`. A troca de lado em 1,5 MoM é um caso no limite exato (85,2 cm/s a 37s4d: equação 1,502, Barcelona "1,50 Normal"), sinal de que o site usa "> 1,5" ou arredonda antes de comparar.
 
 **CA de Hadlock 1984.** A equação do rodapé do artigo fica 0,08 a 0,17 cm abaixo da própria Tabela III. Fetalmed usa a equação, como o script; concordância total com o site, mas não com a tabela impressa.
 

@@ -121,6 +121,13 @@ class TabelasPublicadas(unittest.TestCase):
             self.assertAlmostEqual(r.mom, 1.5, places=9)
         self.assertAlmostEqual(c.calcular(31, 1).esperado, (40.5 + 44.4) / 2, places=9)
 
+    def test_mari_equacao_padrao(self):
+        # Padrão = equação do texto; MoM lido no Fetal Medicine Barcelona (arredondado a 0,01).
+        self.assertEqual(p.PADRAO["pvs_acm"], "mari2000eq")
+        for ig, v, mom in (((20, 3), 32.5, 1.26), ((20, 3), 39.0, 1.51), ((37, 4), 85.2, 1.50)):
+            r = p.avaliar("pvs_acm", ig, v)
+            self.assertAlmostEqual(r["mom"], mom, delta=0.0051)
+
     def test_bunduki_tabela1(self):
         # Tabela 1 (P2,5/P5/P50) por semana; a equação reproduz com até 0,15 mm.
         self.conf("osso_nasal", "bunduki2003", ((16.5, (3.7, 4.1, 5.9)), (20.5, (4.8, 5.2, 7.0)),

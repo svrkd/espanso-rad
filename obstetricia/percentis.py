@@ -623,12 +623,12 @@ _MA = ("Mari G et al. N Engl J Med 2000;342(1):9-14. doi:10.1056/NEJM20000106342
 _reg(Curva("mari2000", "pvs_acm", "cm/s", 18, 40, _MA,
            "Tabela 3: mediana por semana par, interpolada linearmente; cortes 1,29 / 1,50 / 1,55 MoM",
            _mari_mom(_mari_tab),
-           "MoM, não percentil. A equação do texto, e^(2,31 + 0,046·IG), fica 0,6% a 1,6% abaixo da "
-           "Tabela 3; o padrão usa a tabela (curva mari2000eq usa a equação). Falsos-positivos aumentam "
-           "após 35 semanas."))
-_reg(Curva("mari2000eq", "pvs_acm", "cm/s", 18, 40, _MA, "Métodos: mediana = e^(2,31 + 0,046·IG)",
+           "MoM, não percentil. Mediana da Tabela 3 impressa, 0,6% a 1,6% acima da equação do texto "
+           "(padrão mari2000eq). Falsos-positivos aumentam após 35 semanas."))
+_reg(Curva("mari2000eq", "pvs_acm", "cm/s", 18, 40, _MA, "Métodos: mediana = e^(2,31 + 0,046·IG); cortes 1,29 / 1,50 / 1,55 MoM",
            _mari_mom(lambda g: math.exp(2.31 + 0.046 * g)),
-           "MoM pela equação do texto; fica 0,6% a 1,6% abaixo da Tabela 3."))
+           "MoM, não percentil. Mediana pela equação do texto, a mesma do Fetal Medicine Barcelona; fica "
+           "0,6% a 1,6% abaixo da Tabela 3 (curva mari2000). Falsos-positivos aumentam após 35 semanas."))
 
 # Curva padrão por medida (pendente de aprovação do usuário onde os sites divergem).
 PADRAO = {
@@ -639,7 +639,7 @@ PADRAO = {
     "cerebelo": "snijders1994", "cisterna": "napolitano2020", "atrio": "napolitano2020",
     "dio": "jeanty1982", "deo": "jeanty1982", "osso_nasal": "sonek2003",
     "ip_au": "arduini1990", "ip_acm": "baschat2003", "rcp": "baschat2003",
-    "ip_ut": "gomez2008", "pvs_acm": "mari2000",
+    "ip_ut": "gomez2008", "pvs_acm": "mari2000eq",
 }
 
 NOMES = {
