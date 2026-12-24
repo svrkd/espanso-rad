@@ -942,11 +942,14 @@ def _resultado_informado(m: str, sem_dias, v: float, txt: str) -> dict:
 def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = None,
              peso_formula_auto: bool = True, ir: dict[str, str] | None = None,
              informados: dict[str, str] | None = None,
-             mostrar: str | set | None = None) -> dict:
+             mostrar: str | set | None = None, sem_datacao: bool = False) -> dict:
     """medidas: {medida: texto do valor}. informados: {medida: percentil lido no
     relatório do aparelho (MoM, no PVS da ACM)}; esses não são recalculados.
     mostrar: percentis que entram no texto do laudo; None = todos, "alterados" =
     só os fora da faixa normal (ver _alterado), ou um conjunto de medidas.
+    O percentil do peso entra sempre, mesmo fora de `mostrar` (pedido do
+    usuário, 2026-12-24), salvo sem_datacao: IG só pela biometria do próprio
+    exame, quando o peso sai sem percentil.
     Devolve resultados e erros."""
     informados = informados or {}
     curvas = curvas or {}
@@ -989,7 +992,12 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
             erros.append({"medida": m, "erro": str(e)})
     if mostrar is not None:
         for r in res:
-            r["ocultar_percentil"] = not (_alterado(r) if mostrar == "alterados" else r["medida"] in mostrar)
+            r["ocultar_percentil"] = not (r["medida"] == "peso" or
+                                          (_alterado(r) if mostrar == "alterados" else r["medida"] in mostrar))
+    if sem_datacao:
+        for r in res:
+            if r["medida"] == "peso":
+                r["ocultar_percentil"] = True
     saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
     bio = laudo_biometria(saida, {m: v for m, v in vals.items() if m in ("dbp", "cc", "ca", "cf", "peso")})
     dop = laudo_doppler(saida, {"ip_acm": ir.get("ir_acm"), "ip_au": ir.get("ir_au")} if ir else None)
@@ -1387,6 +1395,8 @@ def main(argv=None) -> int:
     ap.add_argument("--mostrar-percentis", metavar="QUAIS",
                     help="percentis que entram no texto do laudo: 'alterados' (fora da faixa normal) "
                          "ou lista de medidas, ex.: cc,peso,ip_au (padrão: todos)")
+    ap.add_argument("--sem-datacao", action="store_true",
+                    help="IG só pela biometria do próprio exame (sem DUM nem US prévio): peso sem percentil")
     ap.add_argument("--curva", action="append", default=[], help="medida=curva, ex.: cc=snijders1994")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     ap.add_argument("--listar-curvas", action="store_true", help="lista curvas e sai")
@@ -1416,7 +1426,7 @@ def main(argv=None) -> int:
             mostrar = ("alterados" if a.mostrar_percentis.strip() == "alterados" else
                        {x.strip().replace("-", "_") for x in a.mostrar_percentis.split(",") if x.strip()})
         saida = calcular(a.ig, medidas, curvas, ir={"ir_acm": a.ir_acm, "ir_au": a.ir_au},
-                         informados=informados, mostrar=mostrar)
+                         informados=informados, mostrar=mostrar, sem_datacao=a.sem_datacao)
     except ErroIG as e:
         print(f"ERRO: {e}", file=sys.stderr)
         return 2
