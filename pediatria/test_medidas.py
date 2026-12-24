@@ -133,6 +133,64 @@ class TestBexiga(unittest.TestCase):
         self.assertTrue(m.avaliar_bexiga(8 * ANO, 100, 5)["avisos"])             # 37% da esperada
 
 
+class TestZimmermann(unittest.TestCase):
+    def test_p50_p97(self):
+        for ano, por_sexo in m.ZIMMERMANN2004_IDADE.items():
+            for sexo, (p50, p97) in por_sexo.items():
+                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p50)
+                self.assertAlmostEqual(r["percentil"], 50, places=6)
+                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97)
+                self.assertAlmostEqual(r["percentil"], 97, places=4)
+                self.assertEqual(r["direcao"], 0)
+                self.assertEqual(m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97 * 1.001)["direcao"], 1)
+
+    def test_dp_log_quase_constante(self):
+        """O artigo diz que o DP na escala log não depende da idade: a razão
+        P97/P50 das linhas transcritas deve ser estável (checagem de transcrição)."""
+        for sexo in ("M", "F"):
+            r = [p97 / p50 for p50, p97 in (v[sexo] for v in m.ZIMMERMANN2004_IDADE.values())]
+            self.assertLess(max(r) - min(r), 0.03, msg=(sexo, r))
+
+    def test_faixa_e_formula(self):
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("tireoide", 5.9 * ANO, "M", 2)
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("tireoide", 8 * ANO, None, 2)
+        s = m.calcular("8a", "M", {"tireoide_ld": "1x1x3", "tireoide_le": "1x1x3"})
+        self.assertAlmostEqual(s["resultados"][0]["valor"], round(2 * 3 * 0.479, 2))
+
+
+class TestRosenberg(unittest.TestCase):
+    def test_limites(self):
+        for grupo, ini, fim, p10, med, p90, lim in m.ROSENBERG1991_BACO:
+            dias = (ini + fim) / 2 * m.DIAS_MES
+            self.assertEqual(m.avaliar("baco", dias, None, lim, "rosenberg1991")["direcao"], 0)
+            self.assertEqual(m.avaliar("baco", dias, None, lim + 0.01, "rosenberg1991")["direcao"], 1)
+        self.assertEqual(m.avaliar("baco", 16 * ANO, "M", 12.5, "rosenberg1991")["direcao"], 0)
+        self.assertEqual(m.avaliar("baco", 16 * ANO, "F", 12.5, "rosenberg1991")["direcao"], 1)
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("baco", 16 * ANO, None, 12, "rosenberg1991")
+
+
+class TestReferencias(unittest.TestCase):
+    def test_parede(self):
+        self.assertEqual(m.avaliar_parede(3.0, "cheia")["direcao"], 0)
+        self.assertEqual(m.avaliar_parede(3.1, "cheia")["direcao"], 1)
+        self.assertEqual(m.avaliar_parede(5.0, "vazia")["direcao"], 0)
+        self.assertEqual(m.avaliar_parede(5.1, None)["direcao"], 1)
+        self.assertIsNone(m.avaliar_parede(4.0, None)["direcao"])
+
+    def test_pelve(self):
+        r = m.referencia_pelvica(9.5 * ANO, (3.5, 1.5, 1.2), (2, 1, 1), (2, 1, 1))
+        self.assertEqual(r["utero"]["referencia"]["media"], 3.43)
+        self.assertEqual(r["ovarios"]["referencia"]["curva"], "herter2002")
+        r = m.referencia_pelvica(14 * m.DIAS_MES, None, (2, 1, 1), None)
+        self.assertEqual(r["ovarios"]["referencia"]["grupo"], "13–24 meses")
+        self.assertIsNone(m.referencia_pelvica(14 * ANO, (6, 3, 3))["utero"]["referencia"])
+        s = m.calcular("9a", "F", {"utero": "3,5x1,5x1,2"})
+        self.assertEqual(s["laudo"]["conclusao"], [])   # só referência: nunca vira conclusão
+
+
 class TestLaudo(unittest.TestCase):
     def test_nota_so_quando_rim_ou_figado_alterado(self):
         s = m.calcular("8a", "M", {"rim_d": "8,8", "baco": "12"})

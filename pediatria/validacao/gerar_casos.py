@@ -42,6 +42,14 @@ def linhas():
                                       (p95 - 0.01, 0, "P95-"), (p5 - 0.01, -1, "<P5"), (p95 + 0.01, 1, ">P95")):
                     yield (medida, dias, "", round(v, 4), "", lado, f"{grupo} {nota}")
             ant = sup
+    # Tireoide (Zimmermann 2004, Tabela 3): P50 e P97 exatos, 1% acima do P97
+    for ano, por_sexo in m.ZIMMERMANN2004_IDADE.items():
+        for sexo, (p50, p97) in por_sexo.items():
+            dias = round((ano + 0.6) * ANO, 1)
+            yield ("tireoide", dias, sexo, p50, 50, 0, f"T3 {ano} {sexo} P50")
+            yield ("tireoide", dias, sexo, p97, 97, 0, f"T3 {ano} {sexo} P97")
+            yield ("tireoide", dias, sexo, round(p97 * 1.01, 4), "", 1, f"T3 {ano} {sexo} >P97")
+            yield ("tireoide", dias, sexo, round(p97 * 0.99, 4), "", 0, f"T3 {ano} {sexo} <P97")
     # Testículo (Liu 2021): equação do resumo, idades de 0 a 18 anos
     zc = {3: -1.880794, 5: -1.644854, 10: -1.281552, 50: 0.0, 90: 1.281552, 95: 1.644854, 97: 1.880794}
     for i in range(37):
