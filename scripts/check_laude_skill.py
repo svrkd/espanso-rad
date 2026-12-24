@@ -131,6 +131,14 @@ def conferir_frases(secao, textos, erros):
     return vistos, pulados - vistos
 
 
+# Linhas de máscara que a via rápida reescreve de propósito: base (na data da conferência) -> SKILL.md.
+# Ovário: regra de volume da conta (2026-12-23), "com volume de _ cm³" em vez de "(volume: _ cm³)".
+LINHAS_ADAPTADAS = {
+    "Medidas do ovário direito: _ cm (volume: _ cm³).": "Medidas do ovário direito: _ cm, com volume de _ cm³.",
+    "Medidas do ovário esquerdo: _ cm (volume: _ cm³).": "Medidas do ovário esquerdo: _ cm, com volume de _ cm³.",
+}
+
+
 def bloco_mascara(secao, trigger):
     """(cabeçalho, linhas da Análise, conclusão) da máscara escrita por extenso."""
     m = re.search(rf"(?m)^Máscara `{trigger}`.*:\n((?:.+\n)+?)C: (.+)$", secao)
@@ -174,6 +182,7 @@ def conferir_mascaras(secao, textos, erros):
                 erro(t, "Técnica", tc, tec)
         if t == "tcabd":  # "já sem as vias biliares": sem contraste a linha nunca entra
             analise = [x for x in analise if x != BILIAR]
+        analise = [LINHAS_ADAPTADAS.get(x, x) for x in analise]
         if linhas != analise:
             for s, x in [(s, x) for s, x in zip(linhas + ["(falta)"] * len(analise), analise + ["(falta)"] * len(linhas))
                          if s != x][:1]:

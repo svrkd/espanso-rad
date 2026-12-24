@@ -1187,7 +1187,7 @@ def laudo(saida: dict) -> dict:
         r = res.get(f"testiculo_{lado}")
         if r:
             c, l, a = (br(e) for e in r["eixos"])
-            analise.append(f"{r['nome']} medindo {c} x {l} x {a} cm, com volume estimado de "
+            analise.append(f"{r['nome']} medindo {c} x {l} x {a} cm, com volume de "
                            f"{br(r['valor'], 2)} cm³, {_posicao(r)}.")
     tm = res.get("testiculo_media")
     if tm:

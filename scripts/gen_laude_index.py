@@ -3,7 +3,8 @@
 Gera a base de referência da skill /laude a partir de match/*.yml.
 
 Saída em skills/laude/references/ (não altera nenhum match/*.yml; também copia
-obstetricia/percentis.py para references/percentis.py):
+obstetricia/percentis.py para references/percentis.py e pediatria/medidas.py
+para references/medidas_pediatricas.py):
   rotas.md            tabela modalidade | região | seção | índice | nº de entradas | nº de templates
   indices/*.tsv       um índice por (arquivo, banner `# ===`; banners vizinhos da mesma região juntos), mais um índice de templates por arquivo
   textos.json         trigger -> replace, todas as entradas
@@ -464,7 +465,10 @@ def main():
     esperado = {OUT / "rotas.md": rotas_md, OUT / "textos.json": textos_json,
                 # Calculadora de percentis obstétricos: cópia fiel de
                 # obstetricia/percentis.py, para a skill rodar no claude.ai.
-                OUT / "percentis.py": (REPO / "obstetricia" / "percentis.py").read_text(encoding="utf-8")}
+                OUT / "percentis.py": (REPO / "obstetricia" / "percentis.py").read_text(encoding="utf-8"),
+                # Medidas de órgãos pediátricos por idade e sexo: cópia fiel de
+                # pediatria/medidas.py.
+                OUT / "medidas_pediatricas.py": (REPO / "pediatria" / "medidas.py").read_text(encoding="utf-8")}
     esperado.update({IDX / n: c for n, c in arquivos.items()})
     existentes = set(IDX.glob("*.tsv")) if IDX.exists() else set()
     sobrando = sorted(existentes - set(esperado))
