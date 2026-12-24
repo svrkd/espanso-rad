@@ -277,8 +277,284 @@ COHEN1993_OVARIO = [
     ("13–24 meses", 13, 24, 30, 0.67, 0.35, (0.15, 1.68)),
 ]
 
+# Obrycki Ł et al. Pediatr Nephrol 2023;38:1765-1779 (atenção: o PDF recebido
+# chama-se obrycki2022, mas é o artigo de 2023), doi:10.1007/s00467-022-05667-2.
+# Tabela 1 (por ano completo e sexo, 1 a 18 anos; a linha "<1" fica de fora,
+# coberta pela Tabela 3) e Tabela 3 (lactentes, por mês completo, sexos juntos).
+# Comprimento renal em mm; os autores usaram a média dos dois rins (sem
+# diferença clínica entre os lados). Escore z = ((x/M)^L − 1)/(L·S).
+OBRYCKI2023_IDADE = {  # anos completos (1 a 18) -> sexo -> (P2,5 ... P97,5, L, M, S), em mm
+    1: {"M": (54.6, 58.1, 61.4, 65.2, 69.1, 72.7, 76.8, 0.466, 65.2, 0.087),
+        "F": (51.6, 55.9, 59.8, 64.3, 68.9, 73.0, 77.8, 0.695, 64.3, 0.104)},
+    2: {"M": (57.7, 61.4, 64.8, 68.7, 72.8, 76.5, 80.9, 0.417, 68.7, 0.086),
+        "F": (55.4, 59.8, 63.8, 68.4, 73.1, 77.5, 82.4, 0.617, 68.4, 0.101)},
+    3: {"M": (60.9, 64.8, 68.4, 72.5, 76.8, 80.8, 85.4, 0.361, 72.5, 0.086),
+        "F": (58.4, 62.9, 67.0, 71.7, 76.6, 81.1, 86.2, 0.553, 71.7, 0.099)},
+    4: {"M": (64.5, 68.5, 72.2, 76.5, 81.0, 85.2, 90.0, 0.3, 76.5, 0.085),
+        "F": (62.3, 66.8, 71.0, 75.8, 80.8, 85.4, 90.8, 0.466, 75.8, 0.096)},
+    5: {"M": (67.4, 71.5, 75.3, 79.7, 84.3, 88.6, 93.7, 0.249, 79.7, 0.084),
+        "F": (65.3, 69.8, 74.0, 78.9, 83.9, 88.6, 94.1, 0.398, 78.9, 0.093)},
+    6: {"M": (70.4, 74.5, 78.5, 83.0, 87.8, 92.2, 97.4, 0.193, 83.0, 0.083),
+        "F": (67.9, 72.4, 76.7, 81.6, 86.7, 91.5, 97.0, 0.336, 81.6, 0.091)},
+    7: {"M": (73.0, 77.3, 81.3, 85.9, 90.8, 95.3, 100.7, 0.141, 85.9, 0.082),
+        "F": (71.2, 75.7, 80.0, 84.9, 90.1, 94.9, 100.5, 0.255, 84.9, 0.088)},
+    8: {"M": (76.0, 80.4, 84.4, 89.2, 94.2, 98.9, 104.4, 0.079, 89.2, 0.081),
+        "F": (74.1, 78.7, 82.9, 87.8, 93.0, 97.8, 103.5, 0.18, 87.8, 0.085)},
+    9: {"M": (78.0, 82.4, 86.5, 91.3, 96.4, 101.1, 106.7, 0.04, 91.3, 0.08),
+        "F": (77.1, 81.6, 85.8, 90.8, 96.0, 100.9, 106.7, 0.098, 90.8, 0.083)},
+    10: {"M": (80.5, 85.0, 89.3, 94.2, 99.4, 104.4, 110.2, -0.016, 94.2, 0.08),
+        "F": (79.4, 83.9, 88.1, 93.1, 98.3, 103.3, 109.1, 0.031, 93.1, 0.081)},
+    11: {"M": (83.1, 87.6, 91.9, 96.9, 102.2, 107.3, 113.2, -0.068, 96.9, 0.079),
+        "F": (80.9, 85.8, 90.4, 95.9, 101.7, 107.2, 113.8, -0.055, 95.9, 0.087)},
+    12: {"M": (85.9, 90.5, 94.8, 99.9, 105.3, 110.5, 116.6, -0.129, 99.9, 0.078),
+        "F": (84.5, 88.9, 93.0, 97.9, 103.1, 108.0, 113.8, -0.122, 97.9, 0.076)},
+    13: {"M": (88.3, 92.9, 97.3, 102.5, 108.0, 113.2, 119.4, -0.18, 102.5, 0.077),
+        "F": (86.8, 91.1, 95.3, 100.1, 105.3, 110.2, 116.0, -0.204, 100.1, 0.074)},
+    14: {"M": (90.5, 95.2, 99.6, 104.8, 110.3, 115.6, 121.9, -0.227, 104.8, 0.076),
+        "F": (88.6, 92.9, 97.0, 101.8, 106.9, 111.8, 117.6, -0.273, 101.8, 0.072)},
+    15: {"M": (93.2, 97.9, 102.5, 107.8, 113.5, 119.0, 125.5, -0.289, 107.8, 0.076),
+        "F": (90.5, 94.7, 98.8, 103.5, 108.5, 113.4, 119.1, -0.344, 103.5, 0.07)},
+    16: {"M": (95.6, 100.3, 104.9, 110.3, 116.1, 121.6, 128.3, -0.342, 110.3, 0.075),
+        "F": (92.4, 96.6, 100.5, 105.2, 110.2, 115.0, 120.7, -0.42, 105.2, 0.068)},
+    17: {"M": (98.0, 102.8, 107.4, 112.8, 118.6, 124.2, 131.0, -0.396, 112.8, 0.074),
+        "F": (94.6, 98.6, 102.5, 107.0, 111.9, 116.5, 122.1, -0.505, 107.0, 0.065)},
+    18: {"M": (100.6, 105.5, 110.1, 115.6, 121.5, 127.2, 134.0, -0.456, 115.6, 0.073),
+        "F": (95.9, 100.0, 103.8, 108.3, 113.1, 117.8, 123.4, -0.568, 108.3, 0.064)},
+}
+OBRYCKI2023_LACTENTE = {  # meses completos (0 a 11), sexos juntos -> (P2,5 ... P97,5, L, M, S), em mm
+    0: (42.1, 44.9, 47.6, 50.6, 53.8, 56.7, 60.1, 0.387, 50.6, 0.0908),
+    1: (43.6, 46.6, 49.3, 52.4, 55.6, 58.6, 62.0, 0.491, 52.4, 0.0892),
+    2: (45.2, 48.3, 51.0, 54.2, 57.4, 60.4, 63.8, 0.596, 54.2, 0.0876),
+    3: (46.9, 50.0, 52.9, 56.1, 59.4, 62.3, 65.7, 0.743, 56.1, 0.0854),
+    4: (48.0, 51.2, 54.1, 57.3, 60.5, 63.5, 66.8, 0.857, 57.3, 0.0837),
+    5: (49.2, 52.5, 55.4, 58.6, 61.8, 64.7, 68.0, 0.999, 58.6, 0.0817),
+    6: (50.2, 53.5, 56.5, 59.7, 62.9, 65.8, 69.0, 1.12, 59.7, 0.08),
+    7: (51.3, 54.6, 57.6, 60.8, 64.0, 66.8, 70.0, 1.24, 60.8, 0.0784),
+    8: (52.2, 55.6, 58.6, 61.8, 65.0, 67.8, 70.9, 1.37, 61.8, 0.0767),
+    9: (53.1, 56.5, 59.5, 62.7, 65.8, 68.6, 71.6, 1.514, 62.7, 0.0748),
+    10: (53.9, 57.3, 60.3, 63.5, 66.6, 69.3, 72.2, 1.632, 63.5, 0.0733),
+    11: (54.6, 58.1, 61.0, 64.2, 67.3, 69.9, 72.8, 1.758, 64.2, 0.0717),
+}
+
+# Hirtz R et al. J Clin Endocrinol Metab 2025;110(2):e382-e392 (KiGGS 2003–2006,
+# publicado online em 2024), doi:10.1210/clinem/dgae194. Tabela 4, parte por
+# idade: volume tireoidiano total (soma dos lobos, Brunn 0,479, sem istmo), em
+# mL, por idade e sexo. A amostra vai de 6,00 a 17,98 anos e a tabela tem
+# linha para 18, sinal de que cada linha é a curva LMS na idade exata; entre
+# linhas, interpolação linear na idade. O artigo não publica L, M e S.
+CENTIS_HIRTZ = (3, 10, 25, 50, 75, 90, 97)
+HIRTZ2024_IDADE = {  # idade exata em anos -> sexo -> centis acima, em mL
+    6: {"M": (1.0, 1.3, 1.6, 2.0, 2.5, 3.0, 3.6), "F": (1.0, 1.2, 1.5, 1.9, 2.4, 2.8, 3.4)},
+    7: {"M": (1.1, 1.4, 1.8, 2.3, 2.9, 3.5, 4.2), "F": (1.2, 1.5, 1.8, 2.3, 2.9, 3.4, 4.0)},
+    8: {"M": (1.3, 1.7, 2.1, 2.7, 3.4, 4.1, 4.9), "F": (1.3, 1.7, 2.1, 2.6, 3.3, 4.0, 4.7)},
+    9: {"M": (1.5, 1.9, 2.4, 3.1, 3.9, 4.7, 5.6), "F": (1.5, 1.9, 2.4, 3.1, 3.8, 4.6, 5.5)},
+    10: {"M": (1.8, 2.2, 2.8, 3.5, 4.4, 5.3, 6.4), "F": (1.7, 2.2, 2.8, 3.6, 4.4, 5.3, 6.3)},
+    11: {"M": (2.0, 2.6, 3.2, 4.1, 5.1, 6.2, 7.4), "F": (2.0, 2.6, 3.3, 4.2, 5.3, 6.3, 7.5)},
+    12: {"M": (2.3, 2.9, 3.7, 4.7, 5.9, 7.2, 8.6), "F": (2.4, 3.2, 4.1, 5.2, 6.5, 7.8, 9.3)},
+    13: {"M": (2.7, 3.4, 4.4, 5.6, 7.1, 8.6, 10.3), "F": (3.0, 3.8, 4.8, 6.1, 7.6, 9.1, 10.8)},
+    14: {"M": (3.2, 4.2, 5.3, 6.7, 8.3, 10.0, 11.9), "F": (3.4, 4.3, 5.4, 6.8, 8.3, 9.9, 11.7)},
+    15: {"M": (3.9, 4.9, 6.1, 7.6, 9.4, 11.1, 13.0), "F": (3.7, 4.7, 5.7, 7.1, 8.8, 10.4, 12.3)},
+    16: {"M": (4.4, 5.5, 6.8, 8.4, 10.2, 12.0, 13.9), "F": (3.9, 4.8, 5.9, 7.4, 9.1, 10.8, 12.8)},
+    17: {"M": (4.8, 6.1, 7.4, 9.2, 11.1, 12.9, 14.9), "F": (3.9, 4.9, 6.0, 7.5, 9.3, 11.1, 13.2)},
+    18: {"M": (5.2, 6.6, 8.1, 9.9, 11.9, 13.8, 15.9), "F": (3.8, 4.8, 5.9, 7.5, 9.4, 11.4, 13.6)},
+}
+
+# Joustra SD et al. Acta Paediatr 2015;104:e271-e278, doi:10.1111/apa.12972.
+# Tabela S1 do suplemento (apa12972-sup-0003-tables1.doc), colunas de
+# ultrassonografia: volume = π/6 × três eixos, média dos dois testículos;
+# y = log10(x + 0,5) + 3 e SDS = ((y/M)^L − 1)/(L·S). Grade de 0,1 ano, de 0,6
+# a 19,0 anos; entre pontos, interpolação linear de L, M e S.
+JOUSTRA2015_US = (  # (idade em anos, L, M, S), ultrassonografia, y = log10(x + 0,5) + 3
+    (0.6, -10.34901, 2.95210, 0.01722),
+    (0.7, -10.33299, 2.95331, 0.01730),
+    (0.8, -10.31643, 2.95455, 0.01738),
+    (0.9, -10.29953, 2.95583, 0.01747),
+    (1.0, -10.28239, 2.95712, 0.01756),
+    (1.1, -10.26536, 2.95840, 0.01764),
+    (1.2, -10.24888, 2.95964, 0.01773),
+    (1.3, -10.23316, 2.96083, 0.01781),
+    (1.4, -10.21826, 2.96195, 0.01789),
+    (1.5, -10.20439, 2.96300, 0.01796),
+    (1.6, -10.19153, 2.96396, 0.01803),
+    (1.7, -10.17934, 2.96488, 0.01809),
+    (1.8, -10.16774, 2.96575, 0.01815),
+    (1.9, -10.15669, 2.96659, 0.01821),
+    (2.0, -10.14601, 2.96739, 0.01827),
+    (2.1, -10.13581, 2.96816, 0.01832),
+    (2.2, -10.12599, 2.96889, 0.01837),
+    (2.3, -10.11651, 2.96961, 0.01842),
+    (2.4, -10.10716, 2.97031, 0.01847),
+    (2.5, -10.09806, 2.97099, 0.01852),
+    (2.6, -10.08947, 2.97163, 0.01857),
+    (2.7, -10.0813, 2.97225, 0.01861),
+    (2.8, -10.07428, 2.97277, 0.01865),
+    (2.9, -10.06827, 2.97322, 0.01868),
+    (3.0, -10.06264, 2.97365, 0.01871),
+    (3.1, -10.05663, 2.97410, 0.01875),
+    (3.2, -10.04969, 2.97462, 0.01878),
+    (3.3, -10.04162, 2.97522, 0.01883),
+    (3.4, -10.0322, 2.97593, 0.01888),
+    (3.5, -10.021, 2.97676, 0.01894),
+    (3.6, -10.00789, 2.97774, 0.01901),
+    (3.7, -9.99234, 2.97890, 0.01910),
+    (3.8, -9.97511, 2.98019, 0.01919),
+    (3.9, -9.95562, 2.98164, 0.01930),
+    (4.0, -9.93447, 2.98321, 0.01942),
+    (4.1, -9.91196, 2.98488, 0.01954),
+    (4.2, -9.8881, 2.98665, 0.01968),
+    (4.3, -9.86338, 2.98847, 0.01982),
+    (4.4, -9.83736, 2.99039, 0.01996),
+    (4.5, -9.81044, 2.99236, 0.02012),
+    (4.6, -9.78293, 2.99437, 0.02027),
+    (4.7, -9.75546, 2.99637, 0.02043),
+    (4.8, -9.72862, 2.99832, 0.02059),
+    (4.9, -9.70291, 3.00018, 0.02073),
+    (5.0, -9.67833, 3.00194, 0.02088),
+    (5.1, -9.65447, 3.00365, 0.02102),
+    (5.2, -9.63095, 3.00533, 0.02115),
+    (5.3, -9.60786, 3.00697, 0.02129),
+    (5.4, -9.58539, 3.00855, 0.02142),
+    (5.5, -9.56354, 3.01009, 0.02155),
+    (5.6, -9.54206, 3.01160, 0.02168),
+    (5.7, -9.52094, 3.01307, 0.02180),
+    (5.8, -9.50022, 3.01451, 0.02193),
+    (5.9, -9.47971, 3.01593, 0.02205),
+    (6.0, -9.45925, 3.01733, 0.02217),
+    (6.1, -9.43853, 3.01875, 0.02229),
+    (6.2, -9.41735, 3.02020, 0.02242),
+    (6.3, -9.39608, 3.02164, 0.02255),
+    (6.4, -9.37537, 3.02304, 0.02267),
+    (6.5, -9.35571, 3.02436, 0.02279),
+    (6.6, -9.33738, 3.02559, 0.02290),
+    (6.7, -9.3206, 3.02671, 0.02300),
+    (6.8, -9.30569, 3.02770, 0.02309),
+    (6.9, -9.29298, 3.02854, 0.02317),
+    (7.0, -9.28223, 3.02925, 0.02323),
+    (7.1, -9.27348, 3.02982, 0.02328),
+    (7.2, -9.26596, 3.03031, 0.02333),
+    (7.3, -9.259, 3.03077, 0.02337),
+    (7.4, -9.25227, 3.03121, 0.02341),
+    (7.5, -9.24569, 3.03164, 0.02345),
+    (7.6, -9.23917, 3.03207, 0.02349),
+    (7.7, -9.2325, 3.03250, 0.02353),
+    (7.8, -9.22524, 3.03297, 0.02357),
+    (7.9, -9.21674, 3.03352, 0.02363),
+    (8.0, -9.20653, 3.03418, 0.02369),
+    (8.1, -9.194, 3.03499, 0.02376),
+    (8.2, -9.17811, 3.03601, 0.02386),
+    (8.3, -9.1586, 3.03726, 0.02398),
+    (8.4, -9.13471, 3.03877, 0.02412),
+    (8.5, -9.10576, 3.04060, 0.02430),
+    (8.6, -9.07273, 3.04267, 0.02450),
+    (8.7, -9.03463, 3.04502, 0.02473),
+    (8.8, -8.99153, 3.04766, 0.02499),
+    (8.9, -8.94359, 3.05056, 0.02528),
+    (9.0, -8.89063, 3.05371, 0.02559),
+    (9.1, -8.83238, 3.05711, 0.02594),
+    (9.2, -8.76935, 3.06073, 0.02632),
+    (9.3, -8.7, 3.06463, 0.02673),
+    (9.4, -8.62384, 3.06882, 0.02717),
+    (9.5, -8.53989, 3.07335, 0.02766),
+    (9.6, -8.44741, 3.07822, 0.02820),
+    (9.7, -8.34641, 3.08343, 0.02878),
+    (9.8, -8.23591, 3.08899, 0.02941),
+    (9.9, -8.11546, 3.09490, 0.03010),
+    (10.0, -7.98473, 3.10115, 0.03084),
+    (10.1, -7.84313, 3.10774, 0.03163),
+    (10.2, -7.68753, 3.11478, 0.03249),
+    (10.3, -7.52487, 3.12194, 0.03339),
+    (10.4, -7.34661, 3.12956, 0.03436),
+    (10.5, -7.15505, 3.13755, 0.03539),
+    (10.6, -6.94862, 3.14594, 0.03649),
+    (10.7, -6.72696, 3.15480, 0.03767),
+    (10.8, -6.488, 3.16421, 0.03892),
+    (10.9, -6.23018, 3.17431, 0.04026),
+    (11.0, -5.95427, 3.18511, 0.04167),
+    (11.1, -5.65803, 3.19678, 0.04318),
+    (11.2, -5.34238, 3.20940, 0.04476),
+    (11.3, -5.01257, 3.22288, 0.04641),
+    (11.4, -4.66632, 3.23747, 0.04813),
+    (11.5, -4.30695, 3.25321, 0.04991),
+    (11.6, -3.93684, 3.27021, 0.05172),
+    (11.7, -3.55874, 3.28850, 0.05355),
+    (11.8, -3.17325, 3.30812, 0.05538),
+    (11.9, -2.78424, 3.32888, 0.05716),
+    (12.0, -2.39278, 3.35068, 0.05886),
+    (12.1, -1.99774, 3.37357, 0.06048),
+    (12.2, -1.60061, 3.39737, 0.06198),
+    (12.3, -1.20217, 3.42195, 0.06333),
+    (12.4, -0.80367, 3.44709, 0.06451),
+    (12.5, -0.40565, 3.47256, 0.06549),
+    (12.6, -0.01031, 3.49815, 0.06625),
+    (12.7, 0.3806, 3.52364, 0.06678),
+    (12.8, 0.76499, 3.54891, 0.06706),
+    (12.9, 1.13945, 3.57386, 0.06711),
+    (13.0, 1.50222, 3.59840, 0.06691),
+    (13.1, 1.85194, 3.62245, 0.06650),
+    (13.2, 2.18619, 3.64592, 0.06587),
+    (13.3, 2.50413, 3.66882, 0.06504),
+    (13.4, 2.80525, 3.69114, 0.06405),
+    (13.5, 3.09022, 3.71287, 0.06290),
+    (13.6, 3.36118, 3.73399, 0.06161),
+    (13.7, 3.62157, 3.75444, 0.06022),
+    (13.8, 3.87396, 3.77416, 0.05873),
+    (13.9, 4.11749, 3.79315, 0.05719),
+    (14.0, 4.35011, 3.81145, 0.05559),
+    (14.1, 4.56945, 3.82900, 0.05397),
+    (14.2, 4.77433, 3.84584, 0.05235),
+    (14.3, 4.96414, 3.86198, 0.05073),
+    (14.4, 5.13909, 3.87749, 0.04913),
+    (14.5, 5.2981, 3.89231, 0.04756),
+    (14.6, 5.44325, 3.90654, 0.04604),
+    (14.7, 5.57543, 3.92018, 0.04456),
+    (14.8, 5.6951, 3.93320, 0.04314),
+    (14.9, 5.80339, 3.94563, 0.04179),
+    (15.0, 5.90249, 3.95755, 0.04050),
+    (15.1, 5.99336, 3.96889, 0.03928),
+    (15.2, 6.0775, 3.97969, 0.03814),
+    (15.3, 6.15583, 3.98992, 0.03706),
+    (15.4, 6.22908, 3.99958, 0.03606),
+    (15.5, 6.29865, 4.00875, 0.03512),
+    (15.6, 6.36415, 4.01735, 0.03424),
+    (15.7, 6.4263, 4.02543, 0.03343),
+    (15.8, 6.48536, 4.03302, 0.03268),
+    (15.9, 6.54169, 4.04018, 0.03198),
+    (16.0, 6.59542, 4.04692, 0.03133),
+    (16.1, 6.64681, 4.05328, 0.03073),
+    (16.2, 6.6957, 4.05925, 0.03017),
+    (16.3, 6.74265, 4.06490, 0.02965),
+    (16.4, 6.78716, 4.07020, 0.02917),
+    (16.5, 6.8294, 4.07518, 0.02873),
+    (16.6, 6.86979, 4.07989, 0.02831),
+    (16.7, 6.90795, 4.08430, 0.02792),
+    (16.8, 6.94429, 4.08846, 0.02757),
+    (16.9, 6.97871, 4.09237, 0.02723),
+    (17.0, 7.01215, 4.09615, 0.02691),
+    (17.1, 7.04355, 4.09968, 0.02662),
+    (17.2, 7.07364, 4.10304, 0.02634),
+    (17.3, 7.1021, 4.10620, 0.02609),
+    (17.4, 7.12898, 4.10917, 0.02585),
+    (17.5, 7.15374, 4.11190, 0.02563),
+    (17.6, 7.17768, 4.11452, 0.02542),
+    (17.7, 7.19942, 4.11690, 0.02523),
+    (17.8, 7.21959, 4.11910, 0.02506),
+    (17.9, 7.23844, 4.12115, 0.02490),
+    (18.0, 7.25598, 4.12306, 0.02475),
+    (18.1, 7.27216, 4.12481, 0.02462),
+    (18.2, 7.28713, 4.12643, 0.02449),
+    (18.3, 7.3009, 4.12793, 0.02438),
+    (18.4, 7.31381, 4.12932, 0.02427),
+    (18.5, 7.32667, 4.13071, 0.02417),
+    (18.6, 7.3385, 4.13199, 0.02407),
+    (18.7, 7.35001, 4.13323, 0.02398),
+    (18.8, 7.36129, 4.13445, 0.02389),
+    (18.9, 7.37245, 4.13565, 0.02380),
+    (19.0, 7.38352, 4.13685, 0.02371),
+)
+
 FATOR_VOLUME_LAUDO = 0.52   # elipsoide, o mesmo das máscaras do us.yml
 FATOR_VOLUME_LIU = 0.71     # Lambert, o da curva de Liu 2021
+FATOR_VOLUME_JOUSTRA = math.pi / 6  # elipsoide, o da curva de Joustra 2015
 
 
 # --------------------------------------------------------------------------
@@ -309,6 +585,7 @@ class Curva:
     precisa_sexo: bool
     ressalva: str
     calcular: object               # (idade_dias, sexo, valor) -> Resultado
+    fator: float | None = None     # testículo: fator de volume que a curva usa
 
 
 def _tabela_centis(centis, valores, x, corte_baixo, corte_alto) -> Resultado:
@@ -401,6 +678,63 @@ def _tireoide_zimmermann(dias, sexo, x):
                      limites={"P50": p50, "P97": p97}, esperado=p50, grupo=f"{ano} anos, sexo {sexo}")
 
 
+def _lms_z(x, L, M, S):
+    return math.log(x / M) / S if L == 0 else ((x / M) ** L - 1) / (L * S)
+
+
+def _lms_x(z, L, M, S):
+    return M * math.exp(S * z) if L == 0 else M * (1 + L * S * z) ** (1 / L)
+
+
+def _resultado_lms(z, L, M, S, volta=lambda v: v, baixo=2.5, alto=97.5, grupo=None):
+    p = 100 * phi(z)
+    d = -1 if p < baixo else (+1 if p > alto else 0)
+    zb, za = inv_phi(baixo / 100), inv_phi(alto / 100)
+    lim = {f"P{fmt_p(baixo)}": volta(_lms_x(zb, L, M, S)), "P50": volta(M),
+           f"P{fmt_p(alto)}": volta(_lms_x(za, L, M, S))}
+    return Resultado("percentil", percentil=p, z=z, direcao=d, limites=lim,
+                     esperado=volta(M), grupo=grupo)
+
+
+def _rim_obrycki2023(dias, sexo, x_cm):
+    meses = int(dias // DIAS_MES)
+    if meses < 12:
+        L, M, S = OBRYCKI2023_LACTENTE[meses][7:]
+        grupo = f"{meses}–{meses + 1} meses, sexos juntos"
+    else:
+        if sexo is None:
+            raise ErroEntrada("a curva obrycki2023 de rim depende do sexo a partir de 1 ano: informe --sexo")
+        ano = int(dias // DIAS_ANO)
+        L, M, S = OBRYCKI2023_IDADE[ano][sexo][7:]
+        grupo = f"{ano}–{ano + 1} anos, sexo {sexo}"
+    z = _lms_z(x_cm * 10, L, M, S)
+    return _resultado_lms(z, L, M, S, volta=lambda v: v / 10, grupo=grupo)
+
+
+def _tireoide_hirtz(dias, sexo, x):
+    a = dias / DIAS_ANO
+    i = min(int(a), 17)
+    t = a - i
+    va, vb = HIRTZ2024_IDADE[i][sexo], HIRTZ2024_IDADE[i + 1][sexo]
+    vals = [p + (q - p) * t for p, q in zip(va, vb)]
+    r = _tabela_centis(CENTIS_HIRTZ, vals, x, 3, 97)
+    r.direcao = 1 if r.direcao > 0 else 0       # só o aumento tem uso clínico, como na OMS
+    r.grupo = f"{br(a, 1)} anos (interpolado entre {i} e {i + 1}), sexo {sexo}"
+    return r
+
+
+def _testiculo_joustra(dias, sexo, vol):
+    a = dias / DIAS_ANO
+    k = min(int(round((a - 0.6) * 10, 9)), len(JOUSTRA2015_US) - 2)
+    (a0, *p0), (a1, *p1) = JOUSTRA2015_US[k], JOUSTRA2015_US[k + 1]
+    t = (a - a0) / (a1 - a0)
+    L, M, S = (u + (v - u) * t for u, v in zip(p0, p1))
+    y = math.log10(vol + 0.5) + 3
+    z = _lms_z(y, L, M, S)
+    k52 = FATOR_VOLUME_LAUDO / FATOR_VOLUME_JOUSTRA   # limites no volume do laudo (0,52)
+    return _resultado_lms(z, L, M, S, volta=lambda v: k52 * (10 ** (v - 3) - 0.5))
+
+
 CURVAS: dict[str, Curva] = {}
 
 
@@ -426,7 +760,8 @@ _reg(Curva("liu2021", "testiculo", "cm³", 0, 18 * DIAS_ANO + 1,
            False, "volume da curva pela fórmula de Lambert (0,71), calculado dos três eixos; "
            "o laudo mostra o volume pelo elipsoide (0,52); percentil por idade não "
            "substitui o estadiamento puberal; NÃO RECOMENDADA: a equação desloca a média "
-           "da própria Tabela 1 do artigo entre P27 e P79 depois dos 6 anos", _testiculo_liu))
+           "da própria Tabela 1 do artigo entre P27 e P79 depois dos 6 anos", _testiculo_liu,
+           FATOR_VOLUME_LIU))
 
 _reg(Curva("rosenberg1991", "baco", "cm", 0, 20 * DIAS_ANO,
            "Rosenberg 1991, AJR 157:119", "Tabela 2 (P10, mediana, P90, limite superior sugerido)",
@@ -437,17 +772,28 @@ _reg(Curva("zimmermann2004", "tireoide", "cm³", 6 * DIAS_ANO, 13 * DIAS_ANO,
            True, "log-normal com DP constante, como no artigo; corte de aumento no P97; volume "
            "pela fórmula de Brunn (0,479 por lobo); 6 a 12 anos completos", _tireoide_zimmermann))
 
-PADRAO = {"rim": "obrycki2022", "figado": "waelti2021", "baco": "waelti2021",
-          "testiculo": "joustra2015", "tireoide": "zimmermann2004"}
-# Joustra 2015 é o padrão escolhido para o testículo, mas depende do PDF e do
-# suplemento (LMS). Liu 2021 fica só por escolha explícita: a equação se afasta
-# da própria Tabela 1 do artigo depois dos 6 anos (RELATORIO.md).
-PENDENTES = {"testiculo:joustra2015": "PDF e suplemento de Joustra 2015 ainda não recebidos; "
-                                      "Liu 2021 existe com --curva testiculo=liu2021, mas não é "
-                                      "recomendada (ver RELATORIO.md)",
-             "rim:obrycki2023": "PDF de Obrycki 2023 ainda não recebido",
-             "tireoide:hirtz2024": "PDF de Hirtz 2024 (KiGGS) ainda não recebido; padrão "
-                                   "provisório = Zimmermann 2004"}
+_reg(Curva("obrycki2023", "rim", "cm", 0, 19 * DIAS_ANO,
+           "Obrycki 2023, Pediatr Nephrol 38:1765", "Tabelas 1 (L, M, S por ano e sexo) e 3 (por mês, até 1 ano)",
+           False, "LMS publicado por faixa (ano completo; mês completo no 1º ano, sexos juntos), "
+           "sem interpolar entre faixas; curva feita com a média dos dois rins, aplicada a cada rim; "
+           "corte P2,5–P97,5", _rim_obrycki2023))
+_reg(Curva("hirtz2024", "tireoide", "cm³", 6 * DIAS_ANO, 18 * DIAS_ANO,
+           "Hirtz 2025 (KiGGS, online 2024), J Clin Endocrinol Metab 110:e382",
+           "Tabela 4 (P3–P97 por idade e sexo)", True,
+           "centis tabelados com uma casa decimal (abaixo do P10 a resolução do percentil é grosseira); "
+           "interpolação linear na idade entre linhas; corte de aumento no P97; volume pela fórmula "
+           "de Brunn (0,479 por lobo), sem istmo; 6 a 17 anos", _tireoide_hirtz))
+_reg(Curva("joustra2015", "testiculo", "cm³", 0.6 * DIAS_ANO, 19 * DIAS_ANO + 1,
+           "Joustra 2015, Acta Paediatr 104:e271", "Tabela S1 do suplemento (L, M, S por 0,1 ano, ultrassom)",
+           False, "curva feita com a média dos dois testículos, aplicada a cada um; volume da curva "
+           "π/6 × três eixos; corte P2,5–P97,5; percentil por idade não substitui o estadiamento "
+           "puberal; 0,6 a 19 anos", _testiculo_joustra, FATOR_VOLUME_JOUSTRA))
+
+PADRAO = {"rim": "obrycki2023", "figado": "waelti2021", "baco": "waelti2021",
+          "testiculo": "joustra2015", "tireoide": "hirtz2024"}
+# Liu 2021 fica só por escolha explícita: a equação se afasta da própria
+# Tabela 1 do artigo depois dos 6 anos (RELATORIO.md).
+PENDENTES: dict[str, str] = {}
 
 PLAUSIVEL = {  # (mínimo, máximo) na unidade de entrada, para aviso de unidade
     "rim": (2.5, 15.0), "figado": (3.0, 22.0), "baco": (2.5, 20.0),
@@ -487,7 +833,7 @@ def ler_eixos(texto: str, nome: str = "testículo") -> tuple[float, float, float
 
 
 def avaliar(medida: str, dias: float, sexo: str | None, valor: float, escolha: str | None = None) -> dict:
-    """Avalia um valor já na unidade da curva (cm; testículo: volume 0,71 em cm³)."""
+    """Avalia um valor já na unidade da curva (cm; testículo: volume pelo fator da curva, em cm³)."""
     c = _curva(medida, escolha)
     if not (c.idade_min_dias <= dias < c.idade_max_dias):
         raise ErroEntrada(f"idade {fmt_idade(dias)} fora da faixa da curva {c.id} "
@@ -629,11 +975,12 @@ def calcular(idade: str, sexo: str | None = None, medidas: dict | None = None,
                     if av:
                         raise ErroEntrada(av)
                 prod = eixos[0] * eixos[1] * eixos[2]
+                fator = _curva("testiculo", curvas.get(medida)).fator
                 item.update(valor=round(prod * FATOR_VOLUME_LAUDO, 2), unidade="cm³", eixos=eixos,
-                            volume_curva=round(prod * FATOR_VOLUME_LIU, 2))
+                            volume_curva=round(prod * fator, 2), fator_curva=round(fator, 4))
                 if sexo == "F":
                     raise ErroEntrada("testículo informado com sexo feminino")
-                item.update(avaliar(medida, dias, sexo, prod * FATOR_VOLUME_LIU, curvas.get(medida)))
+                item.update(avaliar(medida, dias, sexo, prod * fator, curvas.get(medida)))
             else:
                 v = ler_numero(medidas[chave])
                 av = _aviso_unidade(medida, v)
@@ -728,6 +1075,8 @@ def _posicao(r: dict) -> str:
             return "abaixo do percentil 1 para a idade"
         if p > 99:
             return "acima do percentil 99 para a idade"
+        if r["direcao"]:   # perto do corte, o inteiro arredondado esconderia de que lado está
+            return f"no percentil {br(p, 1)} para a idade"
         return f"no percentil {p:.0f} para a idade"
     if r["direcao"] < 0:
         return "abaixo do percentil 5 para a idade"
@@ -830,7 +1179,7 @@ def texto(saida: dict, com_laudo: bool = True) -> str:
         grupo = f"; grupo {r['grupo']}" if r.get("grupo") else ""
         linhas.append(f"{r['nome']}: {v} = {r['ordem']}{z} [{r['curva']}; {lim}{grupo}]{alt}")
         if r["medida"].startswith("testiculo"):
-            linhas.append(f"  volume da curva (0,71): {br(r['volume_curva'], 2)} cm³")
+            linhas.append(f"  volume da curva (fator {br(r['fator_curva'], 4)}): {br(r['volume_curva'], 2)} cm³")
     pel = saida.get("pelve")
     if pel:
         for chave, nome in (("utero", "Útero"), ("ovarios", "Ovários")):

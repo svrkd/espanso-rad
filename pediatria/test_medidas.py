@@ -45,23 +45,23 @@ class TestObrycki(unittest.TestCase):
         for ano, por_sexo in m.OBRYCKI2022_IDADE.items():
             for sexo, vals in por_sexo.items():
                 for c, v in zip(m.CENTIS_OBRYCKI, vals):
-                    r = m.avaliar("rim", (ano + 0.5) * ANO, sexo, v / 10)
+                    r = m.avaliar("rim", (ano + 0.5) * ANO, sexo, v / 10, "obrycki2022")
                     self.assertAlmostEqual(r["percentil"], c, places=6, msg=(ano, sexo, c))
 
     def test_sem_extrapolacao(self):
-        r = m.avaliar("rim", 5.5 * ANO, "M", 6.97)   # P2,5 = 6,98
+        r = m.avaliar("rim", 5.5 * ANO, "M", 6.97, "obrycki2022")   # P2,5 = 6,98
         self.assertEqual((r["faixa"], r["direcao"], r["percentil"]), ("<P2,5", -1, None))
-        r = m.avaliar("rim", 5.5 * ANO, "M", 9.29)   # P97,5 = 9,28
+        r = m.avaliar("rim", 5.5 * ANO, "M", 9.29, "obrycki2022")   # P97,5 = 9,28
         self.assertEqual((r["faixa"], r["direcao"]), (">P97,5", 1))
 
     def test_ano_completo_e_faixa(self):
-        a = m.avaliar("rim", 3 * ANO - 1, "F", 7.0)["grupo"]
-        b = m.avaliar("rim", 3 * ANO, "F", 7.0)["grupo"]
+        a = m.avaliar("rim", 3 * ANO - 1, "F", 7.0, "obrycki2022")["grupo"]
+        b = m.avaliar("rim", 3 * ANO, "F", 7.0, "obrycki2022")["grupo"]
         self.assertEqual((a, b), ("2–3 anos, sexo F", "3–4 anos, sexo F"))
         with self.assertRaises(m.ErroEntrada):
-            m.avaliar("rim", 19 * ANO, "F", 10)
+            m.avaliar("rim", 19 * ANO, "F", 10, "obrycki2022")
         with self.assertRaises(m.ErroEntrada):
-            m.avaliar("rim", 5 * ANO, None, 8)
+            m.avaliar("rim", 5 * ANO, None, 8, "obrycki2022")
 
     def test_monotonia(self):
         for por_sexo in m.OBRYCKI2022_IDADE.values():
@@ -114,9 +114,96 @@ class TestLiu(unittest.TestCase):
             esperada = 10 ** mu * math.exp((dp * math.log(10)) ** 2 / 2)
             self.assertLess(abs(esperada / media - 1), 0.25, msg=(ano, esperada, media))
 
-    def test_pendente(self):
+
+
+class TestObrycki2023(unittest.TestCase):
+    def test_centis_impressos(self):
+        """Os centis impressos nas Tabelas 1 e 3 caem a ≤ 0,5 pp do próprio centil
+        pelo LMS (só arredondamento de 0,1 mm): confere L, M e S transcritos."""
+        for ano, por_sexo in m.OBRYCKI2023_IDADE.items():
+            for sexo, linha in por_sexo.items():
+                for c, v in zip(m.CENTIS_OBRYCKI, linha[:7]):
+                    r = m.avaliar("rim", (ano + 0.5) * ANO, sexo, v / 10)
+                    self.assertLess(abs(r["percentil"] - c), 0.5, msg=(ano, sexo, c))
+        for mes, linha in m.OBRYCKI2023_LACTENTE.items():
+            for c, v in zip(m.CENTIS_OBRYCKI, linha[:7]):
+                r = m.avaliar("rim", (mes + 0.5) * m.DIAS_MES, None, v / 10)
+                self.assertLess(abs(r["percentil"] - c), 0.5, msg=(mes, c))
+
+    def test_m_igual_mediana(self):
+        for por_sexo in m.OBRYCKI2023_IDADE.values():
+            for linha in por_sexo.values():
+                self.assertEqual(linha[3], linha[8])
+        for linha in m.OBRYCKI2023_LACTENTE.values():
+            self.assertEqual(linha[3], linha[8])
+
+    def test_faixas_e_sexo(self):
+        self.assertEqual(m.avaliar("rim", 11.9 * m.DIAS_MES, None, 6.4)["grupo"], "11–12 meses, sexos juntos")
+        self.assertEqual(m.avaliar("rim", ANO, "F", 6.4)["grupo"], "1–2 anos, sexo F")
         with self.assertRaises(m.ErroEntrada):
-            m.avaliar("testiculo", 10 * ANO, "M", 1)   # padrão Joustra ainda pendente
+            m.avaliar("rim", 2 * ANO, None, 7)
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("rim", 19 * ANO, "M", 11)
+
+
+class TestHirtz(unittest.TestCase):
+    def test_centis_nas_idades_da_tabela(self):
+        for ano, por_sexo in m.HIRTZ2024_IDADE.items():
+            if ano == 18:
+                continue
+            for sexo, vals in por_sexo.items():
+                for c, v in zip(m.CENTIS_HIRTZ, vals):
+                    r = m.avaliar("tireoide", ano * ANO, sexo, v)
+                    if vals.count(v) == 1:
+                        self.assertAlmostEqual(r["percentil"], c, places=6, msg=(ano, sexo, c))
+                self.assertEqual(m.avaliar("tireoide", ano * ANO, sexo, vals[-1])["direcao"], 0)
+                self.assertEqual(m.avaliar("tireoide", ano * ANO, sexo, vals[-1] + 0.01)["direcao"], 1)
+                self.assertEqual(m.avaliar("tireoide", ano * ANO, sexo, vals[0] - 0.01)["direcao"], 0)
+
+    def test_interpolacao_e_faixa(self):
+        r = m.avaliar("tireoide", 8.5 * ANO, "M", (2.7 + 3.1) / 2)
+        self.assertAlmostEqual(r["percentil"], 50, places=6)
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("tireoide", 5.99 * ANO, "M", 2)
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("tireoide", 18 * ANO, "M", 9)
+
+    def test_monotonia_por_linha(self):
+        for por_sexo in m.HIRTZ2024_IDADE.values():
+            for vals in por_sexo.values():
+                self.assertEqual(list(vals), sorted(vals))
+
+
+class TestJoustra(unittest.TestCase):
+    def sds(self, idade, vol):
+        """Fórmula da Tabela S1, independente do código, na idade exata da grade."""
+        linha = min(m.JOUSTRA2015_US, key=lambda r: abs(r[0] - idade))
+        _, L, M, S = linha
+        y = math.log10(vol + 0.5) + 3
+        return ((y / M) ** L - 1) / (L * S)
+
+    def test_formula(self):
+        for idade, vol in ((1.0, 0.4), (6.0, 0.6), (11.6, 1.4), (14.0, 6.0), (17.0, 12.0), (19.0, 20.0)):
+            r = m.avaliar("testiculo", idade * ANO, "M", vol)
+            self.assertAlmostEqual(r["z"], self.sds(idade, vol), places=6, msg=idade)
+
+    def test_texto_do_artigo(self):
+        """Artigo: aos 11,6 anos o volume médio por ultrassom é 1,4 mL."""
+        _, L, M, S = min(m.JOUSTRA2015_US, key=lambda r: abs(r[0] - 11.6))
+        self.assertAlmostEqual(10 ** (M - 3) - 0.5, 1.4, delta=0.05)
+
+    def test_grade(self):
+        idades = [r[0] for r in m.JOUSTRA2015_US]
+        self.assertEqual((idades[0], idades[-1], len(idades)), (0.6, 19.0, 185))
+        for a, b in zip(idades, idades[1:]):
+            self.assertAlmostEqual(b - a, 0.1, places=9)
+
+    def test_volume_e_faixa(self):
+        s = m.calcular("14a", "M", {"testiculo_d": "2x1x1"})
+        r = s["resultados"][0]
+        self.assertEqual((r["curva"], r["valor"], r["volume_curva"]), ("joustra2015", 1.04, round(2 * math.pi / 6, 2)))
+        with self.assertRaises(m.ErroEntrada):
+            m.avaliar("testiculo", 0.5 * ANO, "M", 0.3)
 
 
 class TestBexiga(unittest.TestCase):
@@ -137,12 +224,12 @@ class TestZimmermann(unittest.TestCase):
     def test_p50_p97(self):
         for ano, por_sexo in m.ZIMMERMANN2004_IDADE.items():
             for sexo, (p50, p97) in por_sexo.items():
-                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p50)
+                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p50, "zimmermann2004")
                 self.assertAlmostEqual(r["percentil"], 50, places=6)
-                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97)
+                r = m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97, "zimmermann2004")
                 self.assertAlmostEqual(r["percentil"], 97, places=4)
                 self.assertEqual(r["direcao"], 0)
-                self.assertEqual(m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97 * 1.001)["direcao"], 1)
+                self.assertEqual(m.avaliar("tireoide", (ano + 0.5) * ANO, sexo, p97 * 1.001, "zimmermann2004")["direcao"], 1)
 
     def test_dp_log_quase_constante(self):
         """O artigo diz que o DP na escala log não depende da idade: a razão
@@ -153,9 +240,9 @@ class TestZimmermann(unittest.TestCase):
 
     def test_faixa_e_formula(self):
         with self.assertRaises(m.ErroEntrada):
-            m.avaliar("tireoide", 5.9 * ANO, "M", 2)
+            m.avaliar("tireoide", 5.9 * ANO, "M", 2, "zimmermann2004")
         with self.assertRaises(m.ErroEntrada):
-            m.avaliar("tireoide", 8 * ANO, None, 2)
+            m.avaliar("tireoide", 8 * ANO, None, 2, "zimmermann2004")
         s = m.calcular("8a", "M", {"tireoide_ld": "1x1x3", "tireoide_le": "1x1x3"})
         self.assertAlmostEqual(s["resultados"][0]["valor"], round(2 * 3 * 0.479, 2))
 
@@ -201,8 +288,8 @@ class TestLaudo(unittest.TestCase):
         self.assertEqual(s["laudo"]["conclusao"][0], "Rins de dimensões aumentadas para a idade.")
 
     def test_frases(self):
-        s = m.calcular("8a", "M", {"rim_d": "8,79"})
-        self.assertEqual(s["laudo"]["analise"], ["Rim direito medindo 8,8 cm no eixo bipolar, no percentil 50 para a idade."])
+        s = m.calcular("8a", "M", {"rim_d": "8,92"})
+        self.assertEqual(s["laudo"]["analise"], ["Rim direito medindo 8,9 cm no eixo bipolar, no percentil 50 para a idade."])
         s = m.calcular("8a", None, {"figado": "12"})
         self.assertEqual(s["laudo"]["analise"][0],
                          "Lobo hepático direito medindo 12,0 cm no eixo craniocaudal, dentro da faixa normal para a idade.")
@@ -213,7 +300,7 @@ class TestLaudo(unittest.TestCase):
 
     def test_cli_json(self):
         out = subprocess.run([sys.executable, os.path.join(AQUI, "medidas.py"), "--idade", "8a",
-                              "--sexo", "M", "--rim-d", "8,79", "--json"], capture_output=True, text=True)
+                              "--sexo", "M", "--rim-d", "8,92", "--json"], capture_output=True, text=True)
         self.assertEqual(out.returncode, 0, out.stderr)
         self.assertEqual(json.loads(out.stdout)["resultados"][0]["ordem"], "P50")
 
@@ -227,8 +314,9 @@ class TestCasosValidacao(unittest.TestCase):
         self.assertGreater(len(casos), 100)
         for c in casos:
             r = m.avaliar(c["medida"], float(c["idade_dias"]), c["sexo"] or None, float(c["valor"]),
-                          "liu2021" if c["medida"] == "testiculo" else None)
-            self.assertEqual(r["direcao"], int(c["lado_esperado"]), msg=c)
+                          c["curva"])
+            if c["lado_esperado"] != "":
+                self.assertEqual(r["direcao"], int(c["lado_esperado"]), msg=c)
             if c["percentil_esperado"]:
                 self.assertLessEqual(abs(r["percentil"] - float(c["percentil_esperado"])), 1.0, msg=c)
 

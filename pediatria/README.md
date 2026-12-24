@@ -4,6 +4,7 @@ Calculadora de referência de dimensões de órgãos por idade e sexo, só bibli
 
 ```
 python3 pediatria/medidas.py --idade 8a4m --sexo M --rim-d 8,9 --rim-e 9,1 --figado 12,1 --baco 9
+python3 pediatria/medidas.py --idade 13a --sexo M --testiculo-d 3,1x2,0x1,6 --testiculo-e 3x1,9x1,6
 python3 pediatria/medidas.py --idade 6a --bexiga-pre 180 --bexiga-pos 35 --json
 python3 pediatria/medidas.py --idade 9a --sexo F --tireoide-ld 1,2x1,3x3,8 --tireoide-le 1,1x1,2x3,6
 python3 pediatria/medidas.py --idade 9a --sexo F --utero 3,5x1,5x1,2 --ovario-d 2,2x1,4x1,1 --ovario-e 2x1,3x1
@@ -16,4 +17,4 @@ Unidades: rim, fígado, baço e eixos (testículo, tireoide, útero, ovário) em
 
 - `FONTES.md`: curva, artigo, tabela ou equação, unidade, faixa de idade e ressalvas.
 - `RELATORIO.md`: validação por medida e veredito.
-- `validacao/`: gerador de casos sintéticos, comparador, conferência da transcrição contra o XML dos artigos e `casos.csv`.
+- `validacao/`: gerador de casos sintéticos, comparador, conferência da transcrição contra o XML dos artigos abertos e `casos.csv`.
