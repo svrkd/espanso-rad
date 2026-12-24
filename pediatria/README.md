@@ -1,0 +1,16 @@
+# Medidas pediátricas
+
+Calculadora de referência de dimensões de órgãos por idade e sexo, só biblioteca padrão do Python (3.9+). Não faz parte do Espanso nem da skill `/laude`. Entrada só por idade e sexo: altura e peso não entram.
+
+```
+python3 pediatria/medidas.py --idade 8a4m --sexo M --rim-d 8,9 --rim-e 9,1 --figado 12,1 --baco 9
+python3 pediatria/medidas.py --idade 6a --bexiga-pre 180 --bexiga-pos 35 --json
+python3 pediatria/medidas.py --listar-curvas
+python3 -m unittest pediatria/test_medidas.py
+```
+
+Unidades: rim, fígado, baço e eixos do testículo em cm; bexiga em ml; vírgula decimal aceita. Idade fora da faixa da curva dá erro (sem extrapolação); valor implausível ou provável troca mm/cm dá erro com sugestão. A saída traz valor, percentil ou faixa, curva, alerta de alteração e as frases de Análise e Conclusão; com rim ou fígado alterado, acrescenta a nota sobre a referência sem ajuste para a estatura.
+
+- `FONTES.md`: curva, artigo, tabela ou equação, unidade, faixa de idade e ressalvas.
+- `RELATORIO.md`: validação por medida e veredito.
+- `validacao/`: gerador de casos sintéticos, comparador, conferência da transcrição contra o XML dos artigos e `casos.csv`.
