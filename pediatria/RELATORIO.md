@@ -22,7 +22,7 @@ Não há calculadora pediátrica de referência na lista de sites liberados, ent
 
 ## Ressalvas
 
-**Rim (Obrycki 2023, padrão).** L, M e S por faixa, sem interpolar entre faixas: o percentil salta na virada do ano (ou do mês, no primeiro ano). No primeiro ano o script usa a Tabela 3, mensal e com os sexos juntos, em vez da linha "<1" da Tabela 1, que separa os sexos mas junta o ano inteiro. A curva foi feita com a média dos dois rins e aqui se aplica a cada rim. Os centis extremos impressos (P2,5 e P97,5) caem a até 0,36 pp do centil pelo LMS por causa do arredondamento: em 51 das 124 bordas, o valor impresso exato sai como P2,4 ou P97,6 e vira alteração; esses casos ficam sem lado esperado na validação, e as bordas a ±0,1 mm do corte pelo LMS não trocam de lado. A altura prediz melhor que a idade, daí a nota de estatura no laudo.
+**Rim (Obrycki 2023, padrão).** L, M e S por faixa, sem interpolar entre faixas: o percentil salta na virada do ano (ou do mês, no primeiro ano). No primeiro ano o script usa a Tabela 3, mensal e com os sexos juntos, em vez da linha "<1" da Tabela 1, que separa os sexos mas junta o ano inteiro. A curva foi feita com a média dos dois rins; o script avalia cada rim e, com os dois medidos, também a média, que é o uso do artigo. Os centis extremos impressos (P2,5 e P97,5) caem a até 0,36 pp do centil pelo LMS por causa do arredondamento: em 51 das 124 bordas, o valor impresso exato sai como P2,4 ou P97,6 e vira alteração; esses casos ficam sem lado esperado na validação, e as bordas a ±0,1 mm do corte pelo LMS não trocam de lado. A altura prediz melhor que a idade, daí a nota de estatura no laudo.
 
 **Rim (Obrycki 2022, alternativa).** Tabela por ano completo: uma criança de 1 mês e outra de 11 meses usam a mesma linha (P50 60,1 mm nos meninos). Percentil entre centis é interpolado linearmente no escore z, escolha do script; nos centis publicados o resultado é exato.
 
@@ -41,12 +41,14 @@ Não há calculadora pediátrica de referência na lista de sites liberados, ent
 
 **Tireoide (KiGGS, padrão).** A Tabela 4 traz P3 a P97 por idade com uma casa decimal: abaixo do P10 a resolução do percentil é grosseira (aos 6 anos, P3 1,0 e P10 1,3 mL), mas o corte que importa é o P97. Cada linha parece ser a curva na idade exata (a tabela tem linha para 18 anos e a amostra vai até 17,98), por isso o script interpola entre linhas; se as linhas fossem anos completos, a diferença seria de no máximo meio ano de curva (confiança moderada nessa leitura). Só o aumento vira conclusão. O P97 do KiGGS fica 20% a 43% acima do da OMS na mesma idade (6 anos: 3,6 contra 2,9 mL nos meninos; 12 anos: 8,6 contra 6,0), diferença que os próprios autores mostram na Figura 4: o mesmo volume pode ser bócio pela OMS e normal pelo KiGGS. Volume sem o istmo.
 
+Por isso, sem `--curva`, o script calcula as duas: volume acima do P97 da OMS e abaixo do P97 do KiGGS sai como "aumentado pela referência da OMS, porém normal pela referência mais recente (KiGGS)" (pedido do usuário, 2026-12-24).
+
 **Tireoide (OMS, alternativa).** Entre o P50 e o P97 publicados, o percentil sai do modelo log-normal que os próprios autores usaram para gerar a tabela; nos dois centis publicados o resultado é exato. Linha por ano completo, 6 a 12 anos.
 
 **Baço (Rosenberg).** Só o limite superior sugerido vira alteração. Grupos pequenos (12 a 39 crianças).
 
 **Útero e ovários.** Séries de 3 a 18 meninas por idade; o script mostra a média, o DP e a mediana da idade e nunca transforma isso em conclusão.
 
-**Testículo (Joustra, padrão).** A fórmula reproduz a Tabela S1 com erro numérico desprezível, e a mediana aos 11,6 anos (1,36 mL) bate com o texto do artigo (1,4 mL na idade em que o orquidômetro marca 4 mL). A curva foi feita com a média dos dois testículos e aqui se aplica a cada testículo, o que é o uso clínico mas não o desenho do estudo. O volume da curva é π/6 × três eixos (0,5236); o laudo mostra o volume pelo fator 0,52 das máscaras, diferença de 0,7%. Holandeses de 0,6 a 19 anos; abaixo de 0,6 ano, erro (a tabela começa ali). O corte P2,5/P97,5 é escolha do script; o artigo desenha ±2 DP (P2,3/P97,7).
+**Testículo (Joustra, padrão).** A fórmula reproduz a Tabela S1 com erro numérico desprezível, e a mediana aos 11,6 anos (1,36 mL) bate com o texto do artigo (1,4 mL na idade em que o orquidômetro marca 4 mL). A curva foi feita com a média dos dois testículos; o script avalia cada testículo (uso clínico) e, com os dois medidos, também a média (desenho do estudo). O volume da curva é π/6 × três eixos (0,5236); o laudo mostra o volume pelo fator 0,52 das máscaras, diferença de 0,7%. Holandeses de 0,6 a 19 anos; abaixo de 0,6 ano, erro (a tabela começa ali). O corte P2,5/P97,5 é escolha do script; o artigo desenha ±2 DP (P2,3/P97,7).
 
 **Bexiga.** O limite de resíduo vem de crianças taiwanesas com fluxo em sino e volume urinado > 50 ml; a ICCS pede validação em outras populações.

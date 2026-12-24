@@ -305,6 +305,48 @@ class TestLaudo(unittest.TestCase):
         self.assertEqual(json.loads(out.stdout)["resultados"][0]["ordem"], "P50")
 
 
+class TestMediasEDivergencia(unittest.TestCase):
+    def test_media_renal(self):
+        s = m.calcular("8a", "M", {"rim_d": "7,6", "rim_e": "7,8"})
+        med = next(r for r in s["resultados"] if r["medida"] == "rim_media")
+        self.assertAlmostEqual(med["valor"], 7.7)
+        self.assertEqual(med["curva"], "obrycki2023")
+        self.assertIn("Comprimento renal médio de 7,7 cm, no percentil 4 para a idade.", s["laudo"]["analise"])
+        self.assertIn("abaixo do percentil 2,5", s["laudo"]["analise"][0])   # P2,47 não vira "2,5"
+        self.assertEqual(s["laudo"]["conclusao"], ["Rim direito de dimensões reduzidas para a idade."])
+        s = m.calcular("8a", "M", {"rim_d": "7,7", "rim_e": "7,4"})
+        self.assertIn("Comprimento renal médio reduzido para a idade.", s["laudo"]["conclusao"])
+
+    def test_media_testicular(self):
+        s = m.calcular("8a", "M", {"testiculo_d": "1,2x0,7x0,6", "testiculo_e": "1,3x0,8x0,6"})
+        med = next(r for r in s["resultados"] if r["medida"] == "testiculo_media")
+        self.assertAlmostEqual(med["volume_curva"], round((1.2 * .7 * .6 + 1.3 * .8 * .6) * math.pi / 12, 2))
+        self.assertIn("Volume testicular médio de 0,29 cm³", s["laudo"]["analise"][-1])
+        self.assertEqual(s["laudo"]["conclusao"], ["Testículos de volume reduzido para a idade."])
+        self.assertFalse(any(r["medida"].endswith("_media")
+                             for r in m.calcular("8a", "M", {"rim_d": "8"})["resultados"]))
+
+    def test_tireoide_divergente(self):
+        s = m.calcular("9a", "F", {"tireoide_ld": "4x1,3x1", "tireoide_le": "4x1,3x1"})
+        self.assertEqual(s["laudo"]["analise"], [
+            "Volume tireoidiano total de 4,98 cm³, acima do percentil 97 para a idade pela referência "
+            "da OMS (2004), porém no percentil 94 pela referência do KiGGS (2024), mais recente."])
+        self.assertEqual(s["laudo"]["conclusao"], [
+            "Volume tireoidiano aumentado para a idade pela referência da OMS, porém normal pela "
+            "referência mais recente (KiGGS)."])
+
+    def test_tireoide_concordante_e_sem_oms(self):
+        s = m.calcular("9a", "F", {"tireoide_ld": "4x1,5x1,1", "tireoide_le": "4x1,5x1,1"})
+        self.assertEqual(s["laudo"]["conclusao"], ["Volume tireoidiano aumentado para a idade."])
+        s = m.calcular("14a", "M", {"tireoide_ld": "4x1,3x1", "tireoide_le": "4x1,3x1"})
+        self.assertIsNone(s["resultados"][0]["oms"])                    # OMS só até 12 anos
+        s = m.calcular("9a", "F", {"tireoide_ld": "4x1,3x1", "tireoide_le": "4x1,3x1"},
+                       {"tireoide": "hirtz2024"})
+        self.assertNotIn("oms", s["resultados"][0])                     # curva escolhida: só ela
+        s = m.calcular("15a", "F", {"tireoide_ld": "3x1x1", "tireoide_le": "3x1x1"})
+        self.assertIn("abaixo do percentil 3", s["laudo"]["analise"][0])
+
+
 class TestCasosValidacao(unittest.TestCase):
     def test_csv(self):
         """Casos de validação/casos.csv: esperado derivado da tabela do artigo."""

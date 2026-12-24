@@ -954,6 +954,30 @@ def _ordem(r: dict) -> str:
     return r["faixa"]
 
 
+def _medias(saida, dias, sexo, curvas):
+    """Com os dois rins ou os dois testículos, avalia também a média: é a
+    medida com que Obrycki 2023 e Joustra 2015 montaram as curvas."""
+    res = {r["medida"]: r for r in saida["resultados"]}
+    for base, nome in (("rim", "Média renal"), ("testiculo", "Média testicular")):
+        d, e = res.get(f"{base}_d"), res.get(f"{base}_e")
+        if not (d and e):
+            continue
+        item = {"medida": f"{base}_media", "nome": nome, "avisos": []}
+        try:
+            if base == "rim":
+                v = (d["valor"] + e["valor"]) / 2
+                item.update(valor=round(v, 2), unidade="cm")
+            else:
+                v = (d["volume_curva"] + e["volume_curva"]) / 2
+                item.update(valor=round((d["valor"] + e["valor"]) / 2, 2), unidade="cm³",
+                            volume_curva=round(v, 2), fator_curva=d["fator_curva"])
+            item.update(avaliar(base, dias, sexo, v, curvas.get(base)))
+            item["ordem"] = _ordem(item)
+            saida["resultados"].append(item)
+        except ErroEntrada as ex:
+            saida["erros"].append({"medida": item["medida"], "erro": str(ex)})
+
+
 def calcular(idade: str, sexo: str | None = None, medidas: dict | None = None,
              curvas: dict | None = None) -> dict:
     dias = ler_idade(idade)
@@ -992,6 +1016,7 @@ def calcular(idade: str, sexo: str | None = None, medidas: dict | None = None,
             saida["resultados"].append(item)
         except ErroEntrada as e:
             saida["erros"].append({"medida": chave, "erro": str(e)})
+    _medias(saida, dias, sexo, curvas)
     ld, le = medidas.get("tireoide_ld"), medidas.get("tireoide_le")
     if ld not in (None, "") or le not in (None, ""):
         try:
@@ -1009,6 +1034,13 @@ def calcular(idade: str, sexo: str | None = None, medidas: dict | None = None,
             item = {"medida": "tireoide", "nome": "Tireoide", "avisos": [], "valor": round(sum(vols), 2),
                     "unidade": "cm³", "lobos": lobos, "volumes_lobos": [round(v, 2) for v in vols]}
             item.update(avaliar("tireoide", dias, sexo, sum(vols), curvas.get("tireoide")))
+            # Sem curva escolhida: mostra também a OMS quando a idade cabe nela,
+            # para o texto apontar a divergência (aumentado pela OMS, normal pelo KiGGS)
+            if not curvas.get("tireoide") and item["curva"] == "hirtz2024":
+                try:
+                    item["oms"] = avaliar("tireoide", dias, sexo, sum(vols), "zimmermann2004")
+                except ErroEntrada:
+                    item["oms"] = None
             item["ordem"] = _ordem(item)
             saida["resultados"].append(item)
         except ErroEntrada as e:
@@ -1067,7 +1099,7 @@ def _posicao(r: dict) -> str:
                 else "dentro do limite para a idade")
     if r["tipo"] == "percentil":
         if r["percentil"] is None:
-            lado = "abaixo" if r["direcao"] < 0 else "acima"
+            lado = "abaixo" if r["faixa"].startswith("<") else "acima"
             corte = r["faixa"][2:]
             return f"{lado} do percentil {corte} para a idade"
         p = r["percentil"]
@@ -1076,6 +1108,11 @@ def _posicao(r: dict) -> str:
         if p > 99:
             return "acima do percentil 99 para a idade"
         if r["direcao"]:   # perto do corte, o inteiro arredondado esconderia de que lado está
+            chaves = list(r["limites"])
+            corte = chaves[0] if r["direcao"] < 0 else chaves[-1]     # "P2,5", "P97,5"
+            c = float(corte[1:].replace(",", "."))
+            if (r["direcao"] < 0 and round(p, 1) >= c) or (r["direcao"] > 0 and round(p, 1) <= c):
+                return f"{'abaixo' if r['direcao'] < 0 else 'acima'} do percentil {corte[1:]} para a idade"
             return f"no percentil {br(p, 1)} para a idade"
         return f"no percentil {p:.0f} para a idade"
     if r["direcao"] < 0:
@@ -1093,16 +1130,23 @@ def laudo(saida: dict) -> dict:
         r = res.get(f"rim_{lado}")
         if r:
             analise.append(f"{r['nome']} medindo {br(r['valor'])} cm no eixo bipolar, {_posicao(r)}.")
+    rm = res.get("rim_media")
+    if rm:
+        analise.append(f"Comprimento renal médio de {br(rm['valor'])} cm, {_posicao(rm)}.")
     rins = [res[k] for k in ("rim_d", "rim_e") if k in res and res[k]["direcao"]]
-    if rins:
+    ambos = len(rins) == 2 and rins[0]["direcao"] == rins[1]["direcao"]
+    if rins or (rm and rm["direcao"]):
         nota_orgaos.append("renal")
-        if len(rins) == 2 and rins[0]["direcao"] == rins[1]["direcao"]:
-            conclusao.append("Rins de dimensões " + ("reduzidas" if rins[0]["direcao"] < 0 else "aumentadas")
-                             + " para a idade.")
-        else:
-            for r in rins:
-                conclusao.append(f"{r['nome']} de dimensões "
-                                 + ("reduzidas" if r["direcao"] < 0 else "aumentadas") + " para a idade.")
+    if ambos:
+        conclusao.append("Rins de dimensões " + ("reduzidas" if rins[0]["direcao"] < 0 else "aumentadas")
+                         + " para a idade.")
+    else:
+        for r in rins:
+            conclusao.append(f"{r['nome']} de dimensões "
+                             + ("reduzidas" if r["direcao"] < 0 else "aumentadas") + " para a idade.")
+    if rm and rm["direcao"] and not ambos:
+        conclusao.append("Comprimento renal médio " + ("reduzido" if rm["direcao"] < 0 else "aumentado")
+                         + " para a idade.")
     r = res.get("figado")
     if r:
         analise.append(f"Lobo hepático direito medindo {br(r['valor'])} cm no eixo craniocaudal, {_posicao(r)}.")
@@ -1118,9 +1162,17 @@ def laudo(saida: dict) -> dict:
                              else "Baço de dimensões reduzidas para a idade.")
     r = res.get("tireoide")
     if r:
-        analise.append(f"Volume tireoidiano total de {br(r['valor'], 2)} cm³, {_posicao(r)}.")
-        if r["direcao"] > 0:
-            conclusao.append("Volume tireoidiano aumentado para a idade.")
+        oms = r.get("oms")
+        if oms and oms["direcao"] > 0 and not r["direcao"]:
+            analise.append(f"Volume tireoidiano total de {br(r['valor'], 2)} cm³, acima do percentil 97 "
+                           f"para a idade pela referência da OMS (2004), porém {_posicao(r)[:-len(' para a idade')]} "
+                           "pela referência do KiGGS (2024), mais recente.")
+            conclusao.append("Volume tireoidiano aumentado para a idade pela referência da OMS, "
+                             "porém normal pela referência mais recente (KiGGS).")
+        else:
+            analise.append(f"Volume tireoidiano total de {br(r['valor'], 2)} cm³, {_posicao(r)}.")
+            if r["direcao"] > 0:
+                conclusao.append("Volume tireoidiano aumentado para a idade.")
     pel = saida.get("pelve")
     if pel:
         if "utero" in pel:
@@ -1137,14 +1189,21 @@ def laudo(saida: dict) -> dict:
             c, l, a = (br(e) for e in r["eixos"])
             analise.append(f"{r['nome']} medindo {c} x {l} x {a} cm, com volume estimado de "
                            f"{br(r['valor'], 2)} cm³, {_posicao(r)}.")
+    tm = res.get("testiculo_media")
+    if tm:
+        analise.append(f"Volume testicular médio de {br(tm['valor'], 2)} cm³, {_posicao(tm)}.")
     tes = [res[k] for k in ("testiculo_d", "testiculo_e") if k in res and res[k]["direcao"]]
-    if len(tes) == 2 and tes[0]["direcao"] == tes[1]["direcao"]:
+    ambos = len(tes) == 2 and tes[0]["direcao"] == tes[1]["direcao"]
+    if ambos:
         conclusao.append("Testículos de volume " + ("reduzido" if tes[0]["direcao"] < 0 else "aumentado")
                          + " para a idade.")
     else:
         for r in tes:
             conclusao.append(f"{r['nome']} de volume "
                              + ("reduzido" if r["direcao"] < 0 else "aumentado") + " para a idade.")
+    if tm and tm["direcao"] and not ambos:
+        conclusao.append("Volume testicular médio " + ("reduzido" if tm["direcao"] < 0 else "aumentado")
+                         + " para a idade.")
     b = saida.get("bexiga")
     if b:
         if b.get("pre_ml") is not None:
@@ -1180,6 +1239,13 @@ def texto(saida: dict, com_laudo: bool = True) -> str:
         linhas.append(f"{r['nome']}: {v} = {r['ordem']}{z} [{r['curva']}; {lim}{grupo}]{alt}")
         if r["medida"].startswith("testiculo"):
             linhas.append(f"  volume da curva (fator {br(r['fator_curva'], 4)}): {br(r['volume_curva'], 2)} cm³")
+        o = r.get("oms")
+        if o:
+            p = o["percentil"]
+            ordem = "<P1" if p < 1 else (">P99" if p > 99 else f"P{fmt_p(round(p, 1))}")
+            alt = " ALTERADO (aumentado)" if o["direcao"] > 0 else ""
+            linhas.append(f"  pela OMS: {ordem} [zimmermann2004; P50 {br(o['limites']['P50'], 2)}, "
+                          f"P97 {br(o['limites']['P97'], 2)}]{alt}")
     pel = saida.get("pelve")
     if pel:
         for chave, nome in (("utero", "Útero"), ("ovarios", "Ovários")):

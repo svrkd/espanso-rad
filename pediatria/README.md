@@ -13,7 +13,7 @@ python3 pediatria/medidas.py --listar-curvas
 python3 -m unittest pediatria/test_medidas.py
 ```
 
-Unidades: rim, fígado, baço e eixos (testículo, tireoide, útero, ovário) em cm; volumes vesicais em ml; parede vesical em mm; vírgula decimal aceita. Idade fora da faixa da curva dá erro (sem extrapolação); valor implausível ou provável troca mm/cm dá erro com sugestão. A saída traz valor, percentil ou faixa, curva, alerta de alteração e as frases de Análise e Conclusão; com rim ou fígado alterado, acrescenta a nota sobre a referência sem ajuste para a estatura.
+Unidades: rim, fígado, baço e eixos (testículo, tireoide, útero, ovário) em cm; volumes vesicais em ml; parede vesical em mm; vírgula decimal aceita. Idade fora da faixa da curva dá erro (sem extrapolação); valor implausível ou provável troca mm/cm dá erro com sugestão. A saída traz valor, percentil ou faixa, curva, alerta de alteração e as frases de Análise e Conclusão; com rim ou fígado alterado, acrescenta a nota sobre a referência sem ajuste para a estatura. Com os dois rins ou os dois testículos, avalia também a média (a medida com que Obrycki 2023 e Joustra 2015 montaram as curvas). Na tireoide, sem `--curva`, mostra também a OMS quando a idade cabe nela (6 a 12 anos); se o volume passa do P97 da OMS mas não do KiGGS, a Análise e a Conclusão dizem as duas coisas.
 
 - `FONTES.md`: curva, artigo, tabela ou equação, unidade, faixa de idade e ressalvas.
 - `RELATORIO.md`: validação por medida e veredito.
