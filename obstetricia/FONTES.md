@@ -77,6 +77,10 @@ Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a 
 
 `--percentil medida=valor` (repetível; `calcular(..., informados=...)`) usa o percentil lido no relatório do aparelho, por exemplo de uma foto, em vez de recalcular: `cc=94`, `ip_au=>95`, `mbv=<5`; no PVS da ACM o valor é o MoM. Só as medidas sem percentil no relatório são calculadas pelas curvas padrão. Os textos de biometria, Doppler e líquido usam o percentil informado; a curva aparece como `informado`.
 
+## Quais percentis entram no texto
+
+`--mostrar-percentis` (`calcular(..., mostrar=...)`) escolhe os percentis que aparecem no texto do laudo; o cálculo e a classificação não mudam. `alterados`: só as medidas fora da faixa normal (biometria e peso fora de P10–P90; IP da AU e das uterinas acima do P95; IP da ACM e RCP abaixo do P5; PVS da ACM ≥ 1,5 MoM; líquido fora de P5–P95 ou cruzando o corte absoluto; demais fora de P5–P95). Lista (`cc,peso`): só essas. Sem percentil, a linha da biometria sai só com o valor, a linha normal do Doppler sai sem parênteses, e a frase alterada do Doppler mantém só o corte ("acima do percentil 95"). Pedido do usuário, 2026-12-23.
+
 ## Referências
 
 - Arduini D, Rizzo G. J Perinat Med 1990;18(3):165-172. doi:10.1515/jpme.1990.18.3.165

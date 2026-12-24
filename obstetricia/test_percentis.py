@@ -331,6 +331,27 @@ class TextoDoppler(unittest.TestCase):
 
 
 
+class MostrarPercentis(unittest.TestCase):
+    ARGS = dict(dbp="8,1", cc="29,5", ca="26,1", cf="6,2", ip_au="1,35", ip_acm="1,5", ila="4,5", mbv="2,6")
+
+    def test_so_alterados(self):
+        s = p.calcular("32s3d", self.ARGS, mostrar="alterados")
+        bio = s["laudo_biometria"]
+        self.assertEqual(bio[0], "Diâmetro biparietal medindo 8,1 cm.")
+        self.assertEqual(bio[2], "Circunferência abdominal medindo 26,1 cm, no percentil 4.")
+        self.assertTrue(bio[4].endswith("(variação de +/- 15%)."))
+        dop = s["laudo_doppler"]["analise"]
+        self.assertIn(" IR = [COMPLETAR]. IP = 1,50.", dop)
+        self.assertTrue(any("(percentil 1; abaixo do percentil 5)" in l for l in dop))
+
+    def test_lista(self):
+        s = p.calcular("32s3d", self.ARGS, mostrar={"cc"})
+        self.assertEqual(s["laudo_biometria"][1], "Circunferência cefálica medindo 29,5 cm, no percentil 17.")
+        self.assertEqual(s["laudo_biometria"][2], "Circunferência abdominal medindo 26,1 cm.")
+        self.assertNotIn("percentil", s["laudo_liquido"]["analise"])
+        self.assertNotIn("percentil", s["laudo_liquido"]["conclusao"])
+
+
 class PercentilInformado(unittest.TestCase):
     def test_usa_o_do_relatorio_e_calcula_o_resto(self):
         s = p.calcular("36s0d", {"cc": "31", "ca": "28,8", "cf": "6,5", "ip_au": "1,25", "ip_acm": "1,05",

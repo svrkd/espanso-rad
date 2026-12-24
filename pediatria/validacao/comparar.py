@@ -15,10 +15,10 @@ def main():
     with open(os.path.join(AQUI, "casos.csv"), encoding="utf-8") as f:
         for c in csv.DictReader(f):
             r = m.avaliar(c["medida"], float(c["idade_dias"]), c["sexo"] or None, float(c["valor"]),
-                          "liu2021" if c["medida"] == "testiculo" else None)
-            d = res.setdefault(c["medida"], {"n": 0, "erros": [], "trocas": 0})
+                          c["curva"])
+            d = res.setdefault(f'{c["medida"]}:{c["curva"]}', {"n": 0, "erros": [], "trocas": 0})
             d["n"] += 1
-            if r["direcao"] != int(c["lado_esperado"]):
+            if c["lado_esperado"] != "" and r["direcao"] != int(c["lado_esperado"]):
                 d["trocas"] += 1
             if c["percentil_esperado"] and r["percentil"] is not None:
                 d["erros"].append(abs(r["percentil"] - float(c["percentil_esperado"])))
