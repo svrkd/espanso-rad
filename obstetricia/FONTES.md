@@ -81,7 +81,7 @@ Quando os cortes absolutos dão normal mas o percentil passa do P5 ou do P95, a 
 
 `--mostrar-percentis` (`calcular(..., mostrar=...)`) escolhe os percentis que aparecem no texto do laudo; o cálculo e a classificação não mudam. `alterados`: só as medidas fora da faixa normal (biometria e peso fora de P10–P90; IP da AU e das uterinas acima do P95; IP da ACM e RCP abaixo do P5; PVS da ACM ≥ 1,5 MoM; líquido fora de P5–P95 ou cruzando o corte absoluto; demais fora de P5–P95). Lista (`cc,peso`): só essas. Sem percentil, a linha da biometria sai só com o valor, a linha normal do Doppler sai sem parênteses, e a frase alterada do Doppler mantém só o corte ("acima do percentil 95"). Pedido do usuário, 2026-12-23.
 
-O percentil do peso fetal estimado entra sempre, em qualquer escolha. Exceção, `--sem-datacao` (`sem_datacao=True`): sem DUM nem ultrassonografia prévia, com a idade gestacional dada só pela biometria do próprio exame, o peso sai sem percentil. Pedido do usuário, 2026-12-24.
+O percentil do peso fetal estimado entra sempre, em qualquer escolha, inclusive `nenhum` (pedido do usuário, 2026-12-24 e 2026-12-26). Exceção, `--sem-datacao` (`sem_datacao=True`): sem DUM nem ultrassonografia prévia, com a idade gestacional dada só pela biometria do próprio exame, DBP, CC, CA, CF e peso saem sem percentil, porque seriam calculados contra a própria biometria (circulares); os do Doppler e do líquido seguem a escolha.
 
 ## Referências
 
