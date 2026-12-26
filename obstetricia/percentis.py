@@ -950,7 +950,8 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
     mostrar="nenhum": nenhum percentil, salvo o do peso.
     O percentil do peso entra sempre, mesmo fora de `mostrar` (pedido do
     usuário, 2026-12-24/26), salvo sem_datacao: IG só pela biometria do próprio
-    exame, quando DBP, CC, CA, CF e peso saem sem percentil (seriam circulares).
+    exame, quando toda a biometria (DBP, CC, CA, CF, peso e medidas da
+    morfologia) sai sem percentil (seria circular); Doppler e líquido seguem.
     Devolve resultados e erros."""
     informados = informados or {}
     curvas = curvas or {}
@@ -998,7 +999,7 @@ def calcular(ig: str, medidas: dict[str, str], curvas: dict[str, str] | None = N
                                            mostrar != "nenhum" and r["medida"] in mostrar))
     if sem_datacao:
         for r in res:
-            if r["medida"] in ("dbp", "cc", "ca", "cf", "peso"):
+            if r["medida"] not in _NAO_BIOMETRIA:
                 r["ocultar_percentil"] = True
     saida = {"ig": f"{sem_dias[0]}s{sem_dias[1]}d", "resultados": res, "erros": erros}
     bio = laudo_biometria(saida, {m: v for m, v in vals.items() if m in ("dbp", "cc", "ca", "cf", "peso")})
@@ -1276,6 +1277,8 @@ def _acima(r, corte):
     return (r["percentil"] is not None and r["percentil"] > corte) or f.startswith(">")
 
 
+_NAO_BIOMETRIA = {"ip_au", "ip_acm", "rcp", "ip_ut", "pvs_acm", "ila", "mbv"}
+
 # Faixa normal para "mostrar só os alterados": biometria e peso entre P10 e P90;
 # Doppler pelos cortes do texto (AU e uterinas > P95; ACM e RCP < P5); líquido
 # e medidas da morfologia entre P5 e P95, ou cruzando o corte absoluto do líquido.
@@ -1399,7 +1402,7 @@ def main(argv=None) -> int:
                          "'nenhum' ou lista de medidas, ex.: cc,ip_au (padrão: todos; o do peso entra sempre)")
     ap.add_argument("--sem-datacao", action="store_true",
                     help="IG só pela biometria do próprio exame (sem DUM nem US prévio): "
-                         "DBP, CC, CA, CF e peso sem percentil")
+                         "biometria (inclusive peso e medidas da morfologia) sem percentil")
     ap.add_argument("--curva", action="append", default=[], help="medida=curva, ex.: cc=snijders1994")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     ap.add_argument("--listar-curvas", action="store_true", help="lista curvas e sai")
