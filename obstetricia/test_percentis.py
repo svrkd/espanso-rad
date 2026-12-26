@@ -339,10 +339,21 @@ class MostrarPercentis(unittest.TestCase):
         bio = s["laudo_biometria"]
         self.assertEqual(bio[0], "Diâmetro biparietal medindo 8,1 cm.")
         self.assertEqual(bio[2], "Circunferência abdominal medindo 26,1 cm, no percentil 4.")
-        self.assertTrue(bio[4].endswith("(variação de +/- 15%)."))
+        self.assertIn(", no percentil ", bio[4])  # peso sempre mostrado
         dop = s["laudo_doppler"]["analise"]
         self.assertIn(" IR = [COMPLETAR]. IP = 1,50.", dop)
         self.assertTrue(any("(percentil 1; abaixo do percentil 5)" in l for l in dop))
+
+    def test_sem_datacao(self):
+        s = p.calcular("32s3d", self.ARGS, sem_datacao=True)
+        self.assertTrue(s["laudo_biometria"][4].endswith("(variação de +/- 15%)."))
+        self.assertEqual(s["laudo_biometria"][0], "Diâmetro biparietal medindo 8,1 cm.")
+        self.assertIn("(percentil", " ".join(s["laudo_doppler"]["analise"]))
+
+    def test_nenhum(self):
+        s = p.calcular("32s3d", self.ARGS, mostrar="nenhum")
+        self.assertEqual(s["laudo_biometria"][2], "Circunferência abdominal medindo 26,1 cm.")
+        self.assertIn(", no percentil ", s["laudo_biometria"][4])
 
     def test_lista(self):
         s = p.calcular("32s3d", self.ARGS, mostrar={"cc"})
