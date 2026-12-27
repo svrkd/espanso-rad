@@ -2759,6 +2759,76 @@ matches:
     replace: "Lobo hepático esquerdo alongado, estendendo-se sob o hemidiafragma esquerdo e em íntimo contato com o baço, apresentando sinal e padrão de realce semelhantes ao restante do parênquima hepático. Aspecto compatível com variante anatômica do tipo fígado em “cauda de castor”."
     word: true
 
+  - trigger: "rmcistohep"
+    label: "Cisto hepático (RM)"
+    replace: "Imagem cística no segmento _, de contornos regulares, com baixo sinal em T1 e acentuado hipersinal em T2, sem realce pelo meio de contraste, medindo _ cm."
+    word: true
+
+  - trigger: "rmcistohepc"
+    label: "Cisto hepático (RM) (conclusão)"
+    replace: "Cisto hepático simples."
+    word: true
+
+  - trigger: "rmcistoheps"
+    label: "Cistos hepáticos (RM)"
+    replace: "Imagens císticas esparsas pelo parênquima hepático, de contornos regulares, com baixo sinal em T1 e acentuado hipersinal em T2, sem realce pelo meio de contraste, a maior no segmento _, medindo _ cm."
+    word: true
+
+  - trigger: "rmcistohepsc"
+    label: "Cistos hepáticos (RM) (conclusão)"
+    replace: "Cistos hepáticos simples."
+    word: true
+
+  - trigger: "rmccl"
+    label: "Colecistolitíase ou colelitíase, cálculo na vesícula biliar (RM)"
+    replace: "Vesícula biliar com boa distensão, de paredes finas, apresentando imagens de baixo sinal em T2 no seu interior, compatíveis com cálculos, medindo até _ cm."
+    word: true
+
+  - trigger: "rmcclc"
+    label: "Colecistolitíase ou colelitíase, cálculo na vesícula biliar (RM) (conclusão)"
+    replace: "Colecistolitíase."
+    word: true
+
+  - trigger: "rmcoledoco"
+    label: "Coledocolitíase, cálculo no colédoco (RM)"
+    replace: "Falha de enchimento de baixo sinal em T2 no colédoco _ (proximal; médio; ou distal), medindo _ cm, compatível com cálculo, determinando dilatação das vias biliares a montante, com colédoco de até _ cm."
+    word: true
+
+  - trigger: "rmcoledococ"
+    label: "Coledocolitíase, cálculo no colédoco (RM) (conclusão)"
+    replace: "Coledocolitíase, com dilatação das vias biliares a montante."
+    word: true
+
+  - trigger: "rmipmn"
+    label: "IPMN de ramo secundário, cisto pancreático comunicante (RM)"
+    replace: "Imagem cística no _ (cabeça; colo; corpo; ou cauda) do pâncreas, com hipersinal em T2, medindo _ cm, comunicando-se com o ducto pancreático principal, de calibre preservado, sem componente sólido ou realce parietal."
+    word: true
+
+  - trigger: "rmipmnc"
+    label: "IPMN de ramo secundário, cisto pancreático comunicante (RM) (conclusão)"
+    replace: "Lesão cística pancreática comunicante com o ducto principal, sugestiva de neoplasia mucinosa papilar intraductal (IPMN) de ramo secundário."
+    word: true
+
+  - trigger: "rmipmns"
+    label: "IPMN de ramo secundário, vários cistos pancreáticos comunicantes (RM)"
+    replace: "Imagens císticas esparsas pelo parênquima pancreático, com hipersinal em T2, comunicando-se com o ducto pancreático principal, de calibre preservado, sem componente sólido ou realce parietal, a maior no _ (cabeça; colo; corpo; ou cauda), medindo _ cm."
+    word: true
+
+  - trigger: "rmipmnsc"
+    label: "IPMN de ramo secundário, vários cistos pancreáticos comunicantes (RM) (conclusão)"
+    replace: "Lesões císticas pancreáticas comunicantes com o ducto principal, sugestivas de neoplasia mucinosa papilar intraductal (IPMN) de ramo secundário."
+    word: true
+
+  - trigger: "rmipmnp"
+    label: "IPMN de ducto principal, dilatação do ducto pancreático (RM)"
+    replace: "Dilatação _ (segmentar; ou difusa) do ducto pancreático principal, com calibre de até _ cm, sem fator obstrutivo identificável."
+    word: true
+
+  - trigger: "rmipmnpc"
+    label: "IPMN de ducto principal, dilatação do ducto pancreático (RM) (conclusão)"
+    replace: "Dilatação do ducto pancreático principal, podendo corresponder a neoplasia mucinosa papilar intraductal (IPMN) de ducto principal."
+    word: true
+
   - trigger: "rmcirros"
     label: "Hepatopatia crônica com ascite e esplenomegalia (RM)"
     replace: |-
@@ -7164,8 +7234,8 @@ matches:
       Muito baixa probabilidade de neoplasia prostática clinicamente significante (PIRADS 1)*.
       Baixa probabilidade de neoplasia prostática clinicamente significante (PIRADS 2)*.
       Achados indeterminados para neoplasia prostática clinicamente significante (PIRADS 3)*. Caso uma biópsia seja indicada, recomenda-se a obtenção de fragmentos adicionais da(s) área(s) descrita(s).
-      Moderada probabilidade de neoplasia prostática clinicamente significante (PIRADS 4)*. Caso uma biópsia seja indicada, recomenda-se a obtenção de fragmentos adicionais da(s) área(s) descrita(s).
-      Alta probabilidade de neoplasia prostática clinicamente significante (PIRADS 5)*. Caso uma biópsia seja indicada, recomenda-se a obtenção de fragmentos adicionais da(s) área(s) descrita(s).
+      Alta probabilidade de neoplasia prostática clinicamente significante (PIRADS 4)*. Caso uma biópsia seja indicada, recomenda-se a obtenção de fragmentos adicionais da(s) área(s) descrita(s).
+      Muito alta probabilidade de neoplasia prostática clinicamente significante (PIRADS 5)*. Caso uma biópsia seja indicada, recomenda-se a obtenção de fragmentos adicionais da(s) área(s) descrita(s).
     word: true
 
   - trigger: "rmomb1"

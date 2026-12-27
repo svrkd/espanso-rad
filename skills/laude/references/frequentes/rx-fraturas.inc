@@ -8,8 +8,12 @@ Fratura consolidada {do|da} _.° Fratura {do|da} _, em processo de consolidaçã
 Osteossíntese: "Placa e parafusos metálicos determinando osteossíntese d_ _" (`ppos`) | "Fios de Kirschner determinando osteossíntese em _" (`fios`) | "Materiais metálicos de osteossíntese fixados n_ _" (`mmos`). ", sem sinais de soltura" só se ditado. Tala: "Material gessado de imobilização contendo estruturas d_ _."
 @ semfx
 EFEITO DA FRATURA: "Textura e morfologia óssea preservada." ⇒ "Textura óssea preservada."; "Estruturas ósseas preservadas." ⇒ "Demais estruturas ósseas preservadas.", abaixo da fratura; com extensão articular, "Espaços articulares preservados." ⇒ "Demais espaços articulares preservados."
+LUXAÇÃO OU SUBLUXAÇÃO (qualquer articulação sem frase própria): "{Luxação|Subluxação} {do|da} _ (articulação e lado)[, com desvio {anterior|posterior|medial|lateral|cranial} do segmento distal]."° Pedida como "perda da congruência": "Perda da congruência articular {do|da} _." (`luxou`). Abre os achados ósseos, depois da fratura.
+EFEITO DA LUXAÇÃO: "Espaços articulares preservados." ⇒ "Demais espaços articulares preservados."; sai inteira quando a articulação luxada é a única da região (cotovelo, quadril isolado, dedo com uma articulação). Bacia: ⇒ "Espaço articular do quadril {outro lado} e articulações sacroilíacas preservados." Patela: "Patela centrada." sai e a frase dos espaços fica. Sem fratura ditada, a frase óssea fica.
+`luxoupatela` só pelo nome, ou com a fratura da patela e da tróclea ditada: "luxação da patela" sozinha é a frase ° acima.
 Frase pronta de fratura com nome (`colles`, `boxe`…): "cominutiva", extensão articular, desvio que não define a fratura e partes moles ficam só se ditados, salvo trigger citado.
-`semfx`: a primeira frase vai para a Técnica; a segunda fecha a Análise. Só quando ditada.
+@ semfx1
+`semfx` (mais de uma incidência) e `semfx1` (uma só): a primeira frase vai para a Técnica; a segunda fecha a Análise. Só quando ditada.
 == GERAIS ==
 @ rdo
 Pequena imagem esclerótica inespecífica {no|na} _.° ({no|na}: osso e segmento)

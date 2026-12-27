@@ -139,7 +139,8 @@ STOP = {"de", "da", "do", "das", "dos", "e", "em", "no", "na", "nos", "nas", "co
 
 
 def palavras(s):
-    return [w for w in re.findall(r"[a-z0-9]+", norm(s))]
+    # "PI-RADS", "PI RADS" e "PIRADS" viram a mesma palavra (idem LI, O, BI, TI)
+    return re.findall(r"[a-z0-9]+", re.sub(r"\b(pi|li|o|bi|ti)[- ]rads\b", r"\1rads", norm(s)))
 
 
 def carregar_indices(nomes):
@@ -173,7 +174,31 @@ def glossario_trocas():
 # Prefixos comuns a entidades diferentes: o radical de 6 letras misturaria pneumotórax com pneumonia.
 PREFIXOS = (("pneumo", 2), ("tromboe", 1), ("espondilo", 2), ("colecist", 2), ("hidroce", 1))
 SINONIMOS = ((" embolia pulmonar ", " tromboembolismo "), (" tep ", " tromboembolismo "), (" extradural ", " epidural "),
-             (" extradurais ", " epidurais "))
+             (" extradurais ", " epidurais "), (" microssangramento ", " micro hemorragia "), (" microssangramentos ", " micro hemorragia "),
+             (" microhemorragia ", " micro hemorragia "), (" microhemorragias ", " micro hemorragia "), (" condromalacia ", " condropatia "),
+             (" acidente vascular cerebral ", " avc "), (" acidente vascular ", " avc "))
+
+# RM: termo da --rota -> índices que valem como território, quando rotas.md não tem a região com esse nome
+# ou só traz parte dela (frases de rm.yml e de malu.yml).
+RM_INDICES = (
+    (r"lomb", ["malu__coluna-lombossacra", "rm__coluna"]), (r"cervical", ["malu__coluna-cervical", "rm__coluna"]),
+    (r"toracic|dorsal", ["malu__coluna-toracica", "rm__coluna"]),
+    (r"encefal|cranio|hipofis|sela|venorm|veno", ["rm__cranio-encefalo-snc"]),
+    (r"\bangio|vascular", ["rm__vascular", "rm__cranio-encefalo-snc"]),
+    (r"ouvido|conduto", ["rm__cranio-encefalo-snc", "rm__face-orbitas-seios-da-face-pescoco-atm"]),
+    (r"abdom|colangio|entero|pelve|prostat|reto\b|utero", ["rm__abdome-pelve"]), (r"mama", ["rm__torax"]),
+    (r"plexo", ["malu__plexos-e-desfiladeiro-toracico"]),
+    (r"ombro", ["malu__ombro", "rm__membros-superiores"]), (r"cotovelo", ["malu__cotovelo", "rm__membros-superiores"]),
+    (r"punho|mao|dedo", ["malu__punho-mao-dedos", "rm__membros-superiores"]),
+    (r"quadril|bacia", ["malu__quadril-bacia-sinfise-pubica", "rm__membros-inferiores"]),
+    (r"coxa|perna", ["malu__coxa-perna", "rm__membros-inferiores"]), (r"joelho", ["malu__joelho", "rm__membros-inferiores"]),
+    (r"tornozelo|\bpe\b|antepe", ["malu__tornozelo-pe", "rm__membros-inferiores"]),
+)
+
+
+def indices_rm(termos):
+    alvo = " ".join(termos)
+    return next((nomes for rx, nomes in RM_INDICES if re.search(rx, alvo)), [])
 
 
 def radical(w):
@@ -209,6 +234,9 @@ FOCAL = r"nodul|cist|massa|lesao|hemangiom|metasta|tumor|adenom"
 PULM = r"nodul|opacid|consolid|vidro|enfisem|estri|banda|atelect|bronquiect|cisto|massa|reticul|faveol|cavidad|escava"
 SEIOS = r"mucos|sinus|retenc|polip|seio|velamento|secrec"
 VASOS_MED = r"ectasia|aneurism|dilatac|calibre|dissecc"
+
+DISCO = r"abaul|protrus|extrus|disc|herni"
+ENCEF = r"microang|gliose|lacun|isquem|infart|avc|encefalomal|desmiel|metast|gliom|tumor|abscess|hemorrag|contus|focos|nodul|lesao"
 
 EXATAS = {
     "Infundíbulos, recessos frontais e esfenoetmoidais pérvios.": [
@@ -260,6 +288,70 @@ EXATAS = {
     "Ausência de calcificações patológicas.": [("calcificação ou granuloma", r"calcif|granulom", None)],
     "Septo nasal centrado.": [("desvio", r"desvio|septo|esporao", None)],
     "Fóveas etmoidais simétricas.": [("assimetria", r"fove", None)],
+    # RM de encéfalo
+    "Parênquima encefálico de morfologia e características de sinal conservadas.": [("achado no parênquima", ENCEF, "Restante do parênquima encefálico de morfologia e características de sinal conservadas.")],
+    "Distribuição e intensidade de sinal preservadas das substâncias branca e cinzenta.": [("lesão da substância branca ou cinzenta", ENCEF, None)],
+    "Ausência de processo expansivo intracraniano, de lesão parenquimatosa focal ou de coleção extra-axial, acima e abaixo do tentório.": [
+        ("lesão focal sem efeito expansivo", r"microang|gliose|lacun|isquem|infart|avc|encefalomal|desmiel|focos", "Ausência de processo expansivo intracraniano ou de coleção extra-axial, acima e abaixo do tentório."),
+        ("processo expansivo", r"tumor|neoplas|metast|menin|gliom|schwan|expans|nodul", "Ausência de coleção extra-axial, acima e abaixo do tentório."),
+        ("coleção extra-axial", r"subdural|epidural|colecao|higroma", "Ausência de processo expansivo intracraniano ou de lesão parenquimatosa focal, acima e abaixo do tentório.")],
+    "Não se observa área de restrição na sequência difusão.": [("restrição à difusão, isquemia recente ou abscesso", r"restric|isquem|infart|avc|abscess|epidermo", None)],
+    "Tronco cerebral e hemisférios cerebelares com sinal preservado.": [("cerebelo", r"cerebel", "Tronco cerebral com sinal preservado."), ("tronco cerebral", r"tronco|\bponte|bulbo|mesencef", "Hemisférios cerebelares com sinal preservado.")],
+    "Tronco cerebral com sinal preservado.": [("tronco cerebral", r"tronco|\bponte|bulbo|mesencef", None)],
+    "Sistema ventricular de morfologia e dimensões preservadas.": [("dilatação ventricular", r"hidrocef|ventricul|reducao volum|atrofi", None)],
+    "Cisternas basais, fissuras encefálicas e sulcos corticais de aspecto normal.": [("acentuação ou apagamento dos sulcos, hemorragia subaracnoide", r"sulco|reducao volum|atrofi|subaracn", None)],
+    "Estruturas da linha média centradas.": [("desvio da linha média", r"desvio|linha media", None)],
+    "Após administração do contraste paramagnético não foram visibilizadas áreas de realce patológico.": [("realce", r"realce|impregn|metast|menin", None)],
+    # RM de coluna
+    "Lordose fisiológica lombar.": [("retificação ou acentuação da lordose", r"retific|lordose|acentuac", None)],
+    "Os corpos vertebrais permanecem de altura e sinal da medular óssea conservados.": [("fratura, Modic, hemangioma ou outro achado em corpo vertebral", FRAT + r"|modic|hemangiom|schmorl|metast|edema", "Demais corpos vertebrais de altura e sinal da medular óssea conservados.")],
+    "Corpos vertebrais alinhados, com morfologia, altura e sinal da medular óssea conservados. Não há sinais de fraturas ou lesões ósseas focais.": [
+        ("fratura, Modic, hemangioma ou lesão óssea", r"fratura|colapso|acunham|modic|hemangiom|metast|lesao osse|edema", "Demais corpos vertebrais alinhados, com morfologia, altura e sinal da medular óssea conservados."),
+        ("listese", r"listese", "Demais corpos vertebrais alinhados, com morfologia, altura e sinal da medular óssea conservados. Não há sinais de fraturas ou lesões ósseas focais.")],
+    "Corpos vertebrais alinhados, de altura e sinal da medular óssea conservados, sem sinais de lesões ósseas focais.": [
+        ("fratura, Modic, hemangioma ou lesão óssea", r"fratura|colapso|acunham|modic|hemangiom|metast|lesao osse|edema", "Demais corpos vertebrais alinhados, de altura e sinal da medular óssea conservados."),
+        ("listese", r"listese", "Demais corpos vertebrais alinhados, de altura e sinal da medular óssea conservados, sem sinais de lesões ósseas focais.")],
+    "Discos lombares normo-hidratados, sem evidências de protrusões ou extrusões discais significativas.": [
+        ("nível discal descrito", DISCO, "Demais discos lombares normo-hidratados, sem evidências de protrusões ou extrusões discais significativas."),
+        ("desidratação difusa", r"desidrat|hipo-?hidrat", "Demais discos lombares sem evidências de protrusões ou extrusões discais significativas.")],
+    "Discos intervertebrais de altura e hidratação habituais, sem abaulamentos ou protrusões significativas.": [
+        ("nível discal descrito", DISCO, "Demais discos intervertebrais de altura e hidratação habituais, sem abaulamentos ou protrusões significativas."),
+        ("desidratação difusa", r"desidrat|hipo-?hidrat", "Demais discos intervertebrais de altura preservada, sem abaulamentos ou protrusões significativas.")],
+    "Articulações interfacetárias de contornos regulares.": [("artropatia interfacetária", r"facet|interapof|artrop", None)],
+    "Articulações interapofisárias de contornos regulares.": [("artropatia interapofisária", r"facet|interapof|artrop", None)],
+    "Diâmetros normais do canal vertebral e forames de conjugação.": [("nível discal descrito ou estenose", DISCO + r"|estenos|foram", "Restante dos diâmetros do canal vertebral e forames de conjugação normais.")],
+    "Medula espinhal de morfologia e sinal preservados.": [("alteração medular", r"mielo|mieli|siring|medular|medula", None)],
+    "Medula espinhal de forma e sinal conservados.": [("alteração medular", r"mielo|mieli|siring|medular|medula", None)],
+    "Espaços liquóricos livres.": [("estenose do canal ou compressão do saco dural", r"estenos|compress", None)],
+    # RM de joelho e ombro
+    "Superfícies condrais regulares, sem fissuras ou erosões evidentes.": [("condropatia", r"condr|cartilag", "Demais superfícies condrais regulares, sem fissuras ou erosões evidentes.")],
+    "Meniscos com forma, contornos e sinal preservados, sem sinais de lesão.": [
+        ("menisco medial", r"menisc\w* medi", "Menisco lateral com forma, contornos e sinal preservados, sem sinais de lesão."),
+        ("menisco lateral", r"menisc\w* later", "Menisco medial com forma, contornos e sinal preservados, sem sinais de lesão.")],
+    "Tendões quadricipital e patelar sem particularidades.": [("quadricipital", r"quadric", "Tendão patelar sem particularidades."), ("patelar", r"tend\w* patel|patelar", "Tendão quadricipital sem particularidades.")],
+    "Ausência de derrame articular.": [("derrame", r"derrame|hemartr", None)],
+    "Não há derrame articular glenoumeral.": [("derrame", r"derrame|hemartr", None)],
+    "Articulação acromioclavicular preservada.": [("artropatia acromioclavicular", r"acromio", None)],
+    "Relação glenoumeral mantida.": [("luxação ou migração cranial", r"luxac|migrac|ascens", None)],
+    "Cabeça umeral de morfologia e sinal normais.": [("achado na cabeça umeral", r"cabeca umer|hill|fratura|tuberos", None)],
+    "Tendão do cabo longo do bíceps braquial centrado no sulco bicipital, preservado nos trajetos intra e extra-articular.": [("bíceps", r"bicep|bicip|cabo longo", None)],
+    "Estruturas do lábio glenoidal de contornos regulares e sinal preservado, sem lesões definidas.": [("lábio", r"labi|labr|slap|bankart", None)],
+    "Ausência de líquido na bursa subacromial/subdeltoidea.": [("bursa", r"burs", None)],
+    "Ausência de líquido na bursa subacromial / subdeltoidea.": [("bursa", r"burs", None)],
+    "Ventres musculares com trofismo conservado.": [("lipossubstituição ou hipotrofia", r"liposs|hipotrof|atrof|goutal", None)],
+    # RM de abdome
+    "Fígado de dimensões normais, contornos regulares e bordos finos. Parênquima com intensidade de sinal habitual. Ausência de lesões focais detectáveis.": [
+        ("lesão focal no fígado", r"(nodul|cist|hemangiom|metast|lesao|massa|adenom|hiperplas).*(figad|hepat|segment)|hemangiom|hepatocarc|\bhcc\b", "Fígado de dimensões normais, contornos regulares e bordos finos. Parênquima com intensidade de sinal habitual, exceto por formação {nodular|cística} assim descrita:"),
+        ("esteatose", r"esteat|gordur", "Fígado com dimensões normais e contornos regulares, apresentando queda do sinal do parênquima na sequência out of phase."),
+        ("hepatopatia crônica", r"hepatopat|cirros", None)],
+    "Não há dilatação das vias biliares intra ou extra-hepáticas.": [("dilatação biliar", r"dilat|coledoc|klats|colang", None)],
+    "Vesícula biliar com boa distensão, de paredes finas e conteúdo de sinal homogêneo. Ausência de falhas de enchimento sugestivas de cálculos.": [
+        ("cálculo ou barro biliar", r"calcul|colelit|colecistol|barro|lama", "Vesícula biliar com boa distensão, de paredes finas."), ("colecistectomia ou colecistite", r"colecistect|colecistit", None)],
+    "Pâncreas de dimensões normais e intensidade de sinal preservada. Não há dilatação do ducto pancreático principal.": [
+        ("lesão focal no pâncreas, ducto normal", r"pancr|ipmn", "Pâncreas de dimensões normais e intensidade de sinal preservada, exceto por formação {nodular|cística} assim descrita: (depois do achado: \"Não há dilatação do ducto pancreático principal.\")"),
+        ("dilatação do ducto", r"wirsung|ducto pancr", None)],
+    "Ausência de linfonodomegalias ou de líquido livre na cavidade abdominal superior.": [
+        ("líquido livre", r"liquido livre|ascite", "Ausência de linfonodomegalias na cavidade abdominal superior."), ("linfonodos", r"linfon", "Ausência de líquido livre na cavidade abdominal superior.")],
 }
 
 # (regex da frase, condição, gatilho, função que devolve o texto pronto ou None)
@@ -357,7 +449,7 @@ def titulo_sem_fase(txt):
     for i, x in enumerate(linhas):
         if x.strip():
             if x == x.upper():
-                linhas[i] = re.sub(r"\s+[SC]/C\b", "", x)
+                linhas[i] = re.sub(r"\s+[SC]/C\b", "", x) if not re.search(r"[-–]\s*[SC]/C\s*$", x) else re.sub(r"\s*[-–]\s*[SC]/C\s*$", "", x)
             break
     return "\n".join(linhas)
 
@@ -391,7 +483,7 @@ def templates_padrao(rotas):
         mod, termos = norm(r[0]), [norm(t) for t in r[1:]]
         for c in linhas:
             ex = palavras(c[0])
-            if ex and ex[0] == mod and all(any(w.startswith(t[:5]) for w in ex) for t in termos):
+            if ex and ex[0] == mod and all(any((w == t if len(t) < 3 else w.startswith(t[:5])) for w in ex) for t in termos):
                 if c[2] not in achados:
                     achados.append(c[2])
     return achados
@@ -434,11 +526,14 @@ def procurar(grupos, nomes_rota, nomes_mod, textos, pares, tipos):
         print("LEMBRETE: TC sem contraste com cisto renal → hiporim1d/hiporim1e (um), hiporimd/hiporime (vários, um rim), hiporimb (dois rins); hiperdenso → bolabranca1 (um), bolabranca (vários); nunca cibo… nem Bosniak.\n")
     regs = carregar_indices(nomes_rota) + carregar_indices([n for n in nomes_mod if n not in nomes_rota])
     da_rota = set(nomes_rota)
+    so_rm = any(n.startswith("rm_") for n in nomes_mod) and not any(n.startswith("tc_") for n in nomes_mod)
     vistos, base = set(), []
     for n, reg in regs:
         if reg["trigger"] in vistos:
             continue
         vistos.add(reg["trigger"])
+        if so_rm and re.match(r"(TC|US)\b", reg["label"]):
+            continue
         lab = palavras(reg["label"])
         txt = palavras(textos.get(reg["trigger"], ""))
         base.append((n, reg, lab, txt))
@@ -555,8 +650,9 @@ def abertura(args):
     if not so_achados:
         mods = {norm(r[0]) for r in rotas if r}
         print("##### PADRÕES (padroes.tsv, modalidade da rota)")
+        casados = templates_padrao(rotas) if mods == {"rm"} else []
         for linha in (AQUI / "padroes.tsv").read_text(encoding="utf-8").splitlines():
-            if linha and not linha.startswith("#") and (not mods or norm(linha.split()[0]) in mods):
+            if linha and not linha.startswith("#") and (not mods or norm(linha.split()[0]) in mods) and (not casados or linha.split("\t")[2] in casados):
                 print("\t".join(linha.split("\t")[:3]))
         print()
 
@@ -571,6 +667,9 @@ def abertura(args):
         achadas = [l for l in da_mod if all(t in norm(l["regiao"]) for t in termos)]
         if not achadas:
             achadas = [l for l in da_mod if all(t in norm(l["regiao"] + " " + l["secao"]) for t in termos)]
+        extra_rm = indices_rm(termos) if norm(mod) == "rm" else []
+        if extra_rm and not (len(achadas) > 1 and all(l["indice"] in extra_rm for l in achadas)):
+            achadas = [l for n in extra_rm for l in da_mod if l["indice"] == n][:4]
         if not so_achados or not achadas:
             print(f"##### ROTAS: {' '.join(r)}")
         if not achadas:
@@ -673,6 +772,8 @@ def abertura(args):
                 auto += ["irmas", "mama"]
             if m == "rx":
                 auto.append("rx")
+            if m == "rm" and not so_achados:
+                auto.append("rm")
             if re.search(r"membro|musculo|msk|joelho|ombro|quadril|bacia|punho|mao|dedo|tornozelo|pe\b|cotovelo|coxa|perna|antebraco|braco|sacro|costa", resto):
                 auto.append("msk")
         if procura:
