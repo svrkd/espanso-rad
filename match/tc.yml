@@ -381,6 +381,171 @@ matches:
     replace: "Hematoma subdural crônico com sinais de reagudização e espessura máxima de _ cm, localizado ao longo da convexidade cortical do hemisfério cerebral esquerdo, determinando significativo efeito de massa com desvio contralateral das estruturas da linha média de _ cm."
     word: true
 
+  - trigger: "hepidural"
+    label: "Hematoma epidural (extradural) agudo"
+    replace: "Hematoma epidural agudo na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda), com espessura máxima de _ cm."
+    word: true
+
+  - trigger: "hepidural1"
+    label: "Hematoma epidural agudo, forma descritiva"
+    replace: "Coleção extra-axial hiperatenuante, de configuração biconvexa, localizada na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda), com espessura máxima de _ cm, compatível com hematoma epidural agudo."
+    word: true
+
+  - trigger: "hepidural1c"
+    label: "Hematoma epidural agudo, forma descritiva (conclusão)"
+    replace: "Hematoma epidural agudo na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubdural1"
+    label: "Hematoma subdural agudo, forma descritiva"
+    replace: "Coleção extra-axial hiperatenuante, em formato de crescente, localizada ao longo da convexidade do hemisfério cerebral _ (direito; ou esquerdo), com espessura máxima de _ cm, compatível com hematoma subdural agudo."
+    word: true
+
+  - trigger: "hsubdural1c"
+    label: "Hematoma subdural agudo, forma descritiva (conclusão)"
+    replace: "Hematoma subdural agudo à _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubdural2"
+    label: "Hematoma subdural subagudo, forma descritiva"
+    replace: "Coleção extra-axial predominantemente isoatenuante ao parênquima encefálico, em formato de crescente, localizada ao longo da convexidade do hemisfério cerebral _ (direito; ou esquerdo), com espessura máxima de _ cm, compatível com hematoma subdural subagudo."
+    word: true
+
+  - trigger: "hsubdural2c"
+    label: "Hematoma subdural subagudo, forma descritiva (conclusão)"
+    replace: "Hematoma subdural subagudo à _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubdural3"
+    label: "Hematoma subdural crônico, forma descritiva"
+    replace: "Coleção extra-axial hipoatenuante, em formato de crescente, localizada ao longo da convexidade do hemisfério cerebral _ (direito; ou esquerdo), com espessura máxima de _ cm, compatível com hematoma subdural crônico."
+    word: true
+
+  - trigger: "hsubdural3c"
+    label: "Hematoma subdural crônico, forma descritiva (conclusão)"
+    replace: "Hematoma subdural crônico à _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubdural4"
+    label: "Hematoma subdural crônico reagudizado, forma descritiva"
+    replace: "Coleção extra-axial heterogênea, predominantemente hipoatenuante, com áreas hiperatenuantes de permeio, em formato de crescente, localizada ao longo da convexidade do hemisfério cerebral _ (direito; ou esquerdo), com espessura máxima de _ cm, compatível com hematoma subdural crônico com sinais de reagudização."
+    word: true
+
+  - trigger: "hsubdural4c"
+    label: "Hematoma subdural crônico reagudizado, forma descritiva (conclusão)"
+    replace: "Hematoma subdural crônico com sinais de reagudização à _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubdural5"
+    label: "Hematoma subdural agudo da foice ou do tentório, forma descritiva"
+    replace: "Coleção extra-axial hiperatenuante, laminar, localizada ao longo _ (da foice cerebral; ou do tentório cerebelar) à _ (direita; ou esquerda), com espessura máxima de _ cm, compatível com hematoma subdural agudo."
+    word: true
+
+  - trigger: "hsubdural5c"
+    label: "Hematoma subdural agudo da foice ou do tentório, forma descritiva (conclusão)"
+    replace: "Hematoma subdural agudo ao longo _ (da foice cerebral; ou do tentório cerebelar) à _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hparenquima1"
+    label: "Hematoma intraparenquimatoso agudo, forma descritiva"
+    replace: "Lesão intra-axial hiperatenuante, localizada _ (região e lado), medindo _ x _ x _ cm, compatível com hematoma intraparenquimatoso agudo."
+    word: true
+
+  - trigger: "hparenquima1c"
+    label: "Hematoma intraparenquimatoso agudo, forma descritiva (conclusão)"
+    replace: "Hematoma intraparenquimatoso agudo _ (região e lado)."
+    word: true
+
+  - trigger: "hventricular1"
+    label: "Hemorragia intraventricular, forma descritiva"
+    replace: "Material hiperatenuante no interior _ (do ventrículo lateral direito; do ventrículo lateral esquerdo; dos ventrículos laterais; do terceiro ventrículo; ou do quarto ventrículo), compatível com hemorragia intraventricular (hemoventrículo)."
+    word: true
+
+  - trigger: "hventricular1c"
+    label: "Hemorragia intraventricular, forma descritiva (conclusão)"
+    replace: "Hemorragia intraventricular _ (no ventrículo lateral direito; no ventrículo lateral esquerdo; nos ventrículos laterais; no terceiro ventrículo; ou no quarto ventrículo)."
+    word: true
+
+  - trigger: "hsubgaleal1"
+    label: "Hematoma subgaleal, forma descritiva"
+    replace: "Coleção hiperatenuante de partes moles extracranianas, localizada na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda), com espessura máxima de _ cm, compatível com hematoma subgaleal."
+    word: true
+
+  - trigger: "hsubgaleal1c"
+    label: "Hematoma subgaleal, forma descritiva (conclusão)"
+    replace: "Hematoma subgaleal na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "hsubarac1"
+    label: "Hemorragia subaracnoide em sulcos, forma descritiva"
+    replace: "Material hiperatenuante preenchendo os sulcos corticais _ (frontais; parietais; temporais; ou occipitais) _ (à direita; à esquerda; ou bilateralmente), compatível com hemorragia subaracnoide."
+    word: true
+
+  - trigger: "hsubarac1c"
+    label: "Hemorragia subaracnoide em sulcos, forma descritiva (conclusão)"
+    replace: "Hemorragia subaracnoide nos sulcos corticais _ (frontais; parietais; temporais; ou occipitais) _ (à direita; à esquerda; ou bilateralmente)."
+    word: true
+
+  - trigger: "hsubarac2"
+    label: "Hemorragia subaracnoide em cisternas, forma descritiva"
+    replace: "Material hiperatenuante preenchendo _ (as cisternas da base; a cisterna suprasselar; as cisternas perimesencefálicas; a cisterna pré-pontina; a cisterna quadrigeminal; as fissuras sylvianas; ou a fissura inter-hemisférica), compatível com hemorragia subaracnoide."
+    word: true
+
+  - trigger: "hsubarac2c"
+    label: "Hemorragia subaracnoide em cisternas, forma descritiva (conclusão)"
+    replace: "Hemorragia subaracnoide _ (nas cisternas da base; na cisterna suprasselar; nas cisternas perimesencefálicas; na cisterna pré-pontina; na cisterna quadrigeminal; nas fissuras sylvianas; ou na fissura inter-hemisférica)."
+    word: true
+
+  - trigger: "hsubarac3"
+    label: "Hemorragia subaracnoide difusa, forma descritiva"
+    replace: "Material hiperatenuante preenchendo difusamente os sulcos corticais e as cisternas encefálicas, compatível com hemorragia subaracnoide."
+    word: true
+
+  - trigger: "hsubarac3c"
+    label: "Hemorragia subaracnoide difusa, forma descritiva (conclusão)"
+    replace: "Hemorragia subaracnoide difusa."
+    word: true
+
+  - trigger: "complnivel"
+    label: "Complemento de hemorragia: nível líquido"
+    replace: "Associa-se formação de nível líquido."
+    word: true
+
+  - trigger: "compledema"
+    label: "Complemento de hemorragia: edema adjacente"
+    replace: "Associa-se halo hipoatenuante adjacente, sugerindo edema."
+    word: true
+
+  - trigger: "complsulcos"
+    label: "Complemento de hemorragia: apagamento de sulcos"
+    replace: "Associa-se apagamento dos sulcos corticais regionais."
+    word: true
+
+  - trigger: "complventriculo"
+    label: "Complemento de hemorragia: compressão ventricular"
+    replace: "Associa-se compressão do ventrículo lateral _ (direito; ou esquerdo)."
+    word: true
+
+  - trigger: "compldesvio"
+    label: "Complemento de hemorragia: desvio da linha média"
+    replace: "Associa-se desvio das estruturas da linha média de _ cm para a _ (direita; ou esquerda)."
+    word: true
+
+  - trigger: "complhernia"
+    label: "Complemento de hemorragia: herniação"
+    replace: "Associam-se sinais de herniação _ (subfalcina; uncal; ou tonsilar)."
+    word: true
+
+  - trigger: "complinunda"
+    label: "Complemento de hemorragia: extensão ventricular"
+    replace: "Associa-se extensão ao sistema ventricular (hemoventrículo)."
+    word: true
+
+  - trigger: "complhidro"
+    label: "Complemento de hemorragia: hidrocefalia"
+    replace: "Associa-se dilatação do sistema ventricular, sugerindo hidrocefalia."
+    word: true
+
   - trigger: "incopfd"
     label: "Granuloma calcificado no lobo frontal direito"
     replace: Imagem ovalada cálcica localizada no lobo frontal direito (granuloma calcificado).
@@ -5850,6 +6015,11 @@ matches:
   - trigger: "hidro"
     label: "Hidropneumotórax com suspeita de empiema"
     replace: "Moderado hidropneumotórax à esquerda, devendo-se considerar empiema pleural (exsudato) e fístula broncopleural dentre as possibilidades diagnósticas como prováveis complicações parapneumônicas, devido ao acentuado componente gasoso."
+    word: true
+
+  - trigger: "tcptx"
+    label: "Pneumotórax — TC"
+    replace: "Pneumotórax à _ (direita; ou esquerda)."
     word: true
 
   - trigger: "tephipo"

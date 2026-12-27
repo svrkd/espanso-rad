@@ -18,7 +18,7 @@ Uso de cada máscara: como template (frases normais, ordem, Técnica e Conclusã
 
 ## 1. [M-ABD-TOTAL-SC] TC de abdome total sem contraste
 ```text
-TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL S/C
+TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL
 
 Técnica:
 Imagens volumétricas obtidas sem a administração intravenosa de meio de contraste iodado.
@@ -39,7 +39,7 @@ Exame dentro dos parâmetros da normalidade.
 
 ## 2. [M-ABD-TOTAL-CC] TC de abdome total com contraste
 ```text
-TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL C/C
+TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL
 
 Técnica:
 Imagens volumétricas obtidas antes e após a administração intravenosa de meio de contraste iodado.
@@ -60,7 +60,7 @@ Exame dentro dos parâmetros da normalidade.
 
 ## 3. [M-ABD-SUP-SC] TC de abdome superior sem contraste
 ```text
-TOMOGRAFIA COMPUTADORIZADA DO ABDOME SUPERIOR S/C
+TOMOGRAFIA COMPUTADORIZADA DO ABDOME SUPERIOR
 
 Técnica:
 Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
@@ -80,7 +80,7 @@ Exame dentro dos parâmetros da normalidade.
 
 ## 4. [M-CERVICAL-IDOSO] TC de coluna cervical, máscara de idoso
 ```text
-TOMOGRAFIA COMPUTADORIZADA DA COLUNA CERVICAL S/C
+TOMOGRAFIA COMPUTADORIZADA DA COLUNA CERVICAL
 
 Técnica:
 Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
@@ -106,7 +106,7 @@ Demais achados pormenorizados no corpo do laudo.
 
 ## 5. [M-TORACICA-IDOSO] TC de coluna torácica, máscara de idoso
 ```text
-TOMOGRAFIA COMPUTADORIZADA DA COLUNA TORÁCICA S/C
+TOMOGRAFIA COMPUTADORIZADA DA COLUNA TORÁCICA
 
 Técnica:
 Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
@@ -126,7 +126,7 @@ Demais achados pormenorizados no corpo do laudo.
 
 ## 6. [M-LOMBAR-IDOSO] TC de coluna lombar, máscara de idoso
 ```text
-TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR S/C
+TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR
 
 Técnica:
 Foram obtidas imagens por aquisição volumétrica, sem a administração endovenosa de contraste.
@@ -149,7 +149,7 @@ Demais achados pormenorizados no corpo do laudo.
 
 ## 7. [M-ANGIO-CERV-INTRA] Angio-TC arterial cervical e intracraniana, normal
 ```text
-ANGIOTOMOGRAFIA ARTERIAL CERVICAL E INTRACRANIANA C/C
+ANGIOTOMOGRAFIA ARTERIAL CERVICAL E INTRACRANIANA
 
 Técnica:
 Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
@@ -169,7 +169,7 @@ Exame sem alterações significativas.
 
 ## 8. [M-ANGIO-INTRA] Angio-TC arterial intracraniana, normal
 ```text
-ANGIOTOMOGRAFIA ARTERIAL INTRACRANIANA C/C
+ANGIOTOMOGRAFIA ARTERIAL INTRACRANIANA
 
 Técnica:
 Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
@@ -209,7 +209,7 @@ Discopatias acima detalhadas.
 ## 10. [F-FRATURA] TC de extremidade com fratura (punho, tornozelo, calcâneo, cotovelo e afins): formato de referência
 Ordem da Análise: dispositivo (tala gessada) → fratura, com as partes moles adjacentes ao sítio de fratura no mesmo parágrafo, por "Associa-se…" (regra do SKILL.md, MONTAGEM DA ANÁLISE, Exceção 2) → outros achados ósseos → "Demais estruturas ósseas de forma conservada, sem sinais de fraturas." → derrame → "Restante das partes moles sem alterações." → "Tendões e ligamentos de avaliação limitada nesse estudo.". As linhas normais da região ficam para as estruturas não acometidas. Conclusão: achados na ordem da Análise, com a tala gessada por último. Exemplo:
 ```text
-TOMOGRAFIA COMPUTADORIZADA DO PUNHO DIREITO S/C
+TOMOGRAFIA COMPUTADORIZADA DO PUNHO DIREITO
 
 Técnica:
 Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.

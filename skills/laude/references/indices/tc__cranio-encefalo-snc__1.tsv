@@ -54,6 +54,39 @@ hsd	Hematoma subdural agudo à esquerda	achado		2	não
 hsd2	Hematoma subdural agudo, sem desvio da linha média	achado		2	sim	
 hsdb	Hematomas subdurais agudos bilaterais	achado		2	não	
 hsdc	Hematoma subdural crônico reagudizado à esquerda	achado		2	não	
+hepidural	Hematoma epidural (extradural) agudo	achado		3	não	
+hepidural1	Hematoma epidural agudo, forma descritiva	achado	hepidural1c	3	não	
+hepidural1c	Hematoma epidural agudo, forma descritiva (conclusão)	conclusão	hepidural1	2	não	
+hsubdural1	Hematoma subdural agudo, forma descritiva	achado	hsubdural1c	2	não	
+hsubdural1c	Hematoma subdural agudo, forma descritiva (conclusão)	conclusão	hsubdural1	1	não	
+hsubdural2	Hematoma subdural subagudo, forma descritiva	achado	hsubdural2c	2	não	
+hsubdural2c	Hematoma subdural subagudo, forma descritiva (conclusão)	conclusão	hsubdural2	1	não	
+hsubdural3	Hematoma subdural crônico, forma descritiva	achado	hsubdural3c	2	não	
+hsubdural3c	Hematoma subdural crônico, forma descritiva (conclusão)	conclusão	hsubdural3	1	não	
+hsubdural4	Hematoma subdural crônico reagudizado, forma descritiva	achado	hsubdural4c	2	não	
+hsubdural4c	Hematoma subdural crônico reagudizado, forma descritiva (conclusão)	conclusão	hsubdural4	1	não	
+hsubdural5	Hematoma subdural agudo da foice ou do tentório, forma descritiva	achado	hsubdural5c	3	não	
+hsubdural5c	Hematoma subdural agudo da foice ou do tentório, forma descritiva (conclusão)	conclusão	hsubdural5	2	não	
+hparenquima1	Hematoma intraparenquimatoso agudo, forma descritiva	achado	hparenquima1c	4	não	
+hparenquima1c	Hematoma intraparenquimatoso agudo, forma descritiva (conclusão)	conclusão	hparenquima1	1	não	
+hventricular1	Hemorragia intraventricular, forma descritiva	achado	hventricular1c	1	não	
+hventricular1c	Hemorragia intraventricular, forma descritiva (conclusão)	conclusão	hventricular1	1	não	
+hsubgaleal1	Hematoma subgaleal, forma descritiva	achado	hsubgaleal1c	3	não	
+hsubgaleal1c	Hematoma subgaleal, forma descritiva (conclusão)	conclusão	hsubgaleal1	2	não	
+hsubarac1	Hemorragia subaracnoide em sulcos, forma descritiva	achado	hsubarac1c	2	não	
+hsubarac1c	Hemorragia subaracnoide em sulcos, forma descritiva (conclusão)	conclusão	hsubarac1	2	não	
+hsubarac2	Hemorragia subaracnoide em cisternas, forma descritiva	achado	hsubarac2c	1	não	
+hsubarac2c	Hemorragia subaracnoide em cisternas, forma descritiva (conclusão)	conclusão	hsubarac2	1	não	
+hsubarac3	Hemorragia subaracnoide difusa, forma descritiva	achado	hsubarac3c	0	não	
+hsubarac3c	Hemorragia subaracnoide difusa, forma descritiva (conclusão)	conclusão	hsubarac3	0	não	
+complnivel	Complemento de hemorragia: nível líquido	achado		0	não	
+compledema	Complemento de hemorragia: edema adjacente	achado		0	não	
+complsulcos	Complemento de hemorragia: apagamento de sulcos	achado		0	não	
+complventriculo	Complemento de hemorragia: compressão ventricular	achado		1	não	
+compldesvio	Complemento de hemorragia: desvio da linha média	achado		2	não	
+complhernia	Complemento de hemorragia: herniação	achado		1	não	
+complinunda	Complemento de hemorragia: extensão ventricular	achado		0	não	
+complhidro	Complemento de hemorragia: hidrocefalia	achado		0	não	
 incopfd	Granuloma calcificado no lobo frontal direito	achado		0	não	
 incopfe	Granuloma calcificado no lobo frontal esquerdo	achado		0	não	
 incopod	Granuloma calcificado no lobo occipital direito	achado		0	não	
@@ -91,45 +124,3 @@ microadenoma1	Microadenoma hipofisário — TC, mediano	achado		1	não
 mielograf	Resíduos de mielografia	achado		0	não	
 mortecerebral2	Edema cerebral difuso hipóxico-isquêmico	achado		0	não	
 mortencefalica1	Edema cerebral difuso com sinais de hipertensão intracraniana	achado		0	sim	
-pai	Imagem hipodensa cerebelar indeterminada (isquemia?)	achado		0	não	
-parate	Hematoma subdural paratentorial direito	achado		0	não	
-patia	Microangiopatia/gliose periventricular	achado		0	não	
-pseudohsa	Pseudo-hemorragia subaracnoide	achado		0	não	
-pterio	Craniotomia pterional/cranioplastia à esquerda	achado		0	sim	
-residuosmielografia	Resíduos de mielografia (partículas metálicas)	achado		0	não	
-rombo1	hemisfério cerebelar direito	fragmento		0	não	
-rombo2	hemisfério cerebelar esquerdo	fragmento		0	não	
-rombo3	hemisférios cerebelares	fragmento		0	não	
-schwannoma1	Schwannoma do ângulo pontocerebelar — TC	achado		1	não	
-selavazia	Síndrome da sela vazia	achado		0	não	
-subgalocu	Hematoma subgaleal frontal direito com enfisema subcutâneo	achado		0	não	
-subgalocu1	Hematoma subgaleal parieto-occipital direito com enfisema	achado		0	não	
-subgalof	Hematoma subgaleal frontal direito	achado		0	não	
-subgalofb	Hematoma subgaleal frontal bilateral	achado		0	não	
-subgalofd	Hematoma subgaleal frontal direito	achado		0	não	
-subgalofe	Hematoma subgaleal frontal esquerdo	achado		0	não	
-subgalood	Hematoma subgaleal occipital direito	achado		0	não	
-subgalooe	Hematoma subgaleal occipital esquerdo	achado		0	não	
-subgalopb	Hematoma subgaleal parietal bilateral	achado		0	não	
-subgalopd	Hematoma subgaleal parietal direito	achado		0	não	
-subgalope	Hematoma subgaleal parietal esquerdo	achado		0	não	
-subgalopo	Hematoma subgaleal parieto-occipital direito	achado		0	não	
-tcapoplexia	Apoplexia hipofisária — TC	achado	tcapoplexiac	1	não	
-tcapoplexiac	Apoplexia hipofisária — TC (conclusão)	conclusão	tcapoplexia	0	não	
-tcavc	AVC isquêmico recente (ACM esquerda)	achado		1	não	
-tcbezold	Otomastoidite complicada — abscesso de Bezold?	achado		0	não	
-tcbruno	Degeneração axonal do pedúnculo cerebral esquerdo	achado		0	não	
-tccolpo	Colpocefalia (encefalomalácia parieto-occipital)	achado		0	não	
-tcgbm	Neoplasia glial de alto grau (glioblastoma)	achado		3	não	
-tcgli	Microangiopatia/gliose periventricular	achado		0	não	
-tcgliose	Microangiopatia/gliose periventricular	achado		0	não	
-tchigroma	Higroma/hematoma subdural crônico bilateral	achado		0	não	
-tchigroma1	Higroma/hematoma subdural crônico à direita	achado		0	não	
-tchigroma2	Higroma/hematoma subdural crônico à esquerda	achado		0	não	
-tciodoforme	Curativo com iodofórmio (artefato occipital)	achado		0	não	
-tcmacroadenoma	Macroadenoma hipofisário com compressão do quiasma — entre os vasos do polígono	achado		1	não	
-tcmeningioma	Meningioma parietal direito	achado		1	não	
-tcparada	Edema hipóxico-isquêmico difuso com hemorragia subaracnoide	achado		0	não	
-tcschwannoma	Schwannoma do ângulo pontocerebelar — TC, com alargamento do conduto auditivo interno	achado		1	não	
-tctaio	Ferimento frontotemporal com enfisema subcutâneo	achado		0	não	
-tctorch	TORCH — calcificações sequelares (toxoplasmose congênita?)	achado		0	não	
