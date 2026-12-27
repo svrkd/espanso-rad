@@ -44,8 +44,8 @@ ADAPTADOS = {
     "esteat": "Fígado com forma, contornos e volume usuais apresentando redução difusa do coeficiente de atenuação "
               "de seu parênquima, representando esteatose.",
     "esteat1c": "Esteatose hepática leve.",
-    # A via rápida da conta (2026-12-27) acrescenta trechos opcionais que a base não tem (atelectasia,
-    # desvio mediastinal). Fixado para o lint passar; pendente de decisão do usuário (texto ou base).
+    # A via rápida acrescenta trechos que a base não tem (atelectasia, desvio mediastinal), entre
+    # colchetes: entram só se ditados (decisão do usuário, 2026-12-27).
     "tcptx": "Pneumotórax à _ (direita; ou esquerda).",
     # Variantes do `subgalo`, descritas pelo sufixo numa linha só.
     "subgalof": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
