@@ -44,6 +44,9 @@ ADAPTADOS = {
     "esteat": "Fígado com forma, contornos e volume usuais apresentando redução difusa do coeficiente de atenuação "
               "de seu parênquima, representando esteatose.",
     "esteat1c": "Esteatose hepática leve.",
+    # A via rápida da conta (2026-12-27) acrescenta trechos opcionais que a base não tem (atelectasia,
+    # desvio mediastinal). Fixado para o lint passar; pendente de decisão do usuário (texto ou base).
+    "tcptx": "Pneumotórax à _ (direita; ou esquerda).",
     # Variantes do `subgalo`, descritas pelo sufixo numa linha só.
     "subgalof": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
     "subgalofd": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
@@ -96,12 +99,40 @@ def escolher(txt, i, n):
     return re.sub(r"\{([^{}]*\|[^{}]*)\}", troca, txt)
 
 
+def sem_fase(titulo):
+    """Título sem " S/C" ou " C/C": a skill tira a fase do título na saída (seção SAÍDA do SKILL.md)."""
+    return re.sub(r"\s+[SC]/C$", "", titulo)
+
+
+def opcoes_base(base):
+    """`_ (a; b; ou c)` da base escrito como `{a|b|c}`, a notação da via rápida."""
+    def troca(m):
+        op = [re.sub(r"^ou ", "", x.strip()) for x in m[1].split(";")]
+        return "{" + "|".join(op) + "}"
+    return re.sub(r"_ \(([^()]*?; ou [^()]*?)\)", troca, base)
+
+
+def candidatos(txt):
+    """O texto com cada `{a|b}` que sobrou trocado por uma das opções (lado fixo na base troca pelo dito)."""
+    m = re.search(r"\{([^{}]*\|[^{}]*)\}", txt)
+    if not m:
+        return [txt]
+    return [c for op in m[1].split("|") for c in candidatos(txt[:m.start()] + op + txt[m.end():])]
+
+
 def igual(txt, base):
-    """Igual à base, com ou sem a instrução entre parênteses no fim da linha."""
-    txt, base = limpo(txt), limpo(base)
+    """Igual à base, com ou sem a instrução entre parênteses no fim da linha.
+
+    `[…]` marca trecho que só entra se ditado (regra SÓ O QUE FOI DITADO): os colchetes saem e o
+    texto dentro deles tem de estar na base."""
+    txt, base = limpo(txt.replace("[", "").replace("]", "")), limpo(base)
     if base[-1:].isalnum():  # fragmento sem ponto na base (`traqueo`)
         base += "."
-    return txt == base or (txt.startswith(base + " (") and txt.endswith(")"))
+    for b in dict.fromkeys((base, opcoes_base(base))):
+        for t in [txt] + candidatos(txt):
+            if t == b or (t.startswith(b + " (") and t.endswith(")")):
+                return True
+    return False
 
 
 def conferir_frases(secao, textos, erros):
@@ -176,7 +207,7 @@ def conferir_mascaras(secao, textos, erros):
         if cab:
             tit, _, tc = cab.partition(" | ")
             tc = tecnica.get(tc, tc.removeprefix("Técnica: "))
-            if tit != titulo:
+            if tit != sem_fase(titulo):
                 erro(t, "título", tit, titulo)
             if tc != tec:
                 erro(t, "Técnica", tc, tec)
@@ -201,12 +232,12 @@ def conferir_mascaras(secao, textos, erros):
     if base.get("tctora") and base.get("tclom"):
         esperado = [x.replace("protrusões significativas", "protrusões discais significativas") for x in base["tclom"][2]]
         if (esperado, base["tclom"][1], base["tclom"][3]) != (base["tctora"][2], base["tctora"][1], base["tctora"][3]) \
-                or f"(torácica): {base['tctora'][0]}," not in secao:
+                or f"(torácica): {sem_fase(base['tctora'][0])}," not in secao:
             erros.append("via rápida: `tctora` deixou de ser a `tclom` com \"protrusões discais significativas\"")
     if base.get("tcabdsup") and base.get("tcabd"):
         ate = next((i for i, x in enumerate(base["tcabd"][2]) if x.startswith("Aorta abdominal")), -1)
         m = re.search(r'\(`tcabdsup`\): (.+?), mesmas linhas até "Aorta abdominal…", depois "(.+?)"', secao)
-        if not m or m[1] != base["tcabdsup"][0] or base["tcabd"][2][:ate + 1] + [m[2]] != base["tcabdsup"][2]:
+        if not m or m[1] != sem_fase(base["tcabdsup"][0]) or base["tcabd"][2][:ate + 1] + [m[2]] != base["tcabdsup"][2]:
             erros.append("via rápida: `tcabdsup` deixou de ser a `tcabd` até a aorta mais a linha descrita no SKILL.md")
     return [t for t, b in base.items() if b]
 

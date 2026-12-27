@@ -84,7 +84,7 @@ def triggers(lista):
             faltando.append(t)
             continue
         print(f"=== {t} ({tipos.get(t, '?')}) ===")
-        print(textos[t].rstrip("\n"))
+        print(titulo_sem_fase(textos[t].rstrip("\n")) if tipos.get(t) == "template" else textos[t].rstrip("\n"))
         par = pares.get(t)
         if par and tipos.get(t) != "conclusão":
             print(f"--- conclusão: {par} ---")
@@ -170,15 +170,30 @@ def glossario_trocas():
     return trocas
 
 
+# Prefixos comuns a entidades diferentes: o radical de 6 letras misturaria pneumotórax com pneumonia.
+PREFIXOS = (("pneumo", 2), ("tromboe", 1), ("espondilo", 2), ("colecist", 2), ("hidroce", 1))
+SINONIMOS = ((" embolia pulmonar ", " tromboembolismo "), (" tep ", " tromboembolismo "), (" extradural ", " epidural "),
+             (" extradurais ", " epidurais "))
+
+
+def radical(w):
+    for p, n in PREFIXOS:
+        if w.startswith(p) and len(w) >= len(p) + n:
+            return w[:len(p) + n]
+    return w if (len(w) <= 4 or w.isdigit()) else w[:max(4, min(6, len(w) - 1))]
+
+
 def radicais(grupo, trocas):
     g = " " + " ".join(palavras(grupo)) + " "
+    for a, b in SINONIMOS:
+        g = g.replace(a, b)
     for errado, certo in trocas:
         g = g.replace(" " + errado + " ", " " + certo + " ")
     rs = []
     for w in g.split():
         if w in STOP or (len(w) < 3 and not w.isdigit()):
             continue
-        rs.append(w if (len(w) <= 4 or w.isdigit()) else w[:max(4, min(6, len(w) - 1))])
+        rs.append(radical(w))
     return rs
 
 
@@ -336,10 +351,23 @@ def lembretes_template(texto, grupos=()):
     return "\n".join(out)
 
 
+def titulo_sem_fase(txt):
+    """Tira S/C e C/C da linha de título (padrão da seção SAÍDA do SKILL.md)."""
+    linhas = txt.split("\n")
+    for i, x in enumerate(linhas):
+        if x.strip():
+            if x == x.upper():
+                linhas[i] = re.sub(r"\s+[SC]/C\b", "", x)
+            break
+    return "\n".join(linhas)
+
+
 def imprimir_texto(t, textos, pares, tipos, com_lembrete=False, grupos=()):
     tipo = tipos.get(t, "?")
     print(f"=== {t} ({tipo}) ===")
     txt = textos[t].rstrip("\n")
+    if tipo == "template":
+        txt = titulo_sem_fase(txt)
     print(lembretes_template(txt, grupos) if (com_lembrete and tipo == "template") else txt)
     par = pares.get(t)
     if par and tipo != "conclusão" and par in textos:
@@ -402,6 +430,8 @@ def templates_candidatos(rotas, textos, tipos, n=3):
 
 def procurar(grupos, nomes_rota, nomes_mod, textos, pares, tipos):
     trocas = glossario_trocas()
+    if any(n.startswith("tc_") for n in nomes_mod) and any(re.search(r"cist", norm(g)) and re.search(r"\bren|\brim|\brins", norm(g)) for g in grupos):
+        print("LEMBRETE: TC sem contraste com cisto renal → hiporim1d/hiporim1e (um), hiporimd/hiporime (vários, um rim), hiporimb (dois rins); hiperdenso → bolabranca1 (um), bolabranca (vários); nunca cibo… nem Bosniak.\n")
     regs = carregar_indices(nomes_rota) + carregar_indices([n for n in nomes_mod if n not in nomes_rota])
     da_rota = set(nomes_rota)
     vistos, base = set(), []

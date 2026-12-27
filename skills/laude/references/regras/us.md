@@ -9,6 +9,7 @@ US E DOPPLER (gerais; carótidas, Doppler venoso e obstétrico em `regras/us-dop
   - parcialmente repleta, repleção parcial: "Bexiga com repleção parcial, o que prejudica a caracterização de suas paredes e conteúdo anecoico." C: "Bexiga parcialmente repleta, de avaliação limitada."
   - moderadamente repleta, repleção moderada: "Bexiga com repleção moderada, o que prejudica a caracterização de suas paredes e conteúdo anecoico." C: "Bexiga moderadamente repleta, de avaliação limitada."
   A frase da Análise fica no lugar da linha da bexiga, nunca na Técnica. Em US nunca entram o texto do `mijou` ("prejudicada") nem o `tcxixi`, que são de TC: "mijou" dito num US é esta conclusão.
+- Doppler, mobilidade ao decúbito e Murphy só entram quando ditados (regra SÓ O QUE FOI DITADO do SKILL.md): as frases dos pacotes trazem esses trechos, que saem da Análise e da conclusão e vão ao bloco de alerta.
 - Esteatose no US, frases pelo grau ditado: `eh1`/`eh1c` (grau I), `eh2`/`eh2c` (grau II), `eh3`/`eh3c` (grau III), que trocam a linha do fígado e têm a sua própria conclusão. Sem grau: perguntar o grau.
 - Ateromatose aórtica no US de abdome sem Doppler: `ab2` e `ab2c`, nunca `aorta3`.
 - Outros números: velocidades (cm/s) sempre com uma casa decimal ("85" → "85,0 cm/s"); índices e relações (IR, IP, razões de velocidade) sempre com duas casas ("0,7" → "0,70"), exceto o texto de limiar fixo da máscara ("< 2,0 / < 2,0" do `uscv`), que fica como está; ângulos e graus (Graf, Cobb) como ditados, inteiros sem decimal; volume prostático ditado em gramas fica em gramas.
