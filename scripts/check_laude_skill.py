@@ -64,6 +64,8 @@ ADAPTADOS = {
 }
 
 BILIAR = "Ausência de dilatação das vias biliares."
+# Só entra se ditada, mesmo com contraste (decisão do usuário, 2026-12-28): fora da máscara `tcabdcc`.
+PORTA = "Veias porta e hepáticas pérvias."
 T_SC, T_CC = "sc", "cc"
 
 
@@ -213,6 +215,8 @@ def conferir_mascaras(secao, textos, erros):
                 erro(t, "Técnica", tc, tec)
         if t == "tcabd":  # "já sem as vias biliares": sem contraste a linha nunca entra
             analise = [x for x in analise if x != BILIAR]
+        if t == "tcabdcc":
+            analise = [x for x in analise if x != PORTA]
         analise = [LINHAS_ADAPTADAS.get(x, x) for x in analise]
         if linhas != analise:
             for s, x in [(s, x) for s, x in zip(linhas + ["(falta)"] * len(analise), analise + ["(falta)"] * len(linhas))

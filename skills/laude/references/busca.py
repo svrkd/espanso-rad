@@ -59,7 +59,7 @@ def norm(s):
 
 def carregar():
     textos = json.loads((AQUI / "textos.json").read_text(encoding="utf-8"))
-    pares, tipos = {}, {}
+    pares, tipos, comuns = {}, {}, []
     for tsv in sorted((AQUI / "indices").glob("*.tsv")):
         cab = None
         for linha in tsv.read_text(encoding="utf-8").splitlines():
@@ -73,6 +73,17 @@ def carregar():
             tipos[reg["trigger"]] = reg["tipo"]
             if reg["par"]:
                 pares[reg["trigger"]] = reg["par"]
+            compartilhada = re.search(r"\((?:conclusão; também de|conclusão de) ([^()]+)\)", reg["label"])
+            if compartilhada:
+                comuns.append((reg["trigger"], compartilhada.group(1)))
+    # Conclusão que serve a mais de um achado: o label dela lista os achados ("conclusão de x, y", "x1 a x4").
+    for concl, lista in comuns:
+        for item in re.split(r",\s*|\s+e\s+", lista):
+            faixa = re.fullmatch(r"([a-z]+)(\d+) a \1(\d+)", item.strip())
+            alvos = [f"{faixa[1]}{i}" for i in range(int(faixa[2]), int(faixa[3]) + 1)] if faixa else [item.strip()]
+            for x in alvos:
+                if x in textos and x not in pares and tipos.get(x) != "template":
+                    pares[x] = concl
     return textos, pares, tipos
 
 
