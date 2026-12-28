@@ -4660,6 +4660,11 @@ matches:
     replace: 'Dispositivo intersomático ("cage") no espaço discal _. Associa-se esclerose óssea das placas terminais apostas.'
     word: true
 
+  - trigger: "cagec"
+    label: "Dispositivo intersomático (cage) (conclusão)"
+    replace: "Dispositivo intersomático no espaço discal _."
+    word: true
+
   - trigger: "cage1"
     label: "Dispositivo intersomático (cage)"
     replace: 'Dispositivo intersomático ("cage") no espaço discal _. Associa-se esclerose óssea das placas terminais apostas.'
@@ -4668,6 +4673,11 @@ matches:
   - trigger: "cages"
     label: "Dispositivos intersomáticos (cages) em múltiplos níveis"
     replace: 'Dispositivos intersomáticos ("cage") nos espaços discais _. Associa-se esclerose óssea das placas terminais apostas.'
+    word: true
+
+  - trigger: "cagesc"
+    label: "Dispositivos intersomáticos (cages) em múltiplos níveis (conclusão)"
+    replace: "Dispositivos intersomáticos nos espaços discais _."
     word: true
 
   - trigger: "cistar"
@@ -4808,6 +4818,11 @@ matches:
   - trigger: "fratuin"
     label: "Fratura de L2 com redução de 50% da altura"
     replace: "Redução da altura do corpo vertebral de L2 em 50% representando fratura, com discreto desvio do muro posterior para o canal vertebral."
+    word: true
+
+  - trigger: "fratuinc"
+    label: "Fratura de L2 com redução de 50% da altura (conclusão)"
+    replace: "Fratura do corpo vertebral de L2, com discreto desvio do muro posterior para o canal vertebral."
     word: true
 
   - trigger: "fraver"
@@ -4959,6 +4974,11 @@ matches:
     replace: "Subluxação anterior da coluna cervical caracterizada por anterolistese grau I de C5 sobre C6, deslocamento facetário bilateral, distância interespinhosa local aumentada, redução do respectivo espaço intervertebral e cifotização cervical. A possibilidade de lesão do complexo ligamentar posterior da coluna cervical por entorse com hiperflexão pode ser considerada. Os diagnósticos diferenciais devem ser aplicados. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos, inclusive na pesquisa de possível lesão na medula espinhal associada."
     word: true
 
+  - trigger: "luxacaocolunacervicalc"
+    label: "Subluxação anterior C5 sobre C6 (conclusão)"
+    replace: "Subluxação anterior de C5 sobre C6 com deslocamento facetário bilateral e aumento da distância interespinhosa, podendo corresponder a lesão do complexo ligamentar posterior por hiperflexão."
+    word: true
+
   - trigger: "margili"
     label: "Esclerose óssea marginal das sacroilíacas"
     replace: Esclerose óssea marginal nas articulações sacroilíacas.
@@ -5001,6 +5021,11 @@ matches:
     replace: "Alteração difusa do padrão habitual da medular óssea, por vezes de aspecto permeativo e/ou expansivo, comprometendo o esqueleto axial e apendicular, com afilamento da cortical e deformidade de todo o arcabouço, com múltiplas fraturas consolidadas. Há consequente redução volumétrica da caixa torácica com arqueamento de costelas e ossos longos, bem como acentuada escoliose toracolombar de convexidade à direita. Esse conjunto de achados está relacionado à doença de base da paciente (osteogênese imperfeita)."
     word: true
 
+  - trigger: "osteogeneseimperfeitac"
+    label: "Osteogênese imperfeita (conclusão)"
+    replace: "Alterações ósseas difusas com múltiplas fraturas consolidadas e deformidades, relacionadas à doença de base (osteogênese imperfeita)."
+    word: true
+
   - trigger: "premu"
     label: "Musculatura paravertebral preservada"
     replace: Musculatura paravertebral preservada.
@@ -5036,6 +5061,11 @@ matches:
     replace: Esclerose óssea marginal das articulações sacroilíacas. A possibilidade de sacroileíte pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "sacroileitec"
+    label: "Sacroileíte (esclerose marginal sacroilíaca) (conclusão)"
+    replace: "Esclerose óssea marginal das articulações sacroilíacas, podendo corresponder a sacroileíte."
+    word: true
+
   - trigger: "tccage"
     label: "Espondilolistese com artrodese e cage L4-L5"
     replace: |
@@ -5046,6 +5076,11 @@ matches:
       Artrodese bipediculada em L4 e L5.
 
       Dispositivo intersomático ("cage") no espaço discal L4-L5. Associa-se esclerose óssea das placas terminais apostas.
+    word: true
+
+  - trigger: "tccagec"
+    label: "Espondilolistese com artrodese e cage L4-L5 (conclusão)"
+    replace: "Espondilólise bilateral de L4 com anterolistese grau I de L4 sobre L5. Laminectomia em L4, artrodese bipediculada em L4 e L5 e dispositivo intersomático em L4-L5."
     word: true
 
   - trigger: "tccotele"
@@ -5086,9 +5121,19 @@ matches:
     replace: "Lesão cutânea e subcutânea ulcerada, localizada na região sacrococcígea, predominantemente à esquerda, medindo _ cm. Há sinais de acometimento das estruturas ósseas sacrais adjacentes, com aspecto permeativo e perda de substância óssea. Associa-se densificação e enfisema de partes moles regionais estendendo-se até a região glútea contralateral. O conjunto de achados sugere processo inflamatório / infeccioso de partes moles (lesão escariforme) com enfisema dissecando planos mioadiposos e acometimento ósseo (osteomielite)."
     word: true
 
+  - trigger: "tcescarac"
+    label: "Escara sacrococcígea com osteomielite (conclusão)"
+    replace: "Lesão ulcerada sacrococcígea com enfisema de partes moles e acometimento ósseo sacral, sugerindo processo inflamatório/infeccioso (lesão escariforme) com osteomielite."
+    word: true
+
   - trigger: "tcespondilodiscite"
     label: "Espondilodiscite L2-L3"
     replace: Redução do espaço intervertebral L2-L3 com hipodensidade do respectivo disco e erosão das placas terminais em aposição. Associa-se densificação dos planos mioadiposos perivertebrais. A possibilidade de espondilodiscite pode ser considerada dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "tcespondilodiscitec"
+    label: "Espondilodiscite L2-L3 (conclusão)"
+    replace: "Redução do espaço intervertebral L2-L3 com erosão das placas terminais e densificação perivertebral, podendo corresponder a espondilodiscite."
     word: true
 
   - trigger: "tcespondilodiscite1"
@@ -5096,9 +5141,19 @@ matches:
     replace: "Lesões erosivas e irregularidades corticais nas placas terminais apostas dos corpos vertebrais T12 e L1, determinando redução das suas alturas, associadas a aumento volumétrico dos planos mioadiposos perivertebrais. Destaca-se ainda coleção preenchendo o respectivo espaço intervertebral, que se estende para o espaço epidural, comprimindo o saco dural e a medula torácica, determinando estenose do canal vertebral. O conjunto de achados pode estar associado a espondilodiscite dentre os diagnósticos diferenciais. Correlacionar com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcespondilodiscite1c"
+    label: "Espondilodiscite T12-L1 com abscesso epidural (conclusão)"
+    replace: "Lesões erosivas das placas terminais de T12 e L1 com coleção intervertebral e epidural comprimindo a medula torácica, podendo corresponder a espondilodiscite."
+    word: true
+
   - trigger: "tcfacada4"
     label: "Ferimentos perfurocortantes dorsolombares"
     replace: "Imagens sugestivas de ferimentos perfurocortantes em pele, tecido subcutâneo e planos mioadiposos nas regiões dorsal e lombar esquerdas, com enfisema e hematomas associados. Correlacionar com dados clínicos."
+    word: true
+
+  - trigger: "tcfacada4c"
+    label: "Ferimentos perfurocortantes dorsolombares (conclusão)"
+    replace: "Imagens sugestivas de ferimentos perfurocortantes nas regiões dorsal e lombar esquerdas, com enfisema e hematomas."
     word: true
 
   - trigger: "tcsacroileite"
@@ -5169,6 +5224,11 @@ matches:
   - trigger: "fai"
     label: "Fratura por acunhamento vertebral"
     replace: "Fratura em acunhamento/insuficiência do corpo vertebral de _ com redução de cerca de _% de sua altura, porém sem retropulsão do muro posterior."
+    word: true
+
+  - trigger: "faic"
+    label: "Fratura por acunhamento vertebral (conclusão)"
+    replace: "Fratura em acunhamento/insuficiência do corpo vertebral de _, sem retropulsão do muro posterior."
     word: true
 
   - trigger: "ilfc"
@@ -5477,9 +5537,19 @@ matches:
     replace: "Fratura do corpo vertebral de _ com acometimento de um único platô, sem envolvimento do muro posterior, correspondendo a lesão AO Spine A1 (compressão em cunha ou impactação)."
     word: true
 
+  - trigger: "aospinea1c"
+    label: "Fratura AO Spine A1 (cunha) (conclusão)"
+    replace: "Fratura do corpo vertebral de _, AO Spine A1."
+    word: true
+
   - trigger: "aospinea2"
     label: "Fratura AO Spine A2 (split/pinça)"
     replace: "Fratura do corpo vertebral de _ com traço coronal acometendo ambos os platôs, sem envolvimento do muro posterior, correspondendo a lesão AO Spine A2 (split ou pinça)."
+    word: true
+
+  - trigger: "aospinea2c"
+    label: "Fratura AO Spine A2 (split/pinça) (conclusão)"
+    replace: "Fratura do corpo vertebral de _, AO Spine A2."
     word: true
 
   - trigger: "aospinea3"
@@ -5487,9 +5557,19 @@ matches:
     replace: "Fratura do corpo vertebral de _ acometendo um platô e o muro posterior, com retropulsão de fragmento de _ mm para o canal vertebral, correspondendo a lesão AO Spine A3 (explosão incompleta)."
     word: true
 
+  - trigger: "aospinea3c"
+    label: "Fratura AO Spine A3 (explosão incompleta) (conclusão)"
+    replace: "Fratura do corpo vertebral de _ com retropulsão de fragmento para o canal vertebral, AO Spine A3."
+    word: true
+
   - trigger: "aospinea4"
     label: "Fratura AO Spine A4 (explosão completa)"
     replace: "Fratura do corpo vertebral de _ acometendo ambos os platôs e o muro posterior, com retropulsão de fragmento de _ mm para o canal vertebral, correspondendo a lesão AO Spine A4 (explosão completa)."
+    word: true
+
+  - trigger: "aospinea4c"
+    label: "Fratura AO Spine A4 (explosão completa) (conclusão)"
+    replace: "Fratura do corpo vertebral de _ com retropulsão de fragmento para o canal vertebral, AO Spine A4."
     word: true
 
   - trigger: "aospineb1"
@@ -5497,9 +5577,19 @@ matches:
     replace: "Fratura de trajeto horizontal transóssea em _, estendendo-se do corpo vertebral através dos pedículos até os elementos posteriores, correspondendo a lesão AO Spine B1 (fratura de Chance)."
     word: true
 
+  - trigger: "aospineb1c"
+    label: "Fratura AO Spine B1 (Chance) (conclusão)"
+    replace: "Fratura de Chance em _, AO Spine B1."
+    word: true
+
   - trigger: "aospineb2"
     label: "Fratura AO Spine B2 (banda de tensão posterior)"
     replace: "Fratura do corpo vertebral de _ associada a diástase interespinhosa e interfacetária em _-_, indicando lesão da banda de tensão posterior, correspondendo a lesão AO Spine B2."
+    word: true
+
+  - trigger: "aospineb2c"
+    label: "Fratura AO Spine B2 (banda de tensão posterior) (conclusão)"
+    replace: "Fratura de _ com lesão da banda de tensão posterior, AO Spine B2."
     word: true
 
   - trigger: "aospineb3"
@@ -5507,9 +5597,19 @@ matches:
     replace: "Alargamento do espaço discal anterior em _-_, com fratura do canto anterior do corpo vertebral e elementos posteriores preservados, indicando lesão da banda de tensão anterior por hiperextensão, correspondendo a lesão AO Spine B3."
     word: true
 
+  - trigger: "aospineb3c"
+    label: "Fratura AO Spine B3 (hiperextensão) (conclusão)"
+    replace: "Lesão da banda de tensão anterior por hiperextensão em _-_, AO Spine B3."
+    word: true
+
   - trigger: "aospinec"
     label: "Fratura AO Spine C (translação)"
     replace: "Translação de _ mm do corpo vertebral de _ em relação a _, no plano _ (sagital; ou coronal), correspondendo a lesão AO Spine C (deslocamento ou translação)."
+    word: true
+
+  - trigger: "aospinecc"
+    label: "Fratura AO Spine C (translação) (conclusão)"
+    replace: "Translação do corpo vertebral de _ em relação a _, AO Spine C."
     word: true
 
   - trigger: "odontoide1"
@@ -5522,6 +5622,11 @@ matches:
     replace: "Fratura da base do processo odontoide, na junção com o corpo de C2, com desvio _ (anterior; ou posterior) de _ mm, correspondendo a fratura tipo II de Anderson e D'Alonzo."
     word: true
 
+  - trigger: "odontoide2c"
+    label: "Fratura do odontoide tipo II (Anderson e D'Alonzo) (conclusão)"
+    replace: "Fratura tipo II de Anderson e D'Alonzo do processo odontoide."
+    word: true
+
   - trigger: "odontoide3"
     label: "Fratura do odontoide tipo III (Anderson e D'Alonzo)"
     replace: "Fratura do processo odontoide estendendo-se ao corpo de C2, correspondendo a fratura tipo III de Anderson e D'Alonzo."
@@ -5532,9 +5637,19 @@ matches:
     replace: "Fraturas dos arcos anterior e posterior do atlas, com afastamento lateral das massas laterais de C1 em relação a C2, compatíveis com fratura de Jefferson."
     word: true
 
+  - trigger: "fraturajeffersonc"
+    label: "Fratura de Jefferson (C1) (conclusão)"
+    replace: "Fratura de Jefferson."
+    word: true
+
   - trigger: "fraturaenforcado"
     label: "Fratura do enforcado (C2)"
     replace: "Fratura bilateral da pars interarticularis de C2, com anterolistese de _ mm de C2 sobre C3, compatível com espondilolistese traumática do áxis (fratura do enforcado)."
+    word: true
+
+  - trigger: "fraturaenforcadoc"
+    label: "Fratura do enforcado (C2) (conclusão)"
+    replace: "Espondilolistese traumática do áxis (fratura do enforcado)."
     word: true
 
   - trigger: "dissociacaocraniocervical"
@@ -5542,9 +5657,19 @@ matches:
     replace: "Intervalo basion-dente de _ mm e intervalo atlanto-occipital de _ mm, sugerindo dissociação craniocervical. Referência: intervalo basion-dente até 8,5 mm e intervalo atlanto-occipital até 1,4 mm em adultos (Rojas et al., 2007)."
     word: true
 
+  - trigger: "dissociacaocraniocervicalc"
+    label: "Dissociação craniocervical (Rojas) (conclusão)"
+    replace: "Achados sugerindo dissociação craniocervical."
+    word: true
+
   - trigger: "hiperostosedifusa"
     label: "Hiperostose esquelética idiopática difusa (DISH)"
     replace: "Ossificação fluente do ligamento longitudinal anterior ao longo de pelo menos quatro corpos vertebrais contíguos, de _ a _, com preservação relativa dos espaços discais, sem anquilose interapofisária ou erosão sacroilíaca, compatível com hiperostose esquelética idiopática difusa."
+    word: true
+
+  - trigger: "hiperostosedifusac"
+    label: "Hiperostose esquelética idiopática difusa (DISH) (conclusão)"
+    replace: "Hiperostose esquelética idiopática difusa."
     word: true
 
   - trigger: "ossificacaolongitudinal"
@@ -5552,14 +5677,29 @@ matches:
     replace: "Ossificação do ligamento longitudinal posterior de _ a _, de padrão _ (contínuo; segmentar; misto; ou circunscrito), reduzindo o diâmetro anteroposterior do canal vertebral para _ mm."
     word: true
 
+  - trigger: "ossificacaolongitudinalc"
+    label: "Ossificação do ligamento longitudinal posterior (OPLL) (conclusão)"
+    replace: "Ossificação do ligamento longitudinal posterior de _ a _, com redução do diâmetro do canal vertebral."
+    word: true
+
   - trigger: "colunabambu"
     label: "Coluna em bambu (espondilite anquilosante)"
     replace: "Sindesmófitos marginais finos e simétricos formando pontes entre os corpos vertebrais, associados a anquilose interapofisária e ossificação ligamentar posterior, conferindo aspecto de coluna em bambu, compatível com espondilite anquilosante."
     word: true
 
+  - trigger: "colunabambuc"
+    label: "Coluna em bambu (espondilite anquilosante) (conclusão)"
+    replace: "Espondilite anquilosante (coluna em bambu)."
+    word: true
+
   - trigger: "fraturaanquilosada"
     label: "Fratura em coluna anquilosada"
     replace: "Fratura de trajeto horizontal atravessando _ (o corpo vertebral; ou o espaço discal) e os elementos posteriores em segmento anquilosado de _, com _ (sem; ou com) desalinhamento, configurando lesão das três colunas, potencialmente instável."
+    word: true
+
+  - trigger: "fraturaanquilosadac"
+    label: "Fratura em coluna anquilosada (conclusão)"
+    replace: "Fratura das três colunas em segmento anquilosado de _, potencialmente instável."
     word: true
 
   - trigger: "kummell"
@@ -5572,9 +5712,19 @@ matches:
     replace: "Processo transverso de L5 displásico, com altura craniocaudal de _ mm, _ (unilateral; ou bilateral), correspondendo a vértebra de transição lombossacra Castellvi tipo I _ (a; ou b)."
     word: true
 
+  - trigger: "castellvi1c"
+    label: "Transição lombossacra Castellvi I (conclusão)"
+    replace: "Vértebra de transição lombossacra Castellvi tipo I _ (a; ou b)."
+    word: true
+
   - trigger: "castellvi2"
     label: "Transição lombossacra Castellvi II"
     replace: "Processo transverso de L5 alargado formando pseudoarticulação com a asa sacral, _ (unilateral; ou bilateral), correspondendo a vértebra de transição lombossacra Castellvi tipo II _ (a; ou b)."
+    word: true
+
+  - trigger: "castellvi2c"
+    label: "Transição lombossacra Castellvi II (conclusão)"
+    replace: "Vértebra de transição lombossacra Castellvi tipo II _ (a; ou b)."
     word: true
 
   - trigger: "castellvi3"
@@ -5582,9 +5732,19 @@ matches:
     replace: "Fusão óssea do processo transverso de L5 com a asa sacral, _ (unilateral; ou bilateral), correspondendo a vértebra de transição lombossacra Castellvi tipo III _ (a; ou b)."
     word: true
 
+  - trigger: "castellvi3c"
+    label: "Transição lombossacra Castellvi III (conclusão)"
+    replace: "Vértebra de transição lombossacra Castellvi tipo III _ (a; ou b)."
+    word: true
+
   - trigger: "castellvi4"
     label: "Transição lombossacra Castellvi IV"
     replace: "Pseudoarticulação do processo transverso de L5 com a asa sacral de um lado e fusão óssea do outro, correspondendo a vértebra de transição lombossacra Castellvi tipo IV."
+    word: true
+
+  - trigger: "castellvi4c"
+    label: "Transição lombossacra Castellvi IV (conclusão)"
+    replace: "Vértebra de transição lombossacra Castellvi tipo IV."
     word: true
 
   - trigger: "listesemeyerding"
@@ -5592,9 +5752,19 @@ matches:
     replace: "Anterolistese de _ sobre _, com deslizamento de cerca de _% da extensão do platô subjacente, correspondendo a grau _ de Meyerding. Referência: grau I até 25%; II de 26 a 50%; III de 51 a 75%; IV de 76 a 100%; V espondiloptose."
     word: true
 
+  - trigger: "listesemeyerdingc"
+    label: "Anterolistese com grau de Meyerding (conclusão)"
+    replace: "Anterolistese de _ sobre _, grau _ de Meyerding."
+    word: true
+
   - trigger: "estenosecervical"
     label: "Estenose do canal cervical com limiar"
     replace: "Redução do diâmetro anteroposterior do canal vertebral cervical em _-_, medindo _ mm, configurando estenose _ (relativa; ou absoluta). Referência: estenose relativa abaixo de 13 mm e absoluta abaixo de 10 mm."
+    word: true
+
+  - trigger: "estenosecervicalc"
+    label: "Estenose do canal cervical com limiar (conclusão)"
+    replace: "Estenose _ (relativa; ou absoluta) do canal vertebral cervical em _-_."
     word: true
 
   - trigger: "estenoselombar"
@@ -5602,9 +5772,19 @@ matches:
     replace: "Redução do diâmetro anteroposterior do canal vertebral lombar em _-_, medindo _ mm, configurando estenose _ (relativa; ou absoluta). Referência: estenose relativa de 10 a 12 mm e absoluta abaixo de 10 mm (Verbiest)."
     word: true
 
+  - trigger: "estenoselombarc"
+    label: "Estenose do canal lombar com limiar (Verbiest) (conclusão)"
+    replace: "Estenose _ (relativa; ou absoluta) do canal vertebral lombar em _-_."
+    word: true
+
   - trigger: "cistofacetario"
     label: "Cisto sinovial facetário"
     replace: "Formação cística justafacetária _ (à direita; ou à esquerda) em _-_, medindo _ cm, em contiguidade com a articulação interapofisária degenerada, compatível com cisto sinovial facetário."
+    word: true
+
+  - trigger: "cistofacetarioc"
+    label: "Cisto sinovial facetário (conclusão)"
+    replace: "Cisto sinovial facetário _ (à direita; ou à esquerda) em _-_."
     word: true
 
   - trigger: "baastruplombar"
@@ -5612,9 +5792,19 @@ matches:
     replace: "Aproximação e contato entre os processos espinhosos de _ e _, com esclerose e remodelamento das superfícies em contato, compatível com doença de Baastrup."
     word: true
 
+  - trigger: "baastruplombarc"
+    label: "Doença de Baastrup — TC, com esclerose e remodelamento (conclusão)"
+    replace: "Doença de Baastrup entre os processos espinhosos de _ e _."
+    word: true
+
   - trigger: "espondilitetb"
     label: "Espondilodiscite tuberculosa"
     replace: "Destruição de corpos vertebrais contíguos de _ a _, com relativa preservação dos discos intervertebrais, extensão subligamentar anterior e volumosa coleção paravertebral com calcificações. Admite-se inicialmente a hipótese de espondilodiscite tuberculosa. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de espondilodiscite piogênica, brucelose ou neoplasia."
+    word: true
+
+  - trigger: "espondilitetbc"
+    label: "Espondilodiscite tuberculosa (conclusão)"
+    replace: "Destruição de corpos vertebrais contíguos de _ a _ com coleção paravertebral calcificada, podendo corresponder a espondilodiscite tuberculosa, não se podendo afastar espondilodiscite piogênica, brucelose ou neoplasia."
     word: true
 
   - trigger: "aif"
@@ -5673,7 +5863,7 @@ matches:
     word: true
 
   - trigger: "discop"
-    label: "Discopatias acima detalhadas"
+    label: "Discopatias acima detalhadas (conclusão de cdop, cdo, protumed, pdd)"
     replace: Discopatias acima detalhadas.
     word: true
 
@@ -5688,7 +5878,7 @@ matches:
     word: true
 
   - trigger: "discopx"
-    label: "Discopatias com conflitos radiculares"
+    label: "Discopatias com conflitos radiculares (conclusão de expodis, extru2, tcponta)"
     replace: "Discopatias acima detalhadas, com conflitos radiculares."
     word: true
 

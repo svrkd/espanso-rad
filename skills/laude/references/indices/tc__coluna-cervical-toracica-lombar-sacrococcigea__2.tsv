@@ -1,4 +1,23 @@
+# ATENÇÃO: espc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+rxtor21	Osteófitos vertebrais torácicos discretos	achado		0	não	
+tt13	Lesões osteolíticas vertebrais secundárias (metástases)	achado		0	não	
+tt14	Lesões osteoblásticas vertebrais secundárias (metástases)	achado		0	não	
+tt15	Lesões osteolíticas vertebrais e costais secundárias	achado		0	não	
+tt16	Lesões osteoblásticas vertebrais e costais secundárias	achado		0	não	
+espc	Espondilose cervical	achado		0	não	
+espl	Espondilose lombar	achado		0	não	
+espt	Espondilose torácica	achado		0	não	
+assimed	Abaulamento discal assimétrico foraminal direito	fragmento		0	sim	
+assimedx	Abaulamento discal com impressão radicular direita	fragmento		0	sim	
+assimedxr	Abaulamento discal com impressão radicular e osteófito (direita)	fragmento		0	sim	
+assimeh	Hérnia discal extrusa migrada caudalmente (direita)	fragmento		1	sim	
+assimep	Abaulamento discal posterior mediano	fragmento		0	não	
+assimet	Abaulamento discal simétrico bilateral	fragmento		0	não	
+assimex	Abaulamento discal com impressão radicular esquerda	fragmento		0	sim	
+assimexr	Abaulamento discal com impressão radicular e osteófito (esquerda)	fragmento		0	sim	
+cdo1	Complexo disco-osteofitário cervical	fragmento		0	não	
+cdo1x	Complexo disco-osteofitário com impressão radicular bilateral	fragmento		0	não	
 cdop	Complexos disco-osteofitários cervicais múltiplos	achado		0	não	
 dsime	Abaulamento discal simétrico discreto sem conflito radicular	fragmento		0	não	
 expodis	Exposição discal em L5-S1	achado		0	não	
@@ -21,35 +40,61 @@ fraturavert2	Fratura vertebral com destruição óssea (patológica?)	achado	fra
 fraturavert2c	Conclusão — fratura vertebral patológica?	conclusão	fraturavert2	1	não	
 densidadel1	Atenuação trabecular de L1 (Pickhardt)	achado	densidadel1c	1	não	
 densidadel1c	Conclusão — baixa atenuação trabecular vertebral	conclusão	densidadel1	0	não	
-aospinea1	Fratura AO Spine A1 (cunha)	achado		1	não	
-aospinea2	Fratura AO Spine A2 (split/pinça)	achado		1	não	
-aospinea3	Fratura AO Spine A3 (explosão incompleta)	achado		2	não	
-aospinea4	Fratura AO Spine A4 (explosão completa)	achado		2	não	
-aospineb1	Fratura AO Spine B1 (Chance)	achado		1	não	
-aospineb2	Fratura AO Spine B2 (banda de tensão posterior)	achado		3	não	
-aospineb3	Fratura AO Spine B3 (hiperextensão)	achado		2	não	
-aospinec	Fratura AO Spine C (translação)	achado		4	não	
+aospinea1	Fratura AO Spine A1 (cunha)	achado	aospinea1c	1	não	
+aospinea1c	Fratura AO Spine A1 (cunha) (conclusão)	conclusão	aospinea1	1	não	
+aospinea2	Fratura AO Spine A2 (split/pinça)	achado	aospinea2c	1	não	
+aospinea2c	Fratura AO Spine A2 (split/pinça) (conclusão)	conclusão	aospinea2	1	não	
+aospinea3	Fratura AO Spine A3 (explosão incompleta)	achado	aospinea3c	2	não	
+aospinea3c	Fratura AO Spine A3 (explosão incompleta) (conclusão)	conclusão	aospinea3	1	não	
+aospinea4	Fratura AO Spine A4 (explosão completa)	achado	aospinea4c	2	não	
+aospinea4c	Fratura AO Spine A4 (explosão completa) (conclusão)	conclusão	aospinea4	1	não	
+aospineb1	Fratura AO Spine B1 (Chance)	achado	aospineb1c	1	não	
+aospineb1c	Fratura AO Spine B1 (Chance) (conclusão)	conclusão	aospineb1	1	não	
+aospineb2	Fratura AO Spine B2 (banda de tensão posterior)	achado	aospineb2c	3	não	
+aospineb2c	Fratura AO Spine B2 (banda de tensão posterior) (conclusão)	conclusão	aospineb2	1	não	
+aospineb3	Fratura AO Spine B3 (hiperextensão)	achado	aospineb3c	2	não	
+aospineb3c	Fratura AO Spine B3 (hiperextensão) (conclusão)	conclusão	aospineb3	2	não	
+aospinec	Fratura AO Spine C (translação)	achado	aospinecc	4	não	
+aospinecc	Fratura AO Spine C (translação) (conclusão)	conclusão	aospinec	2	não	
 odontoide1	Fratura do odontoide tipo I (Anderson e D'Alonzo)	achado		0	não	
-odontoide2	Fratura do odontoide tipo II (Anderson e D'Alonzo)	achado		2	não	
+odontoide2	Fratura do odontoide tipo II (Anderson e D'Alonzo)	achado	odontoide2c	2	não	
+odontoide2c	Fratura do odontoide tipo II (Anderson e D'Alonzo) (conclusão)	conclusão	odontoide2	0	não	
 odontoide3	Fratura do odontoide tipo III (Anderson e D'Alonzo)	achado		0	não	
-fraturajefferson	Fratura de Jefferson (C1)	achado		0	não	
-fraturaenforcado	Fratura do enforcado (C2)	achado		1	não	
-dissociacaocraniocervical	Dissociação craniocervical (Rojas)	achado		2	não	
-hiperostosedifusa	Hiperostose esquelética idiopática difusa (DISH)	achado		2	não	
-ossificacaolongitudinal	Ossificação do ligamento longitudinal posterior (OPLL)	achado		4	não	
-colunabambu	Coluna em bambu (espondilite anquilosante)	achado		0	não	
-fraturaanquilosada	Fratura em coluna anquilosada	achado		3	não	
+fraturajefferson	Fratura de Jefferson (C1)	achado	fraturajeffersonc	0	não	
+fraturajeffersonc	Fratura de Jefferson (C1) (conclusão)	conclusão	fraturajefferson	0	não	
+fraturaenforcado	Fratura do enforcado (C2)	achado	fraturaenforcadoc	1	não	
+fraturaenforcadoc	Fratura do enforcado (C2) (conclusão)	conclusão	fraturaenforcado	0	não	
+dissociacaocraniocervical	Dissociação craniocervical (Rojas)	achado	dissociacaocraniocervicalc	2	não	
+dissociacaocraniocervicalc	Dissociação craniocervical (Rojas) (conclusão)	conclusão	dissociacaocraniocervical	0	não	
+hiperostosedifusa	Hiperostose esquelética idiopática difusa (DISH)	achado	hiperostosedifusac	2	não	
+hiperostosedifusac	Hiperostose esquelética idiopática difusa (DISH) (conclusão)	conclusão	hiperostosedifusa	0	não	
+ossificacaolongitudinal	Ossificação do ligamento longitudinal posterior (OPLL)	achado	ossificacaolongitudinalc	4	não	
+ossificacaolongitudinalc	Ossificação do ligamento longitudinal posterior (OPLL) (conclusão)	conclusão	ossificacaolongitudinal	2	não	
+colunabambu	Coluna em bambu (espondilite anquilosante)	achado	colunabambuc	0	não	
+colunabambuc	Coluna em bambu (espondilite anquilosante) (conclusão)	conclusão	colunabambu	0	não	
+fraturaanquilosada	Fratura em coluna anquilosada	achado	fraturaanquilosadac	3	não	
+fraturaanquilosadac	Fratura em coluna anquilosada (conclusão)	conclusão	fraturaanquilosada	1	não	
 kummell	Doença de Kümmell (fenda gasosa)	achado		1	não	
-castellvi1	Transição lombossacra Castellvi I	achado		3	não	
-castellvi2	Transição lombossacra Castellvi II	achado		2	não	
-castellvi3	Transição lombossacra Castellvi III	achado		2	não	
-castellvi4	Transição lombossacra Castellvi IV	achado		0	não	
-listesemeyerding	Anterolistese com grau de Meyerding	achado		4	não	
-estenosecervical	Estenose do canal cervical com limiar	achado		4	não	
-estenoselombar	Estenose do canal lombar com limiar (Verbiest)	achado		4	não	
-cistofacetario	Cisto sinovial facetário	achado		4	não	
-baastruplombar	Doença de Baastrup — TC, com esclerose e remodelamento	achado		2	não	
-espondilitetb	Espondilodiscite tuberculosa	achado		2	não	
+castellvi1	Transição lombossacra Castellvi I	achado	castellvi1c	3	não	
+castellvi1c	Transição lombossacra Castellvi I (conclusão)	conclusão	castellvi1	1	não	
+castellvi2	Transição lombossacra Castellvi II	achado	castellvi2c	2	não	
+castellvi2c	Transição lombossacra Castellvi II (conclusão)	conclusão	castellvi2	1	não	
+castellvi3	Transição lombossacra Castellvi III	achado	castellvi3c	2	não	
+castellvi3c	Transição lombossacra Castellvi III (conclusão)	conclusão	castellvi3	1	não	
+castellvi4	Transição lombossacra Castellvi IV	achado	castellvi4c	0	não	
+castellvi4c	Transição lombossacra Castellvi IV (conclusão)	conclusão	castellvi4	0	não	
+listesemeyerding	Anterolistese com grau de Meyerding	achado	listesemeyerdingc	4	não	
+listesemeyerdingc	Anterolistese com grau de Meyerding (conclusão)	conclusão	listesemeyerding	3	não	
+estenosecervical	Estenose do canal cervical com limiar	achado	estenosecervicalc	4	não	
+estenosecervicalc	Estenose do canal cervical com limiar (conclusão)	conclusão	estenosecervical	3	não	
+estenoselombar	Estenose do canal lombar com limiar (Verbiest)	achado	estenoselombarc	4	não	
+estenoselombarc	Estenose do canal lombar com limiar (Verbiest) (conclusão)	conclusão	estenoselombar	3	não	
+cistofacetario	Cisto sinovial facetário	achado	cistofacetarioc	4	não	
+cistofacetarioc	Cisto sinovial facetário (conclusão)	conclusão	cistofacetario	3	não	
+baastruplombar	Doença de Baastrup — TC, com esclerose e remodelamento	achado	baastruplombarc	2	não	
+baastruplombarc	Doença de Baastrup — TC, com esclerose e remodelamento (conclusão)	conclusão	baastruplombar	2	não	
+espondilitetb	Espondilodiscite tuberculosa	achado	espondilitetbc	2	não	
+espondilitetbc	Espondilodiscite tuberculosa (conclusão)	conclusão	espondilitetb	2	não	
 aif	Artropatia interfacetária	achado		0	não	
 bifi	Espinha bífida em S1	achado		0	não	
 cerva	Níveis cervicais C1 a C7	achado		0	não	
@@ -61,57 +106,11 @@ desco2	Desvio da coluna lombar à esquerda	achado		0	não
 desco3	Desvio sigmoideo da coluna lombar	achado		0	não	
 dgi	Gás intradiscal degenerativo (template)	achado		1	não	
 dgis	Gás intradiscal degenerativo em múltiplos níveis	achado		0	não	
-discop	Discopatias acima detalhadas	achado		0	não	
+discop	Discopatias acima detalhadas (conclusão de cdop, cdo, protumed, pdd)	achado		0	não	
 discop1	Discopatia acima detalhada	achado		0	não	
 discops	Discopatias sem conflitos radiculares	achado		0	não	
-discopx	Discopatias com conflitos radiculares	achado		0	não	
+discopx	Discopatias com conflitos radiculares (conclusão de expodis, extru2, tcponta)	achado		0	não	
 ebf	Espinha bífida em T11	achado		0	não	
 esco1	Desvio escoliótico à direita	achado		0	não	
 esco2	Desvio escoliótico à esquerda	achado		0	não	
 fiss	Fissura anular discal	achado		0	não	
-frafrucox	Irregularidade cortical do cóccix	achado		0	não	
-l45	Níveis L4-L5 e L5-S1 — só os níveis	fragmento		0	não	
-lomba	Níveis lombares L1-L2 a L5-S1	fragmento		0	não	
-medulapesquisa	Nota — RM para pesquisa de lesão medular	achado		0	não	
-megapod	Megapófise transversa à direita em L5	achado		0	não	
-megapodir	Megapófise transversa à direita em L5	achado		0	não	
-megapoe	Megapófise transversa à esquerda em L5	achado		0	não	
-megapoesq	Megapófise transversa à esquerda em L5	achado		0	não	
-n1	Nível L1-L2	fragmento		0	não	
-n11	Nível T11-T12	fragmento		0	não	
-n12	Nível T12-L1	fragmento		0	não	
-n2	Nível L2-L3	fragmento		0	não	
-n3	Nível L3-L4	fragmento		0	não	
-n345	Níveis L3-L4 a L5-S1	fragmento		0	não	
-n4	Nível L4-L5	fragmento		0	não	
-n45	Níveis L4-L5 e L5-S1 — subtítulo com dois-pontos	fragmento		0	não	
-n5	Nível L5-S1	fragmento		0	não	
-nc2	Nível C2-C3	fragmento		0	não	
-nc3	Nível C3-C4	fragmento		0	não	
-nc4	Nível C4-C5	fragmento		0	não	
-nc5	Nível C5-C6	fragmento		0	não	
-nc6	Nível C6-C7	fragmento		0	não	
-nc7	Nível C7-T1	fragmento		0	não	
-nicer	Bloco de níveis cervicais (C2-C3 a C7-T1)	achado		0	não	
-nilom	Bloco de níveis lombares (L1-L2 a L5-S1)	achado		0	não	
-nilom1	Bloco de níveis T12-L1 a L5-S1	achado		0	não	
-omala	Osteofitose marginal lateral	fragmento		0	não	
-poslat	Osteófito marginal posterolateral	fragmento		0	não	
-poslats	Osteófitos marginais posterolaterais	fragmento		0	não	
-radi1	Impressão radicular direita	fragmento		0	não	
-radi2	Impressão radicular esquerda	fragmento		0	não	
-radi3	Impressão radicular bilateral	fragmento		0	não	
-radi31	Impressão radicular bilateral com osteófitos posterolaterais	fragmento		0	não	
-radi4	Impressão radicular ipsilateral	fragmento		0	não	
-ratoca	Impressão radicular ipsilateral com osteófito posterolateral	fragmento		0	não	
-ratocas	Impressão radicular bilateral com osteófitos posterolaterais	fragmento		0	não	
-sacrali	Sacralização de L5 com megapófise transversa — bilateral, articulada ao sacro	achado		0	não	
-tocatoca	Contato radicular L5-S1	fragmento		0	não	
-ximor1	Nódulo de Schmorl — nível a preencher	achado		1	não	
-adi	Alterações degenerativas interfacetárias	achado		0	não	
-nsc	Nódulo de Schmorl — termo isolado	fragmento		0	não	
-tcccn	Níveis vertebrais cervicais (C1-T1)	achado		0	não	
-tcctn	Níveis vertebrais torácicos (T1-T12)	achado		0	não	
-esc	Escoliose leve	achado		0	não	
-mega	Megapófise transversa de L5	achado		0	não	
-sac	Sacralização de L5 — aspecto sacralizado	achado		0	não	
