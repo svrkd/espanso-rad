@@ -1,4 +1,50 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+quebrazoioc	Fratura de blowout orbitário (assoalho/paredes) (conclusão)	conclusão	quebrazoio	0	não	
+seio10	seios maxilares, esfenoidais, etmoidais e frontais	fragmento		0	não	
+semdes	Septo nasal sem desvios	achado		0	não	
+sfd	seio frontal direito	fragmento		0	não	
+sfe	seio frontal esquerdo	fragmento		0	não	
+sicro	Sinusopatia crônica maxilar bilateral	achado		0	não	
+sicrod	Sinusopatia crônica maxilar direita	achado		0	não	
+sicrodf	Sinusopatia crônica maxilar direita fúngica	achado		0	não	
+sicroe	Sinusopatia crônica maxilar esquerda	achado		0	não	
+sicroef	Sinusopatia crônica maxilar esquerda fúngica	achado		0	não	
+sicroesf	Sinusopatia crônica do seio esfenoidal direito	achado	sicroesfc	0	não	
+sicroesfc	Sinusopatia crônica do seio esfenoidal direito (conclusão)	conclusão	sicroesf	0	não	
+sinusitefungica	Sinusite fúngica maxilar esquerda	achado	sinusitefungicac	0	não	
+sinusitefungicac	Sinusite fúngica maxilar esquerda (conclusão)	conclusão	sinusitefungica	0	não	
+sn	Sonda nasal	achado		0	não	
+superfaringe	Baixa sensibilidade para lesões mucosas de faringe/laringe	achado		0	não	
+tc13	seios maxilares, frontais, etmoidais e esfenoidais	fragmento		0	não	
+tcadenoide	Hipertrofia adenoideana (rinofaringe)	achado		0	não	
+adenoidegrande	Hipertrofia adenoideana com repercussão nas coanas	achado	adenoidegrandec	2	não	
+adenoidegrandec	Hipertrofia adenoideana com repercussão nas coanas (conclusão)	conclusão	adenoidegrande	0	não	
+adenoideadulto	Espessamento simétrico da rinofaringe no adulto (diferenciais)	achado	adenoideadultoc	0	não	
+adenoideadultoc	Espessamento simétrico da rinofaringe no adulto (diferenciais) (conclusão)	conclusão	adenoideadulto	0	não	
+rosenmuller	Espessamento assimétrico da rinofaringe com obliteração da fosseta de Rosenmüller	achado		1	não	
+tcbalboa	Fratura de paredes do seio maxilar direito	achado		0	não	
+tcbocio	Bócio mergulhante (lobo esquerdo)	achado		0	não	
+tccaco	Corpo estranho subcutâneo periorbitário	achado		0	não	
+tccaraquebrada	Fraturas múltiplas de face (trauma complexo)	achado	tccaraquebradac	0	não	
+tccaraquebradac	Fraturas múltiplas de face (trauma complexo) (conclusão)	conclusão	tccaraquebrada	0	não	
+tcmarina	Aumento de partes moles da rinofaringe	achado		0	não	
+tcosteoma	Osteoma do seio etmoidal esquerdo	achado	tcosteomac	1	não	
+tcosteomac	Osteoma do seio etmoidal esquerdo (conclusão)	conclusão	tcosteoma	0	não	
+tcosteomas	Osteomas etmoidais múltiplos	achado		0	não	
+tire	Tireoide heterogênea	achado		0	não	
+tirh	Tireoide heterogênea	achado		0	não	
+tornwaldt	Cisto de Tornwaldt	achado	tornwaldtc	0	não	
+tornwaldtc	Cisto de Tornwaldt (conclusão)	conclusão	tornwaldt	0	não	
+wallup	Mastoidectomia tipo Wall Up (achados pós-operatórios)	achado	wallupc	0	sim	
+wallupc	Mastoidectomia tipo Wall Up (achados pós-operatórios) (conclusão)	conclusão	wallup	0	não	
+cnp	Concha nasal paradoxal (variante anatômica)	achado		1	não	
+dsn	Desvio de septo nasal	fragmento		0	não	
+dsnce	Desvio de septo nasal com esporão	achado		0	não	
+hcn	Hipertrofia de corneto nasal	fragmento		0	não	
+hcns	Hipertrofia dos cornetos nasais	fragmento		0	não	
+hiperdesvio	Hipertrofia de corneto com desvio septal e esporão	achado		1	não	
+pcn	Pneumatização de concha nasal	fragmento		0	não	
+pcncd	Concha bolhosa com desvio septal contralateral	achado		0	não	
 sef	Seio esfenoidal	fragmento		0	não	
 sf	Seio frontal	fragmento		0	não	
 smd	Seio maxilar direito	fragmento		0	não	
@@ -6,16 +52,19 @@ sme	Seio maxilar esquerdo	fragmento		0	não
 sms	Seios maxilares	fragmento		0	não	
 max	Espessamento mucoso dos seios maxilares	achado		0	não	
 tir	Tireoide heterogênea	achado		0	não	
-tt104	Nódulo tireoidiano hipodenso	achado		2	não	
+tt104	Nódulo tireoidiano hipodenso	achado	tt104c	2	não	
+tt104c	Nódulo tireoidiano hipodenso (conclusão)	conclusão	tt104	1	não	
 tt120	Nódulo tireoidiano hipodenso	achado		2	não	
 thet	Tireoide heterogênea	achado		0	não	
-abscessofaringeo	Abscesso faringolaríngeo em organização	achado		1	não	
+abscessofaringeo	Abscesso faringolaríngeo em organização	achado	abscessofaringeoc	1	não	
+abscessofaringeoc	Abscesso faringolaríngeo em organização (conclusão)	conclusão	abscessofaringeo	0	não	
 cavum	Hipertrofia adenoideana — com redução da coluna aérea	achado		0	não	
 licer	Linfonodos cervicais aumentados (reacionais)	achado		0	não	
 sinusaguda	Sinusopatia aguda (nível líquido, conteúdo bolhoso)	achado	sinusagudac	1	não	
 sinusagudac	Conclusão — sinusopatia aguda	conclusão	sinusaguda	1	não	
 conteudodenso	Conteúdo hiperatenuante em seio paranasal	achado		1	não	
-lundmackay	Escore de Lund-Mackay (com tabela)	achado		13	não	
+lundmackay	Escore de Lund-Mackay (com tabela)	achado	lundmackayc	13	não	
+lundmackayc	Escore de Lund-Mackay (com tabela) (conclusão)	conclusão	lundmackay	1	não	
 padraoinfund	Padrão obstrutivo infundibular	achado	padraoinfundc	1	não	
 padraoinfundc	Conclusão — padrão obstrutivo infundibular	conclusão	padraoinfund	1	não	
 padraoostio	Padrão obstrutivo da unidade ostiomeatal	achado	padraoostioc	1	não	
@@ -69,57 +118,4 @@ proptose3	Proptose bilateral — linha interzigomática	achado	proptose3c	4	não
 proptose3c	Proptose bilateral — linha interzigomática (conclusão)	conclusão	proptose3	0	não	
 pottfrontal	Tumor edematoso de Pott (osteomielite frontal)	achado	pottfrontalc	2	não	
 pottfrontalc	Conclusão — tumor edematoso de Pott	conclusão	pottfrontal	0	não	
-empiemaepidural	Empiema epidural (complicação de sinusopatia)	achado		2	não	
-empiemasubdural	Empiema subdural (complicação de sinusopatia)	achado		3	não	
-keros1	Fossa olfatória Keros tipo I (1 a 3 mm)	achado		2	não	
-keros2	Fossa olfatória Keros tipo II (4 a 7 mm)	achado		2	não	
-keros3	Fossa olfatória Keros tipo III (8 a 16 mm)	achado		2	não	
-celulaagger	Célula agger nasi	achado		2	não	
-celulasupraagger	Célula supra-agger (IFAC)	achado		1	não	
-celulasupraaggerf	Célula supra-agger frontal (IFAC)	achado		1	não	
-celulasuprabula	Célula suprabular (IFAC)	achado		1	não	
-celulasuprabulaf	Célula suprabular frontal (IFAC)	achado		1	não	
-celulasupraorbitaria	Célula etmoidal supraorbitária (IFAC)	achado		1	não	
-celulaseptal	Célula septal frontal (IFAC)	achado		1	não	
-celulahaller	Célula de Haller (etmoidal infraorbitária)	achado		2	não	
-celulaonodi	Célula de Onodi (esfenoetmoidal)	achado		2	não	
-arteriaetmoidal1	Artéria etmoidal anterior junto à base do crânio	achado		1	não	
-arteriaetmoidal2	Artéria etmoidal anterior em mesentério (abaixo da base do crânio)	achado		2	não	
-nervooptico1	Nervo óptico DeLano tipo 1	achado		1	não	
-nervooptico2	Nervo óptico DeLano tipo 2	achado		1	não	
-nervooptico3	Nervo óptico DeLano tipo 3	achado		1	não	
-nervooptico4	Nervo óptico DeLano tipo 4	achado		1	não	
-opticodeiscente	Deiscência do canal óptico	achado		2	não	
-clinoidepneumatizada	Processo clinoide anterior pneumatizado	achado		1	não	
-carotidaprotrusa	Protrusão da carótida interna no seio esfenoidal	achado		1	não	
-carotidadeiscente	Deiscência do canal carotídeo no seio esfenoidal	achado		1	não	
-septocarotida	Septo esfenoidal inserido no canal carotídeo	achado		1	não	
-esfeno1	Pneumatização esfenoidal conchal	achado		0	não	
-esfeno2	Pneumatização esfenoidal pré-selar	achado		0	não	
-esfeno3	Pneumatização esfenoidal selar	achado		0	não	
-esfeno4	Pneumatização esfenoidal pós-selar	achado		0	não	
-uncinado1	Processo uncinado inserido na lâmina papirácea	achado		1	não	
-uncinado2	Processo uncinado inserido na base do crânio	achado		1	não	
-uncinado3	Processo uncinado inserido na concha nasal média	achado		1	não	
-papiradeiscencia	Deiscência da lâmina papirácea	achado		2	não	
-cristagalli	Crista etmoidal (crista galli) pneumatizada	achado		0	não	
-bulagigante	Bula etmoidal volumosa	achado		1	não	
-maxilarhipo	Hipoplasia do seio maxilar	achado		1	não	
-frontalaplasia	Seio frontal não pneumatizado	achado		1	não	
-conchabolhosa1	Concha bolhosa lamelar (Bolger)	achado		2	não	
-conchabolhosa2	Concha bolhosa bulbar (Bolger)	achado		2	não	
-conchabolhosa3	Concha bolhosa extensa (Bolger)	achado		2	não	
-uncinadobolha	Processo uncinado pneumatizado	achado		2	não	
-maxilarseptado	Seio maxilar septado	achado		2	não	
-infraorbitario1	Canal infraorbitário no teto do seio maxilar (Ference tipo 1)	achado		1	não	
-infraorbitario2	Canal infraorbitário parcialmente protruso (Ference tipo 2)	achado		1	não	
-infraorbitario3	Canal infraorbitário suspenso na luz do seio maxilar (Ference tipo 3)	achado		2	não	
-vidiano1	Canal vidiano contido no corpo do esfenoide	achado		1	não	
-vidiano2	Canal vidiano parcialmente protruso no seio esfenoidal	achado		1	não	
-vidiano3	Canal vidiano totalmente protruso no seio esfenoidal (haste óssea)	achado		1	não	
-rotundoprotruso	Forame redondo protruso no seio esfenoidal	achado		2	não	
-esfenolateral	Recesso lateral do seio esfenoidal (asa maior/processo pterigoide)	achado		2	não	
-gera1	Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°)	achado		2	não	
-gera2	Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)	achado		2	não	
-gera3	Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)	achado		2	não	
-pneumosinus	Pneumosinus dilatans	achado		2	não	
+empiemaepidural	Empiema epidural (complicação de sinusopatia)	achado	empiemaepiduralc	2	não	

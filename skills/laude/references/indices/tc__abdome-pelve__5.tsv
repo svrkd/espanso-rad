@@ -1,0 +1,127 @@
+# ATENÇÃO: vbc termina em "c" mas NÃO é conclusão (sem par).
+trigger	label	tipo	par	lacunas	alternativas	titulo
+tcretocolite1c	Colite (espessamento difuso reto-ceco) (conclusão)	conclusão	tcretocolite1	0	não	
+tcteratoma	Teratoma ovariano — esquerdo, com gordura	achado	tcteratomac	1	sim	
+tcteratomac	Teratoma ovariano — esquerdo, com gordura (conclusão)	conclusão	tcteratoma	0	sim	
+tcxanto	Pielonefrite xantogranulomatosa com cálculo coraliforme	achado	tcxantoc	2	sim	
+tcxantoc	Pielonefrite xantogranulomatosa com cálculo coraliforme (conclusão)	conclusão	tcxanto	0	não	
+tcxantogranulomatosa	Pielonefrite xantogranulomatosa com cálculo coraliforme	achado		2	sim	
+tcxixi	Bexiga parcialmente repleta	achado		0	não	
+tcxixi1	Bexiga com boa repleção	achado		0	não	
+tt71	Adenoma de adrenal	achado	tt71c	4	não	
+tt71c	Adenoma de adrenal (conclusão)	conclusão	tt71	1	não	
+tt72	Nódulo adrenal indeterminado — lado a preencher, com contralateral	achado	tt72c	4	não	
+tt72c	Nódulo adrenal indeterminado — lado a preencher, com contralateral (conclusão)	conclusão	tt72	1	não	
+adenomalipidico	Adenoma adrenal rico em lipídios (≤ 10 UH sem contraste, ACR)	achado	adenomalipidicoc	3	não	
+adenomalipidicoc	Adenoma adrenal rico em lipídios (≤ 10 UH sem contraste, ACR) (conclusão)	conclusão	adenomalipidico	1	não	
+tumorperiampular	Neoplasia periampular/cabeça de pâncreas	achado	tumorperiampularc	0	sim	
+tumorperiampularc	Neoplasia periampular/cabeça de pâncreas (conclusão)	conclusão	tumorperiampular	0	sim	
+tuovario	Neoplasia cística ovariana	achado		2	não	
+vb	Vesícula biliar	fragmento		0	não	
+vbbranca	Conteúdo hiperdenso na vesícula biliar	achado		0	não	
+vbc	Colelitíase	achado		0	não	
+veiarenal	Veia renal esquerda duplicada retroaórtica	achado		0	não	
+veiarenal1	Veia renal esquerda retroaórtica — frase curta	achado		0	não	
+veiaretro	Veia renal esquerda duplicada (variante anatômica)	achado		0	não	
+aiarap	Avaliação prejudicada por resíduos fecais	achado		0	não	
+anaa	Sinais de sobrecarga hídrica (anasarca)	achado		0	não	
+calcpelvd	Calcificação pélvica à direita	achado		0	não	
+calcpelve	Calcificação pélvica à esquerda	achado		0	não	
+dcssi	Diverticulose colônica sem sinais inflamatórios — frase curta	achado		0	não	
+dgai	Distensão gasosa de alças intestinais	fragmento		0	não	
+esteat	Esteatose hepática	achado	esteatc	0	não	
+hcsalt	Hepatocolédoco sem alterações	achado		0	não	
+hgh	Hérnia hiatal	achado		0	não	
+jup	Junção ureteropiélica	fragmento		0	não	
+juv	Junção ureterovesical	fragmento		0	não	
+mesentery	Paniculite mesentérica — podendo estar relacionada	achado		0	não	
+sge	Sonda gastroenteral	fragmento		0	não	
+sng	Sonda nasogástrica	fragmento		0	não	
+her	Hérnia hiatal	achado		0	não	
+ves	Barro biliar/microcálculos	achado	vesc	0	sim	
+vesc	Barro biliar/microcálculos (conclusão)	conclusão	ves	0	sim	
+tt110	Hérnia hiatal	achado		0	não	
+tt73	Massa adrenal	achado	tt73c	2	não	
+tt73c	Massa adrenal (conclusão)	conclusão	tt73	1	não	
+tt81	Achados incidentais — esteatose, cistos renais e colelitíase	achado		1	não	
+tt82	Achado incidental — esteatose hepática	achado		0	não	
+tt84	Achado incidental — litíase renal	achado		1	não	
+tt85	Achado incidental — litíase vesicular e espessamento adrenal	achado		0	não	
+tt86	Achado incidental — lesões hepáticas hipoatenuantes	achado		0	não	
+cistosc	Cistos renais corticais simples	achado	cistoscc	1	não	
+cistoscc	Cistos renais corticais simples (conclusão)	conclusão	cistosc	0	não	
+pcno	Pequenos cálculos renais não obstrutivos	achado		1	não	
+tcperitonite	Peritonite com coleções	achado	tcperitonitec	2	não	
+tcperitonitec	Peritonite com coleções (conclusão)	conclusão	tcperitonite	0	não	
+herniaparede	Hérnia de parede abdominal (sem obstrução)	achado	herniaparedec	2	não	
+herniaparedec	Hérnia de parede abdominal (sem obstrução) (conclusão)	conclusão	herniaparede	0	não	
+diverduvida	Diverticulite/colite cecal (dúvida diagnóstica)	achado	diverduvidac	0	não	
+diverduvidac	Diverticulite/colite cecal (dúvida diagnóstica) (conclusão)	conclusão	diverduvida	0	não	
+tcapendagite	Apendagite epiploica (cólon descendente)	achado	tcapendagitec	1	não	
+tcapendagitec	Apendagite epiploica (cólon descendente) (conclusão)	conclusão	tcapendagite	0	não	
+tcapendagite1	Apendagite epiploica (ângulo hepático)	achado	tcapendagite1c	0	não	
+tcapendagite1c	Apendagite epiploica (ângulo hepático) (conclusão)	conclusão	tcapendagite1	0	não	
+tcdiverticulite	Diverticulite sigmoide (Hinchey Ia)	achado	tcdiverticulitec	0	não	
+tcdiverticulitec	Diverticulite sigmoide (Hinchey Ia) (conclusão; também de tcdiverticulite1)	conclusão	tcdiverticulite	0	não	
+tcdiverticulite1	Diverticulite sigmoide (Hinchey Ia) com demais divertículos	achado		0	não	
+calcal	Cálculo calicinal (template genérico)	achado		5	não	
+calcald	Cálculo calicinal no rim direito	achado		4	não	
+calcale	Cálculo calicinal no rim esquerdo	achado		4	não	
+calcrd	Cálculo calicinal médio no rim direito	achado		3	não	
+calcre	Cálculo calicinal médio no rim esquerdo	achado		3	não	
+petit	Hérnia lombar de Petit (parede posterior)	achado	petitc	1	não	
+petitc	Hérnia lombar de Petit (parede posterior) (conclusão)	conclusão	petit	0	não	
+calinfo	Aumento difuso do número de linfonodos abdominais	achado		0	não	
+cirrosecomhcc	Cirrose com lesão hepática suspeita e hipertensão portal	achado		3	não	
+neorenal	Neoplasia renal primária à direita	achado	neorenalc	1	não	
+neorenalc	Neoplasia renal primária à direita (conclusão)	conclusão	neorenal	0	não	
+tclinfo	Linfonodos abdominais aumentados em número (sem linfonodomegalia)	achado		0	não	
+liperi	Linfonodos periaorticocavais aumentados	achado		0	não	
+neoreto2	Neoplasia retal com invasão perirretal	achado	neoreto2c	1	não	
+neoreto2c	Neoplasia retal com invasão perirretal (conclusão)	conclusão	neoreto2	0	não	
+alarg3	Alargamento bilateral dos canais inguinais	achado		0	não	
+borrou	Densificação da gordura perivisceral	achado		0	não	
+bos2	Cisto renal Bosniak II (esquerda)	achado	bos2c	1	não	
+bos2c	Cisto renal Bosniak II (esquerda) (conclusão)	conclusão	bos2	0	não	
+ccl	Colecistolitíase (conclusão de calculovesicula)	achado		0	não	
+cecoi	Ceco inferomedianizado (variante posicional)	achado		0	não	
+cim	Ceco inferomedianizado (variante posicional)	achado		0	não	
+cistouraco	Massa de parede abdominal - possível cisto de úraco infectado	achado	cistouracoc	2	sim	
+cistouracoc	Massa de parede abdominal - possível cisto de úraco infectado (conclusão)	conclusão	cistouraco	0	sim	
+clt	Colecistolitíase	achado		0	não	
+coco1	Coprostase	achado		0	não	
+colecistec	Sinais de colecistectomia	achado		0	não	
+ddiver	Demais divertículos sem sinais inflamatórios	achado		0	não	
+diasta	Diástase dos músculos retos abdominais	achado		0	não	
+diu	Dispositivo intrauterino	achado		0	não	
+diver	Divertículos cólicos sem sinais inflamatórios	achado	diverc	0	não	
+diverc	Conclusão — diverticulose cólica não complicada (CDD tipo 0)	conclusão	diver	0	não	
+diverduo	Divertículo duodenal	achado		0	não	
+diverduos	Divertículos duodenais	achado		0	não	
+epav	Espessamento das paredes vesicais	achado		0	não	
+fid	Fossa ilíaca direita	fragmento		0	não	
+fie	Fossa ilíaca esquerda	fragmento		0	não	
+hematomaretoabd	Hematoma do músculo reto abdominal	achado	hematomaretoabdc	2	não	
+hematomaretoabdc	Hematoma do músculo reto abdominal (conclusão)	conclusão	hematomaretoabd	0	não	
+hems	Nódulos hiperdensos hepáticos	achado	hemsc	1	não	
+hemsc	Nódulos hiperdensos hepáticos (conclusão)	conclusão	hems	0	não	
+herniainci	Hérnia incisional (suspeita)	achado	herniaincic	1	não	
+herniaincic	Hérnia incisional (suspeita) (conclusão)	conclusão	herniainci	0	não	
+herniaincisionalvesicula	Hérnia incisional no quadrante superior direito	achado	herniaincisionalvesiculac	1	não	
+herniaincisionalvesiculac	Hérnia incisional no quadrante superior direito (conclusão)	conclusão	herniaincisionalvesicula	0	não	
+herniaparede3	Hérnia de parede umbilical volumosa	achado	herniaparede3c	4	não	
+herniaparede3c	Hérnia de parede umbilical volumosa (conclusão)	conclusão	herniaparede3	0	não	
+hnfmulti	Hiperplasia nodular focal hepática múltipla	achado	hnfmultic	2	não	
+hnfmultic	Hiperplasia nodular focal hepática múltipla (conclusão)	conclusão	hnfmulti	0	não	
+hum	Hérnia umbilical	achado		0	não	
+hum1	Hérnia umbilical com medidas	achado	hum1c	2	não	
+hum1c	Hérnia umbilical com medidas (conclusão; também de humbi)	conclusão	hum1	0	não	
+humb	Pequena hérnia umbilical — com conteúdo adiposo	achado		0	não	
+humbi	Hérnia umbilical (colo e conteúdo gorduroso)	achado		1	não	
+indic	Indicação — estadiamento de neoplasia de colo uterino	achado		1	não	
+leiomi	Leiomiomas uterinos calcificados	achado		0	não	
+lipelsaco	Líquido livre no fundo de saco posterior	achado		0	não	
+lojasem	Ausência de dilatação do sistema coletor ou cálculos	achado		0	não	
+multical	Cálculos caliciais bilaterais múltiplos	achado		8	não	
+musculodenervado	Denervação do músculo reto abdominal (pós-cirúrgica)	achado	musculodenervadoc	0	não	
+musculodenervadoc	Denervação do músculo reto abdominal (pós-cirúrgica) (conclusão)	conclusão	musculodenervado	0	não	

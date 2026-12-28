@@ -1,5 +1,6 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-tcmieloma	Rarefação óssea difusa — mieloma múltiplo?	achado		0	sim	
+tcmieloma	Rarefação óssea difusa — mieloma múltiplo?	achado	tcmielomac	0	sim	
+tcmielomac	Rarefação óssea difusa — mieloma múltiplo? (conclusão)	conclusão	tcmieloma	0	sim	
 litica1	Lesão lítica de aspecto não agressivo	achado	litica1c	4	não	
 litica1c	Conclusão — lesão lítica não agressiva	conclusão	litica1	1	não	
 litica2	Lesão lítica de aspecto agressivo	achado	litica2c	4	não	
@@ -9,8 +10,10 @@ periosteo2	Reação periosteal de aspecto agressivo	achado		1	não
 massaextraossea	Componente de partes moles extraósseo	achado		2	não	
 fraturapatologica	Fratura patológica através de lesão óssea	achado	fraturapatologicac	1	não	
 fraturapatologicac	Conclusão — fratura patológica	conclusão	fraturapatologica	1	não	
-ilhotaossea	Ilhota óssea (enostose) com atenuação medida	achado		3	não	
-blastica	Lesão esclerótica indeterminada (critério de Ulano)	achado		5	não	
+ilhotaossea	Ilhota óssea (enostose) com atenuação medida	achado	ilhotaosseac	3	não	
+ilhotaosseac	Ilhota óssea (enostose) com atenuação medida (conclusão)	conclusão	ilhotaossea	1	não	
+blastica	Lesão esclerótica indeterminada (critério de Ulano)	achado	blasticac	5	não	
+blasticac	Lesão esclerótica indeterminada (critério de Ulano) (conclusão)	conclusão	blastica	1	não	
 metastaseossea	Lesões ósseas secundárias múltiplas	achado	metastaseosseac	3	não	
 metastaseosseac	Conclusão — lesões ósseas secundárias	conclusão	metastaseossea	1	não	
 sacabocado	Lesões líticas em saca-bocado (mieloma?)	achado	sacabocadoc	2	não	
@@ -38,7 +41,8 @@ osteomielitesuspeita	Alterações ósseas e de partes moles (osteomielite?)	acha
 osteomielitesuspeitac	Conclusão — osteomielite?	conclusão	osteomielitesuspeita	1	não	
 sequestroosseo	Sequestro ósseo	achado		0	não	
 cloacaossea	Cloaca (trajeto cortical de drenagem)	achado		0	não	
-abscessobrodie	Abscesso intraósseo (Brodie)	achado		3	não	
+abscessobrodie	Abscesso intraósseo (Brodie)	achado	abscessobrodiec	3	não	
+abscessobrodiec	Abscesso intraósseo (Brodie) (conclusão)	conclusão	abscessobrodie	1	não	
 artriteinfecciosa	Derrame articular com sinovite (artrite séptica?)	achado	artriteinfecciosac	1	não	
 artriteinfecciosac	Conclusão — artrite séptica não afastada	conclusão	artriteinfecciosa	1	não	
 abscessomuscular	Abscesso muscular (piomiosite)	achado	abscessomuscularc	5	não	
@@ -59,7 +63,8 @@ morellavallee	Lesão de Morel-Lavallée — TC	achado	morellavalleec	3	não
 morellavalleec	Conclusão — lesão de Morel-Lavallée	conclusão	morellavallee	1	não	
 miositeossificante	Miosite ossificante (mineralização zonal)	achado	miositeossificantec	2	não	
 miositeossificantec	Conclusão — miosite ossificante	conclusão	miositeossificante	1	não	
-fraturaaguda	Fratura de aspecto agudo	achado		6	não	
+fraturaaguda	Fratura de aspecto agudo	achado	fraturaagudac	6	não	
+fraturaagudac	Fratura de aspecto agudo (conclusão)	conclusão	fraturaaguda	1	não	
 extensaoarticular	Extensão articular do traço com degrau	achado		2	não	
 fraturaconsolidada	Fratura consolidada	achado		2	não	
 fraturaconsolidando	Fratura em consolidação	achado		1	não	
@@ -69,7 +74,8 @@ fraturaestresse	Fratura por estresse ou insuficiência	achado	fraturaestressec	3
 fraturaestressec	Conclusão — fratura por estresse ou insuficiência	conclusão	fraturaestresse	2	não	
 fraturaoculta	Sem fratura identificável (RM se persistir suspeita)	achado		0	não	
 nivelgorduroso	Lipo-hemartrose (nível líquido-gorduroso)	achado		0	não	
-corpolivre	Corpo livre intra-articular	achado		3	não	
+corpolivre	Corpo livre intra-articular	achado	corpolivrec	3	não	
+corpolivrec	Corpo livre intra-articular (conclusão)	conclusão	corpolivre	1	não	
 avulsao	Fratura-avulsão	achado		2	não	
 proteseok	Artroplastia sem sinais de complicação	achado		2	não	
 halosoltura	Halo periprotético > 2 mm (soltura?)	achado	halosolturac	3	não	

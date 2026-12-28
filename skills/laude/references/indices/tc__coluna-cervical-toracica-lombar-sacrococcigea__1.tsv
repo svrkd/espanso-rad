@@ -1,4 +1,4 @@
-# ATENÇÃO: retc, tcdiscopc, espc terminam em "c" mas NÃO são conclusões (sem par).
+# ATENÇÃO: retc, tcdiscopc terminam em "c" mas NÃO são conclusões (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
 act	Acentuação da cifose torácica	achado		0	não	
 adax	Alterações degenerativas atlanto-axiais	achado		0	não	
@@ -11,9 +11,11 @@ amarelo1	Hipertrofia do ligamento amarelo (estenose de canal)	achado		0	não
 antero	Anterolistese L5-S1 grau I	achado		0	não	
 atlan	Alterações degenerativas atlanto-axiais	achado		0	não	
 batmovel	Fratura vertebral com retropulsão (L1)	achado		0	não	
-cage	Dispositivo intersomático (cage)	achado		1	não	
+cage	Dispositivo intersomático (cage)	achado	cagec	1	não	
+cagec	Dispositivo intersomático (cage) (conclusão)	conclusão	cage	1	não	
 cage1	Dispositivo intersomático (cage)	achado		1	não	
-cages	Dispositivos intersomáticos (cages) em múltiplos níveis	achado		1	não	
+cages	Dispositivos intersomáticos (cages) em múltiplos níveis	achado	cagesc	1	não	
+cagesc	Dispositivos intersomáticos (cages) em múltiplos níveis (conclusão)	conclusão	cages	1	não	
 cistar	Cisto de Tarlov (S2/S3)	achado		0	não	
 cistarlov	Cisto de Tarlov (S2/S3)	achado		0	não	
 cistotarlov	Cisto de Tarlov (S2)	achado		0	não	
@@ -41,7 +43,8 @@ fracor	Fratura de T12	achado		0	não
 fracu	Fratura do corpo vertebral de T11	achado		0	não	
 fracus	Fraturas de T11 e L1	achado		0	não	
 frai	Fraturas por insuficiência de L2 e L3	achado		0	não	
-fratuin	Fratura de L2 com redução de 50% da altura	achado		0	não	
+fratuin	Fratura de L2 com redução de 50% da altura	achado	fratuinc	0	não	
+fratuinc	Fratura de L2 com redução de 50% da altura (conclusão)	conclusão	fratuin	0	não	
 fraver	Fratura de L1 com compressão do saco dural	achado		0	não	
 lipomatoseepidural	Lipomatose epidural espinhal	achado		0	não	
 lolis	Espondilólise/anterolistese de L5-S1	achado		0	não	
@@ -70,7 +73,8 @@ meyer3	Anterolistese grau III de Meyerding (50-75%)	achado		2	não
 meyer4	Anterolistese grau IV de Meyerding (75-100%)	achado		2	não	
 meyer5	Anterolistese grau V de Meyerding (espondiloptose, >100%)	achado		2	não	
 lulu	Espondilose lombar	achado		0	não	
-luxacaocolunacervical	Subluxação anterior C5 sobre C6	achado		0	não	
+luxacaocolunacervical	Subluxação anterior C5 sobre C6	achado	luxacaocolunacervicalc	0	não	
+luxacaocolunacervicalc	Subluxação anterior C5 sobre C6 (conclusão)	conclusão	luxacaocolunacervical	0	não	
 margili	Esclerose óssea marginal das sacroilíacas	achado		0	não	
 megapo	Megapófise transversa bilateral em L5	achado		0	não	
 megapovt	Vértebra de transição lombossacra com megapófise	achado		0	não	
@@ -78,24 +82,31 @@ mulipo	Musculatura paravertebral parcialmente lipossubstituída	achado		0	não
 mupre	Musculatura paravertebral preservada	achado		0	não	
 omcv1	Osteofitose marginal incipiente vertebral	achado		0	não	
 omcvi	Osteofitose marginal incipiente vertebral	achado		0	não	
-osteogeneseimperfeita	Osteogênese imperfeita	achado		0	não	
+osteogeneseimperfeita	Osteogênese imperfeita	achado	osteogeneseimperfeitac	0	não	
+osteogeneseimperfeitac	Osteogênese imperfeita (conclusão)	conclusão	osteogeneseimperfeita	0	não	
 premu	Musculatura paravertebral preservada	achado		0	não	
 ret1	Retificação da lordose cervical	achado		0	não	
 retc	Retificação da lordose cervical	achado		0	não	
 retrolis	Retrolistese de L5-S1	achado		0	não	
 rls	Retrolistese de L5-S1	achado		0	não	
 sacrili	Esclerose marginal das sacroilíacas	achado		0	não	
-sacroileite	Sacroileíte (esclerose marginal sacroilíaca)	achado		0	não	
-tccage	Espondilolistese com artrodese e cage L4-L5	achado		0	não	
+sacroileite	Sacroileíte (esclerose marginal sacroilíaca)	achado	sacroileitec	0	não	
+sacroileitec	Sacroileíte (esclerose marginal sacroilíaca) (conclusão)	conclusão	sacroileite	0	não	
+tccage	Espondilolistese com artrodese e cage L4-L5	achado	tccagec	0	não	
+tccagec	Espondilolistese com artrodese e cage L4-L5 (conclusão)	conclusão	tccage	0	não	
 tccotele	Hemangioma vertebral em C4	achado		0	não	
 tcdiscop	Discopatias lombares (achados degenerativos)	achado		0	não	
 tcdiscopc	Discopatias cervicais (achados degenerativos)	achado		0	não	
 tcdiscopcx	Discopatias cervicais com conflito radicular	achado		0	não	
 tcdiscopx	Discopatias lombares com conflito radicular	achado		0	não	
-tcescara	Escara sacrococcígea com osteomielite	achado		1	não	
-tcespondilodiscite	Espondilodiscite L2-L3	achado		0	não	
-tcespondilodiscite1	Espondilodiscite T12-L1 com abscesso epidural	achado		0	não	
-tcfacada4	Ferimentos perfurocortantes dorsolombares	achado		0	não	
+tcescara	Escara sacrococcígea com osteomielite	achado	tcescarac	1	não	
+tcescarac	Escara sacrococcígea com osteomielite (conclusão)	conclusão	tcescara	0	não	
+tcespondilodiscite	Espondilodiscite L2-L3	achado	tcespondilodiscitec	0	não	
+tcespondilodiscitec	Espondilodiscite L2-L3 (conclusão)	conclusão	tcespondilodiscite	0	não	
+tcespondilodiscite1	Espondilodiscite T12-L1 com abscesso epidural	achado	tcespondilodiscite1c	0	não	
+tcespondilodiscite1c	Espondilodiscite T12-L1 com abscesso epidural (conclusão)	conclusão	tcespondilodiscite1	0	não	
+tcfacada4	Ferimentos perfurocortantes dorsolombares	achado	tcfacada4c	0	não	
+tcfacada4c	Ferimentos perfurocortantes dorsolombares (conclusão)	conclusão	tcfacada4	0	não	
 tcsacroileite	Sacroileíte	achado		0	não	
 tctarlov	Cisto perineural sacral (Tarlov)	achado		0	não	
 tctarlovs	Cistos perineurais sacrais (Tarlov)	achado		0	não	
@@ -109,7 +120,8 @@ cv	Corpo vertebral	fragmento		0	não
 eir	Redução dos espaços intervertebrais	achado		0	não	
 elcd	Escoliose lombar dextroconvexa	achado		0	não	
 elce	Escoliose lombar sinistroconvexa	achado		0	não	
-fai	Fratura por acunhamento vertebral	achado		2	sim	
+fai	Fratura por acunhamento vertebral	achado	faic	2	sim	
+faic	Fratura por acunhamento vertebral (conclusão)	conclusão	fai	1	sim	
 ilfc	Inversão da lordose cervical	achado		0	não	
 ocvfi	Osteofitose vertebral e facetária difusa	fragmento		0	não	
 omcv	Osteofitose marginal vertebral	achado		0	não	
@@ -127,21 +139,3 @@ cif	Acentuação da cifose torácica	achado		0	não
 curvd	Curvatura torácica para a direita	achado		0	não	
 curve	Curvatura torácica para a esquerda	achado		0	não	
 ligam	Calcificação do ligamento longitudinal anterior	achado		0	não	
-rxtor21	Osteófitos vertebrais torácicos discretos	achado		0	não	
-tt13	Lesões osteolíticas vertebrais secundárias (metástases)	achado		0	não	
-tt14	Lesões osteoblásticas vertebrais secundárias (metástases)	achado		0	não	
-tt15	Lesões osteolíticas vertebrais e costais secundárias	achado		0	não	
-tt16	Lesões osteoblásticas vertebrais e costais secundárias	achado		0	não	
-espc	Espondilose cervical	achado		0	não	
-espl	Espondilose lombar	achado		0	não	
-espt	Espondilose torácica	achado		0	não	
-assimed	Abaulamento discal assimétrico foraminal direito	fragmento		0	sim	
-assimedx	Abaulamento discal com impressão radicular direita	fragmento		0	sim	
-assimedxr	Abaulamento discal com impressão radicular e osteófito (direita)	fragmento		0	sim	
-assimeh	Hérnia discal extrusa migrada caudalmente (direita)	fragmento		1	sim	
-assimep	Abaulamento discal posterior mediano	fragmento		0	não	
-assimet	Abaulamento discal simétrico bilateral	fragmento		0	não	
-assimex	Abaulamento discal com impressão radicular esquerda	fragmento		0	sim	
-assimexr	Abaulamento discal com impressão radicular e osteófito (esquerda)	fragmento		0	sim	
-cdo1	Complexo disco-osteofitário cervical	fragmento		0	não	
-cdo1x	Complexo disco-osteofitário com impressão radicular bilateral	fragmento		0	não	

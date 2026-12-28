@@ -1,7 +1,28 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-mrecistparcial	Resposta oncológica: CHC, resposta parcial (mRECIST) — redução ≥ 30% da soma dos diâmetros viáveis	achado		1	não	
-mrecistestavel	Resposta oncológica: CHC, doença estável (mRECIST)	achado		1	não	
-mrecistprogressao	Resposta oncológica: CHC, progressão (mRECIST) — aumento ≥ 20% da soma dos diâmetros viáveis	achado		1	não	
-choiparcial	Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação	achado		2	não	
-choiprogressao	Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação	achado		1	não	
+recistestavel	Resposta oncológica: doença estável (RECIST 1.1)	achado	recistestavelc	1	não	
+recistestavelc	Resposta oncológica: doença estável (RECIST 1.1) (conclusão)	conclusão	recistestavel	0	não	
+recistprogressao	Resposta oncológica: progressão (RECIST 1.1) — aumento ≥ 20% e ≥ 0,5 cm em relação à menor soma	achado	recistprogressaoc	2	não	
+recistprogressaoc	Resposta oncológica: progressão (RECIST 1.1) — aumento ≥ 20% e ≥ 0,5 cm em relação à menor soma (conclusão)	conclusão	recistprogressao	0	não	
+recistnaoalvo	Resposta oncológica: progressão inequívoca de lesões não-alvo (RECIST 1.1)	achado	recistnaoalvoc	1	não	
+recistnaoalvoc	Resposta oncológica: progressão inequívoca de lesões não-alvo (RECIST 1.1) (conclusão)	conclusão	recistnaoalvo	0	não	
+recistnova	Resposta oncológica: lesão nova inequívoca (RECIST 1.1)	achado	recistnovac	2	não	
+recistnovac	Resposta oncológica: lesão nova inequívoca (RECIST 1.1) (conclusão)	conclusão	recistnova	1	não	
+recistindeterminada	Resposta oncológica: imagem nova indeterminada	achado	recistindeterminadac	2	não	
+recistindeterminadac	Resposta oncológica: imagem nova indeterminada (conclusão)	conclusão	recistindeterminada	1	não	
+irecistiupd	Resposta oncológica: progressão não confirmada por aumento da soma (iRECIST)	achado	irecistiupdc	2	não	
+irecistiupdc	Resposta oncológica: progressão não confirmada por aumento da soma (iRECIST) (conclusão; também de irecistiupdnova)	conclusão	irecistiupd	0	não	
+irecistiupdnova	Resposta oncológica: progressão não confirmada por lesão nova (iRECIST)	achado		2	não	
+irecisticpd	Resposta oncológica: progressão confirmada (iRECIST)	achado	irecisticpdc	2	não	
+irecisticpdc	Resposta oncológica: progressão confirmada (iRECIST) (conclusão)	conclusão	irecisticpd	0	não	
+mrecistcompleta	Resposta oncológica: CHC, resposta completa (mRECIST)	achado		0	não	
+mrecistparcial	Resposta oncológica: CHC, resposta parcial (mRECIST) — redução ≥ 30% da soma dos diâmetros viáveis	achado	mrecistparcialc	1	não	
+mrecistparcialc	Resposta oncológica: CHC, resposta parcial (mRECIST) — redução ≥ 30% da soma dos diâmetros viáveis (conclusão)	conclusão	mrecistparcial	0	não	
+mrecistestavel	Resposta oncológica: CHC, doença estável (mRECIST)	achado	mrecistestavelc	1	não	
+mrecistestavelc	Resposta oncológica: CHC, doença estável (mRECIST) (conclusão)	conclusão	mrecistestavel	0	não	
+mrecistprogressao	Resposta oncológica: CHC, progressão (mRECIST) — aumento ≥ 20% da soma dos diâmetros viáveis	achado	mrecistprogressaoc	1	não	
+mrecistprogressaoc	Resposta oncológica: CHC, progressão (mRECIST) — aumento ≥ 20% da soma dos diâmetros viáveis (conclusão)	conclusão	mrecistprogressao	0	não	
+choiparcial	Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação	achado	choiparcialc	2	não	
+choiparcialc	Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação (conclusão)	conclusão	choiparcial	0	não	
+choiprogressao	Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação	achado	choiprogressaoc	1	não	
+choiprogressaoc	Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação (conclusão; também de choinodulo)	conclusão	choiprogressao	0	não	
 choinodulo	Resposta oncológica: GIST, progressão por nódulo intratumoral novo (Choi)	achado		2	não	

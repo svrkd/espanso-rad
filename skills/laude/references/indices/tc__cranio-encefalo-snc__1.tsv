@@ -3,62 +3,93 @@ trigger	label	tipo	par	lacunas	alternativas	titulo
 4vnl	Quarto ventrículo normal	achado		0	não	
 acm	artéria cerebral média	fragmento		0	não	
 adv	Anomalia do desenvolvimento venoso — TC, temporal direita	achado		0	não	
-agenesiacorpocaloso	Agenesia do corpo caloso	achado		0	não	
-aguadecoco	Craniostomia frontal com cateter de derivação	achado		0	não	
-ait	Isquemia/AIT no giro pré-central esquerdo	achado		0	não	
+agenesiacorpocaloso	Agenesia do corpo caloso	achado	agenesiacorpocalosoc	0	não	
+agenesiacorpocalosoc	Agenesia do corpo caloso (conclusão)	conclusão	agenesiacorpocaloso	0	não	
+aguadecoco	Craniostomia frontal com cateter de derivação	achado	aguadecococ	0	não	
+aguadecococ	Craniostomia frontal com cateter de derivação (conclusão)	conclusão	aguadecoco	0	não	
+ait	Isquemia/AIT no giro pré-central esquerdo	achado	aitc	0	não	
+aitc	Isquemia/AIT no giro pré-central esquerdo (conclusão)	conclusão	ait	0	não	
 alarga	Alargamento ventricular ipsilateral	achado		0	não	
-aneurismaroto	Hemorragia subaracnoide extensa (Fisher IV)	achado		0	não	
+aneurismaroto	Hemorragia subaracnoide extensa (Fisher IV)	achado	aneurismarotoc	0	não	
+aneurismarotoc	Hemorragia subaracnoide extensa (Fisher IV) (conclusão)	conclusão	aneurismaroto	0	não	
 angiomav	Angioma venoso (variante anatômica)	achado		0	não	
-avcd	Isquemia/lesão giro pré-central direito	achado		0	não	
-avcduvidoso	AVC isquêmico agudo duvidoso (ACI/ACM esquerda)	achado		0	sim	
-avch	AVC hemorrágico nucleocapsular/talâmico esquerdo	achado		2	não	
-avcis	AVC isquêmico agudo (território da ACP esquerda)	achado		0	não	
-avcpost	AVC isquêmico agudo (território da ACP direita)	achado		0	não	
-avctrans	AVC isquêmico com transformação hemorrágica — frontoparietal direito, com efeito de massa	achado		1	não	
-avctrans2	Progressão de AVC isquêmico (possível transformação hemorrágica)	achado		0	não	
+avcd	Isquemia/lesão giro pré-central direito	achado	avcdc	0	não	
+avcdc	Isquemia/lesão giro pré-central direito (conclusão)	conclusão	avcd	0	não	
+avcduvidoso	AVC isquêmico agudo duvidoso (ACI/ACM esquerda)	achado	avcduvidosoc	0	sim	
+avcduvidosoc	AVC isquêmico agudo duvidoso (ACI/ACM esquerda) (conclusão)	conclusão	avcduvidoso	0	sim	
+avch	AVC hemorrágico nucleocapsular/talâmico esquerdo	achado	avchc	2	não	
+avchc	AVC hemorrágico nucleocapsular/talâmico esquerdo (conclusão)	conclusão	avch	0	não	
+avcis	AVC isquêmico agudo (território da ACP esquerda)	achado	avcisc	0	não	
+avcisc	AVC isquêmico agudo (território da ACP esquerda) (conclusão)	conclusão	avcis	0	não	
+avcpost	AVC isquêmico agudo (território da ACP direita)	achado	avcpostc	0	não	
+avcpostc	AVC isquêmico agudo (território da ACP direita) (conclusão)	conclusão	avcpost	0	não	
+avctrans	AVC isquêmico com transformação hemorrágica — frontoparietal direito, com efeito de massa	achado	avctransc	1	não	
+avctransc	AVC isquêmico com transformação hemorrágica — frontoparietal direito, com efeito de massa (conclusão)	conclusão	avctrans	0	não	
+avctrans2	Progressão de AVC isquêmico (possível transformação hemorrágica)	achado	avctrans2c	0	não	
+avctrans2c	Progressão de AVC isquêmico (possível transformação hemorrágica) (conclusão)	conclusão	avctrans2	0	não	
 balboa	Hematoma frontal/periorbitário esquerdo	achado		0	não	
 calo	Imagens hipodensas na calota craniana	achado		0	não	
 calo1	Imagem hipodensa na calota craniana	achado		1	não	
-cdv	Cateter de derivação ventricular	achado		0	não	
+cdv	Cateter de derivação ventricular	achado	cdvc	0	não	
+cdvc	Cateter de derivação ventricular (conclusão)	conclusão	cdv	0	não	
 cerebd	hemisfério cerebelar direito	fragmento		0	não	
 cerebe	hemisfério cerebelar esquerdo	fragmento		0	não	
 cerebee	hemisfério cerebelar esquerdo	fragmento		0	não	
-cistoaracnoide	Cisto aracnoide na fossa média esquerda	achado		1	não	
-cistoaracnoide2	Cisto aracnoide retrocerebelar	achado		1	não	
+cistoaracnoide	Cisto aracnoide na fossa média esquerda	achado	cistoaracnoidec	1	não	
+cistoaracnoidec	Cisto aracnoide na fossa média esquerda (conclusão)	conclusão	cistoaracnoide	0	não	
+cistoaracnoide2	Cisto aracnoide retrocerebelar	achado	cistoaracnoide2c	1	não	
+cistoaracnoide2c	Cisto aracnoide retrocerebelar (conclusão)	conclusão	cistoaracnoide2	0	não	
 cistoaracnoider	Cisto aracnoide retrocerebelar	achado		1	não	
-cistocoloide	Cisto coloide do III ventrículo	achado		1	não	
-cistoporencefalico	Cisto porencefálico	achado		0	não	
+cistocoloide	Cisto coloide do III ventrículo	achado	cistocoloidec	1	não	
+cistocoloidec	Cisto coloide do III ventrículo (conclusão)	conclusão	cistocoloide	0	não	
+cistoporencefalico	Cisto porencefálico	achado	cistoporencefalicoc	0	não	
+cistoporencefalicoc	Cisto porencefálico (conclusão)	conclusão	cistoporencefalico	0	não	
 cistosdeplexo	Cistos de plexo coroide (xantogranulomas)	achado		0	não	
-citomegalovirosecerebral	Sequelas de citomegalovirose congênita	achado		0	não	
-conflitonv	Conflito neurovascular (AICA/nervo acústico-facial)	achado		0	não	
-craniost	Craniostomia parietal direita com cateter de derivação	achado		0	não	
-craniosto	Craniostomia direita com cateter de derivação	achado		0	não	
-degeax	Degeneração axonal do pedúnculo cerebral	achado		0	não	
-doencadefahr	Doença de Fahr (calcificações dos núcleos da base)	achado		0	sim	
-edemacerebral	Edema cerebral difuso — com apagamento de cisternas	achado		0	sim	
-edemacerebral1	Edema cerebral perilesional	achado		0	sim	
-encefalopatiahipoxico	Encefalopatia hipóxico-isquêmica	achado		0	não	
-glio	Microangiopatia/gliose	achado		0	não	
+citomegalovirosecerebral	Sequelas de citomegalovirose congênita	achado	citomegalovirosecerebralc	0	não	
+citomegalovirosecerebralc	Sequelas de citomegalovirose congênita (conclusão)	conclusão	citomegalovirosecerebral	0	não	
+conflitonv	Conflito neurovascular (AICA/nervo acústico-facial)	achado	conflitonvc	0	não	
+conflitonvc	Conflito neurovascular (AICA/nervo acústico-facial) (conclusão)	conclusão	conflitonv	0	não	
+craniost	Craniostomia parietal direita com cateter de derivação	achado	craniostc	0	não	
+craniostc	Craniostomia parietal direita com cateter de derivação (conclusão)	conclusão	craniost	0	não	
+craniosto	Craniostomia direita com cateter de derivação	achado	craniostoc	0	não	
+craniostoc	Craniostomia direita com cateter de derivação (conclusão)	conclusão	craniosto	0	não	
+degeax	Degeneração axonal do pedúnculo cerebral	achado	degeaxc	0	não	
+degeaxc	Degeneração axonal do pedúnculo cerebral (conclusão)	conclusão	degeax	0	não	
+doencadefahr	Doença de Fahr (calcificações dos núcleos da base)	achado	doencadefahrc	0	sim	
+doencadefahrc	Doença de Fahr (calcificações dos núcleos da base) (conclusão)	conclusão	doencadefahr	0	sim	
+edemacerebral	Edema cerebral difuso — com apagamento de cisternas	achado	edemacerebralc	0	sim	
+edemacerebralc	Edema cerebral difuso — com apagamento de cisternas (conclusão)	conclusão	edemacerebral	0	sim	
+edemacerebral1	Edema cerebral perilesional	achado	edemacerebral1c	0	sim	
+edemacerebral1c	Edema cerebral perilesional (conclusão)	conclusão	edemacerebral1	0	sim	
+encefalopatiahipoxico	Encefalopatia hipóxico-isquêmica	achado	encefalopatiahipoxicoc	0	não	
+encefalopatiahipoxicoc	Encefalopatia hipóxico-isquêmica (conclusão)	conclusão	encefalopatiahipoxico	0	não	
+glio	Microangiopatia/gliose	achado	glioc	0	não	
+glioc	Microangiopatia/gliose (conclusão)	conclusão	glio	0	não	
 granu	Granulação aracnoide	achado		0	não	
 granus	Granulações aracnoides — seios transversos, achado incidental	achado		0	não	
 haloedema	Edema perilesional	achado		0	não	
-hemoventriculohipertensivo	Hemorragia intraventricular com hipertensão intracraniana	achado		0	sim	
-hidrocefaliahiper	Hidrocefalia hipertensiva	achado		0	não	
+hemoventriculohipertensivo	Hemorragia intraventricular com hipertensão intracraniana	achado	hemoventriculohipertensivoc	0	sim	
+hemoventriculohipertensivoc	Hemorragia intraventricular com hipertensão intracraniana (conclusão)	conclusão	hemoventriculohipertensivo	0	não	
+hidrocefaliahiper	Hidrocefalia hipertensiva	achado	hidrocefaliahiperc	0	não	
+hidrocefaliahiperc	Hidrocefalia hipertensiva (conclusão)	conclusão	hidrocefaliahiper	0	não	
 hidrohiper	Hidrocefalia com sinais hipertensivos	achado		0	não	
 hipoat	Microangiopatia/gliose	achado		0	não	
 hipoati	Microangiopatia/gliose	achado		0	não	
 hipogli	Microangiopatia/gliose	achado		0	não	
-hpn	Hidrocefalia de pressão normal (suspeita)	achado		1	não	
-hsa1	Hemorragia subaracnoide — sulcos e cisternas	achado		0	não	
+hpn	Hidrocefalia de pressão normal (suspeita)	achado	hpnc	1	não	
+hpnc	Hidrocefalia de pressão normal (suspeita) (conclusão)	conclusão	hpn	0	não	
+hsa1	Hemorragia subaracnoide — sulcos e cisternas	achado	hsa1c	0	não	
+hsa1c	Hemorragia subaracnoide — sulcos e cisternas (conclusão)	conclusão	hsa1	0	não	
 hsd	Hematoma subdural agudo à esquerda	achado		2	não	
 hsd2	Hematoma subdural agudo, sem desvio da linha média	achado		2	sim	
-hsdb	Hematomas subdurais agudos bilaterais	achado		2	não	
+hsdb	Hematomas subdurais agudos bilaterais	achado	hsdbc	2	não	
+hsdbc	Hematomas subdurais agudos bilaterais (conclusão)	conclusão	hsdb	0	não	
 hsdc	Hematoma subdural crônico reagudizado à esquerda	achado		2	não	
 hepidural	Hematoma epidural (extradural) agudo	achado		3	não	
 hepidural1	Hematoma epidural agudo, forma descritiva	achado	hepidural1c	3	não	
-hepidural1c	Hematoma epidural agudo, forma descritiva (conclusão)	conclusão	hepidural1	2	não	
+hepidural1c	Hematoma epidural agudo, forma descritiva (conclusão; também de hepidural)	conclusão	hepidural1	2	não	
 hsubdural1	Hematoma subdural agudo, forma descritiva	achado	hsubdural1c	2	não	
-hsubdural1c	Hematoma subdural agudo, forma descritiva (conclusão)	conclusão	hsubdural1	1	não	
+hsubdural1c	Hematoma subdural agudo, forma descritiva (conclusão; também de hsd2, hsd)	conclusão	hsubdural1	1	não	
 hsubdural2	Hematoma subdural subagudo, forma descritiva	achado	hsubdural2c	2	não	
 hsubdural2c	Hematoma subdural subagudo, forma descritiva (conclusão)	conclusão	hsubdural2	1	não	
 hsubdural3	Hematoma subdural crônico, forma descritiva	achado	hsubdural3c	2	não	
@@ -72,55 +103,6 @@ hparenquima1c	Hematoma intraparenquimatoso agudo, forma descritiva (conclusão)	
 hventricular1	Hemorragia intraventricular, forma descritiva	achado	hventricular1c	1	não	
 hventricular1c	Hemorragia intraventricular, forma descritiva (conclusão)	conclusão	hventricular1	1	não	
 hsubgaleal1	Hematoma subgaleal, forma descritiva	achado	hsubgaleal1c	3	não	
-hsubgaleal1c	Hematoma subgaleal, forma descritiva (conclusão)	conclusão	hsubgaleal1	2	não	
+hsubgaleal1c	Hematoma subgaleal, forma descritiva (conclusão; também de subgalo)	conclusão	hsubgaleal1	2	não	
 hsubarac1	Hemorragia subaracnoide em sulcos, forma descritiva	achado	hsubarac1c	2	não	
 hsubarac1c	Hemorragia subaracnoide em sulcos, forma descritiva (conclusão)	conclusão	hsubarac1	2	não	
-hsubarac2	Hemorragia subaracnoide em cisternas, forma descritiva	achado	hsubarac2c	1	não	
-hsubarac2c	Hemorragia subaracnoide em cisternas, forma descritiva (conclusão)	conclusão	hsubarac2	1	não	
-hsubarac3	Hemorragia subaracnoide difusa, forma descritiva	achado	hsubarac3c	0	não	
-hsubarac3c	Hemorragia subaracnoide difusa, forma descritiva (conclusão)	conclusão	hsubarac3	0	não	
-complnivel	Complemento de hemorragia: nível líquido	achado		0	não	
-compledema	Complemento de hemorragia: edema adjacente	achado		0	não	
-complsulcos	Complemento de hemorragia: apagamento de sulcos	achado		0	não	
-complventriculo	Complemento de hemorragia: compressão ventricular	achado		1	não	
-compldesvio	Complemento de hemorragia: desvio da linha média	achado		2	não	
-complhernia	Complemento de hemorragia: herniação	achado		1	não	
-complinunda	Complemento de hemorragia: extensão ventricular	achado		0	não	
-complhidro	Complemento de hemorragia: hidrocefalia	achado		0	não	
-incopfd	Granuloma calcificado no lobo frontal direito	achado		0	não	
-incopfe	Granuloma calcificado no lobo frontal esquerdo	achado		0	não	
-incopod	Granuloma calcificado no lobo occipital direito	achado		0	não	
-incopoe	Granuloma calcificado no lobo occipital esquerdo	achado		0	não	
-incoppd	Granuloma calcificado no lobo parietal direito	achado		0	não	
-incoppe	Granuloma calcificado no lobo parietal esquerdo	achado		0	não	
-incoptd	Granuloma calcificado no lobo temporal direito	achado		0	não	
-incopte	Granuloma calcificado no lobo temporal esquerdo	achado		0	não	
-labas	Lesões lacunares crônicas (núcleos da base e periventricular)	achado		0	não	
-lalccorno	Lesão lacunar crônica periventricular direita	achado		0	não	
-lat	Lesão axonal traumática/contusões hemorrágicas	achado		0	não	
-lemor	Contusão hemorrágica frontotemporal esquerda	achado		0	não	
-lfs	Lobos frontais	fragmento		0	não	
-lod	Lobo occipital direito	fragmento		0	não	
-loe	Lobo occipital esquerdo	fragmento		0	não	
-macroadenoma1	Macroadenoma hipofisário com compressão do quiasma — parasselar esquerda	achado		1	não	
-maguila	Hematoma de partes moles frontofacial à direita	achado		0	não	
-maguila1	Hematoma frontoperiorbitário à direita	achado		0	não	
-maguilabife	Hematoma frontofacial à direita com ferimento	achado		0	não	
-maguilae	Hematoma de partes moles frontofacial à esquerda	achado		0	não	
-malaglis	Encefalomalácia/gliose (múltiplas)	achado		1	não	
-malaglis1	Encefalomalácia/gliose lobar	achado		0	não	
-masto	Conteúdo em células mastóideas (achado inespecífico)	achado		0	não	
-mcal	Meningioma calcificado frontal	achado		1	não	
-megacis	Megacisterna magna x cisto aracnoide	achado		0	não	
-megacis1	Megacisterna magna x cisto aracnoide x cisto de Blake	achado		0	não	
-meningeomacalcificado	Meningioma calcificado frontal	achado		1	não	
-meningioma1	Meningioma da foice cerebral	achado		1	não	
-mesa1	Degeneração walleriana do pedúnculo cerebral direito	achado		0	não	
-mesa2	Degeneração walleriana do pedúnculo cerebral esquerdo	achado		0	não	
-metacerebral	Metástase cerebral única (lobo frontal direito)	achado		1	não	
-metashemorragicas	Metástases cerebrais hemorrágicas	achado		0	não	
-mgd	Microangiopatia/gliose/desmielinização	achado		0	não	
-microadenoma1	Microadenoma hipofisário — TC, mediano	achado		1	não	
-mielograf	Resíduos de mielografia	achado		0	não	
-mortecerebral2	Edema cerebral difuso hipóxico-isquêmico	achado		0	não	
-mortencefalica1	Edema cerebral difuso com sinais de hipertensão intracraniana	achado		0	sim	

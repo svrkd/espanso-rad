@@ -1,11 +1,76 @@
 # ATENÇÃO: omcc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+empiemaepiduralc	Empiema epidural (complicação de sinusopatia) (conclusão)	conclusão	empiemaepidural	1	não	
+empiemasubdural	Empiema subdural (complicação de sinusopatia)	achado	empiemasubduralc	3	não	
+empiemasubduralc	Empiema subdural (complicação de sinusopatia) (conclusão)	conclusão	empiemasubdural	2	não	
+keros1	Fossa olfatória Keros tipo I (1 a 3 mm)	achado	keros1c	2	não	
+keros1c	Fossa olfatória Keros tipo I (1 a 3 mm) (conclusão)	conclusão	keros1	0	não	
+keros2	Fossa olfatória Keros tipo II (4 a 7 mm)	achado	keros2c	2	não	
+keros2c	Fossa olfatória Keros tipo II (4 a 7 mm) (conclusão)	conclusão	keros2	0	não	
+keros3	Fossa olfatória Keros tipo III (8 a 16 mm)	achado	keros3c	2	não	
+keros3c	Fossa olfatória Keros tipo III (8 a 16 mm) (conclusão)	conclusão	keros3	0	não	
+celulaagger	Célula agger nasi	achado		2	não	
+celulasupraagger	Célula supra-agger (IFAC)	achado		1	não	
+celulasupraaggerf	Célula supra-agger frontal (IFAC)	achado		1	não	
+celulasuprabula	Célula suprabular (IFAC)	achado		1	não	
+celulasuprabulaf	Célula suprabular frontal (IFAC)	achado		1	não	
+celulasupraorbitaria	Célula etmoidal supraorbitária (IFAC)	achado		1	não	
+celulaseptal	Célula septal frontal (IFAC)	achado		1	não	
+celulahaller	Célula de Haller (etmoidal infraorbitária)	achado		2	não	
+celulaonodi	Célula de Onodi (esfenoetmoidal)	achado		2	não	
+arteriaetmoidal1	Artéria etmoidal anterior junto à base do crânio	achado		1	não	
+arteriaetmoidal2	Artéria etmoidal anterior em mesentério (abaixo da base do crânio)	achado	arteriaetmoidal2c	2	não	
+arteriaetmoidal2c	Artéria etmoidal anterior em mesentério (abaixo da base do crânio) (conclusão)	conclusão	arteriaetmoidal2	1	não	
+nervooptico1	Nervo óptico DeLano tipo 1	achado		1	não	
+nervooptico2	Nervo óptico DeLano tipo 2	achado		1	não	
+nervooptico3	Nervo óptico DeLano tipo 3	achado		1	não	
+nervooptico4	Nervo óptico DeLano tipo 4	achado		1	não	
+opticodeiscente	Deiscência do canal óptico	achado		2	não	
+clinoidepneumatizada	Processo clinoide anterior pneumatizado	achado		1	não	
+carotidaprotrusa	Protrusão da carótida interna no seio esfenoidal	achado		1	não	
+carotidadeiscente	Deiscência do canal carotídeo no seio esfenoidal	achado		1	não	
+septocarotida	Septo esfenoidal inserido no canal carotídeo	achado		1	não	
+esfeno1	Pneumatização esfenoidal conchal	achado		0	não	
+esfeno2	Pneumatização esfenoidal pré-selar	achado		0	não	
+esfeno3	Pneumatização esfenoidal selar	achado		0	não	
+esfeno4	Pneumatização esfenoidal pós-selar	achado		0	não	
+uncinado1	Processo uncinado inserido na lâmina papirácea	achado		1	não	
+uncinado2	Processo uncinado inserido na base do crânio	achado		1	não	
+uncinado3	Processo uncinado inserido na concha nasal média	achado		1	não	
+papiradeiscencia	Deiscência da lâmina papirácea	achado		2	não	
+cristagalli	Crista etmoidal (crista galli) pneumatizada	achado		0	não	
+bulagigante	Bula etmoidal volumosa	achado		1	não	
+maxilarhipo	Hipoplasia do seio maxilar	achado		1	não	
+frontalaplasia	Seio frontal não pneumatizado	achado		1	não	
+conchabolhosa1	Concha bolhosa lamelar (Bolger)	achado		2	não	
+conchabolhosa2	Concha bolhosa bulbar (Bolger)	achado		2	não	
+conchabolhosa3	Concha bolhosa extensa (Bolger)	achado		2	não	
+uncinadobolha	Processo uncinado pneumatizado	achado		2	não	
+maxilarseptado	Seio maxilar septado	achado		2	não	
+infraorbitario1	Canal infraorbitário no teto do seio maxilar (Ference tipo 1)	achado		1	não	
+infraorbitario2	Canal infraorbitário parcialmente protruso (Ference tipo 2)	achado		1	não	
+infraorbitario3	Canal infraorbitário suspenso na luz do seio maxilar (Ference tipo 3)	achado		2	não	
+vidiano1	Canal vidiano contido no corpo do esfenoide	achado		1	não	
+vidiano2	Canal vidiano parcialmente protruso no seio esfenoidal	achado		1	não	
+vidiano3	Canal vidiano totalmente protruso no seio esfenoidal (haste óssea)	achado		1	não	
+rotundoprotruso	Forame redondo protruso no seio esfenoidal	achado		2	não	
+esfenolateral	Recesso lateral do seio esfenoidal (asa maior/processo pterigoide)	achado		2	não	
+gera1	Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°)	achado	gera1c	2	não	
+gera1c	Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°) (conclusão)	conclusão	gera1	1	não	
+gera2	Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)	achado	gera2c	2	não	
+gera2c	Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°) (conclusão)	conclusão	gera2	1	não	
+gera3	Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)	achado	gera3c	2	não	
+gera3c	Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°) (conclusão)	conclusão	gera3	1	não	
+pneumosinus	Pneumosinus dilatans	achado		2	não	
 frontalhipo	Seio frontal hipoplásico	achado		1	não	
 raizseio	Raízes dentárias projetando-se no seio maxilar	achado		3	não	
 atresiacoanal	Atresia coanal	achado		2	não	
-desvioseptal1	Desvio do septo nasal leve (abaixo de 9°)	achado		3	não	
-desvioseptal2	Desvio do septo nasal moderado (9° a 15°)	achado		5	não	
-desvioseptal3	Desvio do septo nasal acentuado (acima de 15°)	achado		5	não	
+desvioseptal1	Desvio do septo nasal leve (abaixo de 9°)	achado	desvioseptal1c	3	não	
+desvioseptal1c	Desvio do septo nasal leve (abaixo de 9°) (conclusão)	conclusão	desvioseptal1	1	não	
+desvioseptal2	Desvio do septo nasal moderado (9° a 15°)	achado	desvioseptal2c	5	não	
+desvioseptal2c	Desvio do septo nasal moderado (9° a 15°) (conclusão)	conclusão	desvioseptal2	1	não	
+desvioseptal3	Desvio do septo nasal acentuado (acima de 15°)	achado	desvioseptal3c	5	não	
+desvioseptal3c	Desvio do septo nasal acentuado (acima de 15°) (conclusão)	conclusão	desvioseptal3	1	não	
 posfess1	Pós-FESS — antrostomia maxilar	achado		2	não	
 posfess2	Pós-FESS — etmoidectomia	achado		2	não	
 posfess3	Pós-FESS — sinusotomia frontal	achado		2	não	
@@ -15,14 +80,15 @@ posfess6	Pós-FESS — célula etmoidal residual no recesso frontal	achado		3	n�
 posfess7	Pós-FESS — concha média lateralizada (sinéquia)	achado		1	não	
 posfess8	Pós-FESS — neo-osteogênese	achado		0	não	
 posfess9	Pós-FESS — falha óssea na base do crânio	achado		2	não	
-posfessc	Conclusão — alterações pós-cirurgia endoscópica nasossinusal	achado		0	não	
+posfessc	Alterações pós-cirurgia endoscópica nasossinusal (conclusão de posfess1 a posfess4)	achado		0	não	
 caldwellluc	Pós-operatório nasossinusal: Caldwell-Luc	achado		2	não	
 maxilectomiamedial	Pós-operatório nasossinusal: maxilectomia medial	achado		2	não	
 draf2b	Pós-operatório nasossinusal: sinusotomia frontal Draf IIb	achado		2	não	
 draf3	Pós-operatório nasossinusal: sinusotomia frontal Draf III (Lothrop modificada)	achado		1	não	
 ostioseparado	Pós-operatório nasossinusal: antrostomia sem continuidade com o óstio natural	achado		1	não	
 septoplastia1	Pós-operatório nasossinusal: septoplastia	achado		1	não	
-perfuracaoseptal	Pós-operatório nasossinusal: perfuração septal	achado		2	não	
+perfuracaoseptal	Pós-operatório nasossinusal: perfuração septal	achado	perfuracaoseptalc	2	não	
+perfuracaoseptalc	Pós-operatório nasossinusal: perfuração septal (conclusão)	conclusão	perfuracaoseptal	1	não	
 turbinectomia1	Pós-operatório nasossinusal: turbinectomia	achado		3	não	
 dacriocisto	Pós-operatório nasossinusal: dacriocistorrinostomia	achado		1	não	
 postransesfenoidal	Pós-operatório nasossinusal: acesso transesfenoidal	achado		2	não	
@@ -33,9 +99,11 @@ desmu	Discreto espessamento mucoso dos seios	fragmento		0	não
 eagle1	Síndrome de Eagle	achado		0	não	
 eagle2	Síndrome de Eagle	achado		0	não	
 espa	Espessamento das paredes ósseas	fragmento		0	não	
-frafrunapa	Fratura dos ossos próprios do nariz (suspeita)	achado		0	não	
+frafrunapa	Fratura dos ossos próprios do nariz (suspeita)	achado	frafrunapac	0	não	
+frafrunapac	Fratura dos ossos próprios do nariz (suspeita) (conclusão)	conclusão	frafrunapa	0	não	
 franapaindet	Fratura nasal de cronicidade indeterminada	achado		0	não	
-franariz1	Fratura dos ossos próprios do nariz	achado		0	não	
+franariz1	Fratura dos ossos próprios do nariz	achado	franariz1c	0	não	
+franariz1c	Fratura dos ossos próprios do nariz (conclusão)	conclusão	franariz1	0	não	
 infundi	Obliteração do infundíbulo	fragmento		0	não	
 lamelare	Conchas nasais médias lamelares (pneumatizadas)	achado		0	não	
 macampafungo	Sinusite fúngica (frontoetmoidal esquerda)	achado		0	não	
@@ -45,76 +113,11 @@ mata1	Mastoidopatia à direita	achado		0	não
 mata2	Mastoidopatia à esquerda	achado		0	não	
 mata3	Mastoidopatia bilateral	achado		0	não	
 olhobranco	Calcificações intraoculares à direita	achado		0	não	
-olhopatologia	Alterações oculares diversas (óleo de silicone, phthisis bulbi)	achado		0	não	
+olhopatologia	Alterações oculares diversas (óleo de silicone, phthisis bulbi)	achado	olhopatologiac	0	não	
+olhopatologiac	Alterações oculares diversas (óleo de silicone, phthisis bulbi) (conclusão)	conclusão	olhopatologia	0	não	
 omc	Otomastoidopatia crônica	fragmento		0	não	
 omcc	Mastoidopatia crônica	fragmento		0	não	
 omcc1	Mastoidopatia crônica à direita	achado		0	não	
 omcc2	Mastoidopatia crônica à esquerda	achado		0	não	
 omcc3	Mastoidopatia crônica bilateral	achado		0	não	
 omccb	Mastoidopatia crônica bilateral	achado		0	não	
-omccd	Mastoidopatia crônica à direita	achado		0	não	
-omcce	Mastoidopatia crônica à esquerda	achado		0	não	
-osteomacutis1	Osteoma cutâneo miliar benigno	achado		0	não	
-paradoxs	Curvatura paradoxal de conchas nasais médias	achado		0	não	
-pcnb	Pneumatização de conchas nasais médias	achado		0	não	
-pedrisco	Corpo estranho hiperdenso subcutâneo frontal	achado		0	não	
-pedriscos	Corpos estranhos hiperdensos subcutâneos frontais	achado		0	não	
-pedriscos1	Corpos estranhos hiperdensos subcutâneos na hemiface	achado		0	não	
-pitbul	Phthisis bulbi (globo ocular)	achado		0	não	
-sanguenozoio	Hemorragia intraocular	achado		0	não	
-tc14	obliterando os óstios de drenagem (fragmento)	fragmento		0	não	
-tcbombom	Irregularidade cortical nasal — fratura?	achado		0	não	
-tcdrusas	Drusas dos discos ópticos	achado		0	não	
-tclichia	Aumento do diâmetro dos globos oculares	achado		0	não	
-tcmarcela	Pneumatização de conchas nasais médias	achado		0	não	
-tcmiiase	Lesão ulcerada frontal — miíase?	achado		0	não	
-cet	Células etmoidais	fragmento		0	não	
-cistpolis	Cisto de retenção ou pólipo	achado		0	não	
-esm	Espessamento mucoso	fragmento		0	não	
-olhoatrofico	Phthisis bulbi — TC, com calcificações	achado		0	não	
-tt105	Bócio nodular heterogêneo	achado		1	não	
-tt87	Achado incidental — nódulo tireoidiano	achado		1	não	
-linfocervicaltc	TC de pescoço: linfonodo cervical suspeito — menor eixo ≥ 1,0 cm (≥ 1,1 cm no nível II), necrose (van den Brekel 1990)	achado		4	não	
-niradsprimario1	TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR)	achado		0	não	
-niradsprimario2a	TC de pescoço pós-tratamento: NI-RADS 2a sítio primário (ACR) — superficial, inspeção direta	achado		1	não	
-niradsprimario2b	TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET	achado		1	não	
-niradsprimario3	TC de pescoço pós-tratamento: NI-RADS 3 sítio primário (ACR) — biópsia	achado		3	não	
-niradsprimario4	TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR)	achado		3	não	
-niradscervical1	TC de pescoço pós-tratamento: NI-RADS 1 cervical (ACR)	achado		0	não	
-niradscervical2	TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET	achado		3	não	
-niradscervical3	TC de pescoço pós-tratamento: NI-RADS 3 cervical (ACR) — biópsia se pertinente	achado		4	não	
-niradscervical4	TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR)	achado		4	não	
-colesteatoma1	TC de ossos temporais: colesteatoma da pars flaccida	achado		2	não	
-otosclerose1	TC de ossos temporais: otosclerose fenestral	achado		1	não	
-otosclerose2	TC de ossos temporais: otosclerose retrofenestral (coclear)	achado		1	não	
-aquedutovestibular	TC de ossos temporais: aqueduto vestibular alargado — critérios de Cincinnati (Vijayasekaran, AJNR 2007): ponto médio ≥ 0,1 cm ou opérculo ≥ 0,2 cm	achado		3	não	
-deiscenciacanal	TC de ossos temporais: deiscência do canal semicircular superior	achado		2	não	
-mastoidecoalescente	TC de ossos temporais: otomastoidite coalescente	achado		1	não	
-abscessosubperiosteo	TC de ossos temporais: abscesso subperiosteal retroauricular	achado		3	não	
-apicitepetrosa	TC de ossos temporais: apicite petrosa	achado		1	não	
-trombosesigmoide	TC de ossos temporais: trombose do seio sigmoide (otogênica)	achado		2	não	
-labirintiteossificante	TC de ossos temporais: labirintite ossificante	achado		2	não	
-otitenecrotizante	TC de ossos temporais: otite externa necrotizante	achado		2	não	
-colesteatoma2	TC de ossos temporais: colesteatoma da pars tensa	achado		2	não	
-colesteatomamural	TC de ossos temporais: colesteatoma mural (automastoidectomia)	achado		1	não	
-erosaoossicular	TC de ossos temporais: erosão ossicular	achado		2	não	
-timpanosclerose1	TC de ossos temporais: timpanosclerose	achado		3	não	
-timpanoretraido	TC de ossos temporais: membrana timpânica retraída	achado		2	não	
-fistulalabirinto	TC de ossos temporais: fístula labiríntica (canal semicircular lateral)	achado		1	não	
-facialdeiscente	TC de ossos temporais: deiscência do canal do nervo facial (segmento timpânico)	achado		2	não	
-tegmefalha	TC de ossos temporais: falha óssea no tegme (meningocele/meningoencefalocele?)	achado		4	não	
-glomustimpanico	TC de ossos temporais: paraganglioma timpânico	achado		2	não	
-exostoseconduto	TC de ossos temporais: exostoses do conduto auditivo externo	achado		2	não	
-osteomaconduto	TC de ossos temporais: osteoma do conduto auditivo externo	achado		2	não	
-colesteatomaconduto	TC de ossos temporais: colesteatoma do conduto auditivo externo	achado		2	não	
-apiceliquido	TC de ossos temporais: líquido retido no ápice petroso	achado		1	não	
-apiceassimetrico	TC de ossos temporais: pneumatização assimétrica dos ápices petrosos	achado		1	não	
-granulomacolesterol	TC de ossos temporais: granuloma de colesterol do ápice petroso	achado		2	não	
-bulboalto	TC de ossos temporais: bulbo jugular alto	achado		2	não	
-bulbodeiscente	TC de ossos temporais: bulbo jugular deiscente	achado		1	não	
-bulbodiverticulo	TC de ossos temporais: divertículo do bulbo jugular	achado		1	não	
-sigmoidedeiscente	TC de ossos temporais: deiscência do sulco do seio sigmoide	achado		1	não	
-sigmoideanterior	TC de ossos temporais: seio sigmoide anteriorizado	achado		1	não	
-tegmebaixo	TC de ossos temporais: tegme mastóideo baixo	achado		1	não	
-carotidaaberrante	TC de ossos temporais: artéria carótida interna aberrante	achado		1	não	
-estapedicapersistente	TC de ossos temporais: artéria estapédica persistente	achado		1	não	
