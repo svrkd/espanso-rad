@@ -1,7 +1,10 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-abscessofaringe	Abscessos cervicais e retrofaríngeos	achado		0	não	
-abscessoodontogenico	Abscesso odontogênico mandibular	achado		0	sim	
-abscessoretrofaringeo	Abscesso retrofaríngeo	achado		2	não	
+abscessofaringe	Abscessos cervicais e retrofaríngeos	achado	abscessofaringec	0	não	
+abscessofaringec	Abscessos cervicais e retrofaríngeos (conclusão)	conclusão	abscessofaringe	0	não	
+abscessoodontogenico	Abscesso odontogênico mandibular	achado	abscessoodontogenicoc	0	sim	
+abscessoodontogenicoc	Abscesso odontogênico mandibular (conclusão)	conclusão	abscessoodontogenico	0	sim	
+abscessoretrofaringeo	Abscesso retrofaríngeo	achado	abscessoretrofaringeoc	2	não	
+abscessoretrofaringeoc	Abscesso retrofaríngeo (conclusão)	conclusão	abscessoretrofaringeo	0	não	
 adenoi	Hipertrofia adenoideana — partes moles da rinofaringe	achado		0	não	
 adiatm	Alterações degenerativas das ATMs	achado		0	não	
 adiatm1	Alteração degenerativa da ATM	achado		0	não	
@@ -10,40 +13,51 @@ atmartroseleve	Discreta artrose da ATM direita	achado		0	não
 atmaplanamento	Aplanamento do côndilo mandibular com esclerose subcortical — ATM	achado		1	não	
 atmosteofito	Osteófito marginal no côndilo mandibular — ATM	achado		2	não	
 atmerosao	Erosão cortical do côndilo mandibular — ATM	achado		1	não	
-atmcisto	Cisto subcortical no côndilo mandibular — ATM	achado		2	não	
-atmartrose	Osteoartrose da ATM — unilateral	achado		1	não	
+atmcisto	Cisto subcortical no côndilo mandibular — ATM	achado	atmcistoc	2	não	
+atmcistoc	Cisto subcortical no côndilo mandibular — ATM (conclusão)	conclusão	atmcisto	1	não	
+atmartrose	Osteoartrose da ATM — unilateral	achado	atmartrosec	1	não	
+atmartrosec	Osteoartrose da ATM — unilateral (conclusão)	conclusão	atmartrose	1	não	
 atmerosiva	Erosões bilaterais das ATMs — artropatia inflamatória	achado		0	não	
 atmreabsorcao	Reabsorção condilar bilateral — ATM	achado		0	não	
 atmhipoexcursao	Hipoexcursão do côndilo mandibular — TC de ATM	achado		1	não	
 atmhiperexcursao	Hiperexcursão do côndilo mandibular — TC de ATM	achado		1	não	
-atmluxacao	Luxação anterior da ATM	achado		1	não	
+atmluxacao	Luxação anterior da ATM	achado	atmluxacaoc	1	não	
+atmluxacaoc	Luxação anterior da ATM (conclusão)	conclusão	atmluxacao	1	não	
 atmanquilosefibrosa	Anquilose fibrosa da ATM	achado		1	não	
-atmanquiloseossea	Anquilose óssea da ATM	achado		3	não	
+atmanquiloseossea	Anquilose óssea da ATM	achado	atmanquiloseosseac	3	não	
+atmanquiloseosseac	Anquilose óssea da ATM (conclusão)	conclusão	atmanquiloseossea	1	não	
 atmfxcabeca	Fratura da cabeça do côndilo mandibular (intracapsular)	achado		2	não	
 atmfxcolo	Fratura do colo do côndilo mandibular	achado		2	não	
 atmfxbase	Fratura da base do processo condilar da mandíbula	achado		2	não	
 atmfxluxacao	Fratura-luxação do processo condilar da mandíbula	achado		1	não	
 atmhiperplasia	Hiperplasia condilar — ATM	achado		1	não	
-atmosteocondroma	Osteocondroma do côndilo mandibular	achado		1	não	
+atmosteocondroma	Osteocondroma do côndilo mandibular	achado	atmosteocondromac	1	não	
+atmosteocondromac	Osteocondroma do côndilo mandibular (conclusão)	conclusão	atmosteocondroma	1	não	
 atmhipoplasia	Hipoplasia condilar — ATM	achado		1	não	
-atmbifido	Côndilo mandibular bífido	achado		1	não	
+atmbifido	Côndilo mandibular bífido	achado	atmbifidoc	1	não	
+atmbifidoc	Côndilo mandibular bífido (conclusão)	conclusão	atmbifido	1	não	
 atmcondromatose	Condromatose sinovial da ATM	achado		1	não	
-atmcorpolivre	Corpo livre calcificado na ATM	achado		2	não	
+atmcorpolivre	Corpo livre calcificado na ATM	achado	atmcorpolivrec	2	não	
+atmcorpolivrec	Corpo livre calcificado na ATM (conclusão)	conclusão	atmcorpolivre	1	não	
 atmpneumatizada	Eminência articular pneumatizada — ATM	achado		1	não	
 bola1	Cisto de retenção/pólipo no seio maxilar direito	achado		0	não	
 bola2	Cisto de retenção/pólipo no seio maxilar esquerdo	achado		0	não	
 bola3	Cistos de retenção/pólipos nos seios maxilares	achado		0	não	
 bola4	Cistos de retenção/pólipos no seio maxilar direito	achado		0	não	
 bola5	Cistos de retenção/pólipos no seio maxilar esquerdo	achado		0	não	
-caraquebrada	Fraturas faciais múltiplas (trauma)	achado		0	não	
-celuliteperiorbitaria	Celulite periorbitária pré-septal direita	achado		0	não	
+caraquebrada	Fraturas faciais múltiplas (trauma)	achado	caraquebradac	0	não	
+caraquebradac	Fraturas faciais múltiplas (trauma) (conclusão)	conclusão	caraquebrada	0	não	
+celuliteperiorbitaria	Celulite periorbitária pré-septal direita	achado	celuliteperiorbitariac	0	não	
+celuliteperiorbitariac	Celulite periorbitária pré-septal direita (conclusão)	conclusão	celuliteperiorbitaria	0	não	
 cistir	Cistos tireoidianos bilaterais (coloides)	achado		0	não	
 cistir1	Cisto tireoidiano (coloide)	achado		0	não	
-cistoodontogenico	Cisto odontogênico do seio maxilar	achado		1	não	
+cistoodontogenico	Cisto odontogênico do seio maxilar	achado	cistoodontogenicoc	1	não	
+cistoodontogenicoc	Cisto odontogênico do seio maxilar (conclusão)	conclusão	cistoodontogenico	0	não	
 dadosacinariz	Desvio de septo nasal (template genérico)	fragmento		0	não	
 ddsn1	Discreto desvio de septo nasal à direita	achado		0	não	
 ddsn2	Discreto desvio de septo nasal à esquerda	achado		0	não	
-deiscencia	Deiscência anastomótica cervical/fístula	achado		0	não	
+deiscencia	Deiscência anastomótica cervical/fístula	achado	deiscenciac	0	não	
+deiscenciac	Deiscência anastomótica cervical/fístula (conclusão)	conclusão	deiscencia	0	não	
 denteinc	Dente incluso na maxila	achado		0	não	
 dsn1	Desvio de septo nasal à direita	achado		0	não	
 dsn2	Desvio de septo nasal à esquerda	achado		0	não	
@@ -58,7 +72,8 @@ fov2	Fóveas etmoidais assimétricas (mais baixa à esquerda)	achado		0	não
 fov3	Fóveas etmoidais simétricas	achado		0	não	
 fova1	Fóveas etmoidais assimétricas (mais baixa à direita)	achado		0	não	
 fova2	Fóveas etmoidais assimétricas (mais baixa à esquerda)	achado		0	não	
-franariz	Fratura nasal com hemossinus	achado		0	não	
+franariz	Fratura nasal com hemossinus	achado	franarizc	0	não	
+franarizc	Fratura nasal com hemossinus (conclusão)	conclusão	franariz	0	não	
 hcni	Hipertrofia dos cornetos nasais inferiores	achado		0	não	
 laringo	Nota — recomendação de laringoscopia	achado		0	não	
 macampa	Material de partes moles em seios paranasais	achado		0	não	
@@ -82,7 +97,8 @@ notaorb	Nota — avaliação orbitária limitada	achado		0	não
 omax	Óstio maxilar acessório à direita	achado		0	não	
 omaxb	Óstio maxilar acessório bilateral	achado		0	não	
 omaxe	Óstio maxilar acessório à esquerda	achado		0	não	
-papira	Fratura de lâmina papirácea?	achado		0	não	
+papira	Fratura de lâmina papirácea?	achado	papirac	0	não	
+papirac	Fratura de lâmina papirácea? (conclusão)	conclusão	papira	0	não	
 paradox	Curvatura paradoxal de concha nasal média direita	achado		0	não	
 paradoxe	Curvatura paradoxal de concha nasal média esquerda	achado		0	não	
 paranas	Seios paranasais (todos)	fragmento		0	não	
@@ -91,48 +107,16 @@ pcn2	Pneumatização de concha nasal média esquerda	achado		0	não
 pcnhiper	Concha bolhosa com desvio septal contralateral — direita, com esporão	achado		0	não	
 peqles	Baixa sensibilidade para pequenas lesões cervicais	achado		0	não	
 pneumocorno	Concha bolhosa e hipertrofia de corneto inferior	achado		0	não	
-polipoduv	Polipose nasossinusal unilateral direita	achado		0	sim	
+polipoduv	Polipose nasossinusal unilateral direita	achado	polipoduvc	0	sim	
+polipoduvc	Polipose nasossinusal unilateral direita (conclusão)	conclusão	polipoduv	0	não	
 poliposedifusa	Polipose nasossinusal difusa (pansinusal)	achado		0	não	
-poliposenasal	Polipose nasossinusal com reabsorção óssea	achado		0	sim	
-polipudo	Formação tecidual em seios paranasais (polipose?)	achado		0	não	
-polipudo1	Formação tecidual pansinusal com reabsorção óssea (polipose?)	achado		0	não	
-polipudo2	Formação tecidual pansinusal com extensão à coana (polipose?)	achado		0	não	
+poliposenasal	Polipose nasossinusal com reabsorção óssea	achado	poliposenasalc	0	sim	
+poliposenasalc	Polipose nasossinusal com reabsorção óssea (conclusão)	conclusão	poliposenasal	0	não	
+polipudo	Formação tecidual em seios paranasais (polipose?)	achado	polipudoc	0	não	
+polipudoc	Formação tecidual em seios paranasais (polipose?) (conclusão)	conclusão	polipudo	0	não	
+polipudo1	Formação tecidual pansinusal com reabsorção óssea (polipose?)	achado	polipudo1c	0	não	
+polipudo1c	Formação tecidual pansinusal com reabsorção óssea (polipose?) (conclusão)	conclusão	polipudo1	0	não	
+polipudo2	Formação tecidual pansinusal com extensão à coana (polipose?)	achado	polipudo2c	0	não	
+polipudo2c	Formação tecidual pansinusal com extensão à coana (polipose?) (conclusão)	conclusão	polipudo2	0	não	
 popo	Cisto de retenção/pólipo em seios maxilares	achado		0	não	
-quebrazoio	Fratura de blowout orbitário (assoalho/paredes)	achado		0	não	
-seio10	seios maxilares, esfenoidais, etmoidais e frontais	fragmento		0	não	
-semdes	Septo nasal sem desvios	achado		0	não	
-sfd	seio frontal direito	fragmento		0	não	
-sfe	seio frontal esquerdo	fragmento		0	não	
-sicro	Sinusopatia crônica maxilar bilateral	achado		0	não	
-sicrod	Sinusopatia crônica maxilar direita	achado		0	não	
-sicrodf	Sinusopatia crônica maxilar direita fúngica	achado		0	não	
-sicroe	Sinusopatia crônica maxilar esquerda	achado		0	não	
-sicroef	Sinusopatia crônica maxilar esquerda fúngica	achado		0	não	
-sicroesf	Sinusopatia crônica do seio esfenoidal direito	achado		0	não	
-sinusitefungica	Sinusite fúngica maxilar esquerda	achado		0	não	
-sn	Sonda nasal	achado		0	não	
-superfaringe	Baixa sensibilidade para lesões mucosas de faringe/laringe	achado		0	não	
-tc13	seios maxilares, frontais, etmoidais e esfenoidais	fragmento		0	não	
-tcadenoide	Hipertrofia adenoideana (rinofaringe)	achado		0	não	
-adenoidegrande	Hipertrofia adenoideana com repercussão nas coanas	achado		2	não	
-adenoideadulto	Espessamento simétrico da rinofaringe no adulto (diferenciais)	achado		0	não	
-rosenmuller	Espessamento assimétrico da rinofaringe com obliteração da fosseta de Rosenmüller	achado		1	não	
-tcbalboa	Fratura de paredes do seio maxilar direito	achado		0	não	
-tcbocio	Bócio mergulhante (lobo esquerdo)	achado		0	não	
-tccaco	Corpo estranho subcutâneo periorbitário	achado		0	não	
-tccaraquebrada	Fraturas múltiplas de face (trauma complexo)	achado		0	não	
-tcmarina	Aumento de partes moles da rinofaringe	achado		0	não	
-tcosteoma	Osteoma do seio etmoidal esquerdo	achado		1	não	
-tcosteomas	Osteomas etmoidais múltiplos	achado		0	não	
-tire	Tireoide heterogênea	achado		0	não	
-tirh	Tireoide heterogênea	achado		0	não	
-tornwaldt	Cisto de Tornwaldt	achado		0	não	
-wallup	Mastoidectomia tipo Wall Up (achados pós-operatórios)	achado		0	sim	
-cnp	Concha nasal paradoxal (variante anatômica)	achado		1	não	
-dsn	Desvio de septo nasal	fragmento		0	não	
-dsnce	Desvio de septo nasal com esporão	achado		0	não	
-hcn	Hipertrofia de corneto nasal	fragmento		0	não	
-hcns	Hipertrofia dos cornetos nasais	fragmento		0	não	
-hiperdesvio	Hipertrofia de corneto com desvio septal e esporão	achado		1	não	
-pcn	Pneumatização de concha nasal	fragmento		0	não	
-pcncd	Concha bolhosa com desvio septal contralateral	achado		0	não	
+quebrazoio	Fratura de blowout orbitário (assoalho/paredes)	achado	quebrazoioc	0	não	

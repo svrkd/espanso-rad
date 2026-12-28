@@ -117,7 +117,7 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | RX | Templates completos | templates de rx.yml | `rx__templates__1` a `__2` | 113 | 113 |
 | TC | Técnica | TÉCNICA | `tc__tecnica` | 20 | 0 |
 | TC | Crânio / Encéfalo / SNC | CRÂNIO / ENCÉFALO / SNC | `tc__cranio-encefalo-snc__1` a `__4` | 416 | 0 |
-| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__4` | 398 | 0 |
+| TC | Face / Pescoço | FACE / ÓRBITAS / SEIOS DA FACE / PESCOÇO / ATM | `tc__face-orbitas-seios-da-face-pescoco-atm__1` a `__5` | 471 | 0 |
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__2` | 261 | 0 |
 | TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__4` | 424 | 0 |
 | TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__4` | 427 | 0 |

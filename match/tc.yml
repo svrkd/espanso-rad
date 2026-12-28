@@ -2221,14 +2221,29 @@ matches:
     replace: Coleções hidroaéreas dissecando os espaços sublinguais, submandibulares, da mucosa da faringe, retrofaríngeo, cervical posterior e de Danger, estendendo-se ao mediastino posterior e às regiões infraclaviculares. A possibilidade de abscessos pode ser considerada dentre os diagnósticos diferenciais. Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "abscessofaringec"
+    label: "Abscessos cervicais e retrofaríngeos (conclusão)"
+    replace: "Coleções hidroaéreas nos espaços cervicais profundos, estendendo-se ao mediastino posterior e às regiões infraclaviculares, podendo corresponder a abscessos."
+    word: true
+
   - trigger: "abscessoodontogenico"
     label: "Abscesso odontogênico mandibular"
     replace: "Aumento volumétrico e densificação de partes moles adjacentes ao corpo da mandíbula à direita. Associa-se espessamento e densificação de pele e tecido subcutâneo. Nota-se ainda área de rarefação óssea junto à raiz do segundo dente molar inferior direito. Esse conjunto de achados, embora inespecífico, sugere a possibilidade de processo inflamatório/infeccioso regional (celulite com fleimão/abscesso em organização, com possível origem odontogênica). Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
     word: true
 
+  - trigger: "abscessoodontogenicoc"
+    label: "Abscesso odontogênico mandibular (conclusão)"
+    replace: "Aumento volumétrico e densificação de partes moles adjacentes ao corpo da mandíbula à direita, com rarefação óssea junto à raiz do segundo molar inferior, podendo corresponder a processo inflamatório/infeccioso (celulite com fleimão/abscesso em organização), com possível origem odontogênica."
+    word: true
+
   - trigger: "abscessoretrofaringeo"
     label: "Abscesso retrofaríngeo"
     replace: Coleção hipodensa, com realce periférico pelo meio de contraste endovenoso, medindo _ cm, com volume de _ cm³, localizada no espaço retrofaríngeo esquerdo, na altura da oro e hipofaringe, sugerindo abscesso. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "abscessoretrofaringeoc"
+    label: "Abscesso retrofaríngeo (conclusão)"
+    replace: "Coleção com realce periférico no espaço retrofaríngeo esquerdo, sugerindo abscesso."
     word: true
 
   - trigger: "adenoi"
@@ -2276,9 +2291,19 @@ matches:
     replace: "Cisto subcortical no côndilo mandibular _ (direito; esquerdo), medindo _ cm."
     word: true
 
+  - trigger: "atmcistoc"
+    label: "Cisto subcortical no côndilo mandibular — ATM (conclusão)"
+    replace: "Cisto subcortical no côndilo mandibular _ (direito; esquerdo)."
+    word: true
+
   - trigger: "atmartrose"
     label: "Osteoartrose da ATM — unilateral"
     replace: "Redução do espaço articular temporomandibular _ (direito; esquerdo), com aplanamento da superfície articular, osteófito marginal e esclerose subcortical do côndilo mandibular, compatível com osteoartrose."
+    word: true
+
+  - trigger: "atmartrosec"
+    label: "Osteoartrose da ATM — unilateral (conclusão)"
+    replace: "Osteoartrose da articulação temporomandibular _ (direita; esquerda)."
     word: true
 
   - trigger: "atmerosiva"
@@ -2306,6 +2331,11 @@ matches:
     replace: "Côndilo mandibular _ (direito; esquerdo) posicionado anteriormente à eminência articular, fora da fossa mandibular, compatível com luxação anterior da articulação temporomandibular."
     word: true
 
+  - trigger: "atmluxacaoc"
+    label: "Luxação anterior da ATM (conclusão)"
+    replace: "Luxação anterior da articulação temporomandibular _ (direita; esquerda)."
+    word: true
+
   - trigger: "atmanquilosefibrosa"
     label: "Anquilose fibrosa da ATM"
     replace: "Redução acentuada do espaço articular temporomandibular _ (direito; esquerdo), com irregularidade e esclerose das superfícies articulares do côndilo e da fossa mandibular, sem ponte óssea, podendo corresponder a anquilose fibrosa."
@@ -2314,6 +2344,11 @@ matches:
   - trigger: "atmanquiloseossea"
     label: "Anquilose óssea da ATM"
     replace: "Fusão óssea entre o côndilo mandibular _ (direito; esquerdo) e a fossa mandibular, com obliteração do espaço articular e massa óssea medindo _ x _ cm (laterolateral x anteroposterior), compatível com anquilose óssea."
+    word: true
+
+  - trigger: "atmanquiloseosseac"
+    label: "Anquilose óssea da ATM (conclusão)"
+    replace: "Anquilose óssea da articulação temporomandibular _ (direita; esquerda)."
     word: true
 
   - trigger: "atmfxcabeca"
@@ -2346,6 +2381,11 @@ matches:
     replace: "Projeção óssea exofítica no côndilo mandibular _ (direito; esquerdo), com continuidade cortical e medular com o côndilo, compatível com osteocondroma."
     word: true
 
+  - trigger: "atmosteocondromac"
+    label: "Osteocondroma do côndilo mandibular (conclusão)"
+    replace: "Osteocondroma do côndilo mandibular _ (direito; esquerdo)."
+    word: true
+
   - trigger: "atmhipoplasia"
     label: "Hipoplasia condilar — ATM"
     replace: "Côndilo mandibular _ (direito; esquerdo) de dimensões reduzidas em relação ao contralateral, com fossa mandibular rasa, podendo corresponder a hipoplasia condilar."
@@ -2356,6 +2396,11 @@ matches:
     replace: "Depressão central na superfície articular do côndilo mandibular _ (direito; esquerdo), dividindo a cabeça condilar em dois lobos, compatível com côndilo bífido."
     word: true
 
+  - trigger: "atmbifidoc"
+    label: "Côndilo mandibular bífido (conclusão)"
+    replace: "Côndilo mandibular bífido _ (à direita; à esquerda)."
+    word: true
+
   - trigger: "atmcondromatose"
     label: "Condromatose sinovial da ATM"
     replace: "Múltiplos corpos calcificados arredondados no espaço articular temporomandibular _ (direito; esquerdo) e nos recessos articulares, com alargamento do espaço articular, sugerindo condromatose sinovial, não podendo ser afastada doença por depósito de pirofosfato de cálcio."
@@ -2364,6 +2409,11 @@ matches:
   - trigger: "atmcorpolivre"
     label: "Corpo livre calcificado na ATM"
     replace: "Corpo livre calcificado no espaço articular temporomandibular _ (direito; esquerdo), medindo _ cm."
+    word: true
+
+  - trigger: "atmcorpolivrec"
+    label: "Corpo livre calcificado na ATM (conclusão)"
+    replace: "Corpo livre calcificado na articulação temporomandibular _ (direita; esquerda)."
     word: true
 
   - trigger: "atmpneumatizada"
@@ -2408,9 +2458,19 @@ matches:
       Aumento de volume e densificação de partes moles adjacentes ao sítio de fratura sugerindo edema/hematoma.
     word: true
 
+  - trigger: "caraquebradac"
+    label: "Fraturas faciais múltiplas (trauma) (conclusão)"
+    replace: "Fraturas do assoalho e da parede lateral da órbita esquerda, das paredes do seio maxilar esquerdo, do arco zigomático esquerdo e do septo ósseo nasal, com hemossinus e aumento de partes moles adjacente sugerindo edema/hematoma."
+    word: true
+
   - trigger: "celuliteperiorbitaria"
     label: "Celulite periorbitária pré-septal direita"
     replace: Aumento de volume e densificação de partes moles na região periorbitária direita. A possibilidade de processo inflamatório/infeccioso (celulite periorbitária pré-septal) pode ser considerada dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "celuliteperiorbitariac"
+    label: "Celulite periorbitária pré-septal direita (conclusão)"
+    replace: "Aumento de volume e densificação de partes moles periorbitárias à direita, podendo corresponder a celulite periorbitária pré-septal."
     word: true
 
   - trigger: "cistir"
@@ -2426,6 +2486,11 @@ matches:
   - trigger: "cistoodontogenico"
     label: "Cisto odontogênico do seio maxilar"
     replace: "Imagem ovalada hipodensa, com margens definidas, medindo _ cm, localizada no assoalho do seio maxilar direito, sugerindo cisto odontogênico."
+    word: true
+
+  - trigger: "cistoodontogenicoc"
+    label: "Cisto odontogênico do seio maxilar (conclusão)"
+    replace: "Imagem ovalada hipodensa no assoalho do seio maxilar direito, sugerindo cisto odontogênico."
     word: true
 
   - trigger: "dadosacinariz"
@@ -2446,6 +2511,11 @@ matches:
   - trigger: "deiscencia"
     label: "Deiscência anastomótica cervical/fístula"
     replace: "Coleções hemáticas e gasosas dissecando o mediastino posterior e planos mioadiposos na base do pescoço à esquerda, achado que pode estar relacionado ao procedimento cirúrgico, entretanto, podendo estar associado à deiscência do sítio anastomótico e/ou fístula, logo, recomenda-se, a critério clínico, o uso de meio de contraste oral positivo para maiores subsídios diagnósticos."
+    word: true
+
+  - trigger: "deiscenciac"
+    label: "Deiscência anastomótica cervical/fístula (conclusão)"
+    replace: "Coleções hemáticas e gasosas no mediastino posterior e na base do pescoço à esquerda, que podem estar relacionadas ao procedimento cirúrgico, não se podendo excluir deiscência anastomótica e/ou fístula."
     word: true
 
   - trigger: "denteinc"
@@ -2521,6 +2591,11 @@ matches:
   - trigger: "franariz"
     label: "Fratura nasal com hemossinus"
     replace: Fratura dos ossos próprios do nariz e do septo ósseo nasal. Associa-se hemossinus e aumento de volume e densificação de partes moles adjacentes ao sítio de fratura sugerindo edema/hematoma.
+    word: true
+
+  - trigger: "franarizc"
+    label: "Fratura nasal com hemossinus (conclusão)"
+    replace: "Fratura dos ossos próprios do nariz e do septo ósseo nasal, com hemossinus e aumento de partes moles adjacente sugerindo edema/hematoma."
     word: true
 
   - trigger: "hcni"
@@ -2644,6 +2719,11 @@ matches:
     replace: "Desvio medial da parede medial da órbita direita. Sequela de fratura? Deiscência da lâmina papirácea?"
     word: true
 
+  - trigger: "papirac"
+    label: "Fratura de lâmina papirácea? (conclusão)"
+    replace: "Desvio medial da parede medial da órbita direita, provavelmente relacionado a sequela de fratura ou a deiscência da lâmina papirácea."
+    word: true
+
   - trigger: "paradox"
     label: "Curvatura paradoxal de concha nasal média direita"
     replace: Curvatura paradoxal da concha nasal média direita.
@@ -2689,6 +2769,11 @@ matches:
     replace: "Material com atenuação de partes moles em seios frontal, etmoidal e maxilar direitos, obliterando e alargando os respectivos óstios de drenagem e promovendo adelgaçamento de suas paredes. Há extensão para os meatos superiores e médios com reabsorção parcial das respectivas conchas nasais, bem como de parte das paredes ósseas etmoidais. A possibilidade de polipose nasossinusal pode ser considerada; entretanto, os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e estudo de nasofibroscopia/anatomopatológico."
     word: true
 
+  - trigger: "polipoduvc"
+    label: "Polipose nasossinusal unilateral direita (conclusão)"
+    replace: "Material com atenuação de partes moles nos seios frontal, etmoidal e maxilar direitos, com alargamento dos óstios e extensão aos meatos, podendo corresponder a polipose nasossinusal."
+    word: true
+
   - trigger: "poliposedifusa"
     label: "Polipose nasossinusal difusa (pansinusal)"
     replace: "Material com atenuação de partes moles nos seios frontais, maxilares, etmoidais e esfenoidais. Há obliteração dos respectivos óstios de drenagem."
@@ -2699,9 +2784,19 @@ matches:
     replace: "Material com atenuação de partes moles em seios paranasais (frontal, etmoidal, esfenoidal e maxilares), obliterando e alargando os respectivos óstios de drenagem. Há extensão para os meatos superiores e médios com reabsorção parcial das respectivas conchas nasais, bem como de parte das paredes ósseas etmoidais. A possibilidade de polipose nasossinusal pode ser considerada; entretanto, os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e estudo de nasofibroscopia/anatomopatológico."
     word: true
 
+  - trigger: "poliposenasalc"
+    label: "Polipose nasossinusal com reabsorção óssea (conclusão)"
+    replace: "Material com atenuação de partes moles nos seios paranasais, com alargamento dos óstios e extensão aos meatos, podendo corresponder a polipose nasossinusal."
+    word: true
+
   - trigger: "polipudo"
     label: "Formação tecidual em seios paranasais (polipose?)"
     replace: "Formação tecidual, com densidade de partes moles, ocupando os seios maxilares, frontais, etmoidais e esfenoidais, obliterando os respectivos óstios de drenagem. Polipose nasossinusal? Lesões de outra natureza?"
+    word: true
+
+  - trigger: "polipudoc"
+    label: "Formação tecidual em seios paranasais (polipose?) (conclusão)"
+    replace: "Formação com densidade de partes moles ocupando os seios paranasais e obliterando os óstios de drenagem, provavelmente relacionada a polipose nasossinusal, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "polipudo1"
@@ -2709,9 +2804,19 @@ matches:
     replace: "Formação tecidual, com densidade de partes moles, ocupando os seios maxilares, frontais, etmoidais e esfenoidais, bem como os meatos e cavidades nasais, obliterando os respectivos óstios de drenagem. Há reabsorção parcial das paredes de células etmoidais, de conchas nasais e do septo ósseo nasal. Polipose nasossinusal? Lesões de outra natureza?"
     word: true
 
+  - trigger: "polipudo1c"
+    label: "Formação tecidual pansinusal com reabsorção óssea (polipose?) (conclusão)"
+    replace: "Formação com densidade de partes moles ocupando os seios paranasais e as cavidades nasais, com reabsorção óssea parcial, provavelmente relacionada a polipose nasossinusal, não se podendo excluir lesão de outra natureza."
+    word: true
+
   - trigger: "polipudo2"
     label: "Formação tecidual pansinusal com extensão à coana (polipose?)"
     replace: "Formação tecidual, com densidade de partes moles, ocupando os seios maxilares, frontais, etmoidais e esfenoidais, bem como os meatos e cavidades nasais e a coana esquerda, obliterando os respectivos óstios de drenagem. Há reabsorção parcial das paredes de células etmoidais, de conchas nasais e do septo ósseo nasal. Polipose nasossinusal e antrocoanal? Lesões de outra natureza?"
+    word: true
+
+  - trigger: "polipudo2c"
+    label: "Formação tecidual pansinusal com extensão à coana (polipose?) (conclusão)"
+    replace: "Formação com densidade de partes moles ocupando os seios paranasais, as cavidades nasais e a coana esquerda, com reabsorção óssea parcial, provavelmente relacionada a polipose nasossinusal e antrocoanal, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "popo"
@@ -2722,6 +2827,11 @@ matches:
   - trigger: "quebrazoio"
     label: "Fratura de blowout orbitário (assoalho/paredes)"
     replace: "Fratura do teto e das paredes anterior e posterolateral do seio maxilar direito. Associa-se hemossinus, bem como hematoma e enfisema de partes moles da face e no assoalho da órbita ipsilateral."
+    word: true
+
+  - trigger: "quebrazoioc"
+    label: "Fratura de blowout orbitário (assoalho/paredes) (conclusão)"
+    replace: "Fraturas do teto e das paredes do seio maxilar direito, com hemossinus, hematoma e enfisema de partes moles da face e do assoalho orbitário."
     word: true
 
   - trigger: "seio10"
@@ -2774,9 +2884,19 @@ matches:
     replace: "Material com atenuação de partes moles no seio esfenoidal direito, acompanhado de espessamento das paredes ósseas e obliteração do recesso esfenoetmoidal ipsilateral (sinusopatia crônica)."
     word: true
 
+  - trigger: "sicroesfc"
+    label: "Sinusopatia crônica do seio esfenoidal direito (conclusão)"
+    replace: "Sinusopatia crônica esfenoidal direita."
+    word: true
+
   - trigger: "sinusitefungica"
     label: "Sinusite fúngica maxilar esquerda"
     replace: "Material com atenuação de partes moles e pequenas calcificações de permeio no seio maxilar esquerdo, com espessamento das paredes ósseas e obstrução do respectivo infundíbulo, achados compatíveis com sinusopatia crônica, de provável etiologia fúngica."
+    word: true
+
+  - trigger: "sinusitefungicac"
+    label: "Sinusite fúngica maxilar esquerda (conclusão)"
+    replace: "Sinusopatia crônica maxilar esquerda, de provável etiologia fúngica."
     word: true
 
   - trigger: "sn"
@@ -2806,9 +2926,19 @@ matches:
     replace: "Aumento volumétrico da tonsila faríngea (adenoide), com atenuação homogênea e contornos regulares, reduzindo a coluna aérea da rinofaringe e _ (sem; ou com) obliteração _ (parcial; ou completa) das coanas, sem infiltração dos espaços parafaríngeos ou erosão da base do crânio, compatível com hipertrofia adenoideana."
     word: true
 
+  - trigger: "adenoidegrandec"
+    label: "Hipertrofia adenoideana com repercussão nas coanas (conclusão)"
+    replace: "Hipertrofia adenoideana."
+    word: true
+
   - trigger: "adenoideadulto"
     label: "Espessamento simétrico da rinofaringe no adulto (diferenciais)"
     replace: "Espessamento simétrico de partes moles da parede posterossuperior da rinofaringe, com atenuação homogênea, preservando os recessos faríngeos laterais, sem infiltração dos espaços parafaríngeos ou erosão da base do crânio. Os diagnósticos diferenciais incluem hiperplasia linfoide reacional, linfoma e neoplasia epitelial, entre outros."
+    word: true
+
+  - trigger: "adenoideadultoc"
+    label: "Espessamento simétrico da rinofaringe no adulto (diferenciais) (conclusão)"
+    replace: "Espessamento simétrico de partes moles da parede posterossuperior da rinofaringe, tendo como diferenciais hiperplasia linfoide reacional, linfoma e neoplasia epitelial."
     word: true
 
   - trigger: "rosenmuller"
@@ -2842,6 +2972,11 @@ matches:
       Aumento de volume e densificação de partes moles adjacentes aos sítios de fratura sugerindo edema/hematoma, com enfisema associado.
     word: true
 
+  - trigger: "tccaraquebradac"
+    label: "Fraturas múltiplas de face (trauma complexo) (conclusão)"
+    replace: "Fraturas do seio frontal esquerdo, das paredes da órbita esquerda, do seio maxilar esquerdo, dos ossos próprios do nariz e do septo ósseo nasal, com hemossinus e aumento de partes moles sugerindo edema/hematoma, com enfisema."
+    word: true
+
   - trigger: "tcmarina"
     label: "Aumento de partes moles da rinofaringe"
     replace: Aumento de volume de partes moles na região da rinofaringe.
@@ -2850,6 +2985,11 @@ matches:
   - trigger: "tcosteoma"
     label: "Osteoma do seio etmoidal esquerdo"
     replace: "Imagem sugestiva de osteoma no seio etmoidal esquerdo, medindo _ cm."
+    word: true
+
+  - trigger: "tcosteomac"
+    label: "Osteoma do seio etmoidal esquerdo (conclusão)"
+    replace: "Imagem sugestiva de osteoma no seio etmoidal esquerdo."
     word: true
 
   - trigger: "tcosteomas"
@@ -2872,9 +3012,19 @@ matches:
     replace: "Formação cística de paredes finas, localizada no dorso da rinofaringe. A possibilidade de cisto de Tornwaldt pode ser considerada (com frequência achado incidental, sem correlação clínica)."
     word: true
 
+  - trigger: "tornwaldtc"
+    label: "Cisto de Tornwaldt (conclusão)"
+    replace: "Formação cística no dorso da rinofaringe, podendo corresponder a cisto de Tornwaldt."
+    word: true
+
   - trigger: "wallup"
     label: "Mastoidectomia tipo Wall Up (achados pós-operatórios)"
     replace: 'Sinais de manipulação cirúrgica da mastoide direita ("Wall Up"), porém com persistência de trabeculado mastóideo contendo material com atenuação de partes moles, que se estende para o epi/meso/hipotímpanos, sem evidências de erosão ou luxação da cadeia ossicular. Não foi observado realce pelo meio de contraste nessa topografia.'
+    word: true
+
+  - trigger: "wallupc"
+    label: "Mastoidectomia tipo Wall Up (achados pós-operatórios) (conclusão)"
+    replace: "Mastoidectomia direita (canal wall up) com material com atenuação de partes moles na cavidade e na caixa timpânica, sem erosão ossicular."
     word: true
 
   - trigger: "cnp"
@@ -2957,6 +3107,11 @@ matches:
     replace: Nódulo hipodenso no terço inferior do lobo tireoidiano _ medindo _ cm.
     word: true
 
+  - trigger: "tt104c"
+    label: "Nódulo tireoidiano hipodenso (conclusão)"
+    replace: "Nódulo tireoidiano no lobo _."
+    word: true
+
   - trigger: "tt120"
     label: "Nódulo tireoidiano hipodenso"
     replace: Nódulo hipodenso no terço inferior do lobo tireoidiano _ medindo _ cm.
@@ -2970,6 +3125,11 @@ matches:
   - trigger: "abscessofaringeo"
     label: "Abscesso faringolaríngeo em organização"
     replace: Formação hipodensa, mal delimitada, medindo cerca de _ cm, com discreto realce pelo meio de contraste endovenoso, localizada posteriormente no espaço da mucosa da faringe esquerdo, estendendo-se desde a altura da base da língua à laringe supraglótica, onde exerce efeito de massa promovendo redução do calibre da coluna aérea. Associa-se aumento do número de linfonodos cervicais à esquerda, sem caracterizar linfonodomegalias, bem como densificação de pele, tecido subcutâneo e planos mioadiposos adjacentes e espessamento do músculo platisma ipsilateral. Admite-se inicialmente a hipótese diagnóstica de processo inflamatório/infeccioso faringolaríngeo com abscesso em organização. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de neoplasia.
+    word: true
+
+  - trigger: "abscessofaringeoc"
+    label: "Abscesso faringolaríngeo em organização (conclusão)"
+    replace: "Formação hipodensa no espaço mucoso faríngeo esquerdo, com redução da coluna aérea, podendo corresponder a processo inflamatório/infeccioso faringolaríngeo com abscesso em organização, não se podendo afastar neoplasia."
     word: true
 
   - trigger: "cavum"
@@ -3005,6 +3165,11 @@ matches:
       Lado esquerdo: frontal _, etmoide anterior _, etmoide posterior _, maxilar _, esfenoide _, complexo ostiomeatal _.
 
       Referência (Lund e Mackay, 1993): seios: 0 = aerado, 1 = preenchimento parcial, 2 = preenchimento completo; complexo ostiomeatal: 0 = pérvio, 2 = obstruído.
+    word: true
+
+  - trigger: "lundmackayc"
+    label: "Escore de Lund-Mackay (com tabela) (conclusão)"
+    replace: "Escore de Lund-Mackay de _."
     word: true
 
   - trigger: "padraoinfund"
@@ -3277,9 +3442,19 @@ matches:
     replace: "Coleção extra-axial biconvexa frontal _ (direita; ou esquerda), adjacente ao seio frontal ocupado por material com atenuação de partes moles, com realce periférico, medindo _ cm de espessura, compatível com empiema epidural."
     word: true
 
+  - trigger: "empiemaepiduralc"
+    label: "Empiema epidural (complicação de sinusopatia) (conclusão)"
+    replace: "Empiema epidural frontal _ (direito; ou esquerdo), adjacente ao seio frontal ocupado."
+    word: true
+
   - trigger: "empiemasubdural"
     label: "Empiema subdural (complicação de sinusopatia)"
     replace: "Coleção extra-axial em crescente ao longo da _ (convexidade frontal; ou fissura inter-hemisférica) _ (direita; ou esquerda), com realce periférico, medindo _ cm de espessura, compatível com empiema subdural."
+    word: true
+
+  - trigger: "empiemasubduralc"
+    label: "Empiema subdural (complicação de sinusopatia) (conclusão)"
+    replace: "Empiema subdural _ (frontal; ou inter-hemisférico) _ (à direita; ou à esquerda)."
     word: true
 
   - trigger: "keros1"
@@ -3287,14 +3462,29 @@ matches:
     replace: "Fossa olfatória com profundidade de _ mm à direita e _ mm à esquerda, medida pela altura da lamela lateral da lâmina cribriforme (Keros tipo I: 1 a 3 mm)."
     word: true
 
+  - trigger: "keros1c"
+    label: "Fossa olfatória Keros tipo I (1 a 3 mm) (conclusão)"
+    replace: "Fossa olfatória Keros tipo I."
+    word: true
+
   - trigger: "keros2"
     label: "Fossa olfatória Keros tipo II (4 a 7 mm)"
     replace: "Fossa olfatória com profundidade de _ mm à direita e _ mm à esquerda, medida pela altura da lamela lateral da lâmina cribriforme (Keros tipo II: 4 a 7 mm)."
     word: true
 
+  - trigger: "keros2c"
+    label: "Fossa olfatória Keros tipo II (4 a 7 mm) (conclusão)"
+    replace: "Fossa olfatória Keros tipo II."
+    word: true
+
   - trigger: "keros3"
     label: "Fossa olfatória Keros tipo III (8 a 16 mm)"
     replace: "Fossa olfatória com profundidade de _ mm à direita e _ mm à esquerda, medida pela altura da lamela lateral da lâmina cribriforme (Keros tipo III: 8 a 16 mm)."
+    word: true
+
+  - trigger: "keros3c"
+    label: "Fossa olfatória Keros tipo III (8 a 16 mm) (conclusão)"
+    replace: "Fossa olfatória Keros tipo III."
     word: true
 
   - trigger: "celulaagger"
@@ -3350,6 +3540,11 @@ matches:
   - trigger: "arteriaetmoidal2"
     label: "Artéria etmoidal anterior em mesentério (abaixo da base do crânio)"
     replace: "Canal da artéria etmoidal anterior _ (à direita; à esquerda; ou bilateralmente) situado abaixo do teto etmoidal, em trajeto livre através das células etmoidais, cerca de _ mm abaixo da base do crânio."
+    word: true
+
+  - trigger: "arteriaetmoidal2c"
+    label: "Artéria etmoidal anterior em mesentério (abaixo da base do crânio) (conclusão)"
+    replace: "Canal da artéria etmoidal anterior _ (à direita; à esquerda; ou bilateralmente) abaixo do teto etmoidal, em trajeto livre através das células etmoidais."
     word: true
 
   - trigger: "nervooptico1"
@@ -3527,14 +3722,29 @@ matches:
     replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe I: acima de 80°)."
     word: true
 
+  - trigger: "gera1c"
+    label: "Lamela lateral da lâmina cribriforme Gera classe I (acima de 80°) (conclusão)"
+    replace: "Lamela lateral da lâmina cribriforme Gera classe I _ (à direita; à esquerda; ou bilateralmente)."
+    word: true
+
   - trigger: "gera2"
     label: "Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°)"
     replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe II: 45° a 80°)."
     word: true
 
+  - trigger: "gera2c"
+    label: "Lamela lateral da lâmina cribriforme Gera classe II (45° a 80°) (conclusão)"
+    replace: "Lamela lateral da lâmina cribriforme Gera classe II _ (à direita; à esquerda; ou bilateralmente)."
+    word: true
+
   - trigger: "gera3"
     label: "Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°)"
     replace: "Lamela lateral da lâmina cribriforme _ (à direita; à esquerda; ou bilateralmente) formando ângulo de _° com o plano horizontal da lâmina cribriforme (Gera classe III: abaixo de 45°)."
+    word: true
+
+  - trigger: "gera3c"
+    label: "Lamela lateral da lâmina cribriforme Gera classe III (abaixo de 45°) (conclusão)"
+    replace: "Lamela lateral da lâmina cribriforme Gera classe III _ (à direita; à esquerda; ou bilateralmente)."
     word: true
 
   - trigger: "pneumosinus"
@@ -3562,14 +3772,29 @@ matches:
     replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau leve (abaixo de 9°), _ (sem; ou com) esporão ósseo."
     word: true
 
+  - trigger: "desvioseptal1c"
+    label: "Desvio do septo nasal leve (abaixo de 9°) (conclusão)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), de grau leve."
+    word: true
+
   - trigger: "desvioseptal2"
     label: "Desvio do septo nasal moderado (9° a 15°)"
     replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau moderado (9° a 15°), _ (sem; ou com) esporão ósseo, _ (sem; ou com) contato com a concha nasal _ (média; ou inferior) ipsilateral."
     word: true
 
+  - trigger: "desvioseptal2c"
+    label: "Desvio do septo nasal moderado (9° a 15°) (conclusão)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), de grau moderado."
+    word: true
+
   - trigger: "desvioseptal3"
     label: "Desvio do septo nasal acentuado (acima de 15°)"
     replace: "Desvio do septo nasal para a _ (direita; ou esquerda), com ângulo de _° em relação à linha média (crista galli ao palato) no ponto de maior desvio, de grau acentuado (acima de 15°), _ (sem; ou com) esporão ósseo, _ (sem; ou com) contato com a concha nasal _ (média; ou inferior) ipsilateral."
+    word: true
+
+  - trigger: "desvioseptal3c"
+    label: "Desvio do septo nasal acentuado (acima de 15°) (conclusão)"
+    replace: "Desvio do septo nasal para a _ (direita; ou esquerda), de grau acentuado."
     word: true
 
   - trigger: "posfess1"
@@ -3618,7 +3843,7 @@ matches:
     word: true
 
   - trigger: "posfessc"
-    label: "Conclusão — alterações pós-cirurgia endoscópica nasossinusal"
+    label: "Conclusão — alterações pós-cirurgia endoscópica nasossinusal (conclusão de posfess1, posfess2, posfess3, posfess4)"
     replace: "Alterações pós-operatórias de cirurgia endoscópica nasossinusal."
     word: true
 
@@ -3655,6 +3880,11 @@ matches:
   - trigger: "perfuracaoseptal"
     label: "Pós-operatório nasossinusal: perfuração septal"
     replace: "Falha no septo nasal _ (cartilaginoso; ósseo; cartilaginoso e ósseo), medindo _ cm, compatível com perfuração septal."
+    word: true
+
+  - trigger: "perfuracaoseptalc"
+    label: "Pós-operatório nasossinusal: perfuração septal (conclusão)"
+    replace: "Perfuração septal _ (cartilaginosa; óssea; cartilaginosa e óssea)."
     word: true
 
   - trigger: "turbinectomia1"
@@ -3712,6 +3942,11 @@ matches:
     replace: "Irregularidade cortical dos ossos próprios do nariz. Fratura? Correlacionar com dados clínicos."
     word: true
 
+  - trigger: "frafrunapac"
+    label: "Fratura dos ossos próprios do nariz (suspeita) (conclusão)"
+    replace: "Irregularidade cortical dos ossos próprios do nariz, provavelmente relacionada a fratura."
+    word: true
+
   - trigger: "franapaindet"
     label: "Fratura nasal de cronicidade indeterminada"
     replace: "Irregularidade cortical dos ossos próprios do nariz, sugerindo fratura, de cronicidade indeterminada nesse estudo."
@@ -3720,6 +3955,11 @@ matches:
   - trigger: "franariz1"
     label: "Fratura dos ossos próprios do nariz"
     replace: Fratura dos ossos próprios do nariz. Associa-se aumento de volume e densificação de partes moles adjacentes ao sítio de fratura sugerindo edema/hematoma.
+    word: true
+
+  - trigger: "franariz1c"
+    label: "Fratura dos ossos próprios do nariz (conclusão)"
+    replace: "Fratura dos ossos próprios do nariz, com aumento de partes moles adjacente sugerindo edema/hematoma."
     word: true
 
   - trigger: "infundi"
@@ -3774,6 +4014,11 @@ matches:
       Formação anelar hiperdensa em torno do globo ocular direito. Banda escleral? Correlacionar com dados clínicos.
       Pequena calcificação no aspecto dorsal do globo ocular direito. Drusa?
       Globo ocular esquerdo com calcificações grosseiras, de volume reduzido (phthisis bulbi).
+    word: true
+
+  - trigger: "olhopatologiac"
+    label: "Alterações oculares diversas (óleo de silicone, phthisis bulbi) (conclusão)"
+    replace: "Conteúdo hiperdenso no globo ocular direito, provavelmente óleo de silicone, com formação anelar periférica, provavelmente banda escleral, e provável drusa. Phthisis bulbi à esquerda."
     word: true
 
   - trigger: "omc"
@@ -3886,6 +4131,11 @@ matches:
     replace: "Discreto aumento de volume e solução de continuidade de partes moles na região frontal esquerda, que pode representar lesão ulcerada, conforme a história clínica. Associa-se material metálico na superfície dessa lesão, que pode representar curativo de iodofórmio. Correlacionar com dados clínicos."
     word: true
 
+  - trigger: "tcmiiasec"
+    label: "Lesão ulcerada frontal — miíase? (conclusão)"
+    replace: "Solução de continuidade de partes moles frontal esquerda, que pode representar lesão ulcerada, com material metálico superficial que pode representar curativo de iodofórmio."
+    word: true
+
   - trigger: "cet"
     label: "Células etmoidais"
     replace: células etmoidais
@@ -3911,6 +4161,11 @@ matches:
     replace: "Tireoide aumentada, heterogênea, com nódulos de até _ cm."
     word: true
 
+  - trigger: "tt105c"
+    label: "Bócio nodular heterogêneo (conclusão)"
+    replace: "Tireoide aumentada e heterogênea, com nódulos."
+    word: true
+
   - trigger: "tt87"
     label: "Achado incidental — nódulo tireoidiano"
     replace: "Obs.: Nódulo tireoidiano de _ cm que pode ser melhor avaliado através de estudo direcionado."
@@ -3921,9 +4176,19 @@ matches:
     replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial (suspeito a partir de 1,0 cm, ou de 1,1 cm no nível II), com _ (necrose central; realce heterogêneo; contornos irregulares e densificação da gordura adjacente, sugerindo extensão extranodal). Achado suspeito para acometimento secundário."
     word: true
 
+  - trigger: "linfocervicaltcc"
+    label: "TC de pescoço: linfonodo cervical suspeito — menor eixo ≥ 1,0 cm (≥ 1,1 cm no nível II), necrose (van den Brekel 1990) (conclusão)"
+    replace: "Linfonodo suspeito para acometimento secundário no nível _ à _."
+    word: true
+
   - trigger: "niradsprimario1"
     label: "TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR)"
     replace: "Sítio primário com alterações pós-tratamento esperadas (distorção tecidual, retração cicatricial e alterações actínicas), sem nódulo ou massa com realce, categoria NI-RADS 1 para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario1c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR) (conclusão)"
+    replace: "Categoria NI-RADS 1 para o sítio primário (ACR)."
     word: true
 
   - trigger: "niradsprimario2a"
@@ -3931,9 +4196,19 @@ matches:
     replace: "Realce mucoso focal superficial em _, sem componente profundo, categoria NI-RADS 2a para o sítio primário (ACR)."
     word: true
 
+  - trigger: "niradsprimario2ac"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2a sítio primário (ACR) — superficial, inspeção direta (conclusão)"
+    replace: "Categoria NI-RADS 2a para o sítio primário (ACR)."
+    word: true
+
   - trigger: "niradsprimario2b"
     label: "TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET"
     replace: "Área profunda mal definida com discreto realce em _, sem nódulo ou massa discreta, categoria NI-RADS 2b para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario2bc"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET (conclusão)"
+    replace: "Categoria NI-RADS 2b para o sítio primário (ACR)."
     word: true
 
   - trigger: "niradsprimario3"
@@ -3941,9 +4216,19 @@ matches:
     replace: "Nódulo _ (novo; em crescimento) com realce intenso em _, medindo _ cm, categoria NI-RADS 3 para o sítio primário (ACR)."
     word: true
 
+  - trigger: "niradsprimario3c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 3 sítio primário (ACR) — biópsia (conclusão)"
+    replace: "Categoria NI-RADS 3 para o sítio primário (ACR)."
+    word: true
+
   - trigger: "niradsprimario4"
     label: "TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR)"
     replace: "Lesão em _, medindo _ cm, com _ (recidiva comprovada por histologia; progressão radiológica inequívoca), categoria NI-RADS 4 para o sítio primário (ACR)."
+    word: true
+
+  - trigger: "niradsprimario4c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR) (conclusão)"
+    replace: "Categoria NI-RADS 4 para o sítio primário (ACR)."
     word: true
 
   - trigger: "niradscervical1"
@@ -3951,9 +4236,19 @@ matches:
     replace: "Ausência de linfonodos novos ou em crescimento, categoria NI-RADS 1 para o pescoço (ACR)."
     word: true
 
+  - trigger: "niradscervical1c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 1 cervical (ACR) (conclusão)"
+    replace: "Categoria NI-RADS 1 para o pescoço (ACR)."
+    word: true
+
   - trigger: "niradscervical2"
     label: "TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET"
     replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial, com aspecto indeterminado, sem necrose ou extensão extranodal, categoria NI-RADS 2 para o pescoço (ACR)."
+    word: true
+
+  - trigger: "niradscervical2c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET (conclusão)"
+    replace: "Categoria NI-RADS 2 para o pescoço (ACR)."
     word: true
 
   - trigger: "niradscervical3"
@@ -3961,14 +4256,29 @@ matches:
     replace: "Linfonodo _ (novo; em crescimento) no nível _ à _, medindo _ cm no menor eixo axial, categoria NI-RADS 3 para o pescoço (ACR)."
     word: true
 
+  - trigger: "niradscervical3c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 3 cervical (ACR) — biópsia se pertinente (conclusão)"
+    replace: "Categoria NI-RADS 3 para o pescoço (ACR)."
+    word: true
+
   - trigger: "niradscervical4"
     label: "TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR)"
     replace: "Linfonodo no nível _ à _, medindo _ cm no menor eixo axial, com _ (recidiva comprovada por histologia; progressão radiológica inequívoca), categoria NI-RADS 4 para o pescoço (ACR)."
     word: true
 
+  - trigger: "niradscervical4c"
+    label: "TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR) (conclusão)"
+    replace: "Categoria NI-RADS 4 para o pescoço (ACR)."
+    word: true
+
   - trigger: "colesteatoma1"
     label: "TC de ossos temporais: colesteatoma da pars flaccida"
     replace: "Material com atenuação de partes moles no espaço de Prussak e no ático à _, com erosão do esporão timpânico (scutum), _ (sem erosão ossicular; com erosão da cabeça do martelo e do corpo da bigorna; com erosão do tegme timpânico; com fístula do canal semicircular lateral), sugerindo colesteatoma."
+    word: true
+
+  - trigger: "colesteatoma1c"
+    label: "TC de ossos temporais: colesteatoma da pars flaccida (conclusão)"
+    replace: "Material com atenuação de partes moles no espaço de Prussak e no ático à _, com erosão do esporão timpânico, sugerindo colesteatoma."
     word: true
 
   - trigger: "otosclerose1"
@@ -3986,9 +4296,19 @@ matches:
     replace: "Aqueduto vestibular à _ medindo _ cm no ponto médio e _ cm no opérculo (alargado a partir de 0,1 cm no ponto médio ou de 0,2 cm no opérculo), caracterizando alargamento do aqueduto vestibular."
     word: true
 
+  - trigger: "aquedutovestibularc"
+    label: "TC de ossos temporais: aqueduto vestibular alargado — critérios de Cincinnati (Vijayasekaran, AJNR 2007): ponto médio ≥ 0,1 cm ou opérculo ≥ 0,2 cm (conclusão)"
+    replace: "Alargamento do aqueduto vestibular à _."
+    word: true
+
   - trigger: "deiscenciacanal"
     label: "TC de ossos temporais: deiscência do canal semicircular superior"
     replace: "Ausência de cobertura óssea no teto do canal semicircular superior à _, em extensão de _ cm, nas reformatações nos planos de Pöschl e Stenvers, caracterizando deiscência do canal semicircular superior."
+    word: true
+
+  - trigger: "deiscenciacanalc"
+    label: "TC de ossos temporais: deiscência do canal semicircular superior (conclusão)"
+    replace: "Deiscência do canal semicircular superior à _."
     word: true
 
   - trigger: "mastoidecoalescente"
@@ -3996,9 +4316,19 @@ matches:
     replace: "Material com atenuação de partes moles preenchendo a caixa timpânica e as células da mastoide _ (direita; esquerda), com reabsorção dos septos intercelulares e coalescência das células, compatível com otomastoidite coalescente."
     word: true
 
+  - trigger: "mastoidecoalescentec"
+    label: "TC de ossos temporais: otomastoidite coalescente (conclusão)"
+    replace: "Otomastoidite coalescente _ (direita; esquerda)."
+    word: true
+
   - trigger: "abscessosubperiosteo"
     label: "TC de ossos temporais: abscesso subperiosteal retroauricular"
     replace: "Coleção com realce periférico na região retroauricular _ (direita; esquerda), subperiosteal, medindo _ cm, _ (sem; ou com) falha da cortical lateral da mastoide subjacente, compatível com abscesso subperiosteal."
+    word: true
+
+  - trigger: "abscessosubperiosteoc"
+    label: "TC de ossos temporais: abscesso subperiosteal retroauricular (conclusão)"
+    replace: "Abscesso subperiosteal retroauricular _ (direito; esquerdo)."
     word: true
 
   - trigger: "apicitepetrosa"
@@ -4011,6 +4341,11 @@ matches:
     replace: "Falha de enchimento no seio sigmoide _ (direito; esquerdo), adjacente à mastoide acometida, _ (restrita ao seio sigmoide; estendendo-se ao seio transverso; estendendo-se ao bulbo e à veia jugular interna), compatível com trombose venosa dural."
     word: true
 
+  - trigger: "trombosesigmoidec"
+    label: "TC de ossos temporais: trombose do seio sigmoide (otogênica) (conclusão)"
+    replace: "Trombose venosa dural _ (do seio sigmoide; dos seios sigmoide e transverso; do seio sigmoide, do bulbo e da veia jugular interna) _ (direitos; esquerdos)."
+    word: true
+
   - trigger: "labirintiteossificante"
     label: "TC de ossos temporais: labirintite ossificante"
     replace: "Hiperatenuação óssea obliterando parcialmente o lúmen _ (do giro basal da cóclea; dos canais semicirculares; da cóclea e dos canais semicirculares) à _ (direita; esquerda), sugerindo labirintite ossificante."
@@ -4021,9 +4356,19 @@ matches:
     replace: "Espessamento das partes moles do conduto auditivo externo _ (direito; esquerdo), com erosão da cortical óssea do conduto e densificação dos planos adiposos infratemporais, _ (sem; ou com) extensão à articulação temporomandibular, à ponta da mastoide e ao ápice petroso. Admite-se inicialmente a hipótese de otite externa necrotizante. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de neoplasia do conduto auditivo externo."
     word: true
 
+  - trigger: "otitenecrotizantec"
+    label: "TC de ossos temporais: otite externa necrotizante (conclusão)"
+    replace: "Espessamento de partes moles do conduto auditivo externo _ (direito; esquerdo) com erosão óssea, podendo corresponder a otite externa necrotizante, não se podendo afastar neoplasia do conduto auditivo externo."
+    word: true
+
   - trigger: "colesteatoma2"
     label: "TC de ossos temporais: colesteatoma da pars tensa"
     replace: "Material com atenuação de partes moles no recesso do facial e no seio timpânico à _ (direita; esquerda), medial à cadeia ossicular, _ (sem erosão ossicular; com erosão do ramo longo da bigorna; com erosão da supraestrutura do estribo), sugerindo colesteatoma da pars tensa."
+    word: true
+
+  - trigger: "colesteatoma2c"
+    label: "TC de ossos temporais: colesteatoma da pars tensa (conclusão)"
+    replace: "Material com atenuação de partes moles no recesso do facial e no seio timpânico à _ (direita; esquerda), sugerindo colesteatoma da pars tensa."
     word: true
 
   - trigger: "colesteatomamural"
@@ -4066,6 +4411,11 @@ matches:
     replace: "Formação com atenuação de partes moles sobre o promontório coclear _ (direito; esquerdo), medindo _ cm, com assoalho da caixa timpânica e parede óssea do bulbo jugular íntegros, podendo corresponder a paraganglioma timpânico."
     word: true
 
+  - trigger: "glomustimpanicoc"
+    label: "TC de ossos temporais: paraganglioma timpânico (conclusão)"
+    replace: "Formação com atenuação de partes moles sobre o promontório coclear _ (direito; esquerdo), podendo corresponder a paraganglioma timpânico."
+    word: true
+
   - trigger: "exostoseconduto"
     label: "TC de ossos temporais: exostoses do conduto auditivo externo"
     replace: "Exostoses ósseas de base larga nas paredes do conduto auditivo externo _ (direito; esquerdo; bilateralmente), _ (sem; ou com) redução acentuada da luz."
@@ -4074,6 +4424,11 @@ matches:
   - trigger: "osteomaconduto"
     label: "TC de ossos temporais: osteoma do conduto auditivo externo"
     replace: "Formação óssea pediculada no conduto auditivo externo _ (direito; esquerdo), medindo _ cm, compatível com osteoma."
+    word: true
+
+  - trigger: "osteomacondutoc"
+    label: "TC de ossos temporais: osteoma do conduto auditivo externo (conclusão)"
+    replace: "Osteoma do conduto auditivo externo _ (direito; esquerdo)."
     word: true
 
   - trigger: "colesteatomaconduto"
@@ -4094,6 +4449,11 @@ matches:
   - trigger: "granulomacolesterol"
     label: "TC de ossos temporais: granuloma de colesterol do ápice petroso"
     replace: "Lesão expansiva no ápice petroso _ (direito; esquerdo), de contornos regulares, com afilamento e remodelamento da cortical, medindo _ cm, podendo corresponder a granuloma de colesterol. Os diagnósticos diferenciais incluem mucocele e colesteatoma do ápice petroso, entre outros."
+    word: true
+
+  - trigger: "granulomacolesterolc"
+    label: "TC de ossos temporais: granuloma de colesterol do ápice petroso (conclusão)"
+    replace: "Lesão expansiva no ápice petroso _ (direito; esquerdo), podendo corresponder a granuloma de colesterol, tendo como diferenciais mucocele e colesteatoma do ápice petroso."
     word: true
 
   - trigger: "bulboalto"
@@ -4129,6 +4489,11 @@ matches:
   - trigger: "carotidaaberrante"
     label: "TC de ossos temporais: artéria carótida interna aberrante"
     replace: "Estrutura tubular cruzando a caixa timpânica _ (direita; esquerda) sobre o promontório coclear, em continuidade com o canal carotídeo horizontal, com ausência do segmento vertical do canal carotídeo e alargamento do canalículo timpânico inferior, compatível com trajeto aberrante da artéria carótida interna."
+    word: true
+
+  - trigger: "carotidaaberrantec"
+    label: "TC de ossos temporais: artéria carótida interna aberrante (conclusão)"
+    replace: "Trajeto aberrante da artéria carótida interna _ (direita; esquerda) na caixa timpânica."
     word: true
 
   - trigger: "estapedicapersistente"

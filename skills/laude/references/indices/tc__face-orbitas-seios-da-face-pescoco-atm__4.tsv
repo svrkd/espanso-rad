@@ -1,20 +1,91 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-fxtemporal1	TC de ossos temporais: fratura do temporal que poupa a cápsula ótica	achado		2	não	
-fxtemporal2	TC de ossos temporais: fratura do temporal que acomete a cápsula ótica	achado		2	não	
-fxfacial	TC de ossos temporais: fratura acometendo o canal do nervo facial	achado		2	não	
-fxcarotideo	TC de ossos temporais: fratura atravessando o canal carotídeo	achado		1	não	
-luxacaoossicular	TC de ossos temporais: luxação ossicular	achado		2	não	
-gaslabirinto	TC de ossos temporais: pneumolabirinto	achado		2	não	
-hemotimpano1	TC de ossos temporais: hemotímpano	achado		1	não	
-mastoidectomia1	TC de ossos temporais: mastoidectomia canal wall up	achado		2	não	
-mastoidectomia2	TC de ossos temporais: mastoidectomia canal wall down	achado		2	não	
-mastoidectomia3	TC de ossos temporais: mastoidectomia com obliteração da cavidade	achado		2	não	
-cavidadematerial	TC de ossos temporais: material na cavidade de mastoidectomia (inespecífico)	achado		2	não	
-ossiculoplastia1	TC de ossos temporais: prótese ossicular parcial (PORP)	achado		1	não	
-ossiculoplastia2	TC de ossos temporais: prótese ossicular total (TORP)	achado		1	não	
-ossiculoplastia3	TC de ossos temporais: prótese ossicular deslocada	achado		2	não	
-estapedotomia1	TC de ossos temporais: prótese de estapedotomia em posição habitual	achado		1	não	
-estapedotomia2	TC de ossos temporais: pistão de estapedotomia profundo no vestíbulo	achado		1	não	
-estapedotomia3	TC de ossos temporais: pistão de estapedotomia fora da janela oval	achado		1	não	
-implantecoclear1	TC de ossos temporais: implante coclear em posição habitual	achado		3	não	
-implantecoclear2	TC de ossos temporais: implante coclear com eletrodos mal posicionados	achado		2	não	
+omccd	Mastoidopatia crônica à direita	achado		0	não	
+omcce	Mastoidopatia crônica à esquerda	achado		0	não	
+osteomacutis1	Osteoma cutâneo miliar benigno	achado		0	não	
+paradoxs	Curvatura paradoxal de conchas nasais médias	achado		0	não	
+pcnb	Pneumatização de conchas nasais médias	achado		0	não	
+pedrisco	Corpo estranho hiperdenso subcutâneo frontal	achado		0	não	
+pedriscos	Corpos estranhos hiperdensos subcutâneos frontais	achado		0	não	
+pedriscos1	Corpos estranhos hiperdensos subcutâneos na hemiface	achado		0	não	
+pitbul	Phthisis bulbi (globo ocular)	achado		0	não	
+sanguenozoio	Hemorragia intraocular	achado		0	não	
+tc14	obliterando os óstios de drenagem (fragmento)	fragmento		0	não	
+tcbombom	Irregularidade cortical nasal — fratura?	achado		0	não	
+tcdrusas	Drusas dos discos ópticos	achado		0	não	
+tclichia	Aumento do diâmetro dos globos oculares	achado		0	não	
+tcmarcela	Pneumatização de conchas nasais médias	achado		0	não	
+tcmiiase	Lesão ulcerada frontal — miíase?	achado	tcmiiasec	0	não	
+tcmiiasec	Lesão ulcerada frontal — miíase? (conclusão)	conclusão	tcmiiase	0	não	
+cet	Células etmoidais	fragmento		0	não	
+cistpolis	Cisto de retenção ou pólipo	achado		0	não	
+esm	Espessamento mucoso	fragmento		0	não	
+olhoatrofico	Phthisis bulbi — TC, com calcificações	achado		0	não	
+tt105	Bócio nodular heterogêneo	achado	tt105c	1	não	
+tt105c	Bócio nodular heterogêneo (conclusão)	conclusão	tt105	0	não	
+tt87	Achado incidental — nódulo tireoidiano	achado		1	não	
+linfocervicaltc	TC de pescoço: linfonodo cervical suspeito — menor eixo ≥ 1,0 cm (≥ 1,1 cm no nível II), necrose (van den Brekel 1990)	achado	linfocervicaltcc	4	não	
+linfocervicaltcc	TC de pescoço: linfonodo cervical suspeito — menor eixo ≥ 1,0 cm (≥ 1,1 cm no nível II), necrose (van den Brekel 1990) (conclusão)	conclusão	linfocervicaltc	2	não	
+niradsprimario1	TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR)	achado	niradsprimario1c	0	não	
+niradsprimario1c	TC de pescoço pós-tratamento: NI-RADS 1 sítio primário (ACR) (conclusão)	conclusão	niradsprimario1	0	não	
+niradsprimario2a	TC de pescoço pós-tratamento: NI-RADS 2a sítio primário (ACR) — superficial, inspeção direta	achado	niradsprimario2ac	1	não	
+niradsprimario2ac	TC de pescoço pós-tratamento: NI-RADS 2a sítio primário (ACR) — superficial, inspeção direta (conclusão)	conclusão	niradsprimario2a	0	não	
+niradsprimario2b	TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET	achado	niradsprimario2bc	1	não	
+niradsprimario2bc	TC de pescoço pós-tratamento: NI-RADS 2b sítio primário (ACR) — profundo mal definido, controle curto ou PET (conclusão)	conclusão	niradsprimario2b	0	não	
+niradsprimario3	TC de pescoço pós-tratamento: NI-RADS 3 sítio primário (ACR) — biópsia	achado	niradsprimario3c	3	não	
+niradsprimario3c	TC de pescoço pós-tratamento: NI-RADS 3 sítio primário (ACR) — biópsia (conclusão)	conclusão	niradsprimario3	0	não	
+niradsprimario4	TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR)	achado	niradsprimario4c	3	não	
+niradsprimario4c	TC de pescoço pós-tratamento: NI-RADS 4 sítio primário (ACR) (conclusão)	conclusão	niradsprimario4	0	não	
+niradscervical1	TC de pescoço pós-tratamento: NI-RADS 1 cervical (ACR)	achado	niradscervical1c	0	não	
+niradscervical1c	TC de pescoço pós-tratamento: NI-RADS 1 cervical (ACR) (conclusão)	conclusão	niradscervical1	0	não	
+niradscervical2	TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET	achado	niradscervical2c	3	não	
+niradscervical2c	TC de pescoço pós-tratamento: NI-RADS 2 cervical (ACR) — controle curto ou PET (conclusão)	conclusão	niradscervical2	0	não	
+niradscervical3	TC de pescoço pós-tratamento: NI-RADS 3 cervical (ACR) — biópsia se pertinente	achado	niradscervical3c	4	não	
+niradscervical3c	TC de pescoço pós-tratamento: NI-RADS 3 cervical (ACR) — biópsia se pertinente (conclusão)	conclusão	niradscervical3	0	não	
+niradscervical4	TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR)	achado	niradscervical4c	4	não	
+niradscervical4c	TC de pescoço pós-tratamento: NI-RADS 4 cervical (ACR) (conclusão)	conclusão	niradscervical4	0	não	
+colesteatoma1	TC de ossos temporais: colesteatoma da pars flaccida	achado	colesteatoma1c	2	não	
+colesteatoma1c	TC de ossos temporais: colesteatoma da pars flaccida (conclusão)	conclusão	colesteatoma1	1	não	
+otosclerose1	TC de ossos temporais: otosclerose fenestral	achado		1	não	
+otosclerose2	TC de ossos temporais: otosclerose retrofenestral (coclear)	achado		1	não	
+aquedutovestibular	TC de ossos temporais: aqueduto vestibular alargado — critérios de Cincinnati (Vijayasekaran, AJNR 2007): ponto médio ≥ 0,1 cm ou opérculo ≥ 0,2 cm	achado	aquedutovestibularc	3	não	
+aquedutovestibularc	TC de ossos temporais: aqueduto vestibular alargado — critérios de Cincinnati (Vijayasekaran, AJNR 2007): ponto médio ≥ 0,1 cm ou opérculo ≥ 0,2 cm (conclusão)	conclusão	aquedutovestibular	1	não	
+deiscenciacanal	TC de ossos temporais: deiscência do canal semicircular superior	achado	deiscenciacanalc	2	não	
+deiscenciacanalc	TC de ossos temporais: deiscência do canal semicircular superior (conclusão)	conclusão	deiscenciacanal	1	não	
+mastoidecoalescente	TC de ossos temporais: otomastoidite coalescente	achado	mastoidecoalescentec	1	não	
+mastoidecoalescentec	TC de ossos temporais: otomastoidite coalescente (conclusão)	conclusão	mastoidecoalescente	1	não	
+abscessosubperiosteo	TC de ossos temporais: abscesso subperiosteal retroauricular	achado	abscessosubperiosteoc	3	não	
+abscessosubperiosteoc	TC de ossos temporais: abscesso subperiosteal retroauricular (conclusão)	conclusão	abscessosubperiosteo	1	não	
+apicitepetrosa	TC de ossos temporais: apicite petrosa	achado		1	não	
+trombosesigmoide	TC de ossos temporais: trombose do seio sigmoide (otogênica)	achado	trombosesigmoidec	2	não	
+trombosesigmoidec	TC de ossos temporais: trombose do seio sigmoide (otogênica) (conclusão)	conclusão	trombosesigmoide	2	não	
+labirintiteossificante	TC de ossos temporais: labirintite ossificante	achado		2	não	
+otitenecrotizante	TC de ossos temporais: otite externa necrotizante	achado	otitenecrotizantec	2	não	
+otitenecrotizantec	TC de ossos temporais: otite externa necrotizante (conclusão)	conclusão	otitenecrotizante	1	não	
+colesteatoma2	TC de ossos temporais: colesteatoma da pars tensa	achado	colesteatoma2c	2	não	
+colesteatoma2c	TC de ossos temporais: colesteatoma da pars tensa (conclusão)	conclusão	colesteatoma2	1	não	
+colesteatomamural	TC de ossos temporais: colesteatoma mural (automastoidectomia)	achado		1	não	
+erosaoossicular	TC de ossos temporais: erosão ossicular	achado		2	não	
+timpanosclerose1	TC de ossos temporais: timpanosclerose	achado		3	não	
+timpanoretraido	TC de ossos temporais: membrana timpânica retraída	achado		2	não	
+fistulalabirinto	TC de ossos temporais: fístula labiríntica (canal semicircular lateral)	achado		1	não	
+facialdeiscente	TC de ossos temporais: deiscência do canal do nervo facial (segmento timpânico)	achado		2	não	
+tegmefalha	TC de ossos temporais: falha óssea no tegme (meningocele/meningoencefalocele?)	achado		4	não	
+glomustimpanico	TC de ossos temporais: paraganglioma timpânico	achado	glomustimpanicoc	2	não	
+glomustimpanicoc	TC de ossos temporais: paraganglioma timpânico (conclusão)	conclusão	glomustimpanico	1	não	
+exostoseconduto	TC de ossos temporais: exostoses do conduto auditivo externo	achado		2	não	
+osteomaconduto	TC de ossos temporais: osteoma do conduto auditivo externo	achado	osteomacondutoc	2	não	
+osteomacondutoc	TC de ossos temporais: osteoma do conduto auditivo externo (conclusão)	conclusão	osteomaconduto	1	não	
+colesteatomaconduto	TC de ossos temporais: colesteatoma do conduto auditivo externo	achado		2	não	
+apiceliquido	TC de ossos temporais: líquido retido no ápice petroso	achado		1	não	
+apiceassimetrico	TC de ossos temporais: pneumatização assimétrica dos ápices petrosos	achado		1	não	
+granulomacolesterol	TC de ossos temporais: granuloma de colesterol do ápice petroso	achado	granulomacolesterolc	2	não	
+granulomacolesterolc	TC de ossos temporais: granuloma de colesterol do ápice petroso (conclusão)	conclusão	granulomacolesterol	1	não	
+bulboalto	TC de ossos temporais: bulbo jugular alto	achado		2	não	
+bulbodeiscente	TC de ossos temporais: bulbo jugular deiscente	achado		1	não	
+bulbodiverticulo	TC de ossos temporais: divertículo do bulbo jugular	achado		1	não	
+sigmoidedeiscente	TC de ossos temporais: deiscência do sulco do seio sigmoide	achado		1	não	
+sigmoideanterior	TC de ossos temporais: seio sigmoide anteriorizado	achado		1	não	
+tegmebaixo	TC de ossos temporais: tegme mastóideo baixo	achado		1	não	
+carotidaaberrante	TC de ossos temporais: artéria carótida interna aberrante	achado	carotidaaberrantec	1	não	
+carotidaaberrantec	TC de ossos temporais: artéria carótida interna aberrante (conclusão)	conclusão	carotidaaberrante	1	não	
+estapedicapersistente	TC de ossos temporais: artéria estapédica persistente	achado		1	não	
