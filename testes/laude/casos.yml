@@ -21,7 +21,7 @@
     TC de crânio de idoso. Lesão de aspecto lacunar crônico no tálamo esquerdo. Subgalo frontal direita.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DO CRÂNIO S/C
+    TOMOGRAFIA COMPUTADORIZADA DO CRÂNIO
     Técnica:
     Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -38,7 +38,7 @@
     Conclusão:
     Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.
     Sinais de redução volumétrica encefálica difusa.
-    Microangiopatia/gliose.
+    Provável microangiopatia/gliose.
     Lesão de aspecto lacunar crônico no tálamo esquerdo.
     Ateromatose de base de crânio.
 
@@ -50,7 +50,7 @@
     Desvio de septo com esporão para a esquerda. Concha média direita paradoxal.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DOS SEIOS PARANASAIS S/C
+    TOMOGRAFIA COMPUTADORIZADA DOS SEIOS PARANASAIS
     Técnica:
     Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -76,7 +76,7 @@
     tt509, espondilose, ateromatose aortocoronariana, cateter venoso central.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C
+    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX
     Técnica:
     Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -109,7 +109,7 @@
     TC de tórax protocolo TEP, negativa para TEP. Ectasia do tronco e dos ramos da pulmonar. Pequeno derrame pericárdico.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX C/C
+    TOMOGRAFIA COMPUTADORIZADA DE TÓRAX
     Técnica:
     Imagens obtidas em aparelho multislice antes e após a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -136,7 +136,7 @@
     Adrenal esquerda com espessamento difuso. Pequena hérnia umbilical com gordura.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL S/C
+    TOMOGRAFIA COMPUTADORIZADA DE ABDOME TOTAL
     Técnica:
     Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -167,7 +167,7 @@
     TC de coluna lombar de idoso. L4-L5 sime. L5-S1 assimex.
   max_chamadas: 0
   laudo: |
-    TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR S/C
+    TOMOGRAFIA COMPUTADORIZADA DA COLUNA LOMBAR
     Técnica:
     Imagens obtidas em aparelho multislice sem a administração intravenosa de meio de contraste iodado.
     Análise:
@@ -197,7 +197,7 @@
     Análise:
     Fígado com forma, dimensões e contornos normais, apresentando aumento difuso de sua ecogenicidade, o que limita a caracterização de vasos intra-hepáticos e eventuais lesões focais.
     Não há evidência de dilatação das vias biliares intra-hepáticas.
-    Vesícula biliar normodistendida, com paredes finas e regulares, apresentando imagens ecogênicas no seu interior, formadoras de sombra acústica posterior, móveis às mudanças de decúbito, medindo até 1,2 cm.
+    Vesícula biliar normodistendida, com paredes finas e regulares, apresentando imagens ecogênicas no seu interior, formadoras de sombra acústica posterior, medindo até 1,2 cm.
     Pâncreas e aorta abdominal parcialmente visualizados devido à interposição gasosa de alças intestinais, de aspecto habitual nas janelas acústicas disponíveis.
     Baço de topografia, dimensões e contornos normais, com ecotextura sólida e homogênea do parênquima.
     Rins de topografia, contornos e dimensões normais.
@@ -210,6 +210,7 @@
     Sinais ecográficos de hepatopatia de depósito moderada (grau II), sugerindo esteatose hepática.
     Colecistolitíase.
     Cisto renal cortical simples à direita.
+  conferir: ["dec[úu]bito"]
 
 - id: us-transvaginal-ovario
   territorio: us
@@ -229,7 +230,7 @@
     Ecotextura miometrial de aspecto homogêneo.
     Eco endometrial tênue e centrado, medindo 0,6 cm de espessura.
     Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-    Medidas do ovário direito: 2,8 x 1,9 x 1,5 cm (volume: 4,1 cm³).
+    Medidas do ovário direito: 2,8 x 1,9 x 1,5 cm, com volume de 4,1 cm³.
     Ovário esquerdo não visualizado, por provável interposição gasosa de alças intestinais.
     Conclusão:
     Útero e ovário direito ecograficamente normais.
@@ -298,7 +299,7 @@
     Ateromatose aortocoronariana igual. O resto está normal e igual.
   max_chamadas: 1
   contem:
-    - TOMOGRAFIA COMPUTADORIZADA DE TÓRAX S/C
+    - TOMOGRAFIA COMPUTADORIZADA DE TÓRAX
     - "A análise comparativa com o exame realizado em 10/03/2026 evidencia:"
     - Indefinição do nódulo
     - "Permanecendo:"
@@ -326,3 +327,50 @@
     - lobo inferior esquerdo
     - Restante do parênquima pulmonar com coeficientes de atenuação preservados.
     - "Conclusão:"
+
+- id: us-doppler-trombose-sem-fase
+  territorio: us
+  testa: trombose venosa sem a fase ditada pergunta antes de montar
+  pedido: US Doppler venoso do membro inferior direito. Trombose da veia poplítea.
+  max_chamadas: 1
+  pergunta: ["aguda", "recanaliza", "crônica"]
+
+- id: us-doppler-trombose-aguda
+  territorio: us
+  testa: fase ditada chega à Conclusão; hipótese fora da Análise; veias poupadas uma a uma
+  pedido: >-
+    US Doppler venoso do membro inferior esquerdo. Trombose aguda da veia femoral, da femoral até a poplítea.
+  max_chamadas: 2
+  contem:
+    - "Análise:"
+    - incompressível
+    - "Conclusão:"
+    - trombose venosa profunda aguda da veia femoral esquerda
+  nao_contem: ["sugerindo trombose", "Demais segmentos venosos"]
+
+- id: us-tornozelo-hedge
+  territorio: us
+  testa: '"sugerindo" que o par de conclusão perdeu continua na Conclusão; derrame entra direto'
+  pedido: >-
+    Ultrassom de tornozelo direito. Coloca o tzl3 e o tzc3. Pequeno derrame articular tibiotalar.
+  max_chamadas: 1
+  contem:
+    - "Conclusão:"
+    - Pequeno derrame articular tibiotalar.
+    - Sinais sugestivos de peritendinite do calcâneo.
+    - Sinais sugestivos de estiramento do ligamento talofibular anterior.
+  nao_contem: ["sugerindo"]
+
+- id: tc-abdome-diverticulos-megapofise
+  territorio: tc
+  testa: CDD só se ditada; megapófise vai à Análise e à Conclusão
+  pedido: >-
+    TC de abdome total sem contraste. Divertículos cólicos. Megapófise bilateral em L5, articulando-se com o sacro à direita.
+  max_chamadas: 0
+  contem:
+    - Divertículos cólicos, sem sinais inflamatórios.
+    - Megapófise transversa bilateral em L5, articulando-se com o sacro à direita.
+    - "Conclusão:"
+    - Divertículos cólicos, sem sinais inflamatórios.
+    - Megapófise transversa bilateral em L5, articulando-se com o sacro à direita.
+  nao_contem: ["CDD", "complicação aguda"]

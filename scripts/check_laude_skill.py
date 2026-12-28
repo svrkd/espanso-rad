@@ -47,6 +47,8 @@ ADAPTADOS = {
     # A via rápida acrescenta trechos que a base não tem (atelectasia, desvio mediastinal), entre
     # colchetes: entram só se ditados (decisão do usuário, 2026-12-27).
     "tcptx": "Pneumotórax à _ (direita; ou esquerda).",
+    # A conclusão repete o achado; CDD só se ditada (decisão do usuário, 2026-12-28).
+    "diverc": "Divertículos cólicos, sem sinais de complicação aguda (CDD tipo 0).",
     # Variantes do `subgalo`, descritas pelo sufixo numa linha só.
     "subgalof": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
     "subgalofd": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
@@ -171,6 +173,10 @@ LINHAS_ADAPTADAS = {
     "Medidas do ovário esquerdo: _ cm (volume: _ cm³).": "Medidas do ovário esquerdo: _ cm, com volume de _ cm³.",
 }
 
+# Idem na Conclusão. `tccrid`: a Análise perde "provavelmente relacionada", e a certeza passa para cá
+# (decisão do usuário, 2026-12-28).
+CONCLUSOES_ADAPTADAS = {"Microangiopatia/gliose.": "Provável microangiopatia/gliose."}
+
 
 def bloco_mascara(secao, trigger):
     """(cabeçalho, linhas da Análise, conclusão) da máscara escrita por extenso."""
@@ -222,6 +228,8 @@ def conferir_mascaras(secao, textos, erros):
             for s, x in [(s, x) for s, x in zip(linhas + ["(falta)"] * len(analise), analise + ["(falta)"] * len(linhas))
                          if s != x][:1]:
                 erro(t, "Análise", s, x)
+        if t == "tccrid":
+            conclusao = [CONCLUSOES_ADAPTADAS.get(x, x) for x in conclusao]
         if [x for x in concl.split(" / ") if not x.startswith("<")] != conclusao:
             erro(t, "Conclusão", concl, " / ".join(conclusao))
 
