@@ -129,14 +129,29 @@ matches:
     replace: "Agenesia do corpo caloso com os demais achados associados: afastamento e paralelismo dos corpos dos ventrículos laterais, sulcos nas regiões parietais e occipitais orientados na linha mediana perpendicularmente ao que seria o corpo caloso, colpocefalia, bandas de substância branca medialmente aos ventrículos laterais, forames de Monro alongados."
     word: true
 
+  - trigger: "agenesiacorpocalosoc"
+    label: "Agenesia do corpo caloso (conclusão)"
+    replace: "Agenesia do corpo caloso."
+    word: true
+
   - trigger: "aguadecoco"
     label: "Craniostomia frontal com cateter de derivação"
     replace: "Craniostomia frontal direita, através da qual foi introduzido cateter de derivação cuja extremidade encontra-se na linha inter-hemisférica."
     word: true
 
+  - trigger: "aguadecococ"
+    label: "Craniostomia frontal com cateter de derivação (conclusão)"
+    replace: "Craniostomia frontal direita com cateter de derivação."
+    word: true
+
   - trigger: "ait"
     label: "Isquemia/AIT no giro pré-central esquerdo"
     replace: "Imagem hipodensa, corticossubcortical, localizada no giro pré-central esquerdo. Área de isquemia? Lesão de outra natureza?"
+    word: true
+
+  - trigger: "aitc"
+    label: "Isquemia/AIT no giro pré-central esquerdo (conclusão)"
+    replace: "Imagem hipodensa no giro pré-central esquerdo, provavelmente relacionada a isquemia, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "alarga"
@@ -149,6 +164,11 @@ matches:
     replace: Extensa hemorragia subaracnoide (Fisher IV) ocupando sulcos corticais e cisternas basais, bem como promovendo inundação do sistema ventricular supra e infratentorial (hemoventrículo) com hidrocefalia. Nota-se maior componente na linha inter-hemisférica, na região da artéria comunicante anterior.
     word: true
 
+  - trigger: "aneurismarotoc"
+    label: "Hemorragia subaracnoide extensa (Fisher IV) (conclusão)"
+    replace: "Hemorragia subaracnoide extensa (Fisher IV), com predomínio na região da artéria comunicante anterior, hemoventrículo e hidrocefalia."
+    word: true
+
   - trigger: "angiomav"
     label: "Angioma venoso (variante anatômica)"
     replace: "Angioma venoso no lobo frontal direito, variante anatômica da drenagem venosa normal."
@@ -159,9 +179,19 @@ matches:
     replace: "Imagem hipodensa localizada no giro pré-central direito. Área de isquemia? Lesão de outra natureza? A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
     word: true
 
+  - trigger: "avcdc"
+    label: "Isquemia/lesão giro pré-central direito (conclusão)"
+    replace: "Imagem hipodensa no giro pré-central direito, provavelmente relacionada a isquemia, não se podendo excluir lesão de outra natureza."
+    word: true
+
   - trigger: "avcduvidoso"
     label: "AVC isquêmico agudo duvidoso (ACI/ACM esquerda)"
     replace: "Hiperdensidade do segmento C7 da artéria carótida interna/do segmento M1 da artéria cerebral média à esquerda, com discreta redução da densidade da ínsula desse lado. A possibilidade de evento vascular isquêmico agudo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
+    word: true
+
+  - trigger: "avcduvidosoc"
+    label: "AVC isquêmico agudo duvidoso (ACI/ACM esquerda) (conclusão)"
+    replace: "Hiperdensidade da artéria carótida interna/cerebral média esquerda e discreta hipoatenuação insular, podendo corresponder a evento vascular isquêmico agudo."
     word: true
 
   - trigger: "avch"
@@ -171,9 +201,19 @@ matches:
       Hipodensidade do parênquima encefálico adjacente à lesão acima descrita sugerindo, ao menos em parte, edema vasogênico.
     word: true
 
+  - trigger: "avchc"
+    label: "AVC hemorrágico nucleocapsular/talâmico esquerdo (conclusão)"
+    replace: "Hematoma intraparenquimatoso nucleocapsular e talâmico esquerdo, com hemoventrículo, edema perilesional e desvio das estruturas da linha média."
+    word: true
+
   - trigger: "avcis"
     label: "AVC isquêmico agudo (território da ACP esquerda)"
     replace: "Hipoatenuação acometendo a substância branca profunda e corticossubcortical occipitotemporal e talâmica esquerda, associada a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta. A possibilidade de evento vascular isquêmico de início recente no território irrigado pela artéria cerebral posterior esquerda pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "avcisc"
+    label: "AVC isquêmico agudo (território da ACP esquerda) (conclusão)"
+    replace: "Hipoatenuação occipitotemporal e talâmica esquerda com edema citotóxico, podendo corresponder a evento vascular isquêmico recente no território da artéria cerebral posterior esquerda."
     word: true
 
   - trigger: "avcpost"
@@ -181,14 +221,29 @@ matches:
     replace: "Lesões hipodensas, localizadas nas regiões occipitotemporal e talâmica à direita, associadas a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta. A possibilidade de evento vascular isquêmico de início recente no território irrigado pela artéria cerebral posterior direita pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "avcpostc"
+    label: "AVC isquêmico agudo (território da ACP direita) (conclusão)"
+    replace: "Lesões hipodensas occipitotemporal e talâmica à direita com edema citotóxico, podendo corresponder a evento vascular isquêmico recente no território da artéria cerebral posterior direita."
+    word: true
+
   - trigger: "avctrans"
     label: "AVC isquêmico com transformação hemorrágica — frontoparietal direito, com efeito de massa"
     replace: Acentuação da hipoatenuação corticossubcortical e da substância branca profunda localizada nos lobos frontal e parietal, bem como na ínsula e região nucleocapsular à direita, associada a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta. Agora se observa maior efeito de massa com desvio contralateral das estruturas da linha média de _ cm. Nota-se ainda surgimento de pequena área de sangramento em região nucleocapsular direita. O conjunto de achados é sugestivo de evento vascular isquêmico de evolução recente com área de transformação hemorrágica no território irrigado pela artéria cerebral média direita.
     word: true
 
+  - trigger: "avctransc"
+    label: "AVC isquêmico com transformação hemorrágica — frontoparietal direito, com efeito de massa (conclusão)"
+    replace: "Achados sugestivos de evento vascular isquêmico recente com transformação hemorrágica no território da artéria cerebral média direita, com aumento do efeito de massa."
+    word: true
+
   - trigger: "avctrans2"
     label: "Progressão de AVC isquêmico (possível transformação hemorrágica)"
     replace: "Acentuação das lesões hipodensas, corticossubcorticais, localizadas no lobo frontal e na ínsula à direita, com apagamento dos sulcos corticais regionais e agora se estendendo ao lobo parietal ipsilateral. Notam-se hiperdensidades relativas nos núcleos caudado e lentiforme desse lado, que podem representar áreas de transformação hemorrágica ou de preservação de parênquima em lesão de natureza vascular isquêmica. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "avctrans2c"
+    label: "Progressão de AVC isquêmico (possível transformação hemorrágica) (conclusão)"
+    replace: "Progressão das lesões isquêmicas frontoinsulares direitas, agora com extensão parietal, e hiperdensidades nos núcleos da base que podem representar transformação hemorrágica."
     word: true
 
   - trigger: "balboa"
@@ -211,6 +266,11 @@ matches:
     replace: Cateter de derivação ventricular com extremidade cranial no ventrículo lateral.
     word: true
 
+  - trigger: "cdvc"
+    label: "Cateter de derivação ventricular (conclusão)"
+    replace: "Cateter de derivação ventricular."
+    word: true
+
   - trigger: "cerebd"
     label: "hemisfério cerebelar direito"
     replace: hemisfério cerebelar direito
@@ -231,9 +291,19 @@ matches:
     replace: "Formação cística extra-axial, com densidade idêntica à do líquor, localizada na fossa média esquerda, sugerindo cisto aracnoide, medindo _ cm."
     word: true
 
+  - trigger: "cistoaracnoidec"
+    label: "Cisto aracnoide na fossa média esquerda (conclusão)"
+    replace: "Formação cística extra-axial na fossa média esquerda, sugerindo cisto aracnoide."
+    word: true
+
   - trigger: "cistoaracnoide2"
     label: "Cisto aracnoide retrocerebelar"
     replace: "Formação cística extra-axial, com densidade idêntica à do líquor, localizada na fossa posterior, retrocerebelar, sugerindo cisto aracnoide, medindo _ cm."
+    word: true
+
+  - trigger: "cistoaracnoide2c"
+    label: "Cisto aracnoide retrocerebelar (conclusão)"
+    replace: "Formação cística extra-axial retrocerebelar, sugerindo cisto aracnoide."
     word: true
 
   - trigger: "cistoaracnoider"
@@ -246,9 +316,19 @@ matches:
     replace: "Imagem hiperdensa, medindo _ cm, localizada na parede anterior do III ventrículo. A possibilidade de cisto coloide pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "cistocoloidec"
+    label: "Cisto coloide do III ventrículo (conclusão)"
+    replace: "Imagem hiperdensa na parede anterior do III ventrículo, podendo corresponder a cisto coloide."
+    word: true
+
   - trigger: "cistoporencefalico"
     label: "Cisto porencefálico"
     replace: Área com coeficiente de atenuação semelhante ao líquor localizada nos lobos parietal e occipital direitos (encefalomalácia / gliose), com comunicação e alargamento subsequente do ventrículo lateral ipsilateral. Admite-se inicialmente a possibilidade de cisto porencefálico. Os diagnósticos diferenciais devem ser aplicados.
+    word: true
+
+  - trigger: "cistoporencefalicoc"
+    label: "Cisto porencefálico (conclusão)"
+    replace: "Encefalomalácia/gliose parieto-occipital direita comunicante com o ventrículo lateral, podendo corresponder a cisto porencefálico."
     word: true
 
   - trigger: "cistosdeplexo"
@@ -261,9 +341,19 @@ matches:
     replace: Parênquima cerebral difusamente afilado com sulcos rasos e calcificações espessas com predomínio cortical, periventricular e em gânglios da base. Associa-se ventriculomegalia. A possibilidade de lesões relacionadas a processo inflamatório/infeccioso congênito, destacando-se citomegalovirose, pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "citomegalovirosecerebralc"
+    label: "Sequelas de citomegalovirose congênita (conclusão)"
+    replace: "Calcificações corticais, periventriculares e nos núcleos da base, com redução volumétrica e ventriculomegalia, podendo corresponder a sequela de processo infeccioso congênito, destacando-se citomegalovirose."
+    word: true
+
   - trigger: "conflitonv"
     label: "Conflito neurovascular (AICA/nervo acústico-facial)"
     replace: A artéria cerebelar anteroinferior esquerda cruza o feixe acústico-facial ipsilateral.
+    word: true
+
+  - trigger: "conflitonvc"
+    label: "Conflito neurovascular (AICA/nervo acústico-facial) (conclusão)"
+    replace: "Artéria cerebelar anteroinferior esquerda cruzando o feixe acústico-facial ipsilateral."
     word: true
 
   - trigger: "craniost"
@@ -271,9 +361,19 @@ matches:
     replace: "Craniostomia parietal direita, através da qual foi introduzido cateter de derivação com extremidade no lobo frontal esquerdo. Associa-se área de encefalomalácia / gliose adjacente ao trajeto do cateter pelo lobo parietal direito."
     word: true
 
+  - trigger: "craniostc"
+    label: "Craniostomia parietal direita com cateter de derivação (conclusão)"
+    replace: "Craniostomia parietal direita com cateter de derivação e encefalomalácia/gliose no trajeto do cateter."
+    word: true
+
   - trigger: "craniosto"
     label: "Craniostomia direita com cateter de derivação"
     replace: "Craniostomia à direita através da qual foi introduzido cateter de derivação, cuja extremidade encontra-se na linha inter-hemisférica."
+    word: true
+
+  - trigger: "craniostoc"
+    label: "Craniostomia direita com cateter de derivação (conclusão)"
+    replace: "Craniostomia à direita com cateter de derivação."
     word: true
 
   - trigger: "degeax"
@@ -281,9 +381,19 @@ matches:
     replace: Redução volumétrica do pedúnculo cerebral esquerdo (degeneração axonal).
     word: true
 
+  - trigger: "degeaxc"
+    label: "Degeneração axonal do pedúnculo cerebral (conclusão)"
+    replace: "Degeneração axonal do pedúnculo cerebral esquerdo."
+    word: true
+
   - trigger: "doencadefahr"
     label: "Doença de Fahr (calcificações dos núcleos da base)"
     replace: "Calcificações comprometendo de forma bilateral e relativamente simétrica os núcleos da base, tálamos e parte da substância branca subcortical dos lobos frontais e temporais. Admitem-se inicialmente as possibilidades de doença de Fahr, alterações relacionadas a hipoparatireoidismo/pseudo-hipoparatireoidismo e distúrbios relacionados ao metabolismo do cálcio. Outros diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "doencadefahrc"
+    label: "Doença de Fahr (calcificações dos núcleos da base) (conclusão)"
+    replace: "Calcificações bilaterais e simétricas dos núcleos da base, tálamos e substância branca subcortical, podendo corresponder a doença de Fahr, tendo como diferenciais hipoparatireoidismo/pseudo-hipoparatireoidismo e outros distúrbios do metabolismo do cálcio."
     word: true
 
   - trigger: "edemacerebral"
@@ -291,9 +401,19 @@ matches:
     replace: "Redução difusa da densidade do parênquima encefálico com apagamento dos sulcos corticais e cisternas basais e perda da diferenciação entre as substâncias branca e cinzenta, sugerindo edema/alterações isquêmicas."
     word: true
 
+  - trigger: "edemacerebralc"
+    label: "Edema cerebral difuso — com apagamento de cisternas (conclusão)"
+    replace: "Redução difusa da densidade do parênquima encefálico com apagamento dos sulcos corticais e das cisternas basais, sugerindo edema/alterações isquêmicas."
+    word: true
+
   - trigger: "edemacerebral1"
     label: "Edema cerebral perilesional"
     replace: "Redução difusa da densidade do parênquima encefálico (notadamente adjacente à lesão acima descrita), com apagamento dos sulcos corticais e cisternas basais e perda da diferenciação entre as substâncias branca e cinzenta, sugerindo edema/alterações isquêmicas."
+    word: true
+
+  - trigger: "edemacerebral1c"
+    label: "Edema cerebral perilesional (conclusão)"
+    replace: "Redução da densidade do parênquima encefálico, notadamente adjacente à lesão descrita, sugerindo edema/alterações isquêmicas."
     word: true
 
   - trigger: "encefalopatiahipoxico"
@@ -301,9 +421,19 @@ matches:
     replace: Hipodensidade difusa do córtex cerebral e cerebelar, bem como dos núcleos da base de forma relativamente simétrica, com apagamento dos sulcos corticais e cisternas basais. A possibilidade de encefalopatia hipóxico-isquêmica pode ser considerada, diante do contexto clínico.
     word: true
 
+  - trigger: "encefalopatiahipoxicoc"
+    label: "Encefalopatia hipóxico-isquêmica (conclusão)"
+    replace: "Hipodensidade difusa do córtex cerebral e cerebelar e dos núcleos da base, podendo corresponder a encefalopatia hipóxico-isquêmica."
+    word: true
+
   - trigger: "glio"
     label: "Microangiopatia/gliose"
     replace: "Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose."
+    word: true
+
+  - trigger: "glioc"
+    label: "Microangiopatia/gliose (conclusão)"
+    replace: "Provável microangiopatia/gliose da substância branca."
     word: true
 
   - trigger: "granu"
@@ -326,9 +456,19 @@ matches:
     replace: "Aumento volumétrico da hemorragia ventricular, agora com inundação do sistema supra e infratentorial. Há balonização dos ventrículos laterais com transudação ependimária e redução difusa da densidade do parênquima encefálico com apagamento dos sulcos corticais/folias cerebelares e cisternas basais e perda da diferenciação entre as substâncias branca e cinzenta, sugerindo edema/alterações isquêmicas com sinais de hipertensão intracraniana. Nota-se herniação subfalcina e uncal do hemisfério cerebral direito."
     word: true
 
+  - trigger: "hemoventriculohipertensivoc"
+    label: "Hemorragia intraventricular com hipertensão intracraniana (conclusão)"
+    replace: "Aumento da hemorragia intraventricular, com redução difusa da densidade do parênquima encefálico sugerindo edema com sinais de hipertensão intracraniana, e herniações subfalcina e uncal à direita."
+    word: true
+
   - trigger: "hidrocefaliahiper"
     label: "Hidrocefalia hipertensiva"
     replace: Dilatação do sistema ventricular supratentorial com sinais de transudação ependimária e apagamento dos sulcos corticais na alta convexidade dos hemisférios cerebrais (hidrocefalia hipertensiva).
+    word: true
+
+  - trigger: "hidrocefaliahiperc"
+    label: "Hidrocefalia hipertensiva (conclusão)"
+    replace: "Hidrocefalia supratentorial com sinais hipertensivos."
     word: true
 
   - trigger: "hidrohiper"
@@ -356,9 +496,19 @@ matches:
     replace: Dilatação dos ventrículos laterais e do terceiro ventrículo com sinais de transudação ependimária (hidrocefalia supratentorial). Ângulo calosal de _° (VR 100 - 120°). A hipótese de hidrocefalia de pressão normal pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "hpnc"
+    label: "Hidrocefalia de pressão normal (suspeita) (conclusão)"
+    replace: "Hidrocefalia supratentorial com transudação ependimária, podendo corresponder a hidrocefalia de pressão normal."
+    word: true
+
   - trigger: "hsa1"
     label: "Hemorragia subaracnoide — sulcos e cisternas"
     replace: Hemorragia subaracnoide ocupando sulcos corticais e cisternas encefálicas.
+    word: true
+
+  - trigger: "hsa1c"
+    label: "Hemorragia subaracnoide — sulcos e cisternas (conclusão)"
+    replace: "Hemorragia subaracnoide."
     word: true
 
   - trigger: "hsd"
@@ -374,6 +524,11 @@ matches:
   - trigger: "hsdb"
     label: "Hematomas subdurais agudos bilaterais"
     replace: "Hematomas subdurais agudos, localizados ao longo da convexidade cortical dos hemisférios cerebrais, determinando impressão sobre o parênquima encefálico adjacente, à direita com espessura máxima de _ cm e à esquerda com espessura máxima de _ cm."
+    word: true
+
+  - trigger: "hsdbc"
+    label: "Hematomas subdurais agudos bilaterais (conclusão)"
+    replace: "Hematomas subdurais agudos bilaterais."
     word: true
 
   - trigger: "hsdc"
@@ -392,7 +547,7 @@ matches:
     word: true
 
   - trigger: "hepidural1c"
-    label: "Hematoma epidural agudo, forma descritiva (conclusão)"
+    label: "Hematoma epidural agudo, forma descritiva (conclusão; também de hepidural)"
     replace: "Hematoma epidural agudo na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda)."
     word: true
 
@@ -402,7 +557,7 @@ matches:
     word: true
 
   - trigger: "hsubdural1c"
-    label: "Hematoma subdural agudo, forma descritiva (conclusão)"
+    label: "Hematoma subdural agudo, forma descritiva (conclusão; também de hsd2, hsd)"
     replace: "Hematoma subdural agudo à _ (direita; ou esquerda)."
     word: true
 
@@ -472,7 +627,7 @@ matches:
     word: true
 
   - trigger: "hsubgaleal1c"
-    label: "Hematoma subgaleal, forma descritiva (conclusão)"
+    label: "Hematoma subgaleal, forma descritiva (conclusão; também de subgalo)"
     replace: "Hematoma subgaleal na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda)."
     word: true
 
@@ -591,6 +746,11 @@ matches:
     replace: Lesões de aspecto lacunar crônico em núcleos da base bilateralmente e na substância branca adjacente aos ventrículos laterais.
     word: true
 
+  - trigger: "labasc"
+    label: "Lesões lacunares crônicas (núcleos da base e periventricular) (conclusão)"
+    replace: "Lesões lacunares crônicas nos núcleos da base e na substância branca periventricular."
+    word: true
+
   - trigger: "lalccorno"
     label: "Lesão lacunar crônica periventricular direita"
     replace: Lesão de aspecto lacunar crônico na substância branca adjacente ao corno frontal do ventrículo lateral direito.
@@ -601,9 +761,19 @@ matches:
     replace: "Pequenas lesões hemorrágicas corticossubcorticais nos hemisférios cerebrais, podendo corresponder a lesão axonal traumática e/ou contusões encefálicas."
     word: true
 
+  - trigger: "latc"
+    label: "Lesão axonal traumática/contusões hemorrágicas (conclusão)"
+    replace: "Pequenas lesões hemorrágicas corticossubcorticais, podendo corresponder a lesão axonal traumática e/ou contusões."
+    word: true
+
   - trigger: "lemor"
     label: "Contusão hemorrágica frontotemporal esquerda"
     replace: "Lesões hemorrágicas nos lobos frontal e temporal esquerdos, com extensão para o espaço subaracnoide e edema no parênquima adjacente."
+    word: true
+
+  - trigger: "lemorc"
+    label: "Contusão hemorrágica frontotemporal esquerda (conclusão)"
+    replace: "Lesões hemorrágicas frontotemporais à esquerda, com extensão subaracnoide e edema adjacente."
     word: true
 
   - trigger: "lfs"
@@ -626,6 +796,11 @@ matches:
     replace: "Lesão expansiva extra-axial, medindo _ cm, em localização selar, suprasselar e parasselar esquerda, determinando compressão sobre o quiasma óptico. A lesão mantém contato com as estruturas do polígono de Willis e o seio cavernoso esquerdo, bem como insinua-se no terceiro ventrículo."
     word: true
 
+  - trigger: "macroadenoma1c"
+    label: "Macroadenoma hipofisário com compressão do quiasma — parasselar esquerda (conclusão)"
+    replace: "Lesão expansiva extra-axial selar, suprasselar e parasselar esquerda, com compressão do quiasma óptico."
+    word: true
+
   - trigger: "maguila"
     label: "Hematoma de partes moles frontofacial à direita"
     replace: "Aumento de volume de partes moles extracranianas nas regiões frontal, periorbitária e malar à direita, sugerindo hematoma."
@@ -641,6 +816,11 @@ matches:
     replace: "Aumento de volume de partes moles extracranianas nas regiões frontal, periorbitária e malar à direita, sugerindo hematoma. Associa-se ferimento com solução de continuidade de pele e tecido subcutâneo."
     word: true
 
+  - trigger: "maguilabifec"
+    label: "Hematoma frontofacial à direita com ferimento (conclusão)"
+    replace: "Aumento de volume de partes moles extracranianas frontal, periorbitário e malar à direita, sugerindo hematoma, com ferimento cutâneo."
+    word: true
+
   - trigger: "maguilae"
     label: "Hematoma de partes moles frontofacial à esquerda"
     replace: "Aumento de volume de partes moles extracranianas nas regiões frontal, periorbitária e malar à esquerda, sugerindo hematoma."
@@ -649,6 +829,11 @@ matches:
   - trigger: "malaglis"
     label: "Encefalomalácia/gliose (múltiplas)"
     replace: Áreas com coeficiente de atenuação semelhante ao líquor localizadas _ (encefalomalácia / gliose).
+    word: true
+
+  - trigger: "malaglisc"
+    label: "Encefalomalácia/gliose (múltiplas) (conclusão)"
+    replace: "Encefalomalácia/gliose _."
     word: true
 
   - trigger: "malaglis1"
@@ -664,6 +849,11 @@ matches:
   - trigger: "mcal"
     label: "Meningioma calcificado frontal"
     replace: "Calcificação extra-axial junto à tábua óssea interna em região frontal direita, medindo _ cm, podendo corresponder a meningioma calcificado."
+    word: true
+
+  - trigger: "mcalc"
+    label: "Meningioma calcificado frontal (conclusão)"
+    replace: "Calcificação extra-axial frontal direita, podendo corresponder a meningioma calcificado."
     word: true
 
   - trigger: "megacis"
@@ -686,9 +876,19 @@ matches:
     replace: "Lesão expansiva extra-axial, com base dural, medindo cerca de _ cm, localizada junto à foice entre os lobos frontais, apresentando áreas de calcificação e/ou depósitos de hemossiderina, exibindo realce pelo meio de contraste endovenoso. A possibilidade de meningioma pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "meningioma1c"
+    label: "Meningioma da foice cerebral (conclusão)"
+    replace: "Lesão expansiva extra-axial com base dural junto à foice cerebral, entre os lobos frontais, podendo corresponder a meningioma."
+    word: true
+
   - trigger: "mesa1"
     label: "Degeneração walleriana do pedúnculo cerebral direito"
     replace: Redução volumétrica do pedúnculo cerebral direito (degeneração axonal).
+    word: true
+
+  - trigger: "mesa1c"
+    label: "Degeneração walleriana do pedúnculo cerebral direito (conclusão)"
+    replace: "Degeneração axonal do pedúnculo cerebral direito."
     word: true
 
   - trigger: "mesa2"
@@ -703,11 +903,21 @@ matches:
       Hipodensidade do parênquima encefálico adjacente à lesão acima descrita sugerindo edema e/ou infiltração tumoral.
     word: true
 
+  - trigger: "metacerebralc"
+    label: "Metástase cerebral única (lobo frontal direito) (conclusão)"
+    replace: "Lesão expansiva no lobo frontal direito com edema e efeito de massa, podendo corresponder a metástase."
+    word: true
+
   - trigger: "metashemorragicas"
     label: "Metástases cerebrais hemorrágicas"
     replace: |
       Múltiplas lesões nodulares, de tamanhos variados, esparsas pelos hemisférios cerebrais, apresentando distribuição com predomínio na interface entre as substâncias branca e cinzenta. Outras lesões semelhantes são observadas no hemisfério cerebelar direito. A possibilidade de metástases hemorrágicas pode ser considerada dentre os diagnósticos diferenciais, conforme a suspeita clínica.
       Hipodensidade do parênquima encefálico adjacente às lesões acima descritas sugerindo, ao menos em parte, edema, com apagamento dos sulcos corticais regionais.
+    word: true
+
+  - trigger: "metashemorragicasc"
+    label: "Metástases cerebrais hemorrágicas (conclusão)"
+    replace: "Múltiplas lesões nodulares supra e infratentoriais, podendo corresponder a metástases hemorrágicas."
     word: true
 
   - trigger: "mgd"
@@ -720,9 +930,19 @@ matches:
     replace: "Imagem nodular, medindo cerca de _ cm, em localização mediana no parênquima da adeno-hipófise, caracterizada por apresentar realce de forma menos intensa pelo meio de contraste endovenoso do que o restante da glândula. A possibilidade de microadenoma pode ser considerada, diante de um contexto clínico e laboratorial adequado."
     word: true
 
+  - trigger: "microadenoma1c"
+    label: "Microadenoma hipofisário — TC, mediano (conclusão)"
+    replace: "Imagem nodular na adeno-hipófise com realce menos intenso que o restante da glândula, podendo corresponder a microadenoma."
+    word: true
+
   - trigger: "mielograf"
     label: "Resíduos de mielografia"
     replace: "Partículas com densidade metálica ocupando sulcos corticais, folias cerebelares e cisternas basais. A possibilidade de resíduos de mielografia pode ser considerada dentre os diagnósticos diferenciais. Correlacionar com dados clínicos."
+    word: true
+
+  - trigger: "mielografc"
+    label: "Resíduos de mielografia (conclusão)"
+    replace: "Partículas com densidade metálica nos sulcos corticais, folias cerebelares e cisternas basais, podendo corresponder a resíduos de mielografia."
     word: true
 
   - trigger: "mortecerebral2"
@@ -732,14 +952,29 @@ matches:
       Hiperdensidade difusa dos sulcos corticais podendo representar hemorragia subaracnoide ou estar relacionada à redução difusa da densidade do parênquima encefálico.
     word: true
 
+  - trigger: "mortecerebral2c"
+    label: "Edema cerebral difuso hipóxico-isquêmico (conclusão)"
+    replace: "Redução difusa da densidade do parênquima encefálico, presumivelmente relacionada a alterações hipóxico-isquêmicas, com hiperdensidade dos sulcos corticais que pode representar hemorragia subaracnoide ou estar relacionada à redução da densidade do parênquima."
+    word: true
+
   - trigger: "mortencefalica1"
     label: "Edema cerebral difuso com sinais de hipertensão intracraniana"
     replace: "Redução difusa da densidade do parênquima encefálico com apagamento dos sulcos corticais e cisternas basais e perda da diferenciação entre as substâncias branca e cinzenta, sugerindo edema/alterações isquêmicas. Associa-se redução do volume do sistema ventricular supra e infratentorial."
     word: true
 
+  - trigger: "mortencefalica1c"
+    label: "Edema cerebral difuso com sinais de hipertensão intracraniana (conclusão)"
+    replace: "Redução difusa da densidade do parênquima encefálico com redução do sistema ventricular, sugerindo edema/alterações isquêmicas."
+    word: true
+
   - trigger: "pai"
     label: "Imagem hipodensa cerebelar indeterminada (isquemia?)"
     replace: "Pequena imagem hipodensa na porção superior do hemisfério cerebelar esquerdo. Área de isquemia? Lesão de outra natureza?"
+    word: true
+
+  - trigger: "paic"
+    label: "Imagem hipodensa cerebelar indeterminada (isquemia?) (conclusão)"
+    replace: "Imagem hipodensa no hemisfério cerebelar esquerdo, provavelmente relacionada a isquemia, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "parate"
@@ -760,6 +995,11 @@ matches:
   - trigger: "pterio"
     label: "Craniotomia pterional/cranioplastia à esquerda"
     replace: Craniotomia pterional/cranioplastia à esquerda. Associa-se material de hemostasia sob a calota craniana e dreno no tecido subcutâneo.
+    word: true
+
+  - trigger: "pterioc"
+    label: "Craniotomia pterional/cranioplastia à esquerda (conclusão)"
+    replace: "Craniotomia pterional/cranioplastia à esquerda."
     word: true
 
   - trigger: "residuosmielografia"
@@ -787,9 +1027,19 @@ matches:
     replace: "Lesão expansiva extra-axial, medindo cerca de _ cm, localizada na cisterna do ângulo pontocerebelar esquerdo, com componente no conduto auditivo interno ipsilateral. A possibilidade de schwannoma pode ser inicialmente considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "schwannoma1c"
+    label: "Schwannoma do ângulo pontocerebelar — TC (conclusão)"
+    replace: "Lesão expansiva no ângulo pontocerebelar esquerdo com componente no conduto auditivo interno, podendo corresponder a schwannoma."
+    word: true
+
   - trigger: "selavazia"
     label: "Síndrome da sela vazia"
     replace: Parênquima hipofisário reduzido a fino manto no assoalho selar (sela túrcica parcialmente vazia).
+    word: true
+
+  - trigger: "selavaziac"
+    label: "Síndrome da sela vazia (conclusão)"
+    replace: "Sela túrcica parcialmente vazia."
     word: true
 
   - trigger: "subgalocu"
@@ -797,9 +1047,19 @@ matches:
     replace: "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma. Associa-se enfisema subcutâneo."
     word: true
 
+  - trigger: "subgalocuc"
+    label: "Hematoma subgaleal frontal direito com enfisema subcutâneo (conclusão)"
+    replace: "Aumento de partes moles extracranianas frontal direito, sugerindo hematoma, com enfisema subcutâneo."
+    word: true
+
   - trigger: "subgalocu1"
     label: "Hematoma subgaleal parieto-occipital direito com enfisema"
     replace: "Aumento de partes moles extracranianas na região parieto-occipital direita, sugerindo hematoma subgaleal. Associa-se enfisema subcutâneo."
+    word: true
+
+  - trigger: "subgalocu1c"
+    label: "Hematoma subgaleal parieto-occipital direito com enfisema (conclusão)"
+    replace: "Aumento de partes moles extracranianas parieto-occipital direito, sugerindo hematoma subgaleal, com enfisema subcutâneo."
     word: true
 
   - trigger: "subgalof"
@@ -852,6 +1112,11 @@ matches:
     replace: "Aumento de partes moles extracranianas na região parieto-occipital direita, compatível com hematoma subgaleal."
     word: true
 
+  - trigger: "subgalopoc"
+    label: "Hematoma subgaleal parieto-occipital direito (conclusão)"
+    replace: "Hematoma subgaleal parieto-occipital direito."
+    word: true
+
   - trigger: "tcapoplexia"
     label: "Apoplexia hipofisária — TC"
     replace: "Lesão expansiva selar com extensão suprasselar, medindo _ cm no maior eixo, com áreas hiperdensas de permeio, sugerindo componente hemorrágico, determinando alargamento da sela túrcica e compressão do quiasma óptico."
@@ -867,9 +1132,19 @@ matches:
     replace: "Lesões hipodensas corticossubcorticais, localizadas _, com apagamento dos sulcos corticais regionais. A possibilidade de lesões de natureza vascular isquêmica de início recente em parte do território irrigado pela artéria cerebral média esquerda pode ser considerada."
     word: true
 
+  - trigger: "tcavcc"
+    label: "AVC isquêmico recente (ACM esquerda) (conclusão)"
+    replace: "Lesões hipodensas corticossubcorticais _, podendo corresponder a evento vascular isquêmico recente em parte do território da artéria cerebral média esquerda."
+    word: true
+
   - trigger: "tcbezold"
     label: "Otomastoidite complicada — abscesso de Bezold?"
     replace: "Erosão das células mastóideas inferiores à esquerda. Associa-se material com atenuação de partes moles na caixa timpânica, conduto auditivo externo e células aeradas da mastoide ipsilaterais, bem como aumento de volume e redução da densidade de partes moles extracranianas adjacentes. Otomastoidopatia inflamatória/infecciosa complicada com abscesso de partes moles extracranianas (Bezold)?"
+    word: true
+
+  - trigger: "tcbezoldc"
+    label: "Otomastoidite complicada — abscesso de Bezold? (conclusão)"
+    replace: "Otomastoidopatia inflamatória/infecciosa à esquerda com erosão mastóidea, podendo estar complicada com abscesso de partes moles extracranianas (Bezold)."
     word: true
 
   - trigger: "tcbruno"
@@ -882,11 +1157,21 @@ matches:
     replace: "Áreas com coeficiente de atenuação semelhante ao líquor localizadas nos lobos parietais e occipitais (encefalomalácia / gliose), com afilamento cortical e alargamento subsequente dos átrios e cornos posteriores dos ventrículos laterais (colpocefalia)."
     word: true
 
+  - trigger: "tccolpoc"
+    label: "Colpocefalia (encefalomalácia parieto-occipital) (conclusão)"
+    replace: "Encefalomalácia/gliose parieto-occipital bilateral com colpocefalia."
+    word: true
+
   - trigger: "tcgbm"
     label: "Neoplasia glial de alto grau (glioblastoma)"
     replace: |
       Lesão expansiva, de aspecto infiltrativo, limites mal definidos, com provável epicentro no _, medindo cerca de _ cm, exibindo realce predominantemente periférico e de aspecto anfractuoso pelo meio de contraste endovenoso. Essa lesão determina significativo efeito de massa com compressão ventricular e desvio contralateral das estruturas da linha média de _ cm. A possibilidade de neoplasia glial de alto grau pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
       Hipodensidade do parênquima encefálico adjacente à lesão acima descrita, estendendo-se ao corpo caloso, com apagamento dos sulcos corticais regionais, sugerindo edema e/ou infiltração tumoral.
+    word: true
+
+  - trigger: "tcgbmc"
+    label: "Neoplasia glial de alto grau (glioblastoma) (conclusão)"
+    replace: "Lesão expansiva infiltrativa com realce periférico e efeito de massa, podendo corresponder a neoplasia glial de alto grau."
     word: true
 
   - trigger: "tcgli"
@@ -904,14 +1189,29 @@ matches:
     replace: "Aumento do espaço liquórico ao longo da convexidade cortical dos hemisférios cerebrais que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico."
     word: true
 
+  - trigger: "tchigromac"
+    label: "Higroma/hematoma subdural crônico bilateral (conclusão)"
+    replace: "Aumento do espaço liquórico na convexidade dos hemisférios cerebrais, que pode estar relacionado a atrofia, higroma ou hematoma subdural crônico."
+    word: true
+
   - trigger: "tchigroma1"
     label: "Higroma/hematoma subdural crônico à direita"
     replace: "Aumento do espaço liquórico ao longo da convexidade cortical do hemisfério cerebral direito que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico."
     word: true
 
+  - trigger: "tchigroma1c"
+    label: "Higroma/hematoma subdural crônico à direita (conclusão)"
+    replace: "Aumento do espaço liquórico na convexidade do hemisfério cerebral direito, que pode estar relacionado a atrofia, higroma ou hematoma subdural crônico."
+    word: true
+
   - trigger: "tchigroma2"
     label: "Higroma/hematoma subdural crônico à esquerda"
     replace: "Aumento do espaço liquórico ao longo da convexidade cortical do hemisfério cerebral esquerdo que pode estar relacionado à atrofia do parênquima, higroma ou hematoma subdural crônico."
+    word: true
+
+  - trigger: "tchigroma2c"
+    label: "Higroma/hematoma subdural crônico à esquerda (conclusão)"
+    replace: "Aumento do espaço liquórico na convexidade do hemisfério cerebral esquerdo, que pode estar relacionado a atrofia, higroma ou hematoma subdural crônico."
     word: true
 
   - trigger: "tciodoforme"
@@ -924,9 +1224,19 @@ matches:
     replace: "Lesão expansiva selar com extensão suprasselar, medindo _ cm no plano craniocaudal, determinando compressão sobre o quiasma óptico e insinuando-se entre os vasos do polígono de Willis."
     word: true
 
+  - trigger: "tcmacroadenomac"
+    label: "Macroadenoma hipofisário com compressão do quiasma — entre os vasos do polígono (conclusão)"
+    replace: "Lesão expansiva selar com extensão suprasselar e compressão do quiasma óptico."
+    word: true
+
   - trigger: "tcmeningioma"
     label: "Meningioma parietal direito"
     replace: "Lesão nodular extra-axial com base dural, parcialmente calcificada, medindo _ cm, localizada em região parietal direita. A possibilidade de meningioma pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "tcmeningiomac"
+    label: "Meningioma parietal direito (conclusão)"
+    replace: "Lesão nodular extra-axial parietal direita, parcialmente calcificada, podendo corresponder a meningioma."
     word: true
 
   - trigger: "tcparada"
@@ -946,6 +1256,11 @@ matches:
     replace: Solução de continuidade e aumento de volume de partes moles extracranianas na região frontotemporal direita. Associa-se enfisema subcutâneo.
     word: true
 
+  - trigger: "tctaioc"
+    label: "Ferimento frontotemporal com enfisema subcutâneo (conclusão)"
+    replace: "Solução de continuidade e aumento de volume de partes moles frontotemporal direito, com enfisema subcutâneo."
+    word: true
+
   - trigger: "tctorch"
     label: "TORCH — calcificações sequelares (toxoplasmose congênita?)"
     replace: |
@@ -953,14 +1268,29 @@ matches:
       Lesões hipodensas distribuídas de forma relativamente simétrica na substância branca dos hemisférios cerebrais, indeterminadas. Distúrbio da substância branca? Encefalite? Lesões de outra natureza?
     word: true
 
+  - trigger: "tctorchc"
+    label: "TORCH — calcificações sequelares (toxoplasmose congênita?) (conclusão)"
+    replace: "Calcificações sequelares na interface entre as substâncias branca e cinzenta, podendo corresponder a infecção congênita (TORCH), destacando-se toxoplasmose. Lesões hipodensas da substância branca, indeterminadas."
+    word: true
+
   - trigger: "tctorch2"
     label: "Calcificações sequelares STORCH (toxoplasmose congênita)"
     replace: 'Múltiplas calcificações predominantemente nos gânglios da base, na junção corticossubcortical e, em menor extensão, nas regiões periventriculares, de aspecto sequelar. A possibilidade de "S.T.O.R.C.H.", destacando-se toxoplasmose congênita, pode ser considerada dentre os diagnósticos diferenciais.'
     word: true
 
+  - trigger: "tctorch2c"
+    label: "Calcificações sequelares STORCH (toxoplasmose congênita) (conclusão)"
+    replace: "Calcificações sequelares nos núcleos da base, na junção corticossubcortical e periventriculares, podendo corresponder a infecção congênita (STORCH), destacando-se toxoplasmose."
+    word: true
+
   - trigger: "tctrepa"
     label: "Craniostomia temporal com cateter de derivação"
     replace: "Craniostomia temporal direita, através da qual foi introduzido cateter de derivação cuja extremidade encontra-se na linha inter-hemisférica."
+    word: true
+
+  - trigger: "tctrepac"
+    label: "Craniostomia temporal com cateter de derivação (conclusão)"
+    replace: "Craniostomia temporal direita com cateter de derivação."
     word: true
 
   - trigger: "tele1"
@@ -976,6 +1306,11 @@ matches:
   - trigger: "transfor1"
     label: "AVC isquêmico com transformação hemorrágica — parietal esquerdo"
     replace: "Acentuação das lesões hipodensas, corticossubcorticais, localizadas no lobo parietal e na ínsula à esquerda, com apagamento dos sulcos corticais regionais. Notam-se imagens hiperdensas no córtex do lobo parietal esquerdo. A possibilidade de lesões de natureza vascular isquêmica recentes com áreas de transformação hemorrágica pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "transfor1c"
+    label: "AVC isquêmico com transformação hemorrágica — parietal esquerdo (conclusão)"
+    replace: "Lesões hipodensas parietoinsulares esquerdas com focos hiperdensos corticais, podendo corresponder a evento vascular isquêmico recente com áreas de transformação hemorrágica."
     word: true
 
   - trigger: "trigemionl"
@@ -1028,6 +1363,11 @@ matches:
     replace: "Hipoatenuação acometendo a substância branca profunda e corticossubcortical occipitotemporal esquerda, associada a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta."
     word: true
 
+  - trigger: "avcc"
+    label: "AVC isquêmico agudo occipitotemporal esquerdo (conclusão)"
+    replace: "Hipoatenuação occipitotemporal esquerda com edema de padrão citotóxico."
+    word: true
+
   - trigger: "avcmal"
     label: "AVC isquêmico extenso de artéria cerebral média esquerda"
     replace: |
@@ -1042,7 +1382,7 @@ matches:
     word: true
 
   - trigger: "cistac1op"
-    label: "Cisto aracnoide de fossa posterior"
+    label: "Cisto aracnoide de fossa posterior (conclusão de cistac1)"
     replace: "Formação cística extra-axial na fossa craniana posterior, cujas características favorecem a possibilidade de cisto aracnoide."
     word: true
 
@@ -1052,7 +1392,7 @@ matches:
     word: true
 
   - trigger: "cistac2op"
-    label: "Cisto aracnoide parietal direito"
+    label: "Cisto aracnoide parietal direito (conclusão de cistac2)"
     replace: "Imagem ovalada extra-axial levando a impressão junto à calota craniana interna da região parietal direita, cujas características favorecem a possibilidade de cisto aracnoide."
     word: true
 
@@ -1062,7 +1402,7 @@ matches:
     word: true
 
   - trigger: "cistoderop"
-    label: "Cisto dermoide (impressão diagnóstica)"
+    label: "Cisto dermoide (conclusão de cistoder)"
     replace: Lesão expansiva extra-axial localizada nas fossas média e anterior à esquerda. A possibilidade de cisto dermoide pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
@@ -1076,13 +1416,18 @@ matches:
     replace: "Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia."
     word: true
 
+  - trigger: "hipoferc"
+    label: "Microangiopatia (hipoatenuação periventricular) (conclusão)"
+    replace: "Provável microangiopatia."
+    word: true
+
   - trigger: "hiponovo"
     label: "Microangiopatia (hipoatenuação periventricular)"
     replace: "Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia."
     word: true
 
   - trigger: "hipoop"
-    label: "Microangiopatia/gliose (impressão diagnóstica)"
+    label: "Microangiopatia/gliose (conclusão de hipo)"
     replace: Hipodensidade da substância branca periventricular e centros semiovais (microangiopatia / gliose).
     word: true
 
@@ -1141,9 +1486,19 @@ matches:
     replace: "Área com atenuação semelhante ao líquor acometendo a substância branca profunda e corticossubcortical occipital esquerda, com consequente efeito atrófico sobre a substância cinzenta adjacente e efeito ex vacuo sobre o ventrículo lateral ipsilateral, compatível com evento isquêmico crônico (encefalomalácia)."
     word: true
 
+  - trigger: "malaglinovoc"
+    label: "Encefalomalácia occipital esquerda (isquemia crônica) (conclusão)"
+    replace: "Encefalomalácia occipital esquerda, sequela de evento isquêmico."
+    word: true
+
   - trigger: "malanovo"
     label: "Encefalomalácia (evento isquêmico crônico)"
     replace: "Área com atenuação semelhante ao líquor acometendo a substância branca profunda e corticossubcortical, localizada _, com consequente efeito atrófico sobre a substância cinzenta adjacente, sugestivo de evento isquêmico crônico (encefalomalácia)."
+    word: true
+
+  - trigger: "malanovoc"
+    label: "Encefalomalácia (evento isquêmico crônico) (conclusão)"
+    replace: "Encefalomalácia _, sugestiva de evento isquêmico crônico."
     word: true
 
   - trigger: "menigiomadesc"
@@ -1152,7 +1507,7 @@ matches:
     word: true
 
   - trigger: "menigiomaop"
-    label: "Meningioma da foice inter-hemisférica (impressão)"
+    label: "Meningioma da foice inter-hemisférica (conclusão de menigiomadesc)"
     replace: "Formação expansiva extra-axial, com base de implantação dural na foice inter-hemisférica, no lobo _, que pode corresponder a lesão de origem meningotelial (meningioma)."
     word: true
 
@@ -1162,7 +1517,7 @@ matches:
     word: true
 
   - trigger: "neo1op"
-    label: "Neoplasia cerebral (impressão diagnóstica)"
+    label: "Neoplasia cerebral (conclusão de neo1)"
     replace: Lesão acima descrita nos lobos frontal e parietal direitos que sugere neoplasia. A critério clínico, a ressonância magnética de encéfalo poderá fornecer maior subsídio diagnóstico.
     word: true
 
@@ -1172,6 +1527,11 @@ matches:
       Lesões nodulares com realce periférico pelo meio de contraste endovenoso localizadas no giro pré-central e na ínsula/opérculo frontal à esquerda onde determinam efeito de massa com apagamento dos sulcos corticais regionais.
       Hipodensidade do parênquima encefálico adjacente às lesões acima descritas sugerindo, ao menos em parte, edema.
       A possibilidade de implantes secundários pode ser considerada como principal hipótese diagnóstica. Os diagnósticos diferenciais devem ser aplicados.
+    word: true
+
+  - trigger: "neometac"
+    label: "Metástases cerebrais (implantes secundários) (conclusão)"
+    replace: "Lesões nodulares com realce periférico no giro pré-central e na ínsula à esquerda, com edema, podendo corresponder a implantes secundários."
     word: true
 
   - trigger: "pfcp"
@@ -1185,7 +1545,7 @@ matches:
     word: true
 
   - trigger: "proemecop"
-    label: "Redução volumétrica encefálica difusa (atrofia)"
+    label: "Redução volumétrica encefálica difusa (atrofia) (conclusão de proemec)"
     replace: "Proeminência dos sulcos corticais e fissuras sylvianas, com consequente ectasia do sistema ventricular supratentorial, compatível com redução volumétrica encefálica difusa."
     word: true
 
@@ -1224,6 +1584,11 @@ matches:
     replace: "Área com atenuação semelhante ao líquor acometendo a substância branca profunda e corticossubcortical dos giros frontal inferior, longo da ínsula e supramarginal esquerdos, associada a consequente efeito atrófico sobre a substância cinzenta adjacente, discreto efeito ex vacuo sobre o ventrículo lateral ipsilateral, gliose circunjacente e focos de hemossiderina, compatível com encefalomalácia por acidente vascular encefálico isquêmico crônico, com complicação hemorrágica associada."
     word: true
 
+  - trigger: "malhemoc"
+    label: "Encefalomalácia com transformação hemorrágica (sequela de AVC) (conclusão)"
+    replace: "Encefalomalácia frontoinsular e supramarginal esquerda, sequela de evento isquêmico, com componente hemorrágico."
+    word: true
+
   - trigger: "microtc"
     label: "Microangiopatia (hipoatenuação periventricular)"
     replace: "Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia."
@@ -1239,9 +1604,19 @@ matches:
     replace: "Lesão hipodensa, de aspecto cuneiforme, localizada na porção inferomedial do hemisfério cerebelar direito, sugerindo área de isquemia de início recente no território irrigado pela artéria vertebral/artéria cerebelar posteroinferior ipsilateral."
     word: true
 
+  - trigger: "avcpicac"
+    label: "AVC isquêmico cerebelar (território PICA direita) (conclusão)"
+    replace: "Lesão hipodensa cuneiforme no hemisfério cerebelar direito, sugerindo isquemia recente no território da artéria vertebral/cerebelar posteroinferior direita."
+    word: true
+
   - trigger: "lipocc"
     label: "Lipoma do corpo caloso"
     replace: "Formação alongada tubular curvilínea, com atenuação de gordura, por sobre o esplênio do corpo caloso. Lipoma?"
+    word: true
+
+  - trigger: "lipoccc"
+    label: "Lipoma do corpo caloso (conclusão)"
+    replace: "Provável lipoma do corpo caloso."
     word: true
 
   - trigger: "avcindet"
@@ -1249,9 +1624,19 @@ matches:
     replace: "Lesão hipodensa no braço anterior da cápsula interna direita, que pode estar relacionada a evento vascular isquêmico, de cronicidade indeterminada nesse estudo. Os diagnósticos diferenciais devem ser aplicados. Caso persista a indicação clínica, recomenda-se estudo direcionado através de imagens de ressonância magnética, se possível."
     word: true
 
+  - trigger: "avcindetc"
+    label: "AVC isquêmico de cronicidade indeterminada (cápsula interna direita) (conclusão)"
+    replace: "Lesão hipodensa na cápsula interna direita, podendo corresponder a evento vascular isquêmico de cronicidade indeterminada."
+    word: true
+
   - trigger: "aspectsacm"
     label: "Sinais precoces de isquemia na ACM (ASPECTS)"
     replace: "Sinais precoces de isquemia no território da artéria cerebral média _ (direita; ou esquerda), com hipoatenuação, perda da diferenciação entre as substâncias branca e cinzenta e apagamento dos sulcos corticais nas regiões _ (C; L; CI; I; M1 a M6), correspondendo a escore ASPECTS de _."
+    word: true
+
+  - trigger: "aspectsacmc"
+    label: "Sinais precoces de isquemia na ACM (ASPECTS) (conclusão)"
+    replace: "Sinais precoces de isquemia no território da artéria cerebral média _ (direita; ou esquerda), ASPECTS _."
     word: true
 
   - trigger: "arteriadensa"
@@ -1259,9 +1644,19 @@ matches:
     replace: "Hiperdensidade espontânea do segmento _ (M1; M2; ou distal) da artéria cerebral média _ (direita; ou esquerda), em relação à contralateral, podendo corresponder a trombo intraluminal."
     word: true
 
+  - trigger: "arteriadensac"
+    label: "Artéria cerebral média hiperdensa (conclusão)"
+    replace: "Artéria cerebral média _ (direita; ou esquerda) hiperdensa, podendo corresponder a trombo intraluminal."
+    word: true
+
   - trigger: "zonafronteira"
     label: "Infartos em zonas de fronteira arterial"
     replace: "Lesões hipodensas nas zonas de fronteira arterial _ (corticais, entre os territórios das artérias cerebrais anterior, média e posterior; ou internas, alinhadas nos centros semiovais e coroas radiadas) _ (à direita; à esquerda; ou bilaterais), sugerindo infartos de mecanismo hemodinâmico (hipoperfusão)."
+    word: true
+
+  - trigger: "zonafronteirac"
+    label: "Infartos em zonas de fronteira arterial (conclusão)"
+    replace: "Lesões hipodensas nas zonas de fronteira arterial _ (à direita; à esquerda; ou bilaterais), sugerindo infartos de mecanismo hemodinâmico."
     word: true
 
   - trigger: "cerebelobranco"
@@ -1269,9 +1664,19 @@ matches:
     replace: "Hipoatenuação difusa do córtex e da substância branca supratentoriais, com inversão da relação de atenuação entre as substâncias cinzenta e branca, associada a preservação relativa da atenuação do cerebelo e do tronco encefálico. Achados compatíveis com lesão hipóxico-isquêmica difusa grave."
     word: true
 
+  - trigger: "cerebelobrancoc"
+    label: "Sinais da reversão e do cerebelo branco (conclusão)"
+    replace: "Sinais da reversão e do cerebelo branco, compatíveis com lesão hipóxico-isquêmica difusa grave."
+    word: true
+
   - trigger: "heidelhi1"
     label: "Transformação hemorrágica Heidelberg 1a (HI1)"
     replace: "Pequenas petéquias hemorrágicas esparsas na área de infarto, sem efeito de massa, compatíveis com transformação hemorrágica do infarto, Heidelberg 1a (HI1)."
+    word: true
+
+  - trigger: "heidelhi1c"
+    label: "Transformação hemorrágica Heidelberg 1a (HI1) (conclusão)"
+    replace: "Transformação hemorrágica do infarto, Heidelberg 1a (HI1)."
     word: true
 
   - trigger: "heidelhi2"
@@ -1279,9 +1684,19 @@ matches:
     replace: "Petéquias hemorrágicas confluentes na área de infarto, sem efeito de massa, compatíveis com transformação hemorrágica do infarto, Heidelberg 1b (HI2)."
     word: true
 
+  - trigger: "heidelhi2c"
+    label: "Transformação hemorrágica Heidelberg 1b (HI2) (conclusão)"
+    replace: "Transformação hemorrágica do infarto, Heidelberg 1b (HI2)."
+    word: true
+
   - trigger: "heidelph1"
     label: "Transformação hemorrágica Heidelberg 1c (PH1)"
     replace: "Hematoma restrito à área de infarto, ocupando menos de 30% dela, sem efeito de massa significativo, compatível com transformação hemorrágica do infarto, Heidelberg 1c (PH1)."
+    word: true
+
+  - trigger: "heidelph1c"
+    label: "Transformação hemorrágica Heidelberg 1c (PH1) (conclusão)"
+    replace: "Transformação hemorrágica do infarto, Heidelberg 1c (PH1)."
     word: true
 
   - trigger: "heidelph2"
@@ -1289,9 +1704,19 @@ matches:
     replace: "Hematoma ocupando 30% ou mais da área de infarto, com efeito de massa evidente, compatível com transformação hemorrágica do infarto, Heidelberg 2 (PH2)."
     word: true
 
+  - trigger: "heidelph2c"
+    label: "Transformação hemorrágica Heidelberg 2 (PH2) (conclusão)"
+    replace: "Transformação hemorrágica do infarto, Heidelberg 2 (PH2)."
+    word: true
+
   - trigger: "fisher1"
     label: "Hemorragia subaracnoide Fisher modificada 1"
     replace: "Hemorragia subaracnoide laminar (fina), sem hemorragia intraventricular, correspondendo a Fisher modificada grau 1."
+    word: true
+
+  - trigger: "fisher1c"
+    label: "Hemorragia subaracnoide Fisher modificada 1 (conclusão)"
+    replace: "Hemorragia subaracnoide, Fisher modificada grau 1."
     word: true
 
   - trigger: "fisher2"
@@ -1299,9 +1724,19 @@ matches:
     replace: "Hemorragia subaracnoide laminar (fina), associada a hemorragia intraventricular, correspondendo a Fisher modificada grau 2."
     word: true
 
+  - trigger: "fisher2c"
+    label: "Hemorragia subaracnoide Fisher modificada 2 (conclusão)"
+    replace: "Hemorragia subaracnoide com hemorragia intraventricular, Fisher modificada grau 2."
+    word: true
+
   - trigger: "fisher3"
     label: "Hemorragia subaracnoide Fisher modificada 3"
     replace: "Hemorragia subaracnoide espessa, preenchendo cisternas ou fissuras, sem hemorragia intraventricular, correspondendo a Fisher modificada grau 3."
+    word: true
+
+  - trigger: "fisher3c"
+    label: "Hemorragia subaracnoide Fisher modificada 3 (conclusão)"
+    replace: "Hemorragia subaracnoide espessa, Fisher modificada grau 3."
     word: true
 
   - trigger: "fisher4"
@@ -1309,9 +1744,19 @@ matches:
     replace: "Hemorragia subaracnoide espessa, preenchendo cisternas ou fissuras, associada a hemorragia intraventricular, correspondendo a Fisher modificada grau 4."
     word: true
 
+  - trigger: "fisher4c"
+    label: "Hemorragia subaracnoide Fisher modificada 4 (conclusão)"
+    replace: "Hemorragia subaracnoide espessa com hemorragia intraventricular, Fisher modificada grau 4."
+    word: true
+
   - trigger: "hematomaredemoinho"
     label: "Hematoma com sinal do redemoinho"
     replace: "Hematoma intraparenquimatoso com áreas hipo ou isoatenuantes de permeio ao componente hiperatenuante, sinal tomográfico associado a maior risco de expansão do hematoma."
+    word: true
+
+  - trigger: "hematomaredemoinhoc"
+    label: "Hematoma com sinal do redemoinho (conclusão)"
+    replace: "Hematoma intraparenquimatoso com sinal do redemoinho, associado a maior risco de expansão."
     word: true
 
   - trigger: "hematomamistura"
@@ -1319,9 +1764,19 @@ matches:
     replace: "Hematoma intraparenquimatoso com região hipoatenuante adjacente ao componente hiperatenuante, separadas por limite nítido, com diferença de atenuação de pelo menos 18 UH (Li et al., 2015), sinal tomográfico associado a maior risco de expansão do hematoma."
     word: true
 
+  - trigger: "hematomamisturac"
+    label: "Hematoma com sinal da mistura (blend) (conclusão)"
+    replace: "Hematoma intraparenquimatoso com sinal da mistura, associado a maior risco de expansão."
+    word: true
+
   - trigger: "hematomaburaco"
     label: "Hematoma com sinal do buraco negro"
     replace: "Hematoma intraparenquimatoso com área hipoatenuante completamente envolvida pelo componente hiperatenuante, de limites nítidos, com diferença de atenuação de pelo menos 28 UH (Li et al., 2016), sinal tomográfico associado a maior risco de expansão do hematoma."
+    word: true
+
+  - trigger: "hematomaburacoc"
+    label: "Hematoma com sinal do buraco negro (conclusão)"
+    replace: "Hematoma intraparenquimatoso com sinal do buraco negro, associado a maior risco de expansão."
     word: true
 
   - trigger: "volumehematoma"
@@ -1334,9 +1789,19 @@ matches:
     replace: "Hematoma intraparenquimatoso com três ou mais pequenos focos hemorrágicos separados do hematoma principal, ou quatro ou mais pequenos focos em brotamento a partir dele, sinal tomográfico associado a maior risco de expansão do hematoma."
     word: true
 
+  - trigger: "hematomailhac"
+    label: "Hematoma com sinal da ilha (conclusão)"
+    replace: "Hematoma intraparenquimatoso com sinal da ilha, associado a maior risco de expansão."
+    word: true
+
   - trigger: "hematomalobar"
     label: "Hematoma lobar por angiopatia amiloide (Edimburgo)"
     replace: "Hematoma intraparenquimatoso lobar _ (frontal; parietal; temporal; ou occipital) _ (direito; ou esquerdo), com projeções digitiformes e extensão para o espaço subaracnoide. Achados sugerindo angiopatia amiloide cerebral (critérios de Edimburgo, alta probabilidade)."
+    word: true
+
+  - trigger: "hematomalobarc"
+    label: "Hematoma lobar por angiopatia amiloide (Edimburgo) (conclusão)"
+    replace: "Hematoma lobar _ (frontal; parietal; temporal; ou occipital) _ (direito; ou esquerdo), sugerindo angiopatia amiloide cerebral (critérios de Edimburgo, alta probabilidade)."
     word: true
 
   - trigger: "herniasubfalcina"
@@ -1344,9 +1809,19 @@ matches:
     replace: "Desvio das estruturas da linha média para a _ (direita; ou esquerda), com herniação do giro do cíngulo sob a foice cerebral (herniação subfalcina)."
     word: true
 
+  - trigger: "herniasubfalcinac"
+    label: "Herniação subfalcina (conclusão)"
+    replace: "Herniação subfalcina."
+    word: true
+
   - trigger: "herniauncal"
     label: "Herniação transtentorial descendente (uncal)"
     replace: "Herniação do úncus e do giro para-hipocampal _ (direito; ou esquerdo) através da incisura tentorial, com apagamento da cisterna suprasselar e compressão do mesencéfalo (herniação transtentorial descendente)."
+    word: true
+
+  - trigger: "herniauncalc"
+    label: "Herniação transtentorial descendente (uncal) (conclusão)"
+    replace: "Herniação transtentorial descendente (uncal) _ (à direita; ou à esquerda)."
     word: true
 
   - trigger: "herniatonsilar"
@@ -1354,9 +1829,19 @@ matches:
     replace: "Insinuação das tonsilas cerebelares através do forame magno, com apagamento da cisterna magna (herniação tonsilar)."
     word: true
 
+  - trigger: "herniatonsilarc"
+    label: "Herniação tonsilar (conclusão)"
+    replace: "Herniação tonsilar."
+    word: true
+
   - trigger: "herniaascendente"
     label: "Herniação transtentorial ascendente"
     replace: "Herniação do vérmis cerebelar superior através da incisura tentorial, com apagamento da cisterna quadrigeminal (herniação transtentorial ascendente)."
+    word: true
+
+  - trigger: "herniaascendentec"
+    label: "Herniação transtentorial ascendente (conclusão)"
+    replace: "Herniação transtentorial ascendente."
     word: true
 
   - trigger: "montefuji"
@@ -1364,14 +1849,29 @@ matches:
     replace: "Pneumoencéfalo frontal bilateral, com compressão e separação dos lobos frontais, que assumem aspecto em pico, compatível com pneumoencéfalo hipertensivo."
     word: true
 
+  - trigger: "montefujic"
+    label: "Pneumoencéfalo hipertensivo (Monte Fuji) (conclusão)"
+    replace: "Pneumoencéfalo hipertensivo (sinal do Monte Fuji)."
+    word: true
+
   - trigger: "seiodenso"
     label: "Seio venoso hiperdenso (trombose venosa)"
     replace: "Hiperdensidade espontânea do seio _ (sagital superior; transverso; sigmoide; ou reto) _ (direito; ou esquerdo) e/ou de veia cortical, em relação ao sangue circulante, podendo corresponder a trombose venosa cerebral. Considerar angiotomografia venosa."
     word: true
 
+  - trigger: "seiodensoc"
+    label: "Seio venoso hiperdenso (trombose venosa) (conclusão)"
+    replace: "Seio venoso hiperdenso, podendo corresponder a trombose venosa cerebral."
+    word: true
+
   - trigger: "encefalopres"
     label: "Encefalopatia posterior reversível (PRES)"
     replace: "Hipodensidades corticossubcorticais bilaterais e relativamente simétricas, com predomínio parieto-occipital, sem caráter de território arterial, sugerindo síndrome da encefalopatia posterior reversível (PRES)."
+    word: true
+
+  - trigger: "encefalopresc"
+    label: "Encefalopatia posterior reversível (PRES) (conclusão)"
+    replace: "Hipodensidades corticossubcorticais bilaterais com predomínio parieto-occipital, sugerindo síndrome da encefalopatia posterior reversível (PRES)."
     word: true
 
   - trigger: "hpndesh"
@@ -1382,14 +1882,29 @@ matches:
       Referência: índice de Evans > 0,3; ângulo calosal ≤ 90° favorece hidrocefalia de pressão normal idiopática (Ishii et al., 2008).
     word: true
 
+  - trigger: "hpndeshc"
+    label: "Hidrocefalia de pressão normal (DESH) (conclusão)"
+    replace: "Dilatação ventricular desproporcional aos sulcos (padrão DESH), sugerindo hidrocefalia de pressão normal idiopática."
+    word: true
+
   - trigger: "avcindets"
     label: "AVC isquêmico de cronicidade indeterminada (múltiplo, direito)"
     replace: "Lesões hipodensas, corticossubcorticais, localizadas nos lobos frontal, parietal e temporal, bem como na ínsula à direita, com apagamento dos sulcos corticais regionais, que podem estar relacionadas a evento vascular isquêmico, de cronicidade indeterminada nesse estudo. Os diagnósticos diferenciais devem ser aplicados. Caso persista a indicação clínica, recomenda-se estudo direcionado através de imagens de ressonância magnética, se possível."
     word: true
 
+  - trigger: "avcindetsc"
+    label: "AVC isquêmico de cronicidade indeterminada (múltiplo, direito) (conclusão)"
+    replace: "Lesões hipodensas frontoparietotemporais e insulares à direita, podendo corresponder a evento vascular isquêmico de cronicidade indeterminada."
+    word: true
+
   - trigger: "avcindets1"
     label: "AVC isquêmico de cronicidade indeterminada (frontal/parietal)"
     replace: "Lesões hipodensas nos lobos frontal direito e parietal esquerdo, que podem estar relacionadas a eventos vasculares isquêmicos, de cronicidade indeterminada nesse estudo. Os diagnósticos diferenciais devem ser aplicados. Caso persista a indicação clínica, recomenda-se estudo direcionado através de imagens de ressonância magnética, se possível."
+    word: true
+
+  - trigger: "avcindets1c"
+    label: "AVC isquêmico de cronicidade indeterminada (frontal/parietal) (conclusão)"
+    replace: "Lesões hipodensas nos lobos frontal direito e parietal esquerdo, podendo corresponder a eventos vasculares isquêmicos de cronicidade indeterminada."
     word: true
 
   - trigger: "calotafina"
@@ -1402,14 +1917,29 @@ matches:
     replace: Cisto de fissura coroide à direita, medindo _ cm, com frequência achado incidental, sem correlação clínica.
     word: true
 
+  - trigger: "cistodefissurac"
+    label: "Cisto de fissura coroide (conclusão)"
+    replace: "Cisto de fissura coroide à direita."
+    word: true
+
   - trigger: "cistopineal"
     label: "Cisto de pineal"
     replace: "Cisto de pineal, medindo _ cm (com frequência achado incidental, sem correlação clínica)."
     word: true
 
+  - trigger: "cistopinealc"
+    label: "Cisto de pineal (conclusão)"
+    replace: "Cisto de pineal."
+    word: true
+
   - trigger: "diplo"
     label: "Captação diploica bilateral indeterminada"
     replace: "Pequenas áreas de realce pelo meio de contraste endovenoso localizadas na díploe dos ossos _, bilateralmente, indeterminadas. Correlacionar com estudo metabólico."
+    word: true
+
+  - trigger: "diploc"
+    label: "Captação diploica bilateral indeterminada (conclusão)"
+    replace: "Áreas de realce diploico bilaterais, indeterminadas."
     word: true
 
   - trigger: "evr"
@@ -1427,14 +1957,29 @@ matches:
     replace: "Relativo aumento da densidade das lesões nos lobos frontal e parietal esquerdos, com atenuação do edema, indicando a fase subaguda da área de isquemia (fenômeno fogging)."
     word: true
 
+  - trigger: "foggc"
+    label: "Fenômeno de fogging (isquemia subaguda) (conclusão)"
+    replace: "Lesões isquêmicas frontoparietais esquerdas em fase subaguda (fenômeno fogging)."
+    word: true
+
   - trigger: "hsdcbilat"
     label: "Hematomas subdurais crônicos reagudizados bilaterais"
     replace: "Hematomas subdurais crônicos com sinais de reagudização, localizados ao longo da convexidade cortical dos hemisférios cerebrais, à direita com espessura máxima de _ cm e à esquerda com espessura máxima de _ cm, ambos determinando significativo efeito de massa, com apagamento dos sulcos corticais regionais e desvio das estruturas da linha média para a esquerda de _ cm."
     word: true
 
+  - trigger: "hsdcbilatc"
+    label: "Hematomas subdurais crônicos reagudizados bilaterais (conclusão)"
+    replace: "Hematomas subdurais crônicos reagudizados bilaterais, com efeito de massa e desvio da linha média."
+    word: true
+
   - trigger: "incopcav"
     label: "Granuloma calcificado x cavernoma na ponte"
     replace: "Imagem ovalada cálcica localizada na ponte à esquerda. Admitem-se inicialmente as possibilidades de granuloma calcificado ou cavernoma. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "incopcavc"
+    label: "Granuloma calcificado x cavernoma na ponte (conclusão)"
+    replace: "Imagem cálcica na ponte à esquerda, podendo corresponder a granuloma calcificado ou cavernoma."
     word: true
 
   - trigger: "incopcavi"
@@ -1487,6 +2032,11 @@ matches:
     replace: "Área de sequela isquêmica corticossubcortical parieto-occipital direita, com gliose do parênquima adjacente e sinais de necrose cortical laminar e/ou calcificações corticais, acompanhada de efeito atrófico sobre o parênquima adjacente."
     word: true
 
+  - trigger: "necrosecortical1c"
+    label: "Necrose cortical laminar sequelar parieto-occipital (conclusão)"
+    replace: "Sequela isquêmica parieto-occipital direita com necrose cortical laminar."
+    word: true
+
   - trigger: "nocuts"
     label: "Nódulos subcutâneos no couro cabeludo"
     replace: Nódulos subcutâneos parietal e occipital esquerdos.
@@ -1522,9 +2072,19 @@ matches:
     replace: Hiperdensidades corticais em parte das lesões hipodensas, corticossubcorticais, localizadas _, com apagamento dos sulcos corticais regionais. As possibilidades de lesão de natureza vascular isquêmica com pseudonormalização da densidade do parênquima (fenômeno "fogging") ou áreas de transformação hemorrágica podem ser consideradas. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "tcfoggingc"
+    label: "AVC isquêmico com fenômeno de fogging (conclusão)"
+    replace: "Lesões isquêmicas _ com pseudonormalização da densidade (fenômeno fogging), não se podendo excluir transformação hemorrágica."
+    word: true
+
   - trigger: "tcmetacerebral1"
     label: "Lesões cerebrais múltiplas — metástases vs infeccioso"
     replace: "Lesões hipodensas, de limites mal definidos, localizadas nos hemisférios cerebrais, com apagamento dos sulcos corticais regionais. Nota-se ainda lesão de aspecto lítico no osso frontal direito. Embora os achados sejam inespecíficos, admitem-se as possibilidades de metástases (diante do contexto clínico) ou, de forma mais remota, processo inflamatório/infeccioso. Outros diagnósticos diferenciais devem ser aplicados. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
+    word: true
+
+  - trigger: "tcmetacerebral1c"
+    label: "Lesões cerebrais múltiplas — metástases vs infeccioso (conclusão)"
+    replace: "Lesões cerebrais múltiplas e lesão lítica no osso frontal direito, podendo corresponder a metástases ou, de forma mais remota, a processo inflamatório/infeccioso."
     word: true
 
   - trigger: "tele3"
@@ -1552,9 +2112,19 @@ matches:
     replace: "Lesões hipodensas, corticossubcorticais, localizadas _, com apagamento dos sulcos corticais regionais. A possibilidade de lesão de natureza vascular isquêmica com início recente pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "avcic"
+    label: "AVC isquêmico recente (template) (conclusão)"
+    replace: "Lesões hipodensas corticossubcorticais _, podendo corresponder a evento vascular isquêmico recente."
+    word: true
+
   - trigger: "avciop"
     label: "AVC isquêmico em território arterial (template)"
     replace: "Lesões hipodensas corticossubcorticais, localizadas no _ à _ com apagamento dos sulcos corticais regionais. A possibilidade de evento vascular isquêmico em parte do território irrigado pela artéria _ deve ser considerada."
+    word: true
+
+  - trigger: "avciopc"
+    label: "AVC isquêmico em território arterial (template) (conclusão)"
+    replace: "Lesões hipodensas corticossubcorticais no _ à _, podendo corresponder a evento vascular isquêmico no território da artéria _."
     word: true
 
   - trigger: "cfnb"
