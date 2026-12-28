@@ -1,0 +1,81 @@
+# ATENÇÃO: vfc, cvc terminam em "c" mas NÃO são conclusões (sem par).
+trigger	label	tipo	par	lacunas	alternativas	titulo
+nopfissura	Nódulo pulmonar junto à fissura (provável linfonodo)	achado	nopfissurac	1	não	
+nopfissurac	Nódulo pulmonar junto à fissura (provável linfonodo) (conclusão)	conclusão	nopfissura	0	não	
+nopfissuras	Nódulos pulmonares junto à fissura (prováveis linfonodos)	achado	nopfissurasc	2	não	
+nopfissurasc	Nódulos pulmonares junto à fissura (prováveis linfonodos) (conclusão)	conclusão	nopfissuras	0	não	
+nops	Nódulos pulmonares indeterminados no lobo médio	achado	nopsc	2	não	
+nopsc	Nódulos pulmonares indeterminados no lobo médio (conclusão)	conclusão	nops	0	não	
+nopu	Nódulo pulmonar não calcificado indeterminado	achado	nopuc	2	não	
+nopuc	Nódulo pulmonar não calcificado indeterminado (conclusão)	conclusão	nopu	1	não	
+opanod	Opacidade consolidativa nodular pulmonar	achado		1	não	
+opanop	Nódulo consolidativo indeterminado no lobo inferior esquerdo	achado	opanopc	1	não	
+opanopc	Nódulo consolidativo indeterminado no lobo inferior esquerdo (conclusão)	conclusão	opanop	0	não	
+pneumatoceletraumatica	Pneumatocele traumática (laceração pulmonar)	achado		0	não	
+qil	quadrante inferolateral	fragmento		0	não	
+qim	quadrante inferomedial	fragmento		0	não	
+qsl	quadrante superolateral	fragmento		0	não	
+qsm	quadrante superomedial	fragmento		0	não	
+septoliso	Espessamento liso dos septos interlobulares	achado		0	não	
+tcfacada	Ferimento perfurocortante no dorso	achado	tcfacadac	1	não	
+tcfacadac	Ferimento perfurocortante no dorso (conclusão)	conclusão	tcfacada	0	não	
+tcfacada1	Ferimentos perfurocortantes na parede torácica anterior	achado	tcfacada1c	0	não	
+tcfacada1c	Ferimentos perfurocortantes na parede torácica anterior (conclusão)	conclusão	tcfacada1	0	não	
+tcgas	Enfisema de partes moles da parede torácica	achado		0	não	
+tetas	Ginecomastia bilateral	achado		0	não	
+tetinhas	Ginecomastia bilateral (com recomendação clínica)	achado	tetinhasc	0	não	
+tetinhasc	Ginecomastia bilateral (com recomendação clínica) (conclusão)	conclusão	tetinhas	0	não	
+vf	Opacidades em vidro fosco	achado		0	não	
+vf1	Opacidades consolidativas e em vidro fosco	achado		0	não	
+vfc	Opacidades consolidativas e em vidro fosco	achado		0	não	
+bp	Bandas parenquimatosas	fragmento		0	não	
+cvc	Cateter venoso central	achado		0	não	
+enfbolhas	Enfisema pulmonar com bolhas	achado		0	não	
+opacdec	Opacidades em vidro fosco por decúbito	achado		0	não	
+ban	Bandas pleuroapicais residuais	achado		0	não	
+car	Cardiomegalia — termo direto	achado		0	não	
+cat	Cateter venoso central (átrio direito)	achado		0	não	
+apris	Aprisionamento aéreo (doença de pequenas vias aéreas)	achado		0	não	
+az	Fissura ázigos (variante anatômica)	achado		0	não	
+lid	Lobo inferior direito	fragmento		0	não	
+lie	Lobo inferior esquerdo	fragmento		0	não	
+lm	Lobo médio	fragmento		0	não	
+lsd	Lobo superior direito	fragmento		0	não	
+lse	Lobo superior esquerdo	fragmento		0	não	
+tt100	Mastectomia direita	achado		0	não	
+tt101	Mastectomia esquerda	achado		0	não	
+tt11	Fratura de costela	achado		2	não	
+tt111	Esôfago dilatado com conteúdo gasoso	achado		0	não	
+tt12	Fraturas múltiplas de costelas	achado		2	não	
+tt121	Marca-passo cardíaco (posição dos eletrodos)	achado		0	não	
+tt122	Elastofibromas subescapulares	achado		0	não	
+tt18	Ilhota óssea em costela	achado		2	não	
+tt31	Linfonodos calcificados residuais	achado		1	não	
+tt32	Linfonodomegalia	achado		1	não	
+tt33	Timo normal para a idade	achado		0	não	
+tt34	Hiperplasia tímica	achado	tt34c	1	não	
+tt34c	Hiperplasia tímica (conclusão)	conclusão	tt34	0	não	
+tt500	Nódulos pulmonares metastáticos (padrão hematogênico)	achado		0	não	
+tt501	Nódulo pulmonar calcificado benigno	achado	tt501c	3	não	
+tt501c	Nódulo pulmonar calcificado benigno (conclusão)	conclusão	tt501	1	não	
+tt502	Nódulo pulmonar incaracterístico	achado	tt502c	3	não	
+tt502c	Nódulo pulmonar incaracterístico (conclusão)	conclusão	tt502	1	não	
+tt506	Nódulo pulmonar espiculado	achado	tt506c	3	não	
+tt506c	Nódulo pulmonar espiculado (conclusão)	conclusão	tt506	1	não	
+tt507	Nódulo pulmonar semissólido	achado	tt507c	3	não	
+tt507c	Nódulo pulmonar semissólido (conclusão)	conclusão	tt507	1	não	
+tt508	Nódulos em árvore em brotamento	achado		2	não	
+tt510	Enfisema difuso predominante em campos superiores	achado		0	não	
+tt511	Discreto enfisema centrolobular	achado		0	não	
+tt512	Bolhas apicais bilaterais	achado	tt512c	1	não	
+tt512c	Bolhas apicais bilaterais (conclusão)	conclusão	tt512	0	não	
+tt514	Enfisema centrolobular em campos superiores	achado		0	não	
+tt515	Enfisema centrolobular e parasseptal — campos superiores	achado		0	não	
+tt519	Nódulo em vidro fosco	achado	tt519c	3	não	
+tt519c	Nódulo em vidro fosco (conclusão)	conclusão	tt519	1	não	
+tt520	Área em vidro fosco	achado		2	não	
+tt525	Vidro fosco dependente de decúbito (achado normal)	achado		0	não	
+tt526	Áreas esparsas em vidro fosco	achado		0	não	
+tt66	Derrame pericárdico discreto	achado		0	não	
+ttedema	Espessamento septal periférico (edema)	achado		1	não	
+valv	Calcificações valvares aórtica e mitral	achado		0	não	

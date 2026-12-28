@@ -1,125 +1,120 @@
-# ATENÇÃO: vfc, cvc terminam em "c" mas NÃO são conclusões (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
+hipertudo	Hipertensão pulmonar (artéria pulmonar e ramos)	achado	hipertudoc	3	não	
+hipertudoc	Hipertensão pulmonar (artéria pulmonar e ramos) (conclusão)	conclusão	hipertudo	0	não	
+tot	Tubo orotraqueal	fragmento		0	não	
+traqueo	Traqueostomia	fragmento		0	não	
+artefat	Artefatos respiratórios (parênquima pulmonar)	achado		0	não	
+bann	Bandas parenquimatosas pulmonares	achado		0	não	
+conge	Congestão pulmonar aguda	achado		0	não	
+congetc	Congestão pulmonar aguda (septos espessados)	achado		0	não	
+congtc	Congestão pulmonar aguda (septos espessados)	achado		0	não	
+dpoc	DPOC (hiperinsuflação pulmonar)	achado		0	não	
+enf	Enfisema pulmonar em campos superiores	achado		0	não	
+estb	Estrias pleuropulmonares basais e bandas apicais	achado		0	não	
+hidro	Hidropneumotórax com suspeita de empiema	achado		0	não	
+tcptx	Pneumotórax — TC	achado		1	não	
+tephipo	Contrastação inadequada para avaliação de TEP	achado		0	não	
+tc1	Citação bibliográfica — nódulos pulmonares incidentais	achado		0	não	
+atel	Atelectasias laminares na base esquerda	achado		0	não	
+congee	Congestão pulmonar aguda (vidro fosco peribroncovascular)	achado		0	não	
+derramebila	Derrame pleural bilateral moderado	achado		0	não	
+hiperpul	Aumento do calibre da artéria pulmonar	achado	hiperpulc	2	não	
+hiperpulc	Aumento do calibre da artéria pulmonar (conclusão)	conclusão	hiperpul	0	não	
+linfomed	Linfonodos mediastinais aumentados em número	achado		0	não	
+ncon	Ausência de consolidações parenquimatosas	achado		0	não	
+scad	Cardiomegalia (silhueta cardíaca aumentada)	achado		0	não	
+tt112	Cisto mediastinal	achado	tt112c	1	não	
+tt112c	Cisto mediastinal (conclusão)	conclusão	tt112	0	não	
+tt2	Estruturas vasculares mediastinais preservadas	achado		0	não	
+tt202	Trombo em artéria pulmonar	achado		1	não	
+tt203	Trombo em ramo segmentar da artéria pulmonar	achado		2	não	
+tt28	Aumento do calibre das artérias pulmonares	achado	tt28c	1	não	
+tt28c	Aumento do calibre das artérias pulmonares (conclusão)	conclusão	tt28	0	não	
+tt35	Ausência de linfonodomegalias e derrame pleural	achado		0	não	
+tt40	Traqueia e brônquios principais normais	achado		0	não	
+tt41	Bronquiectasias lobares	achado		1	não	
+tt42	Bronquiectasias em múltiplos lobos	achado		1	não	
+tt43	Traqueomalácia	achado		0	não	
+tt44	Secreção na parede traqueal	achado		0	não	
+tt45	Espessamento difuso das paredes brônquicas	achado		0	não	
+tt46	Espessamento brônquico nos lobos inferiores	achado		0	não	
+tt47	Muco aderido às paredes traqueobrônquicas	achado		0	não	
+tt503	Diminutos nódulos pulmonares incaracterísticos	achado		0	não	
+tt504	Nódulos pulmonares incaracterísticos esparsos	achado		0	não	
+tt505	Bronquiolite respiratória do tabagismo	achado		0	não	
+tt509	Nódulos pulmonares bilaterais mistos	achado		0	não	
+tt5004	Nódulos pulmonares incaracterísticos esparsos — Lung-RADS 2	achado		1	não	
+tt5009	Nódulos pulmonares bilaterais mistos — Lung-RADS 2	achado		1	não	
+tt513	Cistos pulmonares múltiplos (padrão cístico)	achado		0	não	
+tt518	Padrão nodular perilinfático	achado		0	não	
+tt521	Consolidação pulmonar lobar	achado		2	não	
+tt522	Atelectasia lobar	achado		1	não	
+tt523	Atenuação em mosaico (doença de pequenas vias aéreas)	achado		0	não	
+tt524	Padrão de pavimentação em mosaico (crazy paving)	achado		0	não	
+tt527	Consolidações periféricas bilaterais esparsas	achado		0	não	
+tt530	Irregularidades pleuroparenquimatosas apicais	achado		0	não	
+tt531	Fibrose pulmonar sem faveolamento (PIU provável)	achado		0	não	
+tt533	Fibrose pulmonar com vidro fosco (UIP/NSIP)	achado		0	não	
+tt538	Sequela de processo granulomatoso apical	achado		1	não	
+tt540	Atelectasias laminares esparsas	achado		0	não	
+tt60	Espaço pleural livre	fragmento		0	não	
+tt61	Derrame pleural à direita — TC	achado		0	não	
+tt62	Derrame pleural à esquerda — TC	achado		0	não	
+tt63	Derrame pleural bilateral	achado		0	não	
+tt65	Derrame pleural com implantes pleurais	achado		0	não	
+tt67	Ausência de derrame pleural	achado		0	não	
+tt68	Placas pleurais calcificadas	achado		0	não	
+tt91	Ausência de linfonodomegalias e derrame pleural	achado		0	não	
+ttbandas	Bandas parenquimatosas basais fibroatelectásicas	achado		0	não	
+ttperilinf	Padrão nodular perilinfático	achado		0	não	
+ttpine	Padrão de pneumonia intersticial não específica (PINE)	achado	ttpinec	0	não	
+ttpinec	Padrão de pneumonia intersticial não específica (PINE) (conclusão)	conclusão	ttpine	0	não	
+ttpiu	Padrão de pneumonia intersticial usual (PIU)	achado	ttpiuc	0	não	
+ttpiuc	Padrão de pneumonia intersticial usual (PIU) (conclusão)	conclusão	ttpiu	0	não	
+ttpiuprov	Padrão de PIU provável	achado		0	não	
+ttpiuind	Padrão indeterminado para PIU	achado	ttpiuindc	0	não	
+ttpiuindc	Padrão indeterminado para PIU (conclusão)	conclusão	ttpiuind	0	não	
+ttfce	Fibrose pulmonar combinada com enfisema	achado	ttfcec	0	não	
+ttfcec	Fibrose pulmonar combinada com enfisema (conclusão)	conclusão	ttfce	0	não	
+ttfepp	Fibroelastose pleuroparenquimatosa	achado	ttfeppc	0	não	
+ttfeppc	Fibroelastose pleuroparenquimatosa (conclusão)	conclusão	ttfepp	0	não	
+ttila	Anormalidades intersticiais pulmonares não fibróticas (ILA)	achado	ttilac	0	não	
+ttilac	Anormalidades intersticiais pulmonares não fibróticas (ILA) (conclusão)	conclusão	ttila	0	não	
+ttilaf	Anormalidades intersticiais pulmonares fibróticas (ILA)	achado	ttilafc	0	não	
+ttilafc	Anormalidades intersticiais pulmonares fibróticas (ILA) (conclusão)	conclusão	ttilaf	0	não	
+lungrads0	Lung-RADS 0 — exame anterior pendente para comparação	achado	lungrads0c	0	não	
+lungrads0limitado	Lung-RADS 0 — pulmões não avaliáveis em parte ou no todo	achado	lungrads0limitadoc	2	não	
+lungrads0consolidacao	Lung-RADS 0 — consolidação segmentar ou lobar	achado	lungrads0consolidacaoc	2	não	
+lungrads0nodulo	Lung-RADS 0 — nódulo sólido ≥ 8 mm de aspecto infeccioso/inflamatório	achado		2	não	
+lungrads1	Lung-RADS 1 — sem nódulos ou só calcificação benigna	achado	lungrads1c	0	não	
+lungradscalcificado	Lung-RADS 1 — nódulo com calcificação de padrão benigno	achado		3	não	
+lungradsgordura	Lung-RADS 1 — nódulo sólido com gordura	achado		2	não	
+lungradspleural	Lung-RADS 1 — nódulo sólido justapleural < 10 mm	achado		3	não	
+lungradsvidro1	Lung-RADS 1 — nódulo em vidro fosco < 6 mm	achado		3	não	
+lungradsresolvido	Lung-RADS 1 — resolução de nódulo previamente descrito	achado		1	não	
+lungrads2	Lung-RADS 2 — nódulo sólido < 6 mm inicial ou estável; < 4 mm novo	achado	lungrads2c	3	não	
+lungradslento	Lung-RADS 2 — nódulo sólido < 8 mm de crescimento lento	achado		2	não	
+lungradsmisto2	Lung-RADS 2 — nódulo parcialmente sólido < 6 mm	achado		3	não	
+lungradsvidro2	Lung-RADS 2 — nódulo em vidro fosco 6 a < 30 mm (≥ 30 mm estável)	achado		3	não	
+lungradsvia2	Lung-RADS 2 — nódulo endobrônquico subsegmentar	achado		2	não	
+lungradsestavel	Lung-RADS 2 — nódulo categoria 3 estável no controle de 6 meses	achado		4	não	
 lungrads3	Lung-RADS 3 — nódulo sólido 6 a < 8 mm inicial; 4 a < 6 mm novo	achado	lungrads3c	3	não	
 lungradsmisto3	Lung-RADS 3 — parcialmente sólido ≥ 6 mm, componente sólido < 6 mm	achado		3	não	
 lungradsmisto3novo	Lung-RADS 3 — parcialmente sólido novo < 6 mm	achado		2	não	
 lungradsvidro3	Lung-RADS 3 — nódulo em vidro fosco ≥ 30 mm inicial ou novo	achado		3	não	
-lungradscisto3	Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição	achado		3	não	
+lungradscisto3	Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição	achado	lungradscisto3c	3	não	
+lungradscisto3c	Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição (conclusão)	conclusão	lungradscisto3	0	não	
 lungradsestavel3	Lung-RADS 3 — nódulo categoria 4A estável no controle de 3 meses	achado		4	não	
 lungrads4a	Lung-RADS 4A — nódulo sólido 8 a < 15 mm inicial; 6 a < 8 mm novo; < 8 mm em crescimento	achado	lungrads4ac	3	não	
 lungradsmisto4a	Lung-RADS 4A — parcialmente sólido, componente sólido 6 a < 8 mm; novo ou crescente < 4 mm	achado		4	não	
 lungradsvia4a	Lung-RADS 4A — nódulo endobrônquico segmentar ou mais proximal	achado		2	não	
-lungradscisto4a	Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição	achado		3	não	
+lungradscisto4a	Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição	achado	lungradscisto4ac	3	não	
+lungradscisto4ac	Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição (conclusão)	conclusão	lungradscisto4a	0	não	
 lungrads4b	Lung-RADS 4B — nódulo sólido ≥ 15 mm inicial; ≥ 8 mm novo, de crescimento lento ou em crescimento	achado	lungrads4bc	3	não	
 lungradsmisto4b	Lung-RADS 4B — parcialmente sólido, componente sólido ≥ 8 mm; novo ou crescente ≥ 4 mm	achado		4	não	
 lungradsvia4b	Lung-RADS 4B — nódulo endobrônquico persistente no controle de 3 meses	achado		1	não	
 lungradsvia4bsub	Lung-RADS 4B — nódulo endobrônquico subsegmentar em crescimento	achado		1	não	
 lungradsvidro4b	Lung-RADS 4B — nódulo em vidro fosco ≥ 30 mm em crescimento	achado		2	não	
-lungradscisto4b	Lung-RADS 4B — cisto pulmonar atípico de alta suspeição	achado		3	não	
+lungradscisto4b	Lung-RADS 4B — cisto pulmonar atípico de alta suspeição	achado	lungradscisto4bc	3	não	
+lungradscisto4bc	Lung-RADS 4B — cisto pulmonar atípico de alta suspeição (conclusão)	conclusão	lungradscisto4b	0	não	
 lungrads4x	Lung-RADS 4X — nódulo sólido com achado adicional suspeito	achado	lungrads4xc	3	não	
-lungradsvidro4x	Lung-RADS 4X — nódulo em vidro fosco que dobrou de tamanho em 1 ano	achado		2	não	
-lungradss	Lung-RADS — modificador S (achado significativo não relacionado a câncer)	achado		1	não	
-lungrads0c	Lung-RADS 0 — inconclusivo, nódulo único (conclusão)	conclusão	lungrads0	0	não	
-lungrads0cs	Lung-RADS 0 — inconclusivo, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads0comparacaoc	Lung-RADS 0 — exame anterior pendente (conclusão)	achado		0	não	
-lungrads0limitadoc	Lung-RADS 0 — pulmões não avaliáveis (conclusão)	conclusão	lungrads0limitado	1	não	
-lungrads0consolidacaoc	Lung-RADS 0 — consolidação segmentar ou lobar (conclusão)	conclusão	lungrads0consolidacao	0	não	
-lungrads1c	Lung-RADS 1 — negativo, nódulo único (conclusão)	conclusão	lungrads1	0	não	
-lungrads1cs	Lung-RADS 1 — negativo, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads2c	Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão)	conclusão	lungrads2	0	não	
-lungrads2cs	Lung-RADS 2 — provavelmente benigno ou indolente, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads3c	Lung-RADS 3 — baixa suspeição, nódulo único (conclusão)	conclusão	lungrads3	0	não	
-lungrads3cs	Lung-RADS 3 — baixa suspeição, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads4ac	Lung-RADS 4A — moderada suspeição, nódulo único (conclusão)	conclusão	lungrads4a	0	não	
-lungrads4acs	Lung-RADS 4A — moderada suspeição, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads4bc	Lung-RADS 4B — alta suspeição, nódulo único (conclusão)	conclusão	lungrads4b	0	não	
-lungrads4bcs	Lung-RADS 4B — alta suspeição, nódulos múltiplos (conclusão)	achado		0	não	
-lungrads4xc	Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão)	conclusão	lungrads4x	0	não	
-lungrads4xcs	Lung-RADS 4X — muito alta suspeição, nódulos múltiplos (conclusão)	achado		0	não	
-coronaria0	Cálcio coronariano ausente, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria1	Cálcio coronariano discreto, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria2	Cálcio coronariano moderado, estimativa visual (SCCT/STR)	achado		0	não	
-coronaria3	Cálcio coronariano acentuado, estimativa visual (SCCT/STR)	achado		0	não	
-ttph	Pneumonite de hipersensibilidade não fibrótica	achado		0	não	
-ttphf	Pneumonite de hipersensibilidade fibrótica	achado		0	não	
-ttpo	Padrão de pneumonia em organização	achado		0	não	
-ttpil	Pneumonia intersticial linfocítica (PIL)	achado		0	não	
-ttpid	Pneumonia intersticial descamativa (PID)	achado		0	não	
-tthalo	Nódulo com sinal do halo	achado		3	não	
-tthaloinv	Sinal do halo invertido	achado		2	não	
-ttcentro	Padrão nodular centrolobular	achado		0	não	
-ttmiliar	Padrão micronodular miliar	achado		0	não	
-ttsarcoide	Sarcoidose pulmonar	achado		0	não	
-ttlinfangite	Linfangite carcinomatosa	achado		0	não	
-ttlam	Linfangioleiomiomatose (LAM)	achado		0	não	
-tthcl	Histiocitose pulmonar de células de Langerhans	achado		0	não	
-cistosbhd	Cistos pulmonares sugerindo síndrome de Birt-Hogg-Dubé	achado		0	não	
-cistoslam	Cistos pulmonares difusos podendo corresponder a linfangioleiomiomatose (LAM)	achado		0	não	
-cistoshcl	Cistos e nódulos pulmonares sugerindo histiocitose de células de Langerhans	achado		0	não	
-cistospil	Cistos e vidro fosco podendo corresponder a pneumonia intersticial linfocítica (PIL)	achado		0	não	
-ttpap	Proteinose alveolar pulmonar	achado		0	não	
-ttpeo	Pneumonia eosinofílica crônica	achado		0	não	
-ttpanlob	Enfisema panlobular	achado		0	não	
-acrp	Aumento dos ramos principais da artéria pulmonar	achado		0	não	
-band	Bandas parenquimatosas pulmonares	achado		0	não	
-bronq	Bronquiectasias com broncopatia	achado		0	não	
-derrameb	Derrame pleural bilateral discreto	achado		0	não	
-mindp	Mínimo derrame pleural bilateral	achado		0	sim	
-neopulmao	Massa pulmonar volumosa (neoplasia)	achado		2	não	
-tt64	Espessamento pleural basal	achado		1	não	
-camama	Nódulo mamário esquerdo (neoplasia confirmada)	achado		1	não	
-nomadir	Nódulo mamário à direita	achado		1	não	
-nomaesq	Nódulo mamário à esquerda	achado		1	não	
-prontu	Massa mamária com biópsia prévia (neoplasia)	achado		0	não	
-tt102	Manipulação cirúrgica da mama direita	achado		0	não	
-tt103	Próteses mamárias	achado		0	não	
-neopulmao1	Neoplasia pulmonar hilar com invasão brônquica	achado		1	não	
-azigos	Lobo da veia ázigos (variante anatômica)	achado		0	não	
-bodale1	Hérnia diafragmática posterior esquerda (com colo)	achado		1	não	
-cistopericar	Cisto pericárdico	achado		2	não	
-cistopericar1	Cisto pericárdico (dúvida diagnóstica)	achado		2	não	
-coneg	CO-RADS 1 (não relacionado a pneumonia viral)	achado		0	não	
-dec	Vidro fosco basal relacionado a decúbito	achado		0	não	
-dorsi	Elastofibroma dorsi bilateral	achado		0	não	
-drenoto	Dreno torácico esquerdo com enfisema de parede	achado		0	não	
-drenotor	Dreno torácico esquerdo	achado		0	não	
-edemalin	Edema intersticial perilinfático pulmonar	achado		0	não	
-elevacu	Elevação da cúpula frênica esquerda	achado		0	não	
-elevacud	Elevação da cúpula frênica direita	achado		0	não	
-estap	Estrias pleuroapicais bilaterais	achado		0	não	
-estp	Estrias pleuroapicais residuais	achado		0	não	
-estrias	Estrias e bandas parenquimatosas pulmonares	achado		0	não	
-fracost1	Fratura consolidada do 5º arco costal	achado		0	não	
-hamartomapul	Hamartoma pulmonar	achado		1	não	
-nocal	Nódulo pulmonar calcificado residual	achado		2	não	
-nocut	Nódulo subcutâneo dorsal	achado		1	não	
-nodrx	Nódulo pulmonar não calcificado	achado		2	não	
-nop	Nódulo pulmonar indeterminado	achado		2	não	
-nop1	Nódulo pulmonar calcificado residual subcentimétrico	achado		1	não	
-nopfissura	Nódulo pulmonar junto à fissura (provável linfonodo)	achado		1	não	
-nopfissuras	Nódulos pulmonares junto à fissura (prováveis linfonodos)	achado		2	não	
-nops	Nódulos pulmonares indeterminados no lobo médio	achado		2	não	
-nopu	Nódulo pulmonar não calcificado indeterminado	achado		2	não	
-opanod	Opacidade consolidativa nodular pulmonar	achado		1	não	
-opanop	Nódulo consolidativo indeterminado no lobo inferior esquerdo	achado		1	não	
-pneumatoceletraumatica	Pneumatocele traumática (laceração pulmonar)	achado		0	não	
-qil	quadrante inferolateral	fragmento		0	não	
-qim	quadrante inferomedial	fragmento		0	não	
-qsl	quadrante superolateral	fragmento		0	não	
-qsm	quadrante superomedial	fragmento		0	não	
-septoliso	Espessamento liso dos septos interlobulares	achado		0	não	
-tcfacada	Ferimento perfurocortante no dorso	achado		1	não	
-tcfacada1	Ferimentos perfurocortantes na parede torácica anterior	achado		0	não	
-tcgas	Enfisema de partes moles da parede torácica	achado		0	não	
-tetas	Ginecomastia bilateral	achado		0	não	
-tetinhas	Ginecomastia bilateral (com recomendação clínica)	achado		0	não	
-vf	Opacidades em vidro fosco	achado		0	não	
-vf1	Opacidades consolidativas e em vidro fosco	achado		0	não	
-vfc	Opacidades consolidativas e em vidro fosco	achado		0	não	
-bp	Bandas parenquimatosas	fragmento		0	não	
-cvc	Cateter venoso central	achado		0	não	
-enfbolhas	Enfisema pulmonar com bolhas	achado		0	não	
-opacdec	Opacidades em vidro fosco por decúbito	achado		0	não	
-ban	Bandas pleuroapicais residuais	achado		0	não	
-car	Cardiomegalia — termo direto	achado		0	não	
-cat	Cateter venoso central (átrio direito)	achado		0	não	

@@ -6186,6 +6186,11 @@ matches:
     replace: "Opacidades em vidro fosco com distribuição predominantemente periférica pelos campos pulmonares. Considerar a possibilidade de pneumonia viral (COVID-19) dentre os diagnósticos diferenciais, diante do contexto de pandemia."
     word: true
 
+  - trigger: "abdcovidc"
+    label: "Pneumonia viral (COVID-19) (conclusão)"
+    replace: "Opacidades em vidro fosco periféricas, podendo corresponder a pneumonia viral (COVID-19)."
+    word: true
+
   - trigger: "aca"
     label: "Área cardíaca preservada"
     replace: Área cardíaca preservada.
@@ -6206,14 +6211,29 @@ matches:
     replace: "Bronquiectasias e estrias atelectásicas retráteis, bem como espessamento septal e algumas áreas com vidro fosco no campo pulmonar direito, notadamente nos segmentos anterior do lobo superior e medial do lobo médio, de aspecto sequelar. Associa-se esclerose da medular óssea de parte dos arcos costais ipsilaterais, achados que sugerem alterações actínicas, na dependência de correlação clínico/laboratorial."
     word: true
 
+  - trigger: "act1c"
+    label: "Alterações actínicas pulmonares (pulmão direito) (conclusão)"
+    replace: "Bronquiectasias, estrias atelectásicas e esclerose de arcos costais à direita, sugerindo alterações actínicas."
+    word: true
+
   - trigger: "actinmama"
     label: "Lesão actínica pulmonar pós-radioterapia (mama direita)"
     replace: "Opacidades consolidativas, com áreas de atenuação em vidro fosco, de aspecto retrátil, localizadas na região subpleural, anteriormente nos lobos superior e médio do pulmão direito, associadas a discreto espessamento pleural adjacente. O conjunto de achados pode estar relacionado a lesão actínica. Correlacionar com histórico da paciente."
     word: true
 
+  - trigger: "actinmamac"
+    label: "Lesão actínica pulmonar pós-radioterapia (mama direita) (conclusão)"
+    replace: "Opacidades retráteis subpleurais anteriores no pulmão direito, que podem estar relacionadas a lesão actínica."
+    word: true
+
   - trigger: "actinmama1"
     label: "Lesão actínica pulmonar pós-radioterapia (mama esquerda)"
     replace: "Opacidades consolidativas, com áreas de atenuação em vidro fosco, de aspecto retrátil, localizadas na região subpleural, anteriormente no lobo superior esquerdo, associadas a discreto espessamento pleural adjacente, densificação da mama e aumento focal da espessura da pele. O conjunto de achados pode estar relacionado a lesão actínica. Correlacionar com histórico da paciente."
+    word: true
+
+  - trigger: "actinmama1c"
+    label: "Lesão actínica pulmonar pós-radioterapia (mama esquerda) (conclusão)"
+    replace: "Opacidades retráteis subpleurais anteriores no lobo superior esquerdo, com alterações da mama adjacente, que podem estar relacionadas a lesão actínica."
     word: true
 
   - trigger: "adp"
@@ -6222,7 +6242,7 @@ matches:
     word: true
 
   - trigger: "anlm"
-    label: "Aumento do número de linfonodos mediastinais"
+    label: "Aumento do número de linfonodos mediastinais (conclusão de lincarina)"
     replace: Aumento do número de linfonodos mediastinais.
     word: true
 
@@ -6241,6 +6261,11 @@ matches:
     replace: "Área de hiperinsuflação segmentar no lobo inferior direito com preservação da vasculatura regional, levando a hipoatenuação local. A possibilidade de estenose brônquica com aprisionamento aéreo segmentar pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "aprisionamentoaereosegmentarc"
+    label: "Aprisionamento aéreo segmentar (estenose brônquica) (conclusão)"
+    replace: "Hiperinsuflação segmentar no lobo inferior direito, podendo corresponder a estenose brônquica com aprisionamento aéreo."
+    word: true
+
   - trigger: "asp"
     label: "Vidro fosco com componente aspirativo"
     replace: 'Opacidades em "vidro fosco" e focos de consolidação nas regiões periféricas dos campos pulmonares posteriores. Esse conjunto de achados pode estar relacionado a componente aspirativo, não podendo ser afastado processo inflamatório/infeccioso.'
@@ -6249,6 +6274,11 @@ matches:
   - trigger: "aspfer"
     label: "Pneumonia aspirativa com derrame pleural"
     replace: Opacidades consolidativas nos campos pulmonares posteriores. Associa-se pequeno derrame pleural à direita e mínimo à esquerda com atelectasia do parênquima pulmonar adjacente. Esse conjunto de achados sugere processo inflamatório/infeccioso com possível componente aspirativo. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "aspferc"
+    label: "Pneumonia aspirativa com derrame pleural (conclusão)"
+    replace: "Opacidades consolidativas posteriores com pequeno derrame pleural, sugerindo processo inflamatório/infeccioso com possível componente aspirativo."
     word: true
 
   - trigger: "atelbi"
@@ -6276,6 +6306,11 @@ matches:
     replace: 'Lesões escavadas, de paredes espessas, localizadas nos segmentos apical e posterior do lobo superior direito, acompanhadas de estrias retráteis, opacidades consolidativas e com atenuação em "vidro fosco" e bronquiectasias. Esse conjunto de achados, embora inespecífico, sugere inicialmente a hipótese de tuberculose; entretanto, os diagnósticos diferenciais devem ser aplicados, inclusive com neoplasia. A maior dessas lesões localiza-se no segmento posterior, mede _ cm e apresenta conteúdo com densidade de partes moles, indeterminado ao método, porém sugestivo de colonização fúngica.'
     word: true
 
+  - trigger: "bolafungicac"
+    label: "Lesões cavitárias pulmonares - bola fúngica/TB (conclusão)"
+    replace: "Lesões escavadas no lobo superior direito, sugerindo tuberculose, não se podendo excluir neoplasia, com conteúdo sugestivo de colonização fúngica na maior delas."
+    word: true
+
   - trigger: "bronc"
     label: "Broncopatia (espessamento das paredes brônquicas)"
     replace: "Espessamento das paredes brônquicas, inferindo broncopatia."
@@ -6286,9 +6321,19 @@ matches:
     replace: Opacidades consolidativas associadas a áreas de atenuação em vidro fosco em campos pulmonares posteriores. Associam-se bronquiectasias com conteúdo hipoatenuante em parte dos respectivos brônquios subsegmentares. A possibilidade de processo inflamatório/infeccioso com componente broncoaspirativo pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "broncoasp1c"
+    label: "Pneumonia broncoaspirativa com bronquiectasias (conclusão)"
+    replace: "Opacidades consolidativas e em vidro fosco posteriores, com conteúdo em brônquios subsegmentares, podendo corresponder a processo inflamatório/infeccioso com componente broncoaspirativo."
+    word: true
+
   - trigger: "broncoaspira"
     label: "Pneumonia broncoaspirativa bilateral"
     replace: "Opacidades consolidativas associadas a áreas de atenuação em vidro fosco em ambos os campos pulmonares, predominando nos segmentos posteriores. Associa-se conteúdo hipoatenuante no brônquio-fonte direito. A possibilidade de processo inflamatório/infeccioso com componente broncoaspirativo pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "broncoaspirac"
+    label: "Pneumonia broncoaspirativa bilateral (conclusão)"
+    replace: "Opacidades consolidativas e em vidro fosco bilaterais, com conteúdo no brônquio-fonte direito, podendo corresponder a processo inflamatório/infeccioso com componente broncoaspirativo."
     word: true
 
   - trigger: "broncopatia"
@@ -6301,15 +6346,30 @@ matches:
     replace: 'Nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", localizados no segmento superior do lobo inferior esquerdo. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e provável etiologia bacteriana pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "brotac"
+    label: "Nódulos em árvore em brotamento (lobo inferior esquerdo) (conclusão)"
+    replace: "Nódulos centrolobulares em árvore em brotamento no lobo inferior esquerdo, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana."
+    word: true
+
   - trigger: "brota1"
     label: "Nódulos em árvore em brotamento difusos"
     replace: |
       Nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", esparsos pelos campos pulmonares. Associam-se bronquiectasias, com espessamento das paredes brônquicas. Embora tais achados sejam frequentemente observados em infecções bronquiolares (broncopneumonias, bronquiolites infecciosas e disseminação endobrônquica de tuberculose), o diagnóstico diferencial é mais amplo, compreendendo infecções bacterianas, fúngicas (aspergilose broncopulmonar alérgica) ou virais; assim como bronquiectasias; condições idiopáticas (bronquiolite obliterativa e panbronquiolite) ou congênitas (fibrose cística); aspiração ou inalação de substâncias estranhas; e doença vascular pulmonar periférica, especialmente por disseminação endovascular metastática de alguns tumores.
     word: true
 
+  - trigger: "brota1c"
+    label: "Nódulos em árvore em brotamento difusos (conclusão)"
+    replace: "Nódulos centrolobulares em árvore em brotamento e bronquiectasias, frequentes em infecções bronquiolares, com diagnóstico diferencial amplo."
+    word: true
+
   - trigger: "brota2"
     label: "Nódulos em árvore em brotamento com consolidação"
     replace: 'Nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", acompanhados de opacidades consolidativas e com atenuação em "vidro fosco", esparsos pelos campos pulmonares, mais evidentes à direita. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e provável etiologia bacteriana pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
+    word: true
+
+  - trigger: "brota2c"
+    label: "Nódulos em árvore em brotamento com consolidação (conclusão)"
+    replace: "Nódulos centrolobulares em árvore em brotamento com opacidades consolidativas e em vidro fosco, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana."
     word: true
 
   - trigger: "brotamen"
@@ -6358,7 +6418,7 @@ matches:
     word: true
 
   - trigger: "coind"
-    label: "Impressão CO-RADS 3 (indeterminado)"
+    label: "Impressão CO-RADS 3 (indeterminado) (conclusão de conga)"
     replace: |
       Conclusão:
       Achados tomográficos indeterminados para pneumonia viral (CO-RADS 3).
@@ -6368,7 +6428,7 @@ matches:
     word: true
 
   - trigger: "conco"
-    label: "Congestão pulmonar com PII concomitante"
+    label: "Congestão pulmonar com PII concomitante (conclusão de co3, coedema, tcconco, conco1)"
     replace: "O conjunto de achados acima descritos pode estar relacionado a congestão pulmonar, não podendo ser afastada a hipótese de processo inflamatório/infeccioso de forma concomitante."
     word: true
 
@@ -6391,8 +6451,13 @@ matches:
       O conjunto de achados acima descritos pode estar relacionado a processo inflamatório/infeccioso, não podendo ser afastada a hipótese de congestão pulmonar de forma concomitante.
     word: true
 
+  - trigger: "conco2c"
+    label: "PII com possível congestão concomitante (template) (conclusão)"
+    replace: "Opacidades consolidativas e em vidro fosco, com cardiomegalia e ectasia das artérias pulmonares, que podem estar relacionadas a processo inflamatório/infeccioso, não se podendo afastar congestão pulmonar concomitante."
+    word: true
+
   - trigger: "conega"
-    label: "Impressão CO-RADS 1"
+    label: "Impressão CO-RADS 1 (conclusão de suspei)"
     replace: |
       Conclusão:
       Achados tomográficos não relacionados a pneumonia viral (CO-RADS 1).
@@ -6465,9 +6530,19 @@ matches:
     replace: "Enfisema centrolobular e parasseptal notadamente nos campos pulmonares superiores. Associam-se opacidades consolidativas e com atenuação em vidro fosco esparsas pelos campos pulmonares, com espessamento dos septos interlobulares e bronquiectasias. Tais achados podem representar doença pulmonar obstrutiva crônica complicada com processo inflamatório/infeccioso, não sendo possível afastar de forma inequívoca certo grau de intersticiopatia."
     word: true
 
+  - trigger: "dpocfibroc"
+    label: "DPOC com processo inflamatório/infeccioso sobreposto (conclusão)"
+    replace: "Enfisema com opacidades consolidativas e em vidro fosco, que podem representar doença pulmonar obstrutiva crônica complicada com processo inflamatório/infeccioso, não se podendo afastar certo grau de intersticiopatia."
+    word: true
+
   - trigger: "embogor"
     label: "Pneumonia viral CO-RADS 5 vs embolia gordurosa"
     replace: 'Leve aumento das opacidades em "vidro fosco" e focos de consolidação esparsos em ambos os pulmões, com predomínio nos campos pulmonares superiores, notadamente à esquerda. Notam-se ainda bronquiectasias. Achados tomográficos sugestivos de pneumonia viral, comprometendo entre 25% e 50% do parênquima pulmonar (CO-RADS 5). Entretanto, diante da informação agora fornecida de fratura de tíbia, embora remoto, o diagnóstico diferencial com embolia gordurosa pode ser considerado.'
+    word: true
+
+  - trigger: "embogorc"
+    label: "Pneumonia viral CO-RADS 5 vs embolia gordurosa (conclusão)"
+    replace: "Achados sugestivos de pneumonia viral (CO-RADS 5), com o diagnóstico diferencial remoto de embolia gordurosa."
     word: true
 
   - trigger: "emboliasep"
@@ -6475,9 +6550,19 @@ matches:
     replace: "Múltiplas lesões nodulares não calcificadas, a maioria escavada, de tamanhos variados, com padrão de disseminação hematogênica, esparsas pelos campos pulmonares. Admitem-se inicialmente as hipóteses de embolia séptica e, de forma mais remota, metástases escavadas. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "emboliasepc"
+    label: "Embolia séptica pulmonar (conclusão)"
+    replace: "Múltiplos nódulos escavados de padrão hematogênico, podendo corresponder a embolia séptica ou, de forma mais remota, a metástases escavadas."
+    word: true
+
   - trigger: "endobron"
     label: "Disseminação endobrônquica/broncoaspirativa"
     replace: "Nódulos centrolobulares, por vezes possuindo aspecto de árvore em brotamento, associados a opacidades consolidativas, predominando nos segmentos posteriores dos lobos inferiores e médio. Associam-se bronquiectasias, algumas com conteúdo brônquico. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica/broncoaspirativa pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "endobronc"
+    label: "Disseminação endobrônquica/broncoaspirativa (conclusão)"
+    replace: "Nódulos centrolobulares e opacidades consolidativas posteriores com conteúdo brônquico, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica/broncoaspirativa."
     word: true
 
   - trigger: "enf1"
@@ -6615,9 +6700,19 @@ matches:
     replace: "Espessamento septal com distorção arquitetural, faveolamento, opacidades em vidro fosco e bronquiectasias de tração associadas, com distribuição periférica e predomínio nas regiões basais posteriores. Esse conjunto de achados, embora inespecífico, sugere doença intersticial pulmonar com padrão fibrosante. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "fibrosc"
+    label: "Doença intersticial pulmonar padrão fibrosante (conclusão)"
+    replace: "Achados sugestivos de doença intersticial pulmonar com padrão fibrosante."
+    word: true
+
   - trigger: "fibros1"
     label: "Intersticiopatia pulmonar indeterminada"
     replace: "Opacidades com atenuação em vidro fosco e reticulares, apresentando distribuição predominantemente periférica em ambos os campos pulmonares, associadas a bronquiectasias e espessamento de paredes brônquicas, achados indeterminados, que podem representar certo grau de intersticiopatia. Correlacionar com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "fibros1c"
+    label: "Intersticiopatia pulmonar indeterminada (conclusão)"
+    replace: "Opacidades reticulares e em vidro fosco periféricas, indeterminadas, que podem representar certo grau de intersticiopatia."
     word: true
 
   - trigger: "fibrosecistica"
@@ -6625,14 +6720,29 @@ matches:
     replace: 'Bronquiectasias cilíndricas difusas com espessamento de paredes brônquicas. Associam-se nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", bem como pequenas opacidades consolidativas, esparsos pelos campos pulmonares. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e provável etiologia bacteriana pode ser considerada. Tais achados podem estar relacionados a fibrose cística. Os diagnósticos diferenciais devem ser aplicados.'
     word: true
 
+  - trigger: "fibrosecisticac"
+    label: "Bronquiectasias sugestivas de fibrose cística (conclusão)"
+    replace: "Bronquiectasias difusas com sinais de infecção endobrônquica, que podem estar relacionadas a fibrose cística."
+    word: true
+
   - trigger: "fibrosleve"
     label: "Doença intersticial pulmonar fibrosante leve"
     replace: 'Espessamento septal com opacidades reticulares e com atenuação "em vidro fosco", associadas a bronquiectasias, apresentando distribuição periférica com predomínio nas regiões basais posteriores. Esse conjunto de achados, embora inespecífico, sugere doença intersticial pulmonar com padrão fibrosante. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "fibroslevec"
+    label: "Doença intersticial pulmonar fibrosante leve (conclusão)"
+    replace: "Achados sugestivos de doença intersticial pulmonar com padrão fibrosante."
+    word: true
+
   - trigger: "fibrotorax"
     label: "Sequela fibrótica apical direita"
     replace: "Opacidades consolidativas com broncogramas aéreos de permeio, associadas a bronquiectasias e atelectasias subsegmentares acometendo a região apical do lobo superior direito, com áreas enfisematosas de permeio, que promovem distorção arquitetural, com consequente redução volumétrica, desvio ipsilateral das estruturas mediastinais e espessamento gorduroso da pleura adjacente, de provável natureza sequelar relacionada a processo inflamatório/infeccioso. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "fibrotoraxc"
+    label: "Sequela fibrótica apical direita (conclusão)"
+    replace: "Alterações fibrocicatriciais no ápice do lobo superior direito com redução volumétrica, de provável natureza sequelar inflamatória/infecciosa."
     word: true
 
   - trigger: "fibrotorax1"
@@ -6642,9 +6752,19 @@ matches:
       Associam-se à lesão acima descrita distorções arquiteturais do parênquima pulmonar adjacente representadas por estrias de aspecto retrátil convergentes, bronquiectasias de tração e espessamento pleural focal, com redução volumétrica do lobo inferior esquerdo.
     word: true
 
+  - trigger: "fibrotorax1c"
+    label: "Nódulo pulmonar com fibrose adjacente (conclusão)"
+    replace: "Opacidade nodular inespecífica no lobo inferior esquerdo, com distorção arquitetural e redução volumétrica do lobo."
+    word: true
+
   - trigger: "fibrotorax2"
     label: "Fibrotórax esquerdo"
     replace: "Redução volumétrica do pulmão esquerdo, notadamente à custa do lobo superior, caracterizada por opacidades intersticioalveolares, espessamentos septais, bronquiectasias de aspecto retrátil e espessamento pleural, por vezes apresentando pequenas calcificações. Associa-se importante desvio ipsilateral das estruturas mediastinais com herniação parcial do lobo inferior direito. Esse conjunto de achados sugere natureza sequelar relacionada a processo inflamatório/infeccioso (fibrotórax). Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "fibrotorax2c"
+    label: "Fibrotórax esquerdo (conclusão)"
+    replace: "Redução volumétrica do pulmão esquerdo com alterações fibrocicatriciais e desvio mediastinal ipsilateral, sugerindo sequela de processo inflamatório/infeccioso (fibrotórax)."
     word: true
 
   - trigger: "fracost"
@@ -6662,9 +6782,19 @@ matches:
     replace: "Volumosa hérnia hiatal/diafragmática posterior esquerda, contendo gordura omental, o estômago e parte do cólon, determinando atelectasia do parênquima pulmonar adjacente e desvio anterior das estruturas mediastinais."
     word: true
 
+  - trigger: "herniahiatalc"
+    label: "Hérnia hiatal/diafragmática volumosa (conclusão)"
+    replace: "Volumosa hérnia hiatal/diafragmática posterior esquerda com conteúdo gástrico, colônico e omental."
+    word: true
+
   - trigger: "janta1"
     label: "Broncopneumonia aspirativa (peri-hilar)"
     replace: "Tênues opacidades consolidativas e com atenuação em vidro fosco predominando em regiões peri-hilares e nos campos pulmonares posteriores. Associam-se bronquiectasias, por vezes com conteúdo brônquico. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "janta1c"
+    label: "Broncopneumonia aspirativa (peri-hilar) (conclusão)"
+    replace: "Opacidades peri-hilares e posteriores com bronquiectasias, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo."
     word: true
 
   - trigger: "janta2"
@@ -6672,9 +6802,19 @@ matches:
     replace: "Material com atenuação de partes moles em brônquios segmentares e subsegmentares para o lobo inferior direito, acompanhado de atelectasia subtotal/extensa consolidação parenquimatosa desse lobo. A possibilidade de broncopneumonia aspirativa pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "janta2c"
+    label: "Broncopneumonia aspirativa com atelectasia (conclusão)"
+    replace: "Material endobrônquico no lobo inferior direito com atelectasia/consolidação do lobo, podendo corresponder a broncopneumonia aspirativa."
+    word: true
+
   - trigger: "janta3"
     label: "Broncopneumonia aspirativa com derrame pleural"
     replace: 'Espessamento difuso de paredes brônquicas e bronquiectasias, por vezes com conteúdo brônquico. Associam-se opacidades com atenuação em "vidro fosco" e consolidativas, bem como pequeno derrame/espessamento pleural bilateral com atelectasia/consolidação do parênquima pulmonar adjacente. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica/broncopatia e possível componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
+    word: true
+
+  - trigger: "janta3c"
+    label: "Broncopneumonia aspirativa com derrame pleural (conclusão)"
+    replace: "Broncopatia difusa com opacidades consolidativas e em vidro fosco e pequeno derrame pleural bilateral, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo."
     word: true
 
   - trigger: "janta4"
@@ -6682,14 +6822,29 @@ matches:
     replace: 'Tênues opacidades consolidativas e com atenuação em vidro fosco, bem como nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", predominando em regiões peri-hilares e nos campos pulmonares posteriores. Associam-se bronquiectasias com espessamento das paredes brônquicas. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "janta4c"
+    label: "Broncopneumonia aspirativa (árvore em brotamento) (conclusão)"
+    replace: "Opacidades e nódulos centrolobulares peri-hilares e posteriores com broncopatia, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo."
+    word: true
+
   - trigger: "janta5"
     label: "Processo aspirativo com árvore em brotamento"
     replace: 'Nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", associados a opacidades consolidativas, predominando em regiões peri-hilares e nos campos pulmonares posteriores. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "janta5c"
+    label: "Processo aspirativo com árvore em brotamento (conclusão)"
+    replace: "Nódulos centrolobulares e opacidades consolidativas peri-hilares e posteriores, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo."
+    word: true
+
   - trigger: "janta6"
     label: "Processo aspirativo com derrame pleural bilateral"
     replace: 'Nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento", associados a opacidades consolidativas, predominando em regiões peri-hilares e nos campos pulmonares posteriores, bem como pequeno derrame pleural bilateral. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
+    word: true
+
+  - trigger: "janta6c"
+    label: "Processo aspirativo com derrame pleural bilateral (conclusão)"
+    replace: "Nódulos centrolobulares e opacidades consolidativas peri-hilares e posteriores, com pequeno derrame pleural bilateral, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e possível componente aspirativo."
     word: true
 
   - trigger: "janta7"
@@ -6700,6 +6855,11 @@ matches:
   - trigger: "janta8"
     label: "Broncopneumonia aspirativa no lobo inferior direito"
     replace: 'Material com atenuação de partes moles em brônquios segmentares e subsegmentares para o lobo inferior direito, onde se observam opacidades consolidativas e com atenuação em "vidro fosco", bem como nódulos centrolobulares. A possibilidade de broncopneumonia aspirativa pode ser considerada dentre os diagnósticos diferenciais.'
+    word: true
+
+  - trigger: "janta8c"
+    label: "Broncopneumonia aspirativa no lobo inferior direito (conclusão)"
+    replace: "Material endobrônquico e opacidades no lobo inferior direito, podendo corresponder a broncopneumonia aspirativa."
     word: true
 
   - trigger: "limeca"
@@ -6715,6 +6875,11 @@ matches:
   - trigger: "limesca"
     label: "Linfonodomegalia pré-carinal"
     replace: "Aumento do número de linfonodos mediastinais, com linfonodomegalia pré-carinal medindo _ cm no menor eixo."
+    word: true
+
+  - trigger: "limescac"
+    label: "Linfonodomegalia pré-carinal (conclusão)"
+    replace: "Linfonodomegalia mediastinal pré-carinal."
     word: true
 
   - trigger: "lincarina"
@@ -6752,6 +6917,11 @@ matches:
     replace: "Moderado derrame pleural à direita, hidroaéreo, por vezes de aspecto loculado, associado a atelectasia/consolidação do parênquima pulmonar adjacente. Há espessamento dos respectivos folhetos pleurais. A possibilidade de empiema pode ser considerada, não sendo possível descartar de forma inequívoca a hipótese de necrose no parênquima pulmonar adjacente, diante do protocolo empregado. Outros diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "necroempiemac"
+    label: "Empiema pleural à direita (x necrose pulmonar) (conclusão)"
+    replace: "Derrame pleural hidroaéreo loculado à direita com espessamento pleural, podendo corresponder a empiema, não se podendo descartar necrose do parênquima adjacente."
+    word: true
+
   - trigger: "neopulmaoescondida"
     label: "Neoplasia pulmonar/pleural oculta por atelectasia"
     replace: |
@@ -6764,6 +6934,11 @@ matches:
   - trigger: "opa"
     label: "Pneumonia viral (padrão sugestivo de COVID-19)"
     replace: 'Opacidades com atenuação em "vidro fosco" associadas a espessamento septal, esparsas pelos campos pulmonares. Esse conjunto de achados, diante do contexto de pandemia, sugere a possibilidade de pneumonia viral (COVID-19). Correlacionar com dados clínicos e laboratoriais.'
+    word: true
+
+  - trigger: "opac"
+    label: "Pneumonia viral (padrão sugestivo de COVID-19) (conclusão)"
+    replace: "Opacidades em vidro fosco com espessamento septal, que sugerem a possibilidade de pneumonia viral (COVID-19)."
     word: true
 
   - trigger: "opa1"
@@ -6836,14 +7011,29 @@ matches:
     replace: "Nódulos centrolobulares, por vezes assumindo aspecto de árvore em brotamento, acompanhados de opacidades consolidativas, distribuídos predominantemente nos campos pulmonares posteriores, notadamente no lobo inferior esquerdo. Associa-se conteúdo em brônquio principal direito, segmentares e subsegmentares. A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e componente aspirativo pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "pneumoaspc"
+    label: "Pneumonia aspirativa com disseminação endobrônquica (conclusão)"
+    replace: "Nódulos centrolobulares e opacidades consolidativas posteriores com conteúdo brônquico, podendo corresponder a processo inflamatório/infeccioso com disseminação endobrônquica e componente aspirativo."
+    word: true
+
   - trigger: "pneumonialobar"
     label: "Pneumonia lobar (lobo superior direito)"
     replace: 'Opacidades consolidativas com broncogramas aéreos de permeio comprometendo quase a totalidade do lobo superior direito. Associam-se nódulos centrolobulares, por vezes assumindo aspecto em "árvore em brotamento". A possibilidade de processo inflamatório/infeccioso com disseminação endobrônquica e provável etiologia bacteriana pode ser considerada (pneumonia lobar). Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "pneumonialobarc"
+    label: "Pneumonia lobar (lobo superior direito) (conclusão)"
+    replace: "Consolidação do lobo superior direito com broncogramas, podendo corresponder a pneumonia lobar, de provável etiologia bacteriana."
+    word: true
+
   - trigger: "pneumonialobomedio"
     label: "Pneumonia no lobo médio"
     replace: "Opacidades consolidativas e espessamento focal de paredes brônquicas no segmento medial do lobo médio. A possibilidade de processo inflamatório/infeccioso (pneumonia lobar) pode ser inicialmente considerada. Entretanto, os diagnósticos diferenciais devem ser aplicados. Recomenda-se controle do estudo após a terapêutica estabelecida."
+    word: true
+
+  - trigger: "pneumonialobomedioc"
+    label: "Pneumonia no lobo médio (conclusão)"
+    replace: "Opacidades consolidativas no segmento medial do lobo médio, podendo corresponder a processo inflamatório/infeccioso (pneumonia lobar)."
     word: true
 
   - trigger: "pnl"
@@ -6854,6 +7044,11 @@ matches:
   - trigger: "pnmbac"
     label: "Pneumonia bacteriana com disseminação endobrônquica"
     replace: "Opacidades consolidativas e nódulos centrolobulares, por vezes assumindo aspecto de árvore em brotamento, localizados nos campos pulmonares inferiores e no lobo médio. Associa-se derrame pleural bilateral com atelectasia/consolidação do parênquima pulmonar adjacente. Esse conjunto de achados sugere processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana. Correlacionar com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "pnmbacc"
+    label: "Pneumonia bacteriana com disseminação endobrônquica (conclusão)"
+    replace: "Opacidades consolidativas e nódulos centrolobulares nos campos inferiores e no lobo médio, com derrame pleural bilateral, sugerindo processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana."
     word: true
 
   - trigger: "portocat"
@@ -6869,6 +7064,11 @@ matches:
   - trigger: "pulmaofechado"
     label: "Obstrução endobrônquica com atelectasia"
     replace: "Material com densidade de partes moles na traqueia, do brônquio principal direito e seus ramos segmentares e subsegmentares. Associa-se atelectasia do pulmão direito com desvio ipsilateral das estruturas mediastinais. Logo, a pesquisa de lesões pulmonares (inclusive neoplásicas) fica prejudicada, especialmente no protocolo empregado."
+    word: true
+
+  - trigger: "pulmaofechadoc"
+    label: "Obstrução endobrônquica com atelectasia (conclusão)"
+    replace: "Material endobrônquico na traqueia e na árvore brônquica direita com atelectasia do pulmão direito, prejudicando a pesquisa de lesões subjacentes."
     word: true
 
   - trigger: "quemerda"
@@ -6901,14 +7101,29 @@ matches:
     replace: "Estrias e bandas parenquimatosas esparsas, de aspecto retrátil, por vezes de configuração nodular, com calcificações grosseiras, presumivelmente representando sequelas de processo inflamatório/infeccioso granulomatoso, predominando nos lobos inferiores e na língula. Associam-se distorção arquitetural do parênquima adjacente, com bronquiectasias, bem como linfonodos hilares calcificados."
     word: true
 
+  - trigger: "sequelapulmoc"
+    label: "Sequela de processo inflamatório granulomatoso pulmonar (conclusão)"
+    replace: "Alterações fibrocicatriciais esparsas, com calcificações e linfonodos hilares calcificados, presumivelmente sequelares de processo inflamatório/infeccioso granulomatoso."
+    word: true
+
   - trigger: "sequelatb"
     label: "Sequela de tuberculose pulmonar (cavidades apicais)"
     replace: "Cavidades de paredes finas, com comunicação brônquica, nos segmentos posteriores dos lobos superiores (notadamente à direita), associadas a opacidades lineares de aspecto retrátil e bronquiectasias, que promovem distorção arquitetural. O conjunto de achados pode representar sequela/processo cicatricial de processo inflamatório/infeccioso granulomatoso prévio."
     word: true
 
+  - trigger: "sequelatbc"
+    label: "Sequela de tuberculose pulmonar (cavidades apicais) (conclusão)"
+    replace: "Cavidades e alterações fibrocicatriciais nos lobos superiores, que podem representar sequela de processo inflamatório/infeccioso granulomatoso prévio."
+    word: true
+
   - trigger: "sequelatbapical"
     label: "Sequela fibrocicatricial apical (possível tuberculose)"
     replace: 'Opacidades consolidativas e com atenuação em "vidro fosco" nos segmentos anterior e apicoposterior do lobo superior esquerdo, acompanhadas de redução volumétrica desses segmentos e de bronquiectasias e espessamento pleural regional, com aparente comunicação broncopleural. Associa-se repuxamento apical das estruturas do hilo pulmonar esquerdo, com desvio ipsilateral das estruturas mediastinais. Admite-se inicialmente a possibilidade de lesões de natureza fibrocicatricial/sequelar, presumivelmente relacionadas a processo inflamatório/infeccioso prévio, como tuberculose, não sendo possível descartar de forma inequívoca lesões de outra natureza subjacentes.'
+    word: true
+
+  - trigger: "sequelatbapicalc"
+    label: "Sequela fibrocicatricial apical (possível tuberculose) (conclusão)"
+    replace: "Alterações fibrocicatriciais no lobo superior esquerdo, presumivelmente sequelares de processo inflamatório/infeccioso prévio, como tuberculose, não se podendo descartar lesão de outra natureza subjacente."
     word: true
 
   - trigger: "sica"
@@ -6945,11 +7160,21 @@ matches:
       O conjunto de achados acima descritos pode estar relacionado a congestão pulmonar.
     word: true
 
+  - trigger: "tccongec"
+    label: "Congestão pulmonar (cardiomegalia e derrame) (conclusão)"
+    replace: "Cardiomegalia com pequeno derrame pericárdico, opacidades com espessamento septal e pequeno derrame pleural bilateral, que podem estar relacionados a congestão pulmonar."
+    word: true
+
   - trigger: "tcempiema"
     label: "Pneumonia complicada com empiema/fístula broncopleural"
     replace: |
       Consolidação/atelectasia com broncogramas aéreos de permeio no segmento superior do lobo inferior esquerdo, de provável natureza inflamatório-infecciosa. Associa-se moderado derrame pleural à esquerda de aspecto loculado, com componente fissural e nível hidroaéreo, achados que sugerem complicações parapneumônicas como empiema pleural e/ou fístula broncopleural como considerações diagnósticas, melhor avaliados com uso de meio de contraste intravenoso.
       Mínimo derrame pleural à direita.
+    word: true
+
+  - trigger: "tcempiemac"
+    label: "Pneumonia complicada com empiema/fístula broncopleural (conclusão)"
+    replace: "Consolidação/atelectasia no lobo inferior esquerdo, de provável natureza inflamatória/infecciosa, com derrame pleural loculado e nível hidroaéreo à esquerda, sugerindo complicações parapneumônicas como empiema e/ou fístula broncopleural."
     word: true
 
   - trigger: "tcempiema1"
@@ -6960,9 +7185,19 @@ matches:
       O conjunto de achados acima descritos sugere processo inflamatório/infeccioso com disseminação endobrônquica, provável etiologia bacteriana, complicado com empiema e/ou fístula broncopleural. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "tcempiema1c"
+    label: "Pneumonia bacteriana complicada com empiema pleural (conclusão)"
+    replace: "Processo inflamatório/infeccioso com disseminação endobrônquica no pulmão direito, de provável etiologia bacteriana, sugerindo complicação com empiema e/ou fístula broncopleural."
+    word: true
+
   - trigger: "tcfacada2"
     label: "Ferimento perfurocortante na parede torácica lateral"
     replace: "Solução de continuidade de pele e do tecido subcutâneo na parede lateral direita do tórax, compatível com ferimento perfurocortante, acompanhada de pequeno hematoma e enfisema junto à fáscia do músculo serrátil anterior."
+    word: true
+
+  - trigger: "tcfacada2c"
+    label: "Ferimento perfurocortante na parede torácica lateral (conclusão)"
+    replace: "Ferimento perfurocortante na parede lateral direita do tórax, com pequeno hematoma e enfisema."
     word: true
 
   - trigger: "tcpneumocistose1"
@@ -6970,9 +7205,19 @@ matches:
     replace: 'Opacidades com atenuação em "vidro fosco" esparsas pelos campos pulmonares, por vezes acompanhadas de espessamento dos septos interlobulares ("pavimentação em mosaico"). Admite-se inicialmente a possibilidade de processo infeccioso oportunista, destacando-se as hipóteses de pneumonia por Pneumocystis jirovecii ou citomegalovírus. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "tcpneumocistose1c"
+    label: "Pneumonia por Pneumocystis/citomegalovírus (mosaico) (conclusão)"
+    replace: "Opacidades em vidro fosco com pavimentação em mosaico, podendo corresponder a processo infeccioso oportunista, destacando-se pneumonia por Pneumocystis jirovecii ou citomegalovírus."
+    word: true
+
   - trigger: "tcposte"
     label: "Pneumonia bacteriana vs neoplasia concomitante (oncológico)"
     replace: "Opacidades consolidativas e nódulos centrolobulares, por vezes assumindo aspecto de árvore em brotamento, localizados nos campos pulmonares inferiores e no lobo médio. Associa-se derrame pleural bilateral de pequeno volume, mais evidente à direita, com atelectasia/consolidação do parênquima pulmonar adjacente. Parte das opacidades consolidativas exibe aspecto nodular. Esse conjunto de achados sugere inicialmente processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana, todavia, não podendo ser afastada de forma inequívoca a hipótese de neoplasia concomitante, diante do contexto oncológico. Convém controle do estudo, após a terapêutica estabelecida."
+    word: true
+
+  - trigger: "tcpostec"
+    label: "Pneumonia bacteriana vs neoplasia concomitante (oncológico) (conclusão)"
+    replace: "Opacidades consolidativas e nódulos centrolobulares com pequeno derrame pleural bilateral, sugerindo processo inflamatório/infeccioso com disseminação endobrônquica, de provável etiologia bacteriana, não se podendo afastar neoplasia concomitante."
     word: true
 
   - trigger: "tcsilicose"
@@ -6980,9 +7225,19 @@ matches:
     replace: "Múltiplos nódulos de tamanhos variados e massas parenquimatosas/consolidativas difusas pelos campos pulmonares, com calcificações grosseiras de permeio e espessamento septal, bem como distorção arquitetural, bronquiectasias e espessamento pleural calcificado, em conjunto reduzindo globalmente o volume pulmonar. Associam-se linfonodomegalias hilares e mediastinais, algumas calcificadas. O conjunto de achados sugere fibrose maciça progressiva relacionada a silicose, caso exista correlação clínica/ocupacional. Não se pode excluir outro processo sobreposto."
     word: true
 
+  - trigger: "tcsilicosec"
+    label: "Silicose com fibrose maciça progressiva (conclusão)"
+    replace: "Nódulos, massas conglomeradas calcificadas e linfonodomegalias calcificadas, sugerindo fibrose maciça progressiva relacionada a silicose, não se podendo excluir outro processo sobreposto."
+    word: true
+
   - trigger: "tctb"
     label: "Tuberculose pulmonar (lesão escavada) vs neoplasia"
     replace: 'Lesão escavada, de paredes espessas e irregulares, multiloculada, centrada no segmento posterior do lobo superior direito. Associam-se opacidades consolidativas e com atenuação em "vidro fosco", com espessamento liso dos septos interlobulares. Admite-se como principal hipótese diagnóstica tuberculose pulmonar, conforme a suspeita clínica, não sendo possível afastar de forma inequívoca a possibilidade de neoplasia.'
+    word: true
+
+  - trigger: "tctbc"
+    label: "Tuberculose pulmonar (lesão escavada) vs neoplasia (conclusão)"
+    replace: "Lesão escavada no lobo superior direito, tendo como principal hipótese tuberculose pulmonar, não se podendo afastar neoplasia."
     word: true
 
   - trigger: "tctub"
@@ -7045,6 +7300,11 @@ matches:
     replace: "Múltiplos nódulos centrolobulares difusos pelo parênquima pulmonar, notadamente em campos pulmonares superiores, por vezes assumindo aspecto de árvore em brotamento, associados a opacidades com atenuação em vidro fosco, espessamento de paredes brônquicas e bronquiectasias. Destacam-se cavitações pulmonares bilaterais, mais expressivas nos segmentos apicais, que apresentam comunicação com a árvore brônquica, associadas a distorção arquitetural, faixas de aspecto atelectásico e redução volumétrica nesses segmentos. O conjunto de achados sugere processo inflamatório/infeccioso agudo com sinais de disseminação endobrônquica, devendo-se considerar infecção de natureza granulomatosa (tuberculose pós-primária) como principal possibilidade dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "tuberculoseativac"
+    label: "Tuberculose pulmonar pós-primária ativa (conclusão)"
+    replace: "Nódulos centrolobulares em árvore em brotamento e cavitações apicais bilaterais, sugerindo processo inflamatório/infeccioso com disseminação endobrônquica, tendo como principal possibilidade tuberculose pós-primária."
+    word: true
+
   - trigger: "vf2"
     label: "Opacidades e nódulos em árvore em brotamento (padrão infeccioso)"
     replace: 'Opacidades consolidativas e com atenuação em "vidro fosco" associadas a nódulos centrolobulares, por vezes com aspecto de "árvore em brotamento", esparsas pelos campos pulmonares, notadamente no lobo inferior direito.'
@@ -7053,6 +7313,11 @@ matches:
   - trigger: "au"
     label: "Hipertensão pulmonar (aumento do tronco e ramos)"
     replace: "Aumento do calibre do tronco pulmonar (calibre de _ cm), da artéria pulmonar direita (calibre de _ cm) e da artéria pulmonar esquerda (calibre de _ cm), inferindo certo grau de hipertensão pulmonar, na dependência de correlação com outros métodos."
+    word: true
+
+  - trigger: "auc"
+    label: "Hipertensão pulmonar (aumento do tronco e ramos) (conclusão)"
+    replace: "Aumento do calibre do tronco e das artérias pulmonares, inferindo certo grau de hipertensão pulmonar."
     word: true
 
   - trigger: "cend"
@@ -7083,6 +7348,11 @@ matches:
   - trigger: "hipertudo"
     label: "Hipertensão pulmonar (artéria pulmonar e ramos)"
     replace: "Aumento do calibre da artéria pulmonar (_ cm) e de seus ramos direito (_ cm) e esquerdo (_ cm), inferindo certo grau de hipertensão pulmonar."
+    word: true
+
+  - trigger: "hipertudoc"
+    label: "Hipertensão pulmonar (artéria pulmonar e ramos) (conclusão)"
+    replace: "Aumento do calibre da artéria pulmonar e de seus ramos, inferindo certo grau de hipertensão pulmonar."
     word: true
 
   - trigger: "tot"
@@ -7177,6 +7447,11 @@ matches:
     replace: "Aumento do calibre do tronco da artéria pulmonar e de seus ramos principais, medindo à direita _ cm e à esquerda _ cm."
     word: true
 
+  - trigger: "hiperpulc"
+    label: "Aumento do calibre da artéria pulmonar (conclusão)"
+    replace: "Aumento do calibre do tronco da artéria pulmonar e de seus ramos principais."
+    word: true
+
   - trigger: "linfomed"
     label: "Linfonodos mediastinais aumentados em número"
     replace: Aumento do número de linfonodos mediastinais sem caracterizar linfonodomegalias.
@@ -7197,6 +7472,11 @@ matches:
     replace: Imagem cística mediastinal medindo _ cm.
     word: true
 
+  - trigger: "tt112c"
+    label: "Cisto mediastinal (conclusão)"
+    replace: "Imagem cística mediastinal."
+    word: true
+
   - trigger: "tt2"
     label: "Estruturas vasculares mediastinais preservadas"
     replace: Estruturas vasculares mediastinais tópicas e de calibre preservado.
@@ -7215,6 +7495,11 @@ matches:
   - trigger: "tt28"
     label: "Aumento do calibre das artérias pulmonares"
     replace: "Artérias pulmonares de calibre aumentado medindo _ (normal de até 3,0 cm para o tronco e 2,8 cm para a pulmonar direita)."
+    word: true
+
+  - trigger: "tt28c"
+    label: "Aumento do calibre das artérias pulmonares (conclusão)"
+    replace: "Artérias pulmonares de calibre aumentado."
     word: true
 
   - trigger: "tt35"
@@ -7407,9 +7692,19 @@ matches:
     replace: 'Opacidades com atenuação em "vidro fosco" associadas a finas opacidades reticulares, com distribuição simétrica, predomínio periférico nos lobos inferiores e relativa preservação do espaço subpleural imediato, associadas a bronquiectasias de tração e redução volumétrica dos lobos inferiores, sem faveolamento significativo. Achados compatíveis com padrão tomográfico de pneumonia intersticial não específica. Os diagnósticos diferenciais incluem doença do tecido conjuntivo, pneumonite de hipersensibilidade fibrótica e toxicidade medicamentosa, entre outros.'
     word: true
 
+  - trigger: "ttpinec"
+    label: "Padrão de pneumonia intersticial não específica (PINE) (conclusão)"
+    replace: "Padrão tomográfico de pneumonia intersticial não específica, tendo como diferenciais doença do tecido conjuntivo, pneumonite de hipersensibilidade fibrótica e toxicidade medicamentosa."
+    word: true
+
   - trigger: "ttpiu"
     label: "Padrão de pneumonia intersticial usual (PIU)"
     replace: "Opacidades reticulares subpleurais com predomínio basal e distribuição heterogênea, associadas a faveolamento e a bronquiectasias e bronquiolectasias de tração periféricas. Achados compatíveis com padrão tomográfico de pneumonia intersticial usual."
+    word: true
+
+  - trigger: "ttpiuc"
+    label: "Padrão de pneumonia intersticial usual (PIU) (conclusão)"
+    replace: "Padrão tomográfico de pneumonia intersticial usual."
     word: true
 
   - trigger: "ttpiuprov"
@@ -7422,9 +7717,19 @@ matches:
     replace: 'Discretas opacidades reticulares subpleurais com predomínio basal, por vezes associadas a tênues opacidades com atenuação em "vidro fosco", sem bronquiectasias de tração ou faveolamento. Achados compatíveis com padrão tomográfico indeterminado para pneumonia intersticial usual.'
     word: true
 
+  - trigger: "ttpiuindc"
+    label: "Padrão indeterminado para PIU (conclusão)"
+    replace: "Padrão tomográfico indeterminado para pneumonia intersticial usual."
+    word: true
+
   - trigger: "ttfce"
     label: "Fibrose pulmonar combinada com enfisema"
     replace: "Enfisema centrolobular e parasseptal nos lobos superiores. Associam-se opacidades reticulares subpleurais com faveolamento e bronquiectasias de tração nos lobos inferiores. Achados compatíveis com combinação de fibrose pulmonar e enfisema."
+    word: true
+
+  - trigger: "ttfcec"
+    label: "Fibrose pulmonar combinada com enfisema (conclusão)"
+    replace: "Combinação de fibrose pulmonar e enfisema."
     word: true
 
   - trigger: "ttfepp"
@@ -7432,14 +7737,29 @@ matches:
     replace: "Espessamento pleural apical bilateral associado a fibrose subpleural com opacidades reticulares, distorção arquitetural e bronquiectasias de tração, predominando nos lobos superiores, com mínimo ou nenhum acometimento dos lobos inferiores. Achados sugerindo fibroelastose pleuroparenquimatosa."
     word: true
 
+  - trigger: "ttfeppc"
+    label: "Fibroelastose pleuroparenquimatosa (conclusão)"
+    replace: "Achados sugerindo fibroelastose pleuroparenquimatosa."
+    word: true
+
   - trigger: "ttila"
     label: "Anormalidades intersticiais pulmonares não fibróticas (ILA)"
     replace: 'Discretas opacidades reticulares e com atenuação em "vidro fosco" subpleurais, bilaterais, em regiões não pendentes, sem distorção arquitetural, bronquiectasias de tração ou faveolamento, acometendo ao menos 5% de uma zona pulmonar. Achados compatíveis com anormalidades intersticiais pulmonares subpleurais não fibróticas, segundo a Fleischner Society.'
     word: true
 
+  - trigger: "ttilac"
+    label: "Anormalidades intersticiais pulmonares não fibróticas (ILA) (conclusão)"
+    replace: "Anormalidades intersticiais pulmonares subpleurais não fibróticas, segundo a Fleischner Society."
+    word: true
+
   - trigger: "ttilaf"
     label: "Anormalidades intersticiais pulmonares fibróticas (ILA)"
     replace: "Discretas opacidades reticulares subpleurais, bilaterais, em regiões não pendentes, associadas a bronquiolectasias de tração, acometendo ao menos 5% de uma zona pulmonar. Achados compatíveis com anormalidades intersticiais pulmonares subpleurais fibróticas, segundo a Fleischner Society."
+    word: true
+
+  - trigger: "ttilafc"
+    label: "Anormalidades intersticiais pulmonares fibróticas (ILA) (conclusão)"
+    replace: "Anormalidades intersticiais pulmonares subpleurais fibróticas, segundo a Fleischner Society."
     word: true
 
   - trigger: "lungrads0"
@@ -7547,6 +7867,11 @@ matches:
     replace: "Cisto pulmonar _ (de paredes espessas, com aumento do componente cístico; multiloculado, sem componente sólido; ou que se tornou multiloculado) localizado em _, medindo _ mm de diâmetro médio, categoria Lung-RADS 3 (ACR, v2026)."
     word: true
 
+  - trigger: "lungradscisto3c"
+    label: "Lung-RADS 3 — cisto pulmonar atípico de baixa suspeição (conclusão)"
+    replace: "Cisto pulmonar, categoria Lung-RADS 3 (ACR, v2026)."
+    word: true
+
   - trigger: "lungradsestavel3"
     label: "Lung-RADS 3 — nódulo categoria 4A estável no controle de 3 meses"
     replace: "Nódulo pulmonar _ (sólido; ou parcialmente sólido) localizado em _, medindo _ mm de diâmetro médio, _ (estável; ou reduzido) no controle de 3 meses, categoria Lung-RADS 3 (ACR, v2026)."
@@ -7570,6 +7895,11 @@ matches:
   - trigger: "lungradscisto4a"
     label: "Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição"
     replace: 'Cisto pulmonar _ (de paredes espessas; multiloculado, com componente em "vidro fosco" novo ou em crescimento; ou multiloculado, em crescimento) localizado em _, medindo _ mm de diâmetro médio, categoria Lung-RADS 4A (ACR, v2026).'
+    word: true
+
+  - trigger: "lungradscisto4ac"
+    label: "Lung-RADS 4A — cisto pulmonar atípico de moderada suspeição (conclusão)"
+    replace: "Cisto pulmonar, categoria Lung-RADS 4A (ACR, v2026)."
     word: true
 
   - trigger: "lungrads4b"
@@ -7602,6 +7932,11 @@ matches:
     replace: "Cisto pulmonar _ (de paredes espessas, com aumento da espessura ou da nodularidade parietal; ou multiloculado, com componente sólido) localizado em _, medindo _ mm de diâmetro médio, categoria Lung-RADS 4B (ACR, v2026)."
     word: true
 
+  - trigger: "lungradscisto4bc"
+    label: "Lung-RADS 4B — cisto pulmonar atípico de alta suspeição (conclusão)"
+    replace: "Cisto pulmonar, categoria Lung-RADS 4B (ACR, v2026)."
+    word: true
+
   - trigger: "lungrads4x"
     label: "Lung-RADS 4X — nódulo sólido com achado adicional suspeito"
     replace: "Nódulo pulmonar sólido localizado em _, medindo _ mm de diâmetro médio, com _ (contornos espiculados; linfonodomegalia associada; ou sinais de doença metastática), categoria Lung-RADS 4X (ACR, v2026)."
@@ -7618,7 +7953,7 @@ matches:
     word: true
 
   - trigger: "lungrads0c"
-    label: "Lung-RADS 0 — inconclusivo, nódulo único (conclusão)"
+    label: "Lung-RADS 0 — inconclusivo, nódulo único (conclusão; também de lungrads0nodulo)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 0 (ACR, v2026)."
     word: true
 
@@ -7643,7 +7978,7 @@ matches:
     word: true
 
   - trigger: "lungrads1c"
-    label: "Lung-RADS 1 — negativo, nódulo único (conclusão)"
+    label: "Lung-RADS 1 — negativo, nódulo único (conclusão; também de lungradscalcificado, lungradsgordura, lungradspleural, lungradsvidro1)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 1 (ACR, v2026)."
     word: true
 
@@ -7653,7 +7988,7 @@ matches:
     word: true
 
   - trigger: "lungrads2c"
-    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão)"
+    label: "Lung-RADS 2 — provavelmente benigno ou indolente, nódulo único (conclusão; também de lungradslento, lungradsmisto2, lungradsvidro2, lungradsvia2, lungradsestavel)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 2 (ACR, v2026)."
     word: true
 
@@ -7663,7 +7998,7 @@ matches:
     word: true
 
   - trigger: "lungrads3c"
-    label: "Lung-RADS 3 — baixa suspeição, nódulo único (conclusão)"
+    label: "Lung-RADS 3 — baixa suspeição, nódulo único (conclusão; também de lungradsmisto3, lungradsmisto3novo, lungradsvidro3, lungradsestavel3)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 3 (ACR, v2026)."
     word: true
 
@@ -7673,7 +8008,7 @@ matches:
     word: true
 
   - trigger: "lungrads4ac"
-    label: "Lung-RADS 4A — moderada suspeição, nódulo único (conclusão)"
+    label: "Lung-RADS 4A — moderada suspeição, nódulo único (conclusão; também de lungradsmisto4a, lungradsvia4a)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 4A (ACR, v2026)."
     word: true
 
@@ -7683,7 +8018,7 @@ matches:
     word: true
 
   - trigger: "lungrads4bc"
-    label: "Lung-RADS 4B — alta suspeição, nódulo único (conclusão)"
+    label: "Lung-RADS 4B — alta suspeição, nódulo único (conclusão; também de lungradsmisto4b, lungradsvia4b, lungradsvia4bsub, lungradsvidro4b)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 4B (ACR, v2026)."
     word: true
 
@@ -7693,7 +8028,7 @@ matches:
     word: true
 
   - trigger: "lungrads4xc"
-    label: "Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão)"
+    label: "Lung-RADS 4X — muito alta suspeição, nódulo único (conclusão; também de lungradsvidro4x)"
     replace: "Nódulo pulmonar, categoria Lung-RADS 4X (ACR, v2026)."
     word: true
 
@@ -7727,9 +8062,19 @@ matches:
     replace: 'Opacidades com atenuação em "vidro fosco" e áreas de atenuação em mosaico difusas, associadas a nódulos centrolobulares mal definidos menores que 0,5 cm e a aprisionamento aéreo na fase expiratória, com distribuição difusa nos eixos craniocaudal e axial. Achados compatíveis com padrão típico de pneumonite de hipersensibilidade não fibrótica.'
     word: true
 
+  - trigger: "ttphc"
+    label: "Pneumonite de hipersensibilidade não fibrótica (conclusão)"
+    replace: "Padrão típico de pneumonite de hipersensibilidade não fibrótica."
+    word: true
+
   - trigger: "ttphf"
     label: "Pneumonite de hipersensibilidade fibrótica"
     replace: 'Opacidades reticulares grosseiras com distorção arquitetural e bronquiectasias de tração, com predomínio nos campos médios e relativa preservação das bases, associadas a nódulos centrolobulares mal definidos e a padrão de três densidades (lóbulos de atenuação normal, com atenuação em "vidro fosco" e hipoatenuantes com redução da vascularização). Achados compatíveis com padrão típico de pneumonite de hipersensibilidade fibrótica.'
+    word: true
+
+  - trigger: "ttphfc"
+    label: "Pneumonite de hipersensibilidade fibrótica (conclusão)"
+    replace: "Padrão típico de pneumonite de hipersensibilidade fibrótica."
     word: true
 
   - trigger: "ttpo"
@@ -7737,9 +8082,19 @@ matches:
     replace: 'Consolidações e opacidades com atenuação em "vidro fosco" multifocais e bilaterais, de distribuição periférica e peribroncovascular, associadas a padrão perilobular. Achados compatíveis com padrão de pneumonia em organização.'
     word: true
 
+  - trigger: "ttpoc"
+    label: "Padrão de pneumonia em organização (conclusão)"
+    replace: "Padrão de pneumonia em organização."
+    word: true
+
   - trigger: "ttpil"
     label: "Pneumonia intersticial linfocítica (PIL)"
     replace: 'Opacidades com atenuação em "vidro fosco" associadas a cistos de paredes finas perivasculares esparsos, com predomínio nos lobos inferiores. Achados sugerindo pneumonia intersticial linfocítica (PIL).'
+    word: true
+
+  - trigger: "ttpilc"
+    label: "Pneumonia intersticial linfocítica (PIL) (conclusão)"
+    replace: "Achados sugerindo pneumonia intersticial linfocítica (PIL)."
     word: true
 
   - trigger: "ttpid"
@@ -7747,9 +8102,19 @@ matches:
     replace: 'Opacidades com atenuação em "vidro fosco" bilaterais, com predomínio periférico e basal, associadas a pequenos cistos de permeio. Achados sugerindo pneumonia intersticial descamativa (PID).'
     word: true
 
+  - trigger: "ttpidc"
+    label: "Pneumonia intersticial descamativa (PID) (conclusão)"
+    replace: "Achados sugerindo pneumonia intersticial descamativa (PID)."
+    word: true
+
   - trigger: "tthalo"
     label: "Nódulo com sinal do halo"
     replace: 'Nódulo no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), medindo _ cm, circundado por halo de atenuação em "vidro fosco". Admite-se inicialmente a hipótese de infecção fúngica angioinvasiva, destacando-se a aspergilose. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de neoplasia ou foco hemorrágico de outra natureza.'
+    word: true
+
+  - trigger: "tthaloc"
+    label: "Nódulo com sinal do halo (conclusão)"
+    replace: "Nódulo com halo em vidro fosco no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), podendo corresponder a infecção fúngica angioinvasiva, destacando-se aspergilose, não se podendo afastar neoplasia ou foco hemorrágico de outra natureza."
     word: true
 
   - trigger: "tthaloinv"
@@ -7757,9 +8122,19 @@ matches:
     replace: 'Área focal arredondada de atenuação em "vidro fosco" circundada por anel completo ou quase completo de consolidação no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo). Os diagnósticos diferenciais incluem pneumonia em organização, infecção fúngica invasiva (mucormicose) e paracoccidioidomicose, entre outros.'
     word: true
 
+  - trigger: "tthaloinvc"
+    label: "Sinal do halo invertido (conclusão)"
+    replace: "Sinal do halo invertido no lobo _ (superior; médio; ou inferior) _ (direito; ou esquerdo), tendo como diferenciais pneumonia em organização, infecção fúngica invasiva (mucormicose) e paracoccidioidomicose."
+    word: true
+
   - trigger: "ttcentro"
     label: "Padrão nodular centrolobular"
     replace: 'Nódulos centrolobulares mal definidos com atenuação em "vidro fosco", difusos, poupando as superfícies pleurais e fissurais, sem aspecto de "árvore em brotamento". Os diagnósticos diferenciais incluem pneumonite de hipersensibilidade, bronquiolite respiratória e bronquiolite infecciosa, entre outros.'
+    word: true
+
+  - trigger: "ttcentroc"
+    label: "Padrão nodular centrolobular (conclusão)"
+    replace: "Nódulos centrolobulares em vidro fosco difusos, tendo como diferenciais pneumonite de hipersensibilidade, bronquiolite respiratória e bronquiolite infecciosa."
     word: true
 
   - trigger: "ttmiliar"
@@ -7767,9 +8142,19 @@ matches:
     replace: "Inúmeros micronódulos com cerca de 0,3 cm, de distribuição aleatória e uniforme pelos campos pulmonares, acometendo inclusive as superfícies pleurais e fissurais. Os diagnósticos diferenciais incluem tuberculose miliar, infecção fúngica disseminada e metástases hematogênicas, entre outros."
     word: true
 
+  - trigger: "ttmiliarc"
+    label: "Padrão micronodular miliar (conclusão)"
+    replace: "Micronódulos de distribuição aleatória (padrão miliar), tendo como diferenciais tuberculose miliar, infecção fúngica disseminada e metástases hematogênicas."
+    word: true
+
   - trigger: "ttsarcoide"
     label: "Sarcoidose pulmonar"
     replace: "Nódulos perilinfáticos peribroncovasculares, subpleurais e perifissurais, com predomínio nos campos superiores e médios. Associam-se linfonodomegalias hilares bilaterais e simétricas, bem como mediastinais. Achados compatíveis com sarcoidose."
+    word: true
+
+  - trigger: "ttsarcoidec"
+    label: "Sarcoidose pulmonar (conclusão)"
+    replace: "Achados compatíveis com sarcoidose."
     word: true
 
   - trigger: "ttlinfangite"
@@ -7777,9 +8162,19 @@ matches:
     replace: "Espessamento liso e nodular dos septos interlobulares e do interstício peribroncovascular, preservando a arquitetura lobular. Admite-se inicialmente a hipótese de linfangite carcinomatosa. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de edema intersticial ou sarcoidose."
     word: true
 
+  - trigger: "ttlinfangitec"
+    label: "Linfangite carcinomatosa (conclusão)"
+    replace: "Espessamento liso e nodular dos septos interlobulares e do interstício peribroncovascular, podendo corresponder a linfangite carcinomatosa, não se podendo afastar edema intersticial ou sarcoidose."
+    word: true
+
   - trigger: "ttlam"
     label: "Linfangioleiomiomatose (LAM)"
     replace: "Múltiplos cistos pulmonares de paredes finas, arredondados e bem definidos, com distribuição difusa e uniforme, sem predomínio zonal, com parênquima interposto preservado. Achados sugerindo linfangioleiomiomatose. Os diagnósticos diferenciais incluem histiocitose pulmonar de células de Langerhans, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica, entre outros."
+    word: true
+
+  - trigger: "ttlamc"
+    label: "Linfangioleiomiomatose (LAM) (conclusão)"
+    replace: "Múltiplos cistos pulmonares de paredes finas, sugerindo linfangioleiomiomatose, tendo como diferenciais histiocitose pulmonar de células de Langerhans, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica."
     word: true
 
   - trigger: "tthcl"
@@ -7787,9 +8182,19 @@ matches:
     replace: "Nódulos centrolobulares, alguns escavados, associados a cistos de paredes finas e espessas com formas irregulares, com predomínio nos campos superiores e médios e relativa preservação das bases pulmonares. Achados sugerindo histiocitose pulmonar de células de Langerhans."
     word: true
 
+  - trigger: "tthclc"
+    label: "Histiocitose pulmonar de células de Langerhans (conclusão)"
+    replace: "Achados sugerindo histiocitose pulmonar de células de Langerhans."
+    word: true
+
   - trigger: "cistosbhd"
     label: "Cistos pulmonares sugerindo síndrome de Birt-Hogg-Dubé"
     replace: "Múltiplos cistos pulmonares bilaterais de paredes finas e tamanhos variados, de formas irregulares e lentiformes, predominando nas regiões inferiores e mediais, em situação subpleural e paramediastinal, junto às porções proximais dos vasos pulmonares inferiores, com parênquima interposto preservado. O conjunto de achados pode sugerir síndrome de Birt-Hogg-Dubé. Os diagnósticos diferenciais incluem linfangioleiomiomatose e pneumonia intersticial linfocítica, entre outros."
+    word: true
+
+  - trigger: "cistosbhdc"
+    label: "Cistos pulmonares sugerindo síndrome de Birt-Hogg-Dubé (conclusão)"
+    replace: "Múltiplos cistos pulmonares de paredes finas, predominando nas regiões inferiores e mediais, que podem sugerir síndrome de Birt-Hogg-Dubé, tendo como diferenciais linfangioleiomiomatose e pneumonia intersticial linfocítica."
     word: true
 
   - trigger: "cistoslam"
@@ -7797,9 +8202,19 @@ matches:
     replace: "Múltiplos cistos pulmonares bilaterais de paredes finas, arredondados e uniformes, de distribuição difusa, inclusive nas bases, com parênquima interposto preservado. O conjunto de achados pode corresponder a linfangioleiomiomatose. Os diagnósticos diferenciais incluem histiocitose pulmonar de células de Langerhans, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica, entre outros."
     word: true
 
+  - trigger: "cistoslamc"
+    label: "Cistos pulmonares difusos podendo corresponder a linfangioleiomiomatose (LAM) (conclusão)"
+    replace: "Múltiplos cistos pulmonares de paredes finas difusos, que podem corresponder a linfangioleiomiomatose, tendo como diferenciais histiocitose pulmonar de células de Langerhans, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica."
+    word: true
+
   - trigger: "cistoshcl"
     label: "Cistos e nódulos pulmonares sugerindo histiocitose de células de Langerhans"
     replace: "Múltiplos cistos pulmonares de formas irregulares e paredes finas e espessas, associados a nódulos centrolobulares, alguns escavados, predominando nos campos superiores e médios, com relativa preservação das bases. O conjunto de achados pode sugerir histiocitose pulmonar de células de Langerhans. Os diagnósticos diferenciais incluem linfangioleiomiomatose, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica, entre outros."
+    word: true
+
+  - trigger: "cistoshclc"
+    label: "Cistos e nódulos pulmonares sugerindo histiocitose de células de Langerhans (conclusão)"
+    replace: "Cistos pulmonares irregulares e nódulos centrolobulares nos campos superiores e médios, que podem sugerir histiocitose pulmonar de células de Langerhans, tendo como diferenciais linfangioleiomiomatose, síndrome de Birt-Hogg-Dubé e pneumonia intersticial linfocítica."
     word: true
 
   - trigger: "cistospil"
@@ -7807,9 +8222,19 @@ matches:
     replace: 'Cistos pulmonares esparsos de paredes finas, perivasculares, predominando nos lobos inferiores, associados a pequenos nódulos centrolobulares e a opacidades com atenuação em "vidro fosco". O conjunto de achados pode corresponder a pneumonia intersticial linfocítica. Os diagnósticos diferenciais incluem bronquiolite folicular, amiloidose e doença de deposição de cadeias leves, entre outros.'
     word: true
 
+  - trigger: "cistospilc"
+    label: "Cistos e vidro fosco podendo corresponder a pneumonia intersticial linfocítica (PIL) (conclusão)"
+    replace: "Cistos pulmonares perivasculares com nódulos centrolobulares e vidro fosco, que podem corresponder a pneumonia intersticial linfocítica, tendo como diferenciais bronquiolite folicular, amiloidose e doença de deposição de cadeias leves."
+    word: true
+
   - trigger: "ttpap"
     label: "Proteinose alveolar pulmonar"
     replace: 'Opacidades com atenuação em "vidro fosco" associadas a espessamento dos septos interlobulares e linhas intralobulares (pavimentação em mosaico), com distribuição geográfica, nitidamente demarcadas do parênquima normal adjacente. O conjunto de achados pode corresponder a proteinose alveolar pulmonar. Os diagnósticos diferenciais incluem infecção por Pneumocystis jirovecii, hemorragia alveolar e pneumonia lipoídica, entre outros.'
+    word: true
+
+  - trigger: "ttpapc"
+    label: "Proteinose alveolar pulmonar (conclusão)"
+    replace: "Pavimentação em mosaico de distribuição geográfica, podendo corresponder a proteinose alveolar pulmonar, tendo como diferenciais infecção por Pneumocystis jirovecii, hemorragia alveolar e pneumonia lipoídica."
     word: true
 
   - trigger: "ttpeo"
@@ -7817,9 +8242,19 @@ matches:
     replace: "Consolidações não segmentares periféricas bilaterais, com predomínio nos lobos superiores. Achados sugerindo pneumonia eosinofílica crônica. Os diagnósticos diferenciais incluem pneumonia em organização e granulomatose eosinofílica com poliangiite, entre outros."
     word: true
 
+  - trigger: "ttpeoc"
+    label: "Pneumonia eosinofílica crônica (conclusão)"
+    replace: "Achados sugerindo pneumonia eosinofílica crônica, tendo como diferenciais pneumonia em organização e granulomatose eosinofílica com poliangiite."
+    word: true
+
   - trigger: "ttpanlob"
     label: "Enfisema panlobular"
     replace: "Enfisema panlobular difuso, com predomínio nos lobos inferiores, caracterizado por redução homogênea da atenuação e do calibre vascular. O conjunto de achados pode estar relacionado a deficiência de alfa-1-antitripsina."
+    word: true
+
+  - trigger: "ttpanlobc"
+    label: "Enfisema panlobular (conclusão)"
+    replace: "Enfisema panlobular com predomínio nos lobos inferiores, que pode estar relacionado a deficiência de alfa-1-antitripsina."
     word: true
 
   - trigger: "acrp"
@@ -7852,6 +8287,11 @@ matches:
     replace: Volumosa massa pulmonar esquerda, com densidade heterogênea, acometendo predominantemente o lobo superior, apresentando íntimo contato e envolvendo estruturas mediastinais e hilares ipsilaterais, com amputação do feixe broncovascular. Há desvio ipsilateral das estruturas mediastinais. Não há sinais macroscópicos de invasão da parede torácica. Tal lesão mede cerca de _ cm no eixo craniocaudal e _ cm no maior eixo axial.
     word: true
 
+  - trigger: "neopulmaoc"
+    label: "Massa pulmonar volumosa (neoplasia) (conclusão)"
+    replace: "Volumosa massa pulmonar esquerda envolvendo as estruturas mediastinais e hilares, com amputação do feixe broncovascular."
+    word: true
+
   - trigger: "tt64"
     label: "Espessamento pleural basal"
     replace: Espessamento pleural na face posterior da base _.
@@ -7862,14 +8302,29 @@ matches:
     replace: "Nódulo mamário à esquerda, de contornos irregulares, medindo _ cm, já submetido a estudo anatomopatológico com diagnóstico de neoplasia."
     word: true
 
+  - trigger: "camamac"
+    label: "Nódulo mamário esquerdo (neoplasia confirmada) (conclusão)"
+    replace: "Nódulo mamário à esquerda, já com diagnóstico anatomopatológico de neoplasia."
+    word: true
+
   - trigger: "nomadir"
     label: "Nódulo mamário à direita"
     replace: "Nódulo mamário à direita, medindo _ cm, melhor avaliado por estudo dirigido."
     word: true
 
+  - trigger: "nomadirc"
+    label: "Nódulo mamário à direita (conclusão)"
+    replace: "Nódulo mamário à direita, melhor avaliado por estudo dirigido."
+    word: true
+
   - trigger: "nomaesq"
     label: "Nódulo mamário à esquerda"
     replace: "Nódulo mamário à esquerda, medindo _ cm, melhor avaliado por estudo dirigido."
+    word: true
+
+  - trigger: "nomaesqc"
+    label: "Nódulo mamário à esquerda (conclusão)"
+    replace: "Nódulo mamário à esquerda, melhor avaliado por estudo dirigido."
     word: true
 
   - trigger: "prontu"
@@ -7892,6 +8347,11 @@ matches:
     replace: Massa com densidade de partes moles, de contornos irregulares e limites pouco definidos, localizada junto ao hilo pulmonar esquerdo, medindo cerca de _ cm, sem nítidos planos de clivagem com o esôfago, o pericárdio, a carina, a aorta descendente e os vasos pulmonares ipsilaterais. Há sinais de invasão dos brônquios principal e segmentares desse lado, com seu afilamento.
     word: true
 
+  - trigger: "neopulmao1c"
+    label: "Neoplasia pulmonar hilar com invasão brônquica (conclusão)"
+    replace: "Massa hilar pulmonar esquerda com invasão brônquica, sem planos de clivagem com estruturas mediastinais."
+    word: true
+
   - trigger: "azigos"
     label: "Lobo da veia ázigos (variante anatômica)"
     replace: Lobo da veia ázigos (variante da normalidade).
@@ -7902,14 +8362,29 @@ matches:
     replace: "Pequena hérnia diafragmática posterior esquerda, com colo de _ cm, através da qual há insinuação de gordura abdominal na cavidade torácica."
     word: true
 
+  - trigger: "bodale1c"
+    label: "Hérnia diafragmática posterior esquerda (com colo) (conclusão)"
+    replace: "Pequena hérnia diafragmática posterior esquerda com conteúdo gorduroso."
+    word: true
+
   - trigger: "cistopericar"
     label: "Cisto pericárdico"
     replace: "Imagem cística bem definida, medindo _ cm, com atenuação interna média de _ UH, localizada no ângulo cardiofrênico direito. A possibilidade de cisto pericárdico pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "cistopericarc"
+    label: "Cisto pericárdico (conclusão)"
+    replace: "Imagem cística no ângulo cardiofrênico direito, podendo corresponder a cisto pericárdico."
+    word: true
+
   - trigger: "cistopericar1"
     label: "Cisto pericárdico (dúvida diagnóstica)"
     replace: "Imagem ovalada bem definida, medindo _ cm, com atenuação interna média de _ UH, localizada no ângulo cardiofrênico direito. Cisto pericárdico?"
+    word: true
+
+  - trigger: "cistopericar1c"
+    label: "Cisto pericárdico (dúvida diagnóstica) (conclusão)"
+    replace: "Imagem ovalada no ângulo cardiofrênico direito, provavelmente cisto pericárdico."
     word: true
 
   - trigger: "coneg"
@@ -7977,14 +8452,29 @@ matches:
     replace: "Nódulo de contornos regulares, não calcificado, com componentes de partes moles e gordura, medindo _ cm, localizado no segmento apicoposterior do lobo superior esquerdo. A possibilidade de hamartoma pode ser inicialmente considerada. Entretanto, recomenda-se controle do estudo, a critério clínico."
     word: true
 
+  - trigger: "hamartomapulc"
+    label: "Hamartoma pulmonar (conclusão)"
+    replace: "Nódulo com gordura no lobo superior esquerdo, podendo corresponder a hamartoma."
+    word: true
+
   - trigger: "nocal"
     label: "Nódulo pulmonar calcificado residual"
     replace: "Nódulo de contornos regulares, calcificado, medindo _ cm, localizado _, residual."
     word: true
 
+  - trigger: "nocalc"
+    label: "Nódulo pulmonar calcificado residual (conclusão)"
+    replace: "Nódulo calcificado residual _."
+    word: true
+
   - trigger: "nocut"
     label: "Nódulo subcutâneo dorsal"
     replace: "Nódulo subcutâneo dorsal direito, medindo _ cm."
+    word: true
+
+  - trigger: "nocutc"
+    label: "Nódulo subcutâneo dorsal (conclusão)"
+    replace: "Nódulo subcutâneo dorsal direito."
     word: true
 
   - trigger: "nodrx"
@@ -7997,6 +8487,11 @@ matches:
     replace: "Nódulo de contornos regulares, não calcificado, medindo _ cm, localizado _, indeterminado."
     word: true
 
+  - trigger: "nopc"
+    label: "Nódulo pulmonar indeterminado (conclusão)"
+    replace: "Nódulo pulmonar não calcificado _, indeterminado."
+    word: true
+
   - trigger: "nop1"
     label: "Nódulo pulmonar calcificado residual subcentimétrico"
     replace: "Nódulo de contornos regulares, calcificado, subcentimétrico, localizado no segmento _, residual."
@@ -8007,9 +8502,19 @@ matches:
     replace: "Nódulo de contornos regulares, não calcificado, medindo _ cm, localizado junto à fissura oblíqua direita, indeterminado (provável linfonodo)."
     word: true
 
+  - trigger: "nopfissurac"
+    label: "Nódulo pulmonar junto à fissura (provável linfonodo) (conclusão)"
+    replace: "Nódulo perifissural à direita, indeterminado (provável linfonodo)."
+    word: true
+
   - trigger: "nopfissuras"
     label: "Nódulos pulmonares junto à fissura (prováveis linfonodos)"
     replace: "Nódulos de contornos regulares, não calcificados, medindo _ cm e _ cm, localizados junto à fissura oblíqua direita, indeterminados (prováveis linfonodos)."
+    word: true
+
+  - trigger: "nopfissurasc"
+    label: "Nódulos pulmonares junto à fissura (prováveis linfonodos) (conclusão)"
+    replace: "Nódulos perifissurais à direita, indeterminados (prováveis linfonodos)."
     word: true
 
   - trigger: "nops"
@@ -8017,9 +8522,19 @@ matches:
     replace: "Nódulos de contornos regulares, não calcificados, medindo _ cm e _ cm, localizados no lobo médio, indeterminados."
     word: true
 
+  - trigger: "nopsc"
+    label: "Nódulos pulmonares indeterminados no lobo médio (conclusão)"
+    replace: "Nódulos pulmonares não calcificados no lobo médio, indeterminados."
+    word: true
+
   - trigger: "nopu"
     label: "Nódulo pulmonar não calcificado indeterminado"
     replace: "Nódulo não calcificado, de contornos regulares, medindo _ cm, localizado no segmento _, indeterminado."
+    word: true
+
+  - trigger: "nopuc"
+    label: "Nódulo pulmonar não calcificado indeterminado (conclusão)"
+    replace: "Nódulo pulmonar não calcificado no segmento _, indeterminado."
     word: true
 
   - trigger: "opanod"
@@ -8030,6 +8545,11 @@ matches:
   - trigger: "opanop"
     label: "Nódulo consolidativo indeterminado no lobo inferior esquerdo"
     replace: "Opacidade consolidativa, de configuração nodular, medindo _ cm, localizada no segmento basal lateral do lobo inferior esquerdo, indeterminada."
+    word: true
+
+  - trigger: "opanopc"
+    label: "Nódulo consolidativo indeterminado no lobo inferior esquerdo (conclusão)"
+    replace: "Opacidade consolidativa nodular no lobo inferior esquerdo, indeterminada."
     word: true
 
   - trigger: "pneumatoceletraumatica"
@@ -8067,9 +8587,19 @@ matches:
     replace: "Lesão hiperdensa medindo cerca de _ cm, atravessando pele, tecido subcutâneo e o músculo latíssimo do dorso à esquerda, compatível com ferimento perfurocortante. Associa-se pequeno hematoma e enfisema de partes moles adjacentes."
     word: true
 
+  - trigger: "tcfacadac"
+    label: "Ferimento perfurocortante no dorso (conclusão)"
+    replace: "Ferimento perfurocortante na parede torácica posterior esquerda, com pequeno hematoma e enfisema."
+    word: true
+
   - trigger: "tcfacada1"
     label: "Ferimentos perfurocortantes na parede torácica anterior"
     replace: "Pequenas áreas de solução de continuidade em pele, tecido subcutâneo e planos musculares da parede torácica anterior, com hematoma e enfisema, localizadas nas regiões peitoral superior direita e pré-esternal esquerda, compatíveis com ferimentos perfurocortantes, conforme a suspeita clínica."
+    word: true
+
+  - trigger: "tcfacada1c"
+    label: "Ferimentos perfurocortantes na parede torácica anterior (conclusão)"
+    replace: "Ferimentos perfurocortantes na parede torácica anterior, com hematoma e enfisema."
     word: true
 
   - trigger: "tcgas"
@@ -8085,6 +8615,11 @@ matches:
   - trigger: "tetinhas"
     label: "Ginecomastia bilateral (com recomendação clínica)"
     replace: Sinais de ginecomastia bilateral. Correlacionar com dados clínicos.
+    word: true
+
+  - trigger: "tetinhasc"
+    label: "Ginecomastia bilateral (com recomendação clínica) (conclusão)"
+    replace: "Sinais de ginecomastia bilateral."
     word: true
 
   - trigger: "vf"
@@ -8232,6 +8767,11 @@ matches:
     replace: "Timo aumentado, de contornos lobulados, com _ cm de espessura."
     word: true
 
+  - trigger: "tt34c"
+    label: "Hiperplasia tímica (conclusão)"
+    replace: "Timo aumentado, de contornos lobulados."
+    word: true
+
   - trigger: "tt500"
     label: "Nódulos pulmonares metastáticos (padrão hematogênico)"
     replace: Nódulos bilaterais de tamanhos variados e contornos predominantemente regulares com padrão de distribuição hematogênico compatíveis com lesões secundárias.
@@ -8242,9 +8782,19 @@ matches:
     replace: "Nódulo difusamente calcificado no segmento _ do lobo _ medindo _ cm, de aspecto benigno."
     word: true
 
+  - trigger: "tt501c"
+    label: "Nódulo pulmonar calcificado benigno (conclusão)"
+    replace: "Nódulo pulmonar calcificado de aspecto benigno no lobo _."
+    word: true
+
   - trigger: "tt502"
     label: "Nódulo pulmonar incaracterístico"
     replace: "Nódulo não calcificado de contornos regulares localizado no segmento _ do lobo _ medindo _ cm, de aspecto incaracterístico."
+    word: true
+
+  - trigger: "tt502c"
+    label: "Nódulo pulmonar incaracterístico (conclusão)"
+    replace: "Nódulo pulmonar não calcificado de aspecto incaracterístico no lobo _."
     word: true
 
   - trigger: "tt506"
@@ -8252,9 +8802,19 @@ matches:
     replace: Nódulo espiculado localizado no segmento _ do lobo _ medindo _ cm.
     word: true
 
+  - trigger: "tt506c"
+    label: "Nódulo pulmonar espiculado (conclusão)"
+    replace: "Nódulo pulmonar espiculado no lobo _."
+    word: true
+
   - trigger: "tt507"
     label: "Nódulo pulmonar semissólido"
     replace: Nódulo semissólido localizado no segmento _ do lobo _ medindo _ cm.
+    word: true
+
+  - trigger: "tt507c"
+    label: "Nódulo pulmonar semissólido (conclusão)"
+    replace: "Nódulo pulmonar semissólido no lobo _."
     word: true
 
   - trigger: "tt508"
@@ -8277,6 +8837,11 @@ matches:
     replace: "Bolhas apicais bilaterais, a maior de _ cm."
     word: true
 
+  - trigger: "tt512c"
+    label: "Bolhas apicais bilaterais (conclusão)"
+    replace: "Bolhas apicais bilaterais."
+    word: true
+
   - trigger: "tt514"
     label: "Enfisema centrolobular em campos superiores"
     replace: Enfisema centrolobular predominando nos campos superiores.
@@ -8290,6 +8855,11 @@ matches:
   - trigger: "tt519"
     label: "Nódulo em vidro fosco"
     replace: Nódulo com atenuação em vidro fosco localizado no segmento _ do lobo _ medindo _ cm.
+    word: true
+
+  - trigger: "tt519c"
+    label: "Nódulo em vidro fosco (conclusão)"
+    replace: "Nódulo pulmonar em vidro fosco no lobo _."
     word: true
 
   - trigger: "tt520"
