@@ -136,11 +136,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | PÂNCREAS | `tc_abd__pancreas__1` a `__2` | 120 | 0 |
 | TC | Abdome / Pelve | ADRENAIS | `tc_abd__adrenais` | 10 | 0 |
 | TC | Abdome / Pelve | BAÇO | `tc_abd__adrenais` | 18 | 0 |
-| TC | Abdome / Pelve | RIM | `tc_abd__rim__1` a `__2` | 118 | 0 |
-| TC | Abdome / Pelve | BEXIGA / URETERES | `tc_abd__bexiga-ureteres` | 14 | 0 |
-| TC | Abdome / Pelve | APÊNDICE CECAL | `tc_abd__bexiga-ureteres` | 27 | 0 |
-| TC | Abdome / Pelve | VASCULAR | `tc_abd__bexiga-ureteres` | 60 | 0 |
-| TC | Abdome / Pelve | PELVE | `tc_abd__pelve` | 33 | 0 |
+| TC | Abdome / Pelve | RIM | `tc_abd__rim__1` a `__3` | 192 | 0 |
+| TC | Abdome / Pelve | BEXIGA / URETERES | `tc_abd__bexiga-ureteres` | 21 | 0 |
+| TC | Abdome / Pelve | APÊNDICE CECAL | `tc_abd__bexiga-ureteres` | 48 | 0 |
+| TC | Abdome / Pelve | VASCULAR | `tc_abd__vascular__1` a `__2` | 97 | 0 |
+| TC | Abdome / Pelve | PELVE | `tc_abd__pelve` | 57 | 0 |
 | TC | Abdome / Pelve | INTESTINO | `tc_abd__intestino__1` a `__2` | 190 | 0 |
 | TC | Abdome / Pelve | PERITÔNIO / RETROPERITÔNIO / MESENTÉRIO | `tc_abd__peritonio-retroperitonio-mesenterio` | 35 | 0 |
 | TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__peritonio-retroperitonio-mesenterio` | 13 | 0 |

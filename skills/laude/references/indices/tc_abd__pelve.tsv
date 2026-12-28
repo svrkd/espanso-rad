@@ -1,34 +1,58 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-carcinomaseroso	Adenocarcinoma seroso de ovário metastático	achado		0	não	
+carcinomaseroso	Adenocarcinoma seroso de ovário metastático	achado	carcinomaserosoc	0	não	
+carcinomaserosoc	Adenocarcinoma seroso de ovário metastático (conclusão)	conclusão	carcinomaseroso	0	não	
 deferentite1	Espessamento do funículo espermático com orquiepididimite (deferentite)	achado	deferentite1c	0	não	
 deferentite1c	Conclusão — processo inflamatório do ducto deferente (vasite)	conclusão	deferentite1	0	não	
-deferentite2	Deferentite com vesiculite seminal e infecção urinária	achado		0	não	
-abscessovulvar	Processo inflamatório vulvar com abscedação e fístula cutânea	achado		0	sim	
+deferentite2	Deferentite com vesiculite seminal e infecção urinária	achado	deferentite2c	0	não	
+deferentite2c	Deferentite com vesiculite seminal e infecção urinária (conclusão)	conclusão	deferentite2	0	não	
+abscessovulvar	Processo inflamatório vulvar com abscedação e fístula cutânea	achado	abscessovulvarc	0	sim	
+abscessovulvarc	Processo inflamatório vulvar com abscedação e fístula cutânea (conclusão)	conclusão	abscessovulvar	0	não	
 neoplasiacolo1	Neoplasia do colo uterino com invasão vesical e retal	achado	neoplasiacolo1c	1	sim	
 neoplasiacolo1c	Conclusão — neoplasia primária do colo uterino	conclusão	neoplasiacolo1	0	não	
-endometriose1	Endometriose ovariana e profunda com acometimento ileal	achado		0	sim	
-uteroarqueado	Útero arqueado com heterogeneidade miometrial	achado		0	não	
-adenocarcinomaendometrial	Adenocarcinoma endometrioide com invasão vaginal e do canal anal	achado		0	não	
+endometriose1	Endometriose ovariana e profunda com acometimento ileal	achado	endometriose1c	0	sim	
+endometriose1c	Endometriose ovariana e profunda com acometimento ileal (conclusão)	conclusão	endometriose1	0	não	
+uteroarqueado	Útero arqueado com heterogeneidade miometrial	achado	uteroarqueadoc	0	não	
+uteroarqueadoc	Útero arqueado com heterogeneidade miometrial (conclusão)	conclusão	uteroarqueado	0	não	
+adenocarcinomaendometrial	Adenocarcinoma endometrioide com invasão vaginal e do canal anal	achado	adenocarcinomaendometrialc	0	não	
+adenocarcinomaendometrialc	Adenocarcinoma endometrioide com invasão vaginal e do canal anal (conclusão)	conclusão	adenocarcinomaendometrial	0	não	
 diuectopico	Dispositivo intrauterino ectópico	achado		0	não	
-neoplasiavesicouterina	Neoplasia vesical com invasão uterina	achado		2	não	
+neoplasiavesicouterina	Neoplasia vesical com invasão uterina	achado	neoplasiavesicouterinac	2	não	
+neoplasiavesicouterinac	Neoplasia vesical com invasão uterina (conclusão)	conclusão	neoplasiavesicouterina	0	não	
 cistoretrouterino	Formação cística complexa retrouterina	achado		1	não	
-endometriose2	Endometriomas ovarianos com espessamento do paramétrio	achado		0	não	
-ectopicarota	Prenhez ectópica rota com hemoperitônio	achado		0	não	
-neoplasiauterina	Neoplasia uterina volumosa com linfonodomegalias	achado		3	não	
-fistulaenteroperianal1	Provável fístula enterocutânea perianal	achado		0	sim	
+endometriose2	Endometriomas ovarianos com espessamento do paramétrio	achado	endometriose2c	0	não	
+endometriose2c	Endometriomas ovarianos com espessamento do paramétrio (conclusão)	conclusão	endometriose2	0	não	
+ectopicarota	Prenhez ectópica rota com hemoperitônio	achado	ectopicarotac	0	não	
+ectopicarotac	Prenhez ectópica rota com hemoperitônio (conclusão)	conclusão	ectopicarota	0	não	
+neoplasiauterina	Neoplasia uterina volumosa com linfonodomegalias	achado	neoplasiauterinac	3	não	
+neoplasiauterinac	Neoplasia uterina volumosa com linfonodomegalias (conclusão)	conclusão	neoplasiauterina	0	não	
+fistulaenteroperianal1	Provável fístula enterocutânea perianal	achado	fistulaenteroperianal1c	0	sim	
+fistulaenteroperianal1c	Provável fístula enterocutânea perianal (conclusão)	conclusão	fistulaenteroperianal1	0	não	
 colecaohematica	Coleção pélvica de provável natureza hemática	achado		2	não	
-massaanexial	Massa anexial sólido-cística suspeita	achado		0	não	
-fistulaenteroperianal2	Abscesso perineal com trajeto fistuloso para o reto	achado		2	não	
-abscessotubovariano	Abscesso tubo-ovariano — TC, com focos gasosos	achado		2	sim	
-endometriose3	Formação densa pélvica indeterminada (endometrioma?)	achado		1	sim	
-endometriose4	Endometriose de parede abdominal	achado		1	não	
-corpoluteo	Cisto de corpo lúteo	achado		1	não	
-cistouracal	Cisto uracal	achado		1	não	
-massaretrouterina	Massa pélvica retrouterina de provável origem neoplásica	achado		1	não	
-cistoadenomamucinoso	Cistoadenoma mucinoso ovariano volumoso	achado		2	não	
-teratomaovariano	Teratoma ovariano — direito, com gordura e calcificação	achado		1	não	
+massaanexial	Massa anexial sólido-cística suspeita	achado	massaanexialc	0	não	
+massaanexialc	Massa anexial sólido-cística suspeita (conclusão)	conclusão	massaanexial	0	não	
+fistulaenteroperianal2	Abscesso perineal com trajeto fistuloso para o reto	achado	fistulaenteroperianal2c	2	não	
+fistulaenteroperianal2c	Abscesso perineal com trajeto fistuloso para o reto (conclusão)	conclusão	fistulaenteroperianal2	0	não	
+abscessotubovariano	Abscesso tubo-ovariano — TC, com focos gasosos	achado	abscessotubovarianoc	2	sim	
+abscessotubovarianoc	Abscesso tubo-ovariano — TC, com focos gasosos (conclusão)	conclusão	abscessotubovariano	0	não	
+endometriose3	Formação densa pélvica indeterminada (endometrioma?)	achado	endometriose3c	1	sim	
+endometriose3c	Formação densa pélvica indeterminada (endometrioma?) (conclusão)	conclusão	endometriose3	0	não	
+endometriose4	Endometriose de parede abdominal	achado	endometriose4c	1	não	
+endometriose4c	Endometriose de parede abdominal (conclusão)	conclusão	endometriose4	0	não	
+corpoluteo	Cisto de corpo lúteo	achado	corpoluteoc	1	não	
+corpoluteoc	Cisto de corpo lúteo (conclusão)	conclusão	corpoluteo	0	não	
+cistouracal	Cisto uracal	achado	cistouracalc	1	não	
+cistouracalc	Cisto uracal (conclusão)	conclusão	cistouracal	0	não	
+massaretrouterina	Massa pélvica retrouterina de provável origem neoplásica	achado	massaretrouterinac	1	não	
+massaretrouterinac	Massa pélvica retrouterina de provável origem neoplásica (conclusão)	conclusão	massaretrouterina	0	não	
+cistoadenomamucinoso	Cistoadenoma mucinoso ovariano volumoso	achado	cistoadenomamucinosoc	2	não	
+cistoadenomamucinosoc	Cistoadenoma mucinoso ovariano volumoso (conclusão)	conclusão	cistoadenomamucinoso	0	não	
+teratomaovariano	Teratoma ovariano — direito, com gordura e calcificação	achado	teratomaovarianoc	1	não	
+teratomaovarianoc	Teratoma ovariano — direito, com gordura e calcificação (conclusão)	conclusão	teratomaovariano	0	não	
 fibromaovariano	Fibroma ovariano com compressão do domo vesical	achado	fibromaovarianoc	1	sim	
 fibromaovarianoc	Conclusão — fibroma ovariano com síndrome de Meigs	conclusão	fibromaovariano	0	não	
-osteomielitesacroiliaca2	Osteomielite sacroilíaca com sequestro em controle evolutivo	achado		1	sim	
-osteomielitesacral	Coleção sacrococcígea com osteomielite	achado		1	sim	
-neoplasiaovariana	Neoplasia ovariana cística com carcinomatose peritoneal	achado		1	sim	
+osteomielitesacroiliaca2	Osteomielite sacroilíaca com sequestro em controle evolutivo	achado	osteomielitesacroiliaca2c	1	sim	
+osteomielitesacroiliaca2c	Osteomielite sacroilíaca com sequestro em controle evolutivo (conclusão)	conclusão	osteomielitesacroiliaca2	0	não	
+osteomielitesacral	Coleção sacrococcígea com osteomielite	achado	osteomielitesacralc	1	sim	
+osteomielitesacralc	Coleção sacrococcígea com osteomielite (conclusão)	conclusão	osteomielitesacral	0	não	
+neoplasiaovariana	Neoplasia ovariana cística com carcinomatose peritoneal	achado	neoplasiaovarianac	1	sim	
+neoplasiaovarianac	Neoplasia ovariana cística com carcinomatose peritoneal (conclusão)	conclusão	neoplasiaovariana	0	não	

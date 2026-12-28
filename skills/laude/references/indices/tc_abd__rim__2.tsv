@@ -1,14 +1,89 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
+cistopelve	Imagem cística da pelve renal inespecífica	achado	cistopelvec	1	não	
+cistopelvec	Imagem cística da pelve renal inespecífica (conclusão)	conclusão	cistopelve	0	não	
+hidroureteronefrose3	Hidroureteronefrose direita sem fator obstrutivo identificado	achado	hidroureteronefrose3c	0	não	
+hidroureteronefrose3c	Hidroureteronefrose direita sem fator obstrutivo identificado (conclusão)	conclusão	hidroureteronefrose3	0	não	
+flebolitoureter	Calcificação junto ao ureter distal — flebólito ou cálculo	achado		0	não	
+hematomarenal2	Hematoma subcapsular renal laminar	achado	hematomarenal2c	1	não	
+hematomarenal2c	Hematoma subcapsular renal laminar (conclusão)	conclusão	hematomarenal2	0	não	
+roturafornice2	Rotura do fórnice renal com urinoma na fase excretora	achado	roturafornice2c	0	não	
+roturafornice2c	Rotura do fórnice renal com urinoma na fase excretora (conclusão)	conclusão	roturafornice2	0	não	
+rimferradura	Rim em ferradura — com parênquima normal	achado		0	não	
+estenosejup2	Estenose da junção ureteropiélica direita	achado	estenosejup2c	0	não	
+estenosejup2c	Estenose da junção ureteropiélica direita (conclusão)	conclusão	estenosejup2	0	não	
+estenosejup3	Estenose da junção ureteropiélica esquerda com densificação	achado	estenosejup3c	0	não	
+estenosejup3c	Estenose da junção ureteropiélica esquerda com densificação (conclusão)	conclusão	estenosejup3	0	não	
+estenosejup4	Estenose da junção ureteropiélica com urinoma	achado	estenosejup4c	2	não	
+estenosejup4c	Estenose da junção ureteropiélica com urinoma (conclusão)	conclusão	estenosejup4	0	não	
+rotacaorenal	Vício de rotação renal bilateral	achado		0	não	
+diverticulocalice	Divertículos calicinais	achado	diverticulocalicec	2	não	
+diverticulocalicec	Divertículos calicinais (conclusão)	conclusão	diverticulocalice	0	não	
+retracaorenal1	Retrações parenquimatosas renais de aspecto sequelar	achado		0	não	
+congestaoperirrenal	Congestão venolinfática perirrenal	achado	congestaoperirrenalc	0	não	
+congestaoperirrenalc	Congestão venolinfática perirrenal (conclusão)	conclusão	congestaoperirrenal	0	não	
+angiomiolipoma3	Angiomiolipoma renal diminuto	achado	angiomiolipoma3c	2	não	
+angiomiolipoma3c	Angiomiolipoma renal diminuto (conclusão)	conclusão	angiomiolipoma3	0	não	
+ectasiaureteral	Ectasia ureteral por passagem recente de cálculo	achado		0	não	
+hidronefroseacentuada	Hidronefrose acentuada com nefropatia ipsilateral	achado	hidronefroseacentuadac	1	sim	
+hidronefroseacentuadac	Hidronefrose acentuada com nefropatia ipsilateral (conclusão)	conclusão	hidronefroseacentuada	0	sim	
+calculopelve4	Cálculo na pelve renal com provável pelveureterite	achado	calculopelve4c	0	não	
+calculopelve4c	Cálculo na pelve renal com provável pelveureterite (conclusão)	conclusão	calculopelve4	0	não	
+ureterespessado	Espessamento parietal ureteral indeterminado	achado	ureterespessadoc	0	não	
+ureterespessadoc	Espessamento parietal ureteral indeterminado (conclusão)	conclusão	ureterespessado	0	não	
+calculorenal2	Cálculo renal não obstrutivo	achado		3	não	
+calculorenal3	Cálculos renais não obstrutivos (lista)	achado		3	não	
+calculorenal4	Dois cálculos renais justapostos não obstrutivos	achado		5	não	
+calculoureter3	Cálculos ureterais múltiplos com uropatia obstrutiva	achado	calculoureter3c	12	não	
+calculoureter3c	Cálculos ureterais múltiplos com uropatia obstrutiva (conclusão)	conclusão	calculoureter3	0	não	
+calculoureter4	Ureterolitíase com pielonefrite e coleções em formação	achado	calculoureter4c	3	sim	
+calculoureter4c	Ureterolitíase com pielonefrite e coleções em formação (conclusão)	conclusão	calculoureter4	0	não	
+calculoureter5	Cálculos ureterais justapostos obstrutivos com exclusão funcional	achado	calculoureter5c	4	não	
+calculoureter5c	Cálculos ureterais justapostos obstrutivos com exclusão funcional (conclusão)	conclusão	calculoureter5	0	não	
+calculojuncao2	Cálculo na junção ureterovesical com pelveureterite	achado	calculojuncao2c	2	não	
+calculojuncao2c	Cálculo na junção ureterovesical com pelveureterite (conclusão)	conclusão	calculojuncao2	0	não	
+calculoureter6	Cálculo obstrutivo do ureter distal esquerdo	achado	calculoureter6c	2	sim	
+calculoureter6c	Cálculo obstrutivo do ureter distal esquerdo (conclusão)	conclusão	calculoureter6	0	sim	
+calculojuncao3	Cálculo obstrutivo na junção ureterovesical direita	achado	calculojuncao3c	2	não	
+calculojuncao3c	Cálculo obstrutivo na junção ureterovesical direita (conclusão)	conclusão	calculojuncao3	0	não	
+calculoureter7	Cálculo obstrutivo no terço médio do ureter esquerdo	achado	calculoureter7c	3	não	
+calculoureter7c	Cálculo obstrutivo no terço médio do ureter esquerdo (conclusão)	conclusão	calculoureter7	0	não	
+calculoureter8	Cálculo obstrutivo no terço proximal do ureter direito	achado	calculoureter8c	3	não	
+calculoureter8c	Cálculo obstrutivo no terço proximal do ureter direito (conclusão)	conclusão	calculoureter8	0	não	
+calculoureter9	Cálculos justapostos obstrutivos do ureter distal	achado	calculoureter9c	5	não	
+calculoureter9c	Cálculos justapostos obstrutivos do ureter distal (conclusão)	conclusão	calculoureter9	0	não	
+calculoureter10	Cálculo obstrutivo com nefrograma estriado	achado	calculoureter10c	3	não	
+calculoureter10c	Cálculo obstrutivo com nefrograma estriado (conclusão)	conclusão	calculoureter10	0	não	
+uropatiaobstrutiva2	Uropatia obstrutiva complicada com abscesso renal	achado	uropatiaobstrutiva2c	5	não	
+uropatiaobstrutiva2c	Uropatia obstrutiva complicada com abscesso renal (conclusão)	conclusão	uropatiaobstrutiva2	0	não	
+pielonefriteenfisematosa2	Cálculo pielocalicinal com pielite enfisematosa	achado	pielonefriteenfisematosa2c	2	não	
+pielonefriteenfisematosa2c	Cálculo pielocalicinal com pielite enfisematosa (conclusão)	conclusão	pielonefriteenfisematosa2	0	não	
+pielonefriteenfisematosa3	Pielonefrite e pielite enfisematosa com coleções gasosas	achado	pielonefriteenfisematosa3c	0	sim	
+pielonefriteenfisematosa3c	Pielonefrite e pielite enfisematosa com coleções gasosas (conclusão)	conclusão	pielonefriteenfisematosa3	0	sim	
+pielonefriteenfisematosa4	Cálculo ureteral distal com focos gasosos calicinais	achado	pielonefriteenfisematosa4c	4	não	
+pielonefriteenfisematosa4c	Conclusão — pielite enfisematosa com ureterolitíase	conclusão	pielonefriteenfisematosa4	0	não	
+pielonefriteenfisematosa5	Cálculos na pelve renal com pielite enfisematosa	achado	pielonefriteenfisematosa5c	5	não	
+pielonefriteenfisematosa5c	Cálculos na pelve renal com pielite enfisematosa (conclusão)	conclusão	pielonefriteenfisematosa5	0	não	
+pielonefrite10	Pielonefrite aguda com microabscessos em formação	achado	pielonefrite10c	0	não	
+pielonefrite10c	Pielonefrite aguda com microabscessos em formação (conclusão)	conclusão	pielonefrite10	0	não	
+pielonefrite11	Pielonefrite complicada com coleção subcapsular hemática	achado	pielonefrite11c	2	sim	
+pielonefrite11c	Pielonefrite complicada com coleção subcapsular hemática (conclusão)	conclusão	pielonefrite11	0	não	
+pielonefrite12	Pielonefrite aguda não complicada com dilatação mínima	achado		0	não	
+pielonefrite13	Pielonefrite aguda não complicada à esquerda	achado		0	não	
+hidroureteronefrose4	Nefrograma estriado com hidroureteronefrose sem fator obstrutivo	achado	hidroureteronefrose4c	0	não	
+hidroureteronefrose4c	Nefrograma estriado com hidroureteronefrose sem fator obstrutivo (conclusão)	conclusão	hidroureteronefrose4	0	não	
+pielonefrite14	Pielonefrite secundária a obstrução sem nefrograma estriado	achado	pielonefrite14c	2	não	
+pielonefrite14c	Pielonefrite secundária a obstrução sem nefrograma estriado (conclusão)	conclusão	pielonefrite14	0	não	
+pielonefrite15	Pielonefrite aguda direita com linfonodos reacionais	achado	pielonefrite15c	0	não	
+pielonefrite15c	Pielonefrite aguda direita com linfonodos reacionais (conclusão)	conclusão	pielonefrite15	0	não	
+pielonefrite16	Pielonefrite aguda associada a ureterite	achado	pielonefrite16c	0	não	
+pielonefrite16c	Pielonefrite aguda associada a ureterite (conclusão)	conclusão	pielonefrite16	0	não	
+pielonefritexantogranulomatosa1	Pielonefrite xantogranulomatosa com abscesso perirrenal	achado	pielonefritexantogranulomatosa1c	7	não	
+pielonefritexantogranulomatosa1c	Conclusão — pielonefrite xantogranulomatosa com abscesso perirrenal	conclusão	pielonefritexantogranulomatosa1	0	não	
+pielonefritexantogranulomatosa2	Pielonefrite xantogranulomatosa bilateral	achado	pielonefritexantogranulomatosa2c	2	não	
+pielonefritexantogranulomatosa2c	Pielonefrite xantogranulomatosa bilateral (conclusão)	conclusão	pielonefritexantogranulomatosa2	0	não	
+aneurismarenal	Aneurisma sacular da artéria renal	achado	aneurismarenalc	2	não	
+aneurismarenalc	Aneurisma sacular da artéria renal (conclusão)	conclusão	aneurismarenal	0	não	
+rimvicariante	Rim vicariante	achado		0	não	
 uropatiaobstrutiva3	Uropatia obstrutiva recente sem cálculo residual	achado		0	não	
 rinsnormais	Rins normais com excreção adequada	achado		0	não	
-nefropatiacronica	Nefropatia crônica com redução volumétrica	achado		1	não	
-retracaorenal2	Rim sequelar com retrações corticais	achado		0	não	
-neoplasiaurotelial5	Neoplasia da junção ureteropiélica (estudo sem contraste)	achado		2	não	
-neoplasiaurotelial6	Tumor urotelial da pelve renal com extensão ureteral	achado		2	sim	
-neoplasiarenal6	Tumor renal com invasão da veia cava inferior	achado		1	não	
-neoplasiarenal7	Tumor renal de complexidade intermediária (RENAL 9p)	achado		2	sim	
-neoplasiarenal8	Carcinoma renal de células claras sólido-cístico	achado		3	não	
-cistorenalbosniak4	Lesão renal cística com nódulo mural (Bosniak IV)	achado		2	não	
-hematomarenal3	Hematoma subcapsular renal	achado		1	não	
-traumarenal3	Trauma renal AAST grau III	achado		1	sim	
-arocortical	Sinal do aro cortical (infarto renal)	achado		1	não	
+nefropatiacronica	Nefropatia crônica com redução volumétrica	achado	nefropatiacronicac	1	não	
