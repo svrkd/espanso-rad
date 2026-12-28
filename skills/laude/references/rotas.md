@@ -124,9 +124,9 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 38 | 0 |
 | TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores__1` a `__2` | 128 | 0 |
 | TC | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `tc__musculoesqueletico-geral` | 91 | 0 |
-| TC | Vascular | VASCULAR | `tc__vascular` | 77 | 11 |
+| TC | Vascular | VASCULAR | `tc__vascular` | 107 | 11 |
 | TC | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `tc__templates-completos-cabecalhos-de-exame-assinaturas` | 19 | 166 |
-| TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos__1` a `__2` | 154 | 0 |
+| TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos__1` a `__2` | 174 | 0 |
 | TC | Templates completos | templates de tc.yml | `tc__templates__1` a `__3` | 177 | 177 |
 | TC | Abdome / Pelve | NEOPLASIAS | `tc_abd__neoplasias` | 26 | 0 |
 | TC | Abdome / Pelve | OSSO | `tc_abd__neoplasias` | 11 | 0 |

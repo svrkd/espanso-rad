@@ -13381,14 +13381,29 @@ matches:
     replace: "Aneurisma fusiforme da aorta abdominal infrarrenal, com calibre de _ cm e extensão craniocaudal de _ cm."
     word: true
 
+  - trigger: "aaac"
+    label: "Aneurisma da aorta abdominal infrarrenal (conclusão)"
+    replace: "Aneurisma fusiforme da aorta abdominal infrarrenal."
+    word: true
+
   - trigger: "aaa1"
     label: "Aneurisma da aorta abdominal com trombo mural"
     replace: "Aneurisma fusiforme da aorta abdominal, originando-se _ cm abaixo da emergência da artéria renal esquerda e estendendo-se até a bifurcação das artérias ilíacas comuns, apresentando calibre máximo de _ cm, extensão craniocaudal de _ cm e trombos murais."
     word: true
 
+  - trigger: "aaa1c"
+    label: "Aneurisma da aorta abdominal com trombo mural (conclusão)"
+    replace: "Aneurisma fusiforme da aorta abdominal infrarrenal, com trombos murais."
+    word: true
+
   - trigger: "acmhiper"
     label: "AVC isquêmico agudo (ACM direita)"
     replace: "Hipoatenuação acometendo a substância branca profunda e corticossubcortical frontal, parietal, temporal, insular e nucleocapsular direita, associada a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta. Associa-se hiperdensidade da artéria cerebral média ipsilateral, sugerindo trombo/êmbolo. A possibilidade de evento vascular isquêmico agudo deve ser considerada."
+    word: true
+
+  - trigger: "acmhiperc"
+    label: "AVC isquêmico agudo (ACM direita) (conclusão)"
+    replace: "Hipoatenuação extensa no território da artéria cerebral média direita, com hiperdensidade da artéria cerebral média ipsilateral, devendo-se considerar evento vascular isquêmico agudo."
     word: true
 
   - trigger: "aneuesp"
@@ -13401,6 +13416,11 @@ matches:
     replace: Volumoso aneurisma do arco aórtico, iniciando-se na altura da emergência da artéria subclávia esquerda e estendendo-se junto ao terço proximal da aorta descendente. A lesão tem calibre de até _ cm, exibe extenso trombo mural e apresenta sinais de rotura contida no saco aneurismático, caracterizados por sinal do crescente de alta atenuação (hematoma intraluminal), descontinuidade das calcificações parietais e fissuração do trombo com áreas de extravasamento do meio de contraste luminal para o interior do trombo.
     word: true
 
+  - trigger: "aneurismadeaortatoracicarotoc"
+    label: "Aneurisma roto do arco aórtico (conclusão)"
+    replace: "Volumoso aneurisma do arco aórtico com extenso trombo mural e sinais de rotura contida."
+    word: true
+
   - trigger: "aneurismaesp"
     label: "Aneurisma calcificado da artéria esplênica"
     replace: "Imagem sugestiva de pequeno aneurisma na artéria esplênica, parcialmente calcificado."
@@ -13411,6 +13431,11 @@ matches:
     replace: |
       Formação sacular medindo _ cm, com colo de _ cm, projetando-se posterolateralmente do segmento supraclinoide/terminal da artéria carótida interna direita, compatível com aneurisma. Há evidências de rotura da lesão, representadas por extensa hemorragia subaracnoide, ocupando sulcos corticais e cisternas basais e promovendo inundação do sistema ventricular supra e infratentorial (Fisher IV).
       Redução difusa da densidade do parênquima encefálico com apagamento dos sulcos corticais e cisternas basais e perda da diferenciação entre as substâncias branca e cinzenta, sugerindo edema/alterações isquêmicas.
+    word: true
+
+  - trigger: "aneurismaroto1c"
+    label: "Aneurisma de carótida interna roto com HSA (conclusão)"
+    replace: "Aneurisma do segmento supraclinoide/terminal da artéria carótida interna direita, com sinais de rotura e extensa hemorragia subaracnoide com inundação ventricular (Fisher IV). Edema/alterações isquêmicas encefálicas difusas."
     word: true
 
   - trigger: "angiotcaortadetalhes"
@@ -13485,14 +13510,29 @@ matches:
     replace: "Aumento do calibre da aorta ascendente (_ cm)."
     word: true
 
+  - trigger: "aortaoc"
+    label: "Aumento do calibre da aorta ascendente (conclusão)"
+    replace: "Aumento do calibre da aorta ascendente."
+    word: true
+
   - trigger: "aortao1"
     label: "Discreto aumento da aorta abdominal infrarrenal"
     replace: "Discreto aumento do calibre da aorta abdominal infrarrenal (_ cm)."
     word: true
 
+  - trigger: "aortao1c"
+    label: "Discreto aumento da aorta abdominal infrarrenal (conclusão)"
+    replace: "Discreto aumento do calibre da aorta abdominal infrarrenal."
+    word: true
+
   - trigger: "aortarompendo"
     label: "Aneurisma aórtico com sinais de iminente ruptura"
     replace: "Aorta abdominal pérvia, de trajeto discretamente tortuoso, apresentando ectasia desde o segmento torácico descendente (_ cm), destacando-se aneurisma fusiforme suprarrenal, com _ cm de calibre e estendendo-se por cerca de _ cm, apresentando trombose mural excêntrica. Destacam-se duas áreas ulceradas na altura dos corpos vertebrais de L1 e L2, medindo cada uma cerca de _ cm e _ cm, respectivamente. Associam-se perda da continuidade/deslocamento da calcificação parietal, relacionada à parede lateral esquerda, bem como abaulamento parietal focal relacionado à parede na altura das ulcerações acima descritas, com amoldamento da aorta à coluna vertebral nesse nível, achados que podem representar instabilidade/sinais iminentes de ruptura."
+    word: true
+
+  - trigger: "aortarompendoc"
+    label: "Aneurisma aórtico com sinais de iminente ruptura (conclusão)"
+    replace: "Aneurisma fusiforme da aorta abdominal suprarrenal com trombose mural, ulcerações e abaulamento parietal focal, achados que podem representar instabilidade/sinais iminentes de ruptura."
     word: true
 
   - trigger: "aortasus"
@@ -13530,9 +13570,19 @@ matches:
     replace: "Lesões hipodensas, corticossubcorticais, localizadas no lobo parietal e na ínsula à esquerda, com apagamento dos sulcos corticais regionais. Associa-se hiperdensidade da artéria cerebral média ipsilateral, sugerindo trombo/êmbolo. A possibilidade de lesões de natureza vascular isquêmica com início recente pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "avcacmc"
+    label: "AVC isquêmico agudo (território da ACM esquerda) (conclusão)"
+    replace: "Lesões hipodensas corticossubcorticais parietais e insulares à esquerda, com hiperdensidade da artéria cerebral média ipsilateral, podendo corresponder a lesões vasculares isquêmicas de início recente."
+    word: true
+
   - trigger: "avcinsula"
     label: "AVC isquêmico agudo (ínsula direita)"
     replace: "Lesão levemente hipodensa na ínsula direita. Associa-se hiperdensidade da artéria cerebral média ipsilateral, sugerindo trombo/êmbolo. A possibilidade de evento vascular isquêmico agudo pode ser considerada."
+    word: true
+
+  - trigger: "avcinsulac"
+    label: "AVC isquêmico agudo (ínsula direita) (conclusão)"
+    replace: "Hipodensidade na ínsula direita com hiperdensidade da artéria cerebral média ipsilateral, podendo corresponder a evento vascular isquêmico agudo."
     word: true
 
   - trigger: "avcsubagudo"
@@ -13540,11 +13590,21 @@ matches:
     replace: Lesões hipodensas, corticossubcorticais, localizadas nas regiões frontal, parietal, temporal, insular e nucleocapsular à esquerda, com apagamento dos sulcos corticais regionais, compressão ventricular e desvio contralateral das estruturas da linha média de _ cm. Associa-se hiperdensidade da artéria cerebral média ipsilateral, sugerindo trombo/êmbolo. A possibilidade de lesão de natureza vascular isquêmica com início recente pode ser considerada.
     word: true
 
+  - trigger: "avcsubagudoc"
+    label: "AVC isquêmico subagudo com efeito de massa (conclusão)"
+    replace: "Lesões hipodensas extensas no território da artéria cerebral média esquerda, com efeito de massa e hiperdensidade arterial ipsilateral, podendo corresponder a lesão vascular isquêmica de início recente."
+    word: true
+
   - trigger: "avctrans1"
     label: "AVC extenso com possível transformação hemorrágica"
     replace: |
       Hipoatenuação acometendo a substância branca profunda e corticossubcortical frontal, parietal, temporal, insular e nucleocapsular direita, associada a edema de padrão citotóxico, com consequente apagamento dos sulcos corticais e perda da diferenciação das substâncias branca/cinzenta, sugerindo evento vascular encefálico. Associa-se hiperdensidade da artéria cerebral média ipsilateral, podendo representar trombo/êmbolo.
       Hiperdensidade relativa putaminopalidal direita. Sangramento? Área de parênquima preservada? A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos.
+    word: true
+
+  - trigger: "avctrans1c"
+    label: "AVC extenso com possível transformação hemorrágica (conclusão)"
+    replace: "Hipoatenuação extensa no território da artéria cerebral média direita, sugerindo evento vascular encefálico, com hiperdensidade arterial ipsilateral. Hiperdensidade relativa putaminopalidal direita, podendo corresponder a sangramento, não se podendo excluir área de parênquima preservado."
     word: true
 
   - trigger: "avia1"
@@ -13562,14 +13622,29 @@ matches:
     replace: "Proeminência da bifurcação da artéria cerebral média esquerda, melhor avaliada por estudo dirigido. Aneurisma?"
     word: true
 
+  - trigger: "bifurc"
+    label: "Proeminência da bifurcação da ACM - possível aneurisma (conclusão)"
+    replace: "Proeminência da bifurcação da artéria cerebral média esquerda, provável aneurisma."
+    word: true
+
   - trigger: "dilatafu"
     label: "Dilatação fusiforme focal da aorta abdominal"
     replace: "Dilatação fusiforme focal da aorta abdominal infrarrenal, com calibre de _ cm."
     word: true
 
+  - trigger: "dilatafuc"
+    label: "Dilatação fusiforme focal da aorta abdominal (conclusão)"
+    replace: "Dilatação fusiforme focal da aorta abdominal infrarrenal."
+    word: true
+
   - trigger: "eaa"
     label: "Ectasia da aorta ascendente — frase curta"
     replace: "Ectasia da aorta ascendente (_ cm)."
+    word: true
+
+  - trigger: "eaac"
+    label: "Ectasia da aorta ascendente — frase curta (conclusão; também de tt23)"
+    replace: "Ectasia da aorta ascendente."
     word: true
 
   - trigger: "enterotc1"
@@ -13603,11 +13678,21 @@ matches:
     replace: "Espessamento mural excêntrico da aorta descendente quase circunferencial, sutilmente hiperdenso nas imagens pré-contraste, sem opacificação na fase arterial, observado desde logo após a emergência da artéria subclávia esquerda até o segmento infrarrenal, com sinais de extensão para os segmentos proximais do tronco celíaco e da artéria renal esquerda. Observa-se deslocamento da calcificação ateromatosa em direção ao lúmen. Não há sinais de dissecção da íntima ou úlcera perfurante. O maior calibre da aorta é no segmento descendente (_ cm). A possibilidade de síndrome aórtica aguda caracterizada por hematoma intramural pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "hematomaintramuralc"
+    label: "Hematoma intramural da aorta — descendente, da subclávia ao infrarrenal (conclusão)"
+    replace: "Espessamento mural excêntrico da aorta descendente, podendo corresponder a síndrome aórtica aguda por hematoma intramural."
+    word: true
+
   - trigger: "isquemiamesenterica1"
     label: "Trombose da veia mesentérica superior — pós-colectomia direita, com isquemia de alças"
     replace: |
       Status pós-colectomia parcial direita, com ileotransversoanastomose (_).
       Material hipodenso, sem realce pelo meio de contraste endovenoso, distendendo a veia mesentérica superior, sugerindo trombo. Associa-se ingurgitamento da vasa recta com densificação da gordura mesentérica e distensão hidroaérea de alças intestinais jejunoileais, as quais não exibem realce significativo pelo meio de contraste endovenoso, achados presumivelmente relacionados a alterações hipóxico-isquêmicas.
+    word: true
+
+  - trigger: "isquemiamesenterica1c"
+    label: "Trombose da veia mesentérica superior — pós-colectomia direita, com isquemia de alças (conclusão)"
+    replace: "Trombo na veia mesentérica superior, com alças jejunoileais sem realce significativo, presumivelmente relacionadas a alterações hipóxico-isquêmicas."
     word: true
 
   - trigger: "nascetnl1"
@@ -13659,6 +13744,11 @@ matches:
     replace: 'Redução do ângulo entre a aorta abdominal e a artéria mesentérica superior (_°), com compressão sobre a veia renal esquerda e subsequente ectasia da veia gonadal esquerda e varizes pélvicas ipsilaterais, achados que podem estar relacionados à síndrome de "nutcracker".'
     word: true
 
+  - trigger: "nutcrackerc"
+    label: "Síndrome de nutcracker — com ectasia da veia gonadal (conclusão)"
+    replace: "Redução do ângulo aortomesentérico com compressão da veia renal esquerda, ectasia da veia gonadal e varizes pélvicas à esquerda, achados que podem estar relacionados à síndrome de \"nutcracker\"."
+    word: true
+
   - trigger: "oclusaoarterialabdome"
     label: "Oclusão arterial aortoilíaca com colaterais"
     replace: |
@@ -13668,9 +13758,19 @@ matches:
       Tronco celíaco e artérias mesentérica superior e renal esquerda com calibre preservado.
     word: true
 
+  - trigger: "oclusaoarterialabdomec"
+    label: "Oclusão arterial aortoilíaca com colaterais (conclusão)"
+    replace: "Oclusão da aorta abdominal infrarrenal e das artérias ilíacas comuns e externas, com circulação colateral, e trombos murais oclusivos entre o tronco celíaco e a artéria mesentérica superior e na emergência da artéria renal direita."
+    word: true
+
   - trigger: "pequenoaneu"
     label: "Pequeno aneurisma/infundíbulo do sifão carotídeo"
     replace: "Pequena formação sacular com aproximadamente _ cm de diâmetro e colo medindo cerca de _ cm, projetando-se anteromedialmente a partir do sifão carotídeo esquerdo. O achado pode corresponder a infundíbulo vascular ou a pequeno aneurisma. Caso haja manutenção da indicação clínica, recomenda-se complementação com arteriografia digital, se viável, para melhor esclarecimento diagnóstico."
+    word: true
+
+  - trigger: "pequenoaneuc"
+    label: "Pequeno aneurisma/infundíbulo do sifão carotídeo (conclusão)"
+    replace: "Pequena formação sacular no sifão carotídeo esquerdo, podendo corresponder a infundíbulo vascular ou a pequeno aneurisma."
     word: true
 
   - trigger: "placabulbo"
@@ -13683,6 +13783,11 @@ matches:
     replace: "Imagem de aspecto vascular, medindo cerca de _ cm, opacificada pelo meio de contraste endovenoso, localizada sob a cabeça/processo uncinado do pâncreas, sugerindo pseudoaneurisma, presumivelmente sequela de pancreatite prévia."
     word: true
 
+  - trigger: "pseudoaneurismapancreasc"
+    label: "Pseudoaneurisma peripancreático (pós-pancreatite) (conclusão)"
+    replace: "Imagem vascular sob a cabeça/processo uncinado do pâncreas, sugerindo pseudoaneurisma, presumivelmente sequela de pancreatite prévia."
+    word: true
+
   - trigger: "semcro"
     label: "Veia safena parva sem crossa definida"
     replace: "Veia safena parva apresentando extensão cranial, sem crossa definida, apresentando drenagem por veias tributárias nos planos musculares posteriores da coxa."
@@ -13691,6 +13796,11 @@ matches:
   - trigger: "stanforda"
     label: "Dissecção aórtica tipo A (Stanford A) com extensão carotídea"
     replace: "Aparente delaminação/flap intimal do arco aórtico. Associa-se opacificação em forma de crescente das artérias carótidas comuns, circundando material hipodenso sem realce pelo meio de contraste, sugerindo trombos, determinando estenose bilateralmente, mais importante à esquerda. A possibilidade de dissecção aórtica (Stanford A) com extensão para as carótidas comuns pode ser considerada."
+    word: true
+
+  - trigger: "stanfordac"
+    label: "Dissecção aórtica tipo A (Stanford A) com extensão carotídea (conclusão)"
+    replace: "Aparente delaminação do arco aórtico com trombos nas carótidas comuns, podendo corresponder a dissecção aórtica (Stanford A) com extensão para as carótidas comuns."
     word: true
 
   - trigger: "supersafena"
@@ -13752,9 +13862,19 @@ matches:
     replace: 'Falhas de opacificação pelo meio de contraste endovenoso em ramos principais, segmentares e subsegmentares da artéria pulmonar bilateralmente, compatíveis com tromboembolismo. Associam-se opacidades consolidativas e com atenuação em "vidro fosco" na periferia do lobo inferior esquerdo sugerindo alterações isquêmicas/infarto pulmonar.'
     word: true
 
+  - trigger: "tepaoc"
+    label: "Tromboembolismo pulmonar com infarto pulmonar (conclusão)"
+    replace: "Tromboembolismo pulmonar bilateral em ramos principais, segmentares e subsegmentares, com opacidades no lobo inferior esquerdo sugerindo alterações isquêmicas/infarto pulmonar."
+    word: true
+
   - trigger: "tepduv"
     label: "Suspeita de tromboembolismo — recomenda-se estudo direcionado"
     replace: "Heterogeneidade da opacificação do ramo principal direito da artéria pulmonar. Caso persista a indicação clínica, recomenda-se estudo direcionado para a pesquisa de tromboembolismo."
+    word: true
+
+  - trigger: "tepduvc"
+    label: "Suspeita de tromboembolismo — recomenda-se estudo direcionado (conclusão)"
+    replace: "Heterogeneidade da opacificação do ramo principal direito da artéria pulmonar."
     word: true
 
   - trigger: "tepinho"
@@ -13773,7 +13893,7 @@ matches:
     word: true
 
   - trigger: "tepruim"
-    label: "Angiotomografia negativa para TEP (exame subótimo)"
+    label: "Angiotomografia negativa para TEP (exame subótimo) (conclusão de tepruim2)"
     replace: "Angiotomografia negativa para tromboembolismo pulmonar agudo em ramos principais da artéria pulmonar, não sendo possível avaliar ramos periféricos devido à contrastação inadequada no protocolo realizado (tempo de aquisição)."
     word: true
 
@@ -13812,6 +13932,11 @@ matches:
   - trigger: "vcidupla"
     label: "Duplicação da veia cava inferior — TC"
     replace: "Duplicação da veia cava inferior (a veia cava inferior esquerda duplicada é vista como uma continuação da veia ilíaca comum esquerda, cruzando anteriormente à aorta no nível da veia renal para se juntar à veia cava inferior direita)."
+    word: true
+
+  - trigger: "vciduplac"
+    label: "Duplicação da veia cava inferior — TC (conclusão)"
+    replace: "Duplicação da veia cava inferior."
     word: true
 
   - trigger: "veiasup"
@@ -13920,9 +14045,19 @@ matches:
     replace: Dissecção da aorta originando-se na porção _ e estendendo-se por cerca de _ cm.
     word: true
 
+  - trigger: "tt204c"
+    label: "Dissecção de aorta (conclusão)"
+    replace: "Dissecção da aorta originando-se na porção _."
+    word: true
+
   - trigger: "tt205"
     label: "Ectasia e tortuosidade da aorta torácica"
     replace: "Aorta torácica alongada, tortuosa e difusamente ectasiada, com calibre de até _ cm na porção ascendente, _ cm no arco e _ cm na porção descendente."
+    word: true
+
+  - trigger: "tt205c"
+    label: "Ectasia e tortuosidade da aorta torácica (conclusão)"
+    replace: "Aorta torácica alongada, tortuosa e difusamente ectasiada."
     word: true
 
   - trigger: "tt21"
@@ -13945,6 +14080,11 @@ matches:
     replace: Aneurisma da aorta com diâmetros máximos de _ cm.
     word: true
 
+  - trigger: "tt24c"
+    label: "Aneurisma de aorta (conclusão)"
+    replace: "Aneurisma da aorta."
+    word: true
+
   - trigger: "tt26"
     label: "Veia cava superior esquerda persistente (variante)"
     replace: Veia cava superior esquerda que se estende até o seio coronário (variação anatômica).
@@ -13962,6 +14102,11 @@ matches:
        - aorta ascendente: _ cm (normal até 4,0 cm);
        - crossa: _ cm (normal até 3,5 cm);
        - aorta descendente: _ cm (normal até 3,0 cm).
+    word: true
+
+  - trigger: "tt30c"
+    label: "Ectasia e tortuosidade da aorta torácica (com medidas) (conclusão)"
+    replace: "Ectasia e tortuosidade da aorta torácica."
     word: true
 
   - trigger: "vcs"
@@ -14022,6 +14167,11 @@ matches:
   - trigger: "quaseoclusao"
     label: "Placa carotídea com quase-oclusão (opacificação filiforme)"
     replace: "Placa parcialmente calcificada, com extensão de _ cm, localizada na origem da artéria carótida interna esquerda, promovendo quase oclusão desse vaso, com opacificação filiforme a jusante."
+    word: true
+
+  - trigger: "quaseoclusaoc"
+    label: "Placa carotídea com quase-oclusão (opacificação filiforme) (conclusão)"
+    replace: "Placa parcialmente calcificada na origem da artéria carótida interna esquerda, promovendo quase oclusão."
     word: true
 
   - trigger: "vabo"
@@ -17983,6 +18133,11 @@ matches:
     replace: Espessamento difuso de pele e tecido celular subcutâneo sugerindo edema/celulite. Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "tccelulitec"
+    label: "Celulite/edema subcutâneo difuso (conclusão)"
+    replace: "Espessamento difuso de pele e tecido celular subcutâneo, sugerindo edema/celulite."
+    word: true
+
   - trigger: "acri"
     label: "Recomendação de complementação por RM"
     replace: "A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
@@ -18106,6 +18261,11 @@ matches:
     replace: "Imagem ovalada com densidade de partes moles, medindo _ cm, localizada _, indeterminada."
     word: true
 
+  - trigger: "bolasurpresac"
+    label: "Lesão indeterminada (template genérico) (conclusão)"
+    replace: "Imagem ovalada com densidade de partes moles _, indeterminada."
+    word: true
+
   - trigger: "calintra"
     label: "Calcificação intra-articular"
     replace: Pequena calcificação em projeção intra-articular.
@@ -18119,6 +18279,11 @@ matches:
   - trigger: "cisticercose1"
     label: "Cisticercose muscular"
     replace: "Múltiplas imagens nodulares cálcicas, esparsas pela musculatura da parede abdominal, das regiões glúteas, das coxas e dos psoas/iliopsoas. A possibilidade de cisticercose pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "cisticercose1c"
+    label: "Cisticercose muscular (conclusão)"
+    replace: "Múltiplas imagens nodulares cálcicas esparsas pela musculatura, podendo corresponder a cisticercose."
     word: true
 
   - trigger: "cocir"
@@ -18154,6 +18319,11 @@ matches:
   - trigger: "corogrosso1"
     label: "Edema/hematoma difuso de partes moles"
     replace: Espessamento e densificação difusos de pele e tecido celular subcutâneo e de planos mioadiposos sugerindo edema/hematoma. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "corogrosso1c"
+    label: "Edema/hematoma difuso de partes moles (conclusão)"
+    replace: "Espessamento e densificação difusos de pele, tecido celular subcutâneo e planos mioadiposos, sugerindo edema/hematoma."
     word: true
 
   - trigger: "croni"
@@ -18346,6 +18516,11 @@ matches:
     replace: "Múltiplas pequenas calcificações cutâneas, sugerindo osteoma cutis miliar. Correlacionar com dados clínicos."
     word: true
 
+  - trigger: "osteomacutisc"
+    label: "Osteoma cutis miliar (conclusão)"
+    replace: "Múltiplas pequenas calcificações cutâneas, sugerindo osteoma cutis miliar."
+    word: true
+
   - trigger: "pelu"
     label: "Espessamento de pele e subcutâneo"
     replace: Associa-se espessamento de pele e tecido subcutâneo.
@@ -18503,6 +18678,11 @@ matches:
     replace: "Nódulo com densidade de gordura, medindo _ cm, localizado no músculo _, sugerindo lesão de origem lipomatosa."
     word: true
 
+  - trigger: "tclipomac"
+    label: "Lesão lipomatosa muscular (conclusão)"
+    replace: "Nódulo com densidade de gordura no músculo _, sugerindo lesão de origem lipomatosa."
+    word: true
+
   - trigger: "teli"
     label: "Tendões e ligamentos de avaliação limitada"
     replace: Tendões e ligamentos de avaliação limitada nesse estudo.
@@ -18526,6 +18706,11 @@ matches:
   - trigger: "vari"
     label: "Vasos varicosos subcutâneos"
     replace: "Vasos de aspecto varicoso em planos subcutâneos, melhor avaliados por estudo dirigido."
+    word: true
+
+  - trigger: "varic"
+    label: "Vasos varicosos subcutâneos (conclusão)"
+    replace: "Vasos de aspecto varicoso em planos subcutâneos."
     word: true
 
   - trigger: "acriterio"
@@ -18680,9 +18865,19 @@ matches:
     replace: "Redução de _% na soma dos diâmetros das lesões-alvo em relação ao exame de referência (resposta parcial a partir de 30%), sem progressão das lesões não-alvo e sem lesões novas, caracterizando resposta parcial segundo os critérios RECIST 1.1."
     word: true
 
+  - trigger: "recistparcialc"
+    label: "Resposta oncológica: resposta parcial (RECIST 1.1) — redução ≥ 30% da soma em relação ao exame de referência (conclusão)"
+    replace: "Resposta parcial segundo os critérios RECIST 1.1."
+    word: true
+
   - trigger: "recistestavel"
     label: "Resposta oncológica: doença estável (RECIST 1.1)"
     replace: "Variação de _% na soma dos diâmetros das lesões-alvo, insuficiente para resposta parcial ou progressão, sem lesões novas, caracterizando doença estável segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistestavelc"
+    label: "Resposta oncológica: doença estável (RECIST 1.1) (conclusão)"
+    replace: "Doença estável segundo os critérios RECIST 1.1."
     word: true
 
   - trigger: "recistprogressao"
@@ -18690,9 +18885,19 @@ matches:
     replace: "Aumento de _% na soma dos diâmetros das lesões-alvo em relação à menor soma prévia, com aumento absoluto de _ cm (progressão a partir de 20% e de 0,5 cm), caracterizando progressão de doença segundo os critérios RECIST 1.1."
     word: true
 
+  - trigger: "recistprogressaoc"
+    label: "Resposta oncológica: progressão (RECIST 1.1) — aumento ≥ 20% e ≥ 0,5 cm em relação à menor soma (conclusão)"
+    replace: "Progressão de doença segundo os critérios RECIST 1.1."
+    word: true
+
   - trigger: "recistnaoalvo"
     label: "Resposta oncológica: progressão inequívoca de lesões não-alvo (RECIST 1.1)"
     replace: "Aumento acentuado das lesões não-alvo em _, caracterizando progressão inequívoca de doença não-alvo segundo os critérios RECIST 1.1."
+    word: true
+
+  - trigger: "recistnaoalvoc"
+    label: "Resposta oncológica: progressão inequívoca de lesões não-alvo (RECIST 1.1) (conclusão)"
+    replace: "Progressão inequívoca de doença não-alvo segundo os critérios RECIST 1.1."
     word: true
 
   - trigger: "recistnova"
@@ -18700,14 +18905,29 @@ matches:
     replace: "Lesão nova em _, medindo _ cm, com características de implante secundário, caracterizando progressão de doença segundo os critérios RECIST 1.1."
     word: true
 
+  - trigger: "recistnovac"
+    label: "Resposta oncológica: lesão nova inequívoca (RECIST 1.1) (conclusão)"
+    replace: "Lesão nova em _, caracterizando progressão de doença segundo os critérios RECIST 1.1."
+    word: true
+
   - trigger: "recistindeterminada"
     label: "Resposta oncológica: imagem nova indeterminada"
     replace: "Imagem nova em _, medindo _ cm, de natureza indeterminada, não sendo possível caracterizá-la como lesão nova pelos critérios RECIST 1.1 no presente exame."
     word: true
 
+  - trigger: "recistindeterminadac"
+    label: "Resposta oncológica: imagem nova indeterminada (conclusão)"
+    replace: "Imagem nova em _, de natureza indeterminada."
+    word: true
+
   - trigger: "irecistiupd"
     label: "Resposta oncológica: progressão não confirmada por aumento da soma (iRECIST)"
     replace: "Aumento de _% na soma dos diâmetros das lesões-alvo em relação à menor soma prévia, com aumento absoluto de _ cm, caracterizando progressão não confirmada (iUPD) segundo os critérios iRECIST, a ser confirmada no próximo controle."
+    word: true
+
+  - trigger: "irecistiupdc"
+    label: "Resposta oncológica: progressão não confirmada por aumento da soma (iRECIST) (conclusão; também de irecistiupdnova)"
+    replace: "Progressão não confirmada (iUPD) segundo os critérios iRECIST."
     word: true
 
   - trigger: "irecistiupdnova"
@@ -18720,6 +18940,11 @@ matches:
     replace: "Aumento adicional em relação ao exame anterior, com _ (aumento de _ cm na soma das lesões-alvo; aumento das lesões novas; surgimento de outras lesões novas), caracterizando progressão confirmada (iCPD) segundo os critérios iRECIST."
     word: true
 
+  - trigger: "irecisticpdc"
+    label: "Resposta oncológica: progressão confirmada (iRECIST) (conclusão)"
+    replace: "Progressão confirmada (iCPD) segundo os critérios iRECIST."
+    word: true
+
   - trigger: "mrecistcompleta"
     label: "Resposta oncológica: CHC, resposta completa (mRECIST)"
     replace: "Ausência de realce arterial intratumoral em todas as lesões-alvo, caracterizando resposta completa segundo os critérios mRECIST."
@@ -18730,9 +18955,19 @@ matches:
     replace: "Redução de _% na soma dos diâmetros do tumor viável (com realce na fase arterial) das lesões-alvo em relação ao exame de referência (resposta parcial a partir de 30%), caracterizando resposta parcial segundo os critérios mRECIST."
     word: true
 
+  - trigger: "mrecistparcialc"
+    label: "Resposta oncológica: CHC, resposta parcial (mRECIST) — redução ≥ 30% da soma dos diâmetros viáveis (conclusão)"
+    replace: "Resposta parcial segundo os critérios mRECIST."
+    word: true
+
   - trigger: "mrecistestavel"
     label: "Resposta oncológica: CHC, doença estável (mRECIST)"
     replace: "Variação de _% na soma dos diâmetros do tumor viável das lesões-alvo, insuficiente para resposta parcial ou progressão, caracterizando doença estável segundo os critérios mRECIST."
+    word: true
+
+  - trigger: "mrecistestavelc"
+    label: "Resposta oncológica: CHC, doença estável (mRECIST) (conclusão)"
+    replace: "Doença estável segundo os critérios mRECIST."
     word: true
 
   - trigger: "mrecistprogressao"
@@ -18740,14 +18975,29 @@ matches:
     replace: "Aumento de _% na soma dos diâmetros do tumor viável das lesões-alvo em relação à menor soma prévia (progressão a partir de 20%), caracterizando progressão de doença segundo os critérios mRECIST."
     word: true
 
+  - trigger: "mrecistprogressaoc"
+    label: "Resposta oncológica: CHC, progressão (mRECIST) — aumento ≥ 20% da soma dos diâmetros viáveis (conclusão)"
+    replace: "Progressão de doença segundo os critérios mRECIST."
+    word: true
+
   - trigger: "choiparcial"
     label: "Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação"
     replace: "Redução de _% no tamanho e de _% na atenuação das lesões-alvo na fase portal (resposta a partir de 10% no tamanho ou de 15% na atenuação), sem lesões novas, caracterizando resposta parcial segundo os critérios de Choi."
     word: true
 
+  - trigger: "choiparcialc"
+    label: "Resposta oncológica: GIST, resposta parcial (Choi) — redução ≥ 10% do tamanho ou ≥ 15% da atenuação (conclusão)"
+    replace: "Resposta parcial segundo os critérios de Choi."
+    word: true
+
   - trigger: "choiprogressao"
     label: "Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação"
     replace: "Aumento de _% no tamanho das lesões-alvo, sem redução de atenuação que caracterize resposta, caracterizando progressão de doença segundo os critérios de Choi."
+    word: true
+
+  - trigger: "choiprogressaoc"
+    label: "Resposta oncológica: GIST, progressão por aumento de tamanho (Choi) — aumento ≥ 10% sem critério de atenuação (conclusão; também de choinodulo)"
+    replace: "Progressão de doença segundo os critérios de Choi."
     word: true
 
   - trigger: "choinodulo"
