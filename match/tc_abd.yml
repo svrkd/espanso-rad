@@ -4625,14 +4625,29 @@ matches:
     replace: Espessamento parietal difuso de alças jejunoileais, associado a ingurgitamento da vasa recta, densificação do mesentério e aumento do número de linfonodos regionais e retroperitoneais. Nota-se líquido livre na cavidade abdominal e formação de coleções entre alças jejunais, a maior localizada no mesogástrio, apresentando nível hidroaéreo e medindo _ cm, com volume de _ cm³. Observam-se ainda três trajetos fistulosos, um comunicando alça jejunal ao sigmoide, outro entre o sigmoide e a face lateral esquerda do reto médio e outro entre alças jejunais na fossa ilíaca direita. O conjunto de achados é sugestivo de doença inflamatória intestinal aguda complicada com abscessos intracavitários e fístulas. Doença de Crohn? Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "crohnfistulizante1c"
+    label: "Doença de Crohn com abscessos e fístulas (conclusão)"
+    replace: "Achados sugerindo doença inflamatória intestinal aguda complicada com abscessos intracavitários e fístulas, podendo corresponder a doença de Crohn."
+    word: true
+
   - trigger: "colecaofossailiaca1"
     label: "Formação hidroaérea em fossa ilíaca direita indeterminada"
     replace: Formação hipoatenuante, com conteúdo hidroaéreo, medindo _ cm, com volume de _ cm³, localizada na fossa ilíaca direita, com leve densificação de planos gordurosos adjacentes. Coleção? Segmento de alça?
     word: true
 
+  - trigger: "colecaofossailiaca1c"
+    label: "Formação hidroaérea em fossa ilíaca direita indeterminada (conclusão)"
+    replace: "Formação hidroaérea na fossa ilíaca direita, podendo corresponder a coleção ou segmento de alça intestinal."
+    word: true
+
   - trigger: "neoplasiatransverso1"
     label: "Neoplasia do cólon transverso com carcinomatose peritoneal"
     replace: Espessamento parietal circunferencial e irregular do cólon transverso, com extensão de cerca de _ cm, sugerindo processo neoplásico primário. Associam-se linfonodomegalia adjacente, medindo _ cm no menor eixo, bem como acentuada quantidade de líquido livre na cavidade abdominal e na pelve, nódulos peritoneais e na parede abdominal anterior, achados que sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose).
+    word: true
+
+  - trigger: "neoplasiatransverso1c"
+    label: "Neoplasia do cólon transverso com carcinomatose peritoneal (conclusão)"
+    replace: "Espessamento parietal irregular do cólon transverso, sugerindo processo neoplásico primário, com sinais sugestivos de disseminação omentoperitoneal (carcinomatose)."
     word: true
 
   - trigger: "metastasevolumosa"
@@ -4641,6 +4656,11 @@ matches:
       Fígado difusamente aumentado, com contornos irregulares e textura difusamente heterogênea à custa de múltiplos nódulos e massas hipovasculares, alguns calcificados com centro necrótico/liquefeito, por vezes confluentes, de limites mal definidos, distribuídos difusamente por todo o parênquima, sugestivos de acometimento neoplásico secundário, os dois maiores assim distribuídos:
       - no lobo hepático direito, medindo cerca de _ cm no maior eixo axial;
       - no lobo hepático esquerdo, medindo cerca de _ cm no maior eixo axial.
+    word: true
+
+  - trigger: "metastasevolumosac"
+    label: "Metástases hepáticas volumosas com hepatomegalia (conclusão)"
+    replace: "Hepatomegalia com múltiplos nódulos e massas hipovasculares, sugestivos de acometimento neoplásico secundário."
     word: true
 
   - trigger: "paraumbilicalrecanalizada"
@@ -4653,9 +4673,19 @@ matches:
     replace: Massas anexiais bilaterais de grande volume, heterogêneas, com pequenas áreas sólidas que apresentam focos cálcicos de permeio, sendo seu maior componente cístico e multiloculado, à direita medindo _ cm e à esquerda medindo _ cm, podendo representar acometimento neoplásico secundário dos ovários.
     word: true
 
+  - trigger: "tumorkrukenbergc"
+    label: "Massas anexiais bilaterais metastáticas (Krukenberg) (conclusão)"
+    replace: "Massas anexiais bilaterais, podendo representar acometimento neoplásico secundário dos ovários."
+    word: true
+
   - trigger: "neoplasiasigmoide1"
     label: "Abdome agudo suboclusivo por provável neoplasia de sigmoide"
     replace: Espessamento parietal circunferencial e irregular da porção superior do cólon sigmoide, com extensão aproximada de _ cm, determinando distensão de alças intestinais a montante. Destaca-se obliteração dos planos adiposos adjacentes, sem nítidos planos de clivagem com a bexiga, bem como aumento do número de linfonodos regionais e retroperitoneais. Os achados sugerem abdome agudo suboclusivo de provável origem tumoral.
+    word: true
+
+  - trigger: "neoplasiasigmoide1c"
+    label: "Abdome agudo suboclusivo por provável neoplasia de sigmoide (conclusão)"
+    replace: "Espessamento parietal irregular do sigmoide com distensão de alças a montante, sugerindo abdome agudo suboclusivo de provável origem tumoral."
     word: true
 
   - trigger: "obstrucaoileal1"
@@ -4663,9 +4693,19 @@ matches:
     replace: Distensão hidroaérea de alças delgadas e da câmara gástrica, a partir de ponto de menor calibre no íleo. Associam-se densificação do tecido adiposo em região de fossa ilíaca direita, ingurgitamento de vasos na raiz do mesentério e pequena/moderada quantidade de líquido livre na cavidade abdominal. A possibilidade de abdome agudo obstrutivo pode ser considerada.
     word: true
 
+  - trigger: "obstrucaoileal1c"
+    label: "Abdome agudo obstrutivo com transição no íleo (conclusão)"
+    replace: "Distensão de alças delgadas a partir de ponto de menor calibre no íleo, podendo corresponder a abdome agudo obstrutivo."
+    word: true
+
   - trigger: "ileoespessado1"
     label: "Espessamento e distensão ileal de etiologia indeterminada"
     replace: Espessamento parietal segmentar e distensão hidroaérea do íleo na região de fossa ilíaca direita. Associam-se ingurgitamento da arcada vascular mesentérica, com aumento do número de linfonodos regionais, e pequena quantidade de líquido livre peritoneal. Processo inflamatório/infeccioso? Isquemia mesentérica? Brida/hérnia interna? Lesão de outra natureza?
+    word: true
+
+  - trigger: "ileoespessado1c"
+    label: "Espessamento e distensão ileal de etiologia indeterminada (conclusão)"
+    replace: "Espessamento parietal segmentar e distensão do íleo, indeterminados, podendo corresponder a processo inflamatório/infeccioso, isquemia mesentérica ou brida/hérnia interna, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "diverticulite1"
@@ -4673,9 +4713,19 @@ matches:
     replace: Espessamento parietal do cólon sigmoide, com extensão aproximada de _ cm, apresentando trajeto fistuloso com a bexiga urinária junto à parede superolateral esquerda. A fístula apresenta extensão aproximada de _ cm e diâmetro de _ cm. Associam-se espessamento parietal vesical e nível hidroaéreo em seu interior. Os achados estão relacionados a diverticulite complicada com fístula.
     word: true
 
+  - trigger: "diverticulite1c"
+    label: "Diverticulite complicada com fístula colovesical — com medidas da fístula (conclusão)"
+    replace: "Diverticulite complicada com fístula colovesical."
+    word: true
+
   - trigger: "diastaseretos"
     label: "Diástase dos retos abdominais com obstrução por bridas"
     replace: Persiste diástase dos músculos retos abdominais em até _ cm, com insinuação de alças intestinais e conteúdo adiposo intra-abdominal, notando-se na região herniada acentuada dilatação hidroaérea de alças intestinais e da câmara gástrica, com aparente redução abrupta de calibre em topografia jejunoileal no mesogástrio/hipogástrio, associada a leve densificação do tecido adiposo adjacente, achados sugestivos de abdome agudo obstrutivo por bridas/aderências.
+    word: true
+
+  - trigger: "diastaseretosc"
+    label: "Diástase dos retos abdominais com obstrução por bridas (conclusão)"
+    replace: "Diástase dos músculos retos abdominais com insinuação de alças, e achados sugestivos de abdome agudo obstrutivo por bridas/aderências."
     word: true
 
   - trigger: "linfomadelgado"
@@ -4683,9 +4733,19 @@ matches:
     replace: Lesão promovendo espessamento parietal regular de segmento do intestino delgado, aparentemente no íleo, por extensão aproximada de _ cm, com dilatação regional dessa alça. A lesão estende-se para o mesentério adjacente, com envolvimento de vasos regionais. Associam-se linfonodomegalias mesentéricas, medindo até _ cm, com densificação da gordura na raiz do mesentério. A possibilidade de linfoma intestinal e mesentérico pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "linfomadelgadoc"
+    label: "Linfoma de intestino delgado e mesentério (conclusão)"
+    replace: "Espessamento parietal de segmento do intestino delgado com extensão mesentérica e linfonodomegalias, podendo corresponder a linfoma intestinal e mesentérico."
+    word: true
+
   - trigger: "neoplasiaascendente1"
     label: "Neoplasia do cólon ascendente com pseudomixoma peritoneal"
     replace: Espessamento parietal circunferencial e irregular do cólon ascendente, com extensão de cerca de _ cm, podendo corresponder a processo neoplásico primário. Associam-se pequena quantidade de líquido livre na cavidade abdominal em topografias peri-hepática e periesplênica, determinando impressão sobre o parênquima hepático, bem como nódulos peritoneais e espessamento/obliteração nodular do grande omento, achados que sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose/pseudomixoma peritoneal).
+    word: true
+
+  - trigger: "neoplasiaascendente1c"
+    label: "Neoplasia do cólon ascendente com pseudomixoma peritoneal (conclusão)"
+    replace: "Espessamento parietal irregular do cólon ascendente, podendo corresponder a processo neoplásico primário, com sinais sugestivos de disseminação omentoperitoneal (carcinomatose/pseudomixoma peritoneal)."
     word: true
 
   - trigger: "aerobiliavias2"
@@ -4701,6 +4761,11 @@ matches:
   - trigger: "ileobiliar1"
     label: "Cálculo impactado no íleo distal com obstrução"
     replace: Imagem ovalada, parcialmente calcificada, medindo cerca de _ cm, localizada no íleo distal, sugerindo cálculo. Associa-se distensão hidroaérea de alças intestinais a montante.
+    word: true
+
+  - trigger: "ileobiliar1c"
+    label: "Cálculo impactado no íleo distal com obstrução (conclusão)"
+    replace: "Imagem parcialmente calcificada no íleo distal, sugerindo cálculo, com distensão de alças a montante."
     word: true
 
   - trigger: "arcadaingurgitada"
@@ -4728,6 +4793,11 @@ matches:
     replace: Hiper-realce de alças colônicas, notadamente no reto, cólon sigmoide e descendente, bem como no íleo terminal e na válvula ileocecal. Nota-se área focal de espessamento circunferencial parietal do cólon descendente, determinando estreitamento luminal, sem caracterizar suboclusões. Associam-se ingurgitamento da arcada vascular da vasa recta, densificação da gordura mesentérica e aumento do número de linfonodos regionais. O conjunto de achados tomográficos sugere doença inflamatória intestinal com padrão Crohn. Sugere-se prosseguimento diagnóstico com estudo de RM da pelve, para melhor avaliação de eventuais doenças orificiais.
     word: true
 
+  - trigger: "crohnfistulizante2c"
+    label: "Doença inflamatória intestinal com padrão Crohn (conclusão)"
+    replace: "Achados sugerindo doença inflamatória intestinal com padrão Crohn."
+    word: true
+
   - trigger: "reconstrucaotransito1"
     label: "Reconstrução do trânsito intestinal com fechamento de ileostomia"
     replace: Status pós-reconstrução do trânsito intestinal, com fechamento da ileostomia.
@@ -4738,9 +4808,19 @@ matches:
     replace: Trajeto fistuloso com aproximadamente _ cm, unindo a parede lateral direita do reto alto/cólon sigmoide ao íleo, através do qual houve progressão do meio de contraste retal (fístula enterocolônica).
     word: true
 
+  - trigger: "fistulaenterocolica1c"
+    label: "Fístula enterocolônica demonstrada por contraste retal (conclusão)"
+    replace: "Fístula enterocolônica."
+    word: true
+
   - trigger: "fistulaenterocolica2"
     label: "Fístula enterovesical demonstrada por contraste retal"
     replace: Outro trajeto fistuloso unindo a serosa do segmento ileal acima descrito à parede anterior da bexiga urinária, através do qual houve progressão do meio de contraste retal (fístula enterovesical).
+    word: true
+
+  - trigger: "fistulaenterocolica2c"
+    label: "Fístula enterovesical demonstrada por contraste retal (conclusão)"
+    replace: "Fístula enterovesical."
     word: true
 
   - trigger: "sangramentocolon"
@@ -4748,9 +4828,19 @@ matches:
     replace: Espessamento parietal segmentar do cólon ascendente, com extravasamento local do meio de contraste endovenoso e seu acúmulo na luz dessa alça, sugerindo sangramento ativo.
     word: true
 
+  - trigger: "sangramentocolonc"
+    label: "Sangramento ativo do cólon ascendente (conclusão)"
+    replace: "Espessamento parietal segmentar do cólon ascendente com extravasamento de contraste, sugerindo sangramento ativo."
+    word: true
+
   - trigger: "megacolontoxico1"
     label: "Colite pseudomembranosa com megacólon tóxico"
     replace: Espessamento parietal circunferencial do reto e dos segmentos cólicos sigmoide, descendente e transverso, com hiper-realce mucoso, pequena quantidade de líquido livre na cavidade e ingurgitamento da vasa recta. Associa-se distensão com perda das haustrações do transverso. Os achados descritos sugerem padrão de colite inflamatória/infecciosa (pseudomembranosa) complicada com megacólon tóxico. Não há sinais de hipoperfusão dos segmentos acometidos. Ateromatose difusa do leito arterial. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "megacolontoxico1c"
+    label: "Colite pseudomembranosa com megacólon tóxico (conclusão)"
+    replace: "Achados sugerindo colite inflamatória/infecciosa (pseudomembranosa) complicada com megacólon tóxico."
     word: true
 
   - trigger: "colite1"
@@ -4763,9 +4853,19 @@ matches:
     replace: Imagem linear hiperdensa, medindo _ cm, projetando-se na borda antimesentérica do cólon sigmoide, inespecífica. Corpo estranho?
     word: true
 
+  - trigger: "corpoestranhocolon2c"
+    label: "Imagem linear hiperdensa no sigmoide — corpo estranho? (conclusão)"
+    replace: "Imagem linear hiperdensa junto ao sigmoide, inespecífica, provavelmente corpo estranho."
+    word: true
+
   - trigger: "colecaofossailiaca2"
     label: "Coleção em fossa ilíaca esquerda adjacente ao sigmoide"
     replace: Coleção hipodensa, de limites parcialmente definidos e contornos regulares, localizada na fossa ilíaca esquerda, adjacente ao cólon sigmoide. Abscesso? Associa-se densificação do tecido adiposo da pelve, bem como pequena quantidade de líquido livre abdominal, que se estende lateralmente até a goteira parietocólica direita. Destaca-se ainda ingurgitamento da arcada vascular regional e aumento do número de linfonodos mesentéricos, retroperitoneais e ilíacos, medindo até _ cm na cadeia ilíaca externa direita.
+    word: true
+
+  - trigger: "colecaofossailiaca2c"
+    label: "Coleção em fossa ilíaca esquerda adjacente ao sigmoide (conclusão)"
+    replace: "Coleção na fossa ilíaca esquerda adjacente ao sigmoide, provável abscesso."
     word: true
 
   - trigger: "tuberculoseintestinal"
@@ -4773,9 +4873,19 @@ matches:
     replace: Espessamento parietal circunferencial do íleo terminal e da válvula ileocecal, com extensão de cerca de _ cm, associado a tênue densificação do tecido adiposo e aumento do número de linfonodos adjacentes, sem linfonodomegalias. Associa-se mínima quantidade de líquido livre na cavidade pélvica. O conjunto de achados, embora inespecífico, pode estar relacionado a processo inflamatório/infeccioso granulomatoso intestinal (tuberculose intestinal), dentro do contexto clínico do paciente.
     word: true
 
+  - trigger: "tuberculoseintestinalc"
+    label: "Tuberculose intestinal ileocecal (conclusão)"
+    replace: "Espessamento parietal do íleo terminal e da válvula ileocecal, que pode estar relacionado a processo inflamatório/infeccioso granulomatoso (tuberculose intestinal)."
+    word: true
+
   - trigger: "neuroendocrinomesocolon1"
     label: "Tumor neuroendócrino do mesocólon com reação desmoplásica"
     replace: Discreto espessamento parietal de pequeno segmento do cólon ascendente/flexura hepática, associado a imagem nodular no respectivo mesocólon, apresentando contornos espiculados com aspecto retrátil/desmoplásico e focos cálcicos de permeio, medindo cerca de _ cm, sem planos de clivagem com a região antropilórica gástrica.
+    word: true
+
+  - trigger: "neuroendocrinomesocolon1c"
+    label: "Tumor neuroendócrino do mesocólon com reação desmoplásica (conclusão)"
+    replace: "Imagem nodular espiculada com aspecto desmoplásico e calcificações no mesocólon, com discreto espessamento parietal do cólon ascendente/flexura hepática."
     word: true
 
   - trigger: "herniainguinal4"
@@ -4783,9 +4893,19 @@ matches:
     replace: Hérnia inguinal à direita, com protrusão de alça intestinal ileal, pequena quantidade de líquido no saco herniário e densificação dos planos adiposos adjacentes, determinando distensão de segmentos de alças intestinais delgadas a montante, com conteúdo líquido, formando nível hidroaéreo, associado a líquido livre na cavidade peritoneal. Não se observam sinais de hipocontrastação de alças intestinais, pneumoperitônio ou pneumatose. O conjunto de achados é compatível com abdome agudo obstrutivo por hérnia inguinal.
     word: true
 
+  - trigger: "herniainguinal4c"
+    label: "Abdome agudo obstrutivo por hérnia inguinal (conclusão)"
+    replace: "Abdome agudo obstrutivo por hérnia inguinal direita."
+    word: true
+
   - trigger: "colite2"
     label: "Colite inespecífica difusa"
     replace: Discreto espessamento parietal com hiper-realce pelo meio de contraste endovenoso do reto e dos diversos segmentos colônicos, com densificação da gordura perivisceral, ingurgitamento da arcada vascular mesentérica e aumento do número de linfonodos adjacentes. Há distensão hidroaérea de alças delgadas. A possibilidade de processo inflamatório regional, de etiologia indeterminada ao método, pode ser considerada. Entretanto, os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "colite2c"
+    label: "Colite inespecífica difusa (conclusão)"
+    replace: "Espessamento parietal do reto e dos segmentos colônicos, podendo corresponder a processo inflamatório de etiologia indeterminada."
     word: true
 
   - trigger: "ileoespessado2"
@@ -4793,9 +4913,19 @@ matches:
     replace: Espessamento parietal de algumas alças delgadas, notadamente jejunais, associado a densificação do tecido adiposo adjacente, ingurgitamento da arcada vascular, aumento do número de linfonodos regionais e moderada quantidade de líquido livre na cavidade abdominal, achados indeterminados no estudo sem contraste.
     word: true
 
+  - trigger: "ileoespessado2c"
+    label: "Espessamento de alças jejunais indeterminado (sem contraste) (conclusão)"
+    replace: "Espessamento parietal de alças jejunais, indeterminado no estudo sem contraste."
+    word: true
+
   - trigger: "herniainguinal5"
     label: "Hérnia inguinal com alça reduzida espontaneamente"
     replace: Alargamento do canal inguinal direito, com protrusão de gordura intra-abdominal, pequena quantidade de líquido livre e densificação dos planos adiposos adjacentes, sem herniações de alças intestinais. Destaca-se também densificação do tecido adiposo, pequena quantidade de líquido livre na cavidade pélvica e espessamento parietal segmentar de alça delgada, que pode estar associado ao segmento de alça reduzido, segundo história clínica. Não se observam sinais de pneumoperitônio ou pneumatose intestinal.
+    word: true
+
+  - trigger: "herniainguinal5c"
+    label: "Hérnia inguinal com alça reduzida espontaneamente (conclusão)"
+    replace: "Alargamento do canal inguinal direito com protrusão de gordura, e espessamento de alça delgada que pode estar associado ao segmento reduzido."
     word: true
 
   - trigger: "ulceraestercoral"
@@ -4803,9 +4933,19 @@ matches:
     replace: Espessamento parietal assimétrico do reto a _ cm da borda anal, com extensão de cerca de _ cm, destacando-se área de descontinuidade focal da parede na borda lateral esquerda, com provável comunicação fistulosa com o cólon sigmoide. A lesão mantém íntimo contato com o útero, sem nítidos planos de clivagem entre eles. Associam-se aumento do número de linfonodos regionais e retroperitoneais, lâminas líquidas e densificação do tecido adiposo adjacentes. O conjunto de achados pode estar associado a úlcera estercoral, não se podendo descartar processo neoplásico intestinal.
     word: true
 
+  - trigger: "ulceraestercoralc"
+    label: "Úlcera estercoral do reto com fístula para o sigmoide (conclusão)"
+    replace: "Espessamento parietal do reto com descontinuidade parietal e provável fístula para o sigmoide, podendo estar associado a úlcera estercoral, não se podendo descartar processo neoplásico."
+    word: true
+
   - trigger: "neoplasiaretossigmoide1"
     label: "Neoplasia retossigmoide perfurada com abscesso e invasão uterina"
     replace: Espessamento parietal irregular do reto/cólon sigmoide, de limites mal definidos, com extensão de cerca de _ cm, destacando-se área de descontinuidade focal da parede na borda lateral direita, com coleção adjacente, medindo _ cm, com volume de _ cm³, com sinais de extensão para o útero. Associam-se pneumoperitônio, pequena quantidade de líquido livre na cavidade abdominal, densificação do tecido adiposo adjacente e aumento do número e das dimensões de linfonodos regionais, medindo até _ cm. O conjunto de achados é sugestivo de processo neoplásico intestinal complicado com perfuração e abscesso.
+    word: true
+
+  - trigger: "neoplasiaretossigmoide1c"
+    label: "Neoplasia retossigmoide perfurada com abscesso e invasão uterina (conclusão)"
+    replace: "Achados sugestivos de processo neoplásico do reto/sigmoide complicado com perfuração e abscesso."
     word: true
 
   - trigger: "colite3"
@@ -4813,14 +4953,29 @@ matches:
     replace: Espessamento parietal segmentar do sigmoide e do cólon descendente, com densificação do tecido adiposo, ingurgitamento da arcada vascular regional, bem como líquido livre adjacente e na goteira paracólica direita. A possibilidade de colite pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "colite3c"
+    label: "Colite segmentar do sigmoide e descendente (conclusão)"
+    replace: "Espessamento parietal segmentar do sigmoide e do cólon descendente, podendo corresponder a colite."
+    word: true
+
   - trigger: "trombosemesentericainf2"
     label: "Sequela de trombose da veia mesentérica inferior"
     replace: Veia mesentérica inferior apresentando-se afilada em todo o seu trajeto, sugerindo sequela de trombose. Associam-se densificação de planos adiposos adjacentes e aumento do número de linfonodos retroperitoneais. Nota-se ainda edema/ingurgitamento venoso adjacente aos ramos esplâncnicos e na pequena pelve/espaço pré-sacral.
     word: true
 
+  - trigger: "trombosemesentericainf2c"
+    label: "Sequela de trombose da veia mesentérica inferior (conclusão)"
+    replace: "Afilamento da veia mesentérica inferior, sugerindo sequela de trombose."
+    word: true
+
   - trigger: "volvodelgado1"
     label: "Volvo de alças delgadas com sofrimento de alça"
     replace: Transição abrupta do calibre de alças do intestino delgado na região do mesogástrio, associada a rotação do mesentério vascular ("sinal do redemoinho"), determinando acentuada distensão gasosa e fecaloide dos segmentos a montante. Observam-se densificação difusa dos tecidos adiposos na raiz do mesentério, aumento do número de linfonodos mesentéricos e moderada quantidade de líquido livre na cavidade peritoneal, além de sinais de sofrimento de alças (pneumatose). O conjunto dos achados sugere abdome agudo obstrutivo/isquêmico, podendo-se admitir a possibilidade de volvo como principal hipótese dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "volvodelgado1c"
+    label: "Volvo de alças delgadas com sofrimento de alça (conclusão)"
+    replace: "Achados sugerindo abdome agudo obstrutivo/isquêmico, tendo como principal hipótese volvo de intestino delgado."
     word: true
 
   - trigger: "estomagodistendido"
@@ -4843,14 +4998,29 @@ matches:
     replace: Sinais de intussuscepção ileocecal, com espessamento parietal das alças intestinais e dilatação a montante. Associam-se densificação do tecido adiposo, pequena quantidade de líquido, ingurgitamento vascular e linfonodomegalias adjacentes, medindo até _ cm no menor eixo. O conjunto de achados sugere suboclusão intestinal por intussuscepção ileocecal, devendo-se prosseguir investigação para processo neoplásico como causa.
     word: true
 
+  - trigger: "intussuscepcao1c"
+    label: "Intussuscepção ileocecal com suspeita de tumor subjacente (conclusão)"
+    replace: "Achados sugerindo suboclusão intestinal por intussuscepção ileocecal."
+    word: true
+
   - trigger: "obstrucaobridas2"
     label: "Abdome agudo obstrutivo por bridas/aderências"
     replace: Ponto de afilamento abrupto em alças jejunais, com dilatação a montante de alças delgadas e da câmara gástrica. Associam-se leve densificação dos planos adiposos mesentéricos, aumento do número de linfonodos regionais e pequena quantidade de líquido livre na cavidade peritoneal. A possibilidade de aderências fibrosas (bridas) deve ser considerada dentre os diagnósticos diferenciais. Correlacionar com dados clínicos.
     word: true
 
+  - trigger: "obstrucaobridas2c"
+    label: "Abdome agudo obstrutivo por bridas/aderências (conclusão)"
+    replace: "Ponto de afilamento abrupto em alças jejunais com dilatação a montante, podendo corresponder a aderências fibrosas (bridas)."
+    word: true
+
   - trigger: "neoplasiatransverso2"
     label: "Neoplasia do cólon transverso perfurada com fístula gástrica"
     replace: Espessamento parietal circunferencial e irregular do cólon transverso, com extensão de cerca de _ cm a partir da flexura esplênica. A lesão se encontra em íntimo contato com o corpo gástrico, sem nítidos planos de clivagem e apresentando aparente trajeto fistuloso com ele. Destaca-se área de descontinuidade focal da parede na borda antimesentérica da lesão, com focos gasosos adjacentes e na cavidade abdominal (pneumoperitônio), bem como moderada quantidade de líquido livre na cavidade abdominal, notadamente na cavidade pélvica. Associam-se ainda ingurgitamento dos vasos mesentéricos, espessamento e realce das reflexões peritoneais, densificação dos planos adiposos e lâminas líquidas adjacentes, bem como aumento do número de linfonodos regionais, da raiz do mesentério e retroperitoneais. A possibilidade de processo neoplásico com abdome agudo perfurativo pode ser considerada, não se podendo descartar processo inflamatório/infeccioso sobreposto.
+    word: true
+
+  - trigger: "neoplasiatransverso2c"
+    label: "Neoplasia do cólon transverso perfurada com fístula gástrica (conclusão)"
+    replace: "Espessamento parietal irregular do cólon transverso com aparente fístula gástrica e pneumoperitônio, podendo corresponder a processo neoplásico com abdome agudo perfurativo, não se podendo descartar processo inflamatório/infeccioso sobreposto."
     word: true
 
   - trigger: "reconstrucaotransito2"
@@ -4863,9 +5033,19 @@ matches:
     replace: Descontinuidade adjacente à anastomose colorretal em mais de 50% de sua circunferência, na parede posterior e lateral direita, com extravasamento de resíduos fecais e moderado pneumoperitônio. Nota-se dreno inserido na fossa ilíaca direita, com extremidade distal adjacente à área de descontinuidade da anastomose. Associam-se densificação de tecido adiposo e lâminas líquidas adjacentes, aumento do número de linfonodos regionais e retroperitoneais e espessamento parietal de alças intestinais regionais, de provável natureza reacional. Destacam-se focos gasosos dissecando a parede abdominal anterior, o assoalho pélvico, os canais inguinais e a bolsa escrotal, bem como coleção hidroaérea anteriormente à bexiga e adjacente a alças intestinais hipogástricas, com trajeto de dreno adjacente, medindo _ cm, com volume de _ cm³.
     word: true
 
+  - trigger: "deiscenciaanastomose1c"
+    label: "Deiscência de anastomose colorretal com pneumoperitônio (conclusão)"
+    replace: "Deiscência da anastomose colorretal com extravasamento fecal, pneumoperitônio e coleção hidroaérea."
+    word: true
+
   - trigger: "estenoseanastomose1"
     label: "Estenose de anastomose colorretal com obstrução"
     replace: Status pós-retossigmoidectomia parcial com anastomose colorretal, com densificação e obliteração dos planos adiposos adjacentes, inclusive pré-sacrais, notando-se ponto de afilamento na região proximal da anastomose, com dilatação de alças intestinais a montante. Associa-se aumento do número de linfonodos regionais e para-aórticos, bem como pequena quantidade de líquido livre na cavidade abdominal.
+    word: true
+
+  - trigger: "estenoseanastomose1c"
+    label: "Estenose de anastomose colorretal com obstrução (conclusão)"
+    replace: "Afilamento na anastomose colorretal com dilatação de alças a montante."
     word: true
 
   - trigger: "doencainflamatoria"
@@ -4877,9 +5057,19 @@ matches:
       Para a pesquisa de fístula retovaginal, a critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos.
     word: true
 
+  - trigger: "doencainflamatoriac"
+    label: "Doença inflamatória intestinal do reto médio (conclusão)"
+    replace: "Espessamento parietal do reto médio, podendo corresponder a doença inflamatória intestinal."
+    word: true
+
   - trigger: "obstrucaobridas3"
     label: "Suboclusão intestinal de provável natureza aderencial"
     replace: Transição abrupta de calibre em alça jejunoileal na região supraumbilical à esquerda, com distensão de segmentos de alças jejunais, com conteúdo líquido, por vezes formando nível hidroaéreo, associada a densificação dos planos adiposos adjacentes e lâminas líquidas, sugerindo a possibilidade de abdome agudo obstrutivo (suboclusivo) de provável natureza aderencial/brida. Correlacionar com dados clínicos.
+    word: true
+
+  - trigger: "obstrucaobridas3c"
+    label: "Suboclusão intestinal de provável natureza aderencial (conclusão)"
+    replace: "Achados sugerindo abdome agudo obstrutivo (suboclusivo) de provável natureza aderencial/brida."
     word: true
 
   - trigger: "herniareduzida"
@@ -4887,9 +5077,19 @@ matches:
     replace: Hérnia de parede abdominal anterior supraumbilical, com colo de _ cm, apresentando protrusão de gordura intra-abdominal, associada a densificação do tecido adiposo adjacente e no saco herniário. Destaca-se espessamento e hiper-realce parietal de alças intestinais mesogástricas e leve distensão hidroaérea de alças intestinais a montante, bem como pequena quantidade de líquido livre adjacente e na cavidade pélvica.
     word: true
 
+  - trigger: "herniareduzidac"
+    label: "Hérnia de parede abdominal com alça previamente reduzida (conclusão)"
+    replace: "Hérnia de parede abdominal anterior supraumbilical com conteúdo adiposo, e espessamento de alças mesogástricas com leve distensão a montante."
+    word: true
+
   - trigger: "estreitamentoretossigmoide1"
     label: "Estreitamento luminal da transição retossigmoide"
     replace: Área de estreitamento luminal na transição retossigmoide, com espessamento parietal do reto e discreta densificação dos planos adiposos adjacentes. Associa-se aumento do número de linfonodos regionais.
+    word: true
+
+  - trigger: "estreitamentoretossigmoide1c"
+    label: "Estreitamento luminal da transição retossigmoide (conclusão)"
+    replace: "Estreitamento luminal na transição retossigmoide com espessamento parietal do reto."
     word: true
 
   - trigger: "fistulaenterocolica3"
@@ -4897,9 +5097,19 @@ matches:
     replace: Formação tubuliforme hipodensa, com realce periférico pelo meio de contraste endovenoso e extensão craniocaudal aproximada de _ cm, originando-se na parede posterior da musculatura do esfíncter anal interno e dissecando para o subcutâneo do sulco interglúteo. A possibilidade de fístula perianal deve ser considerada. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética com protocolo específico para a avaliação de fístulas perianais poderá fornecer maiores subsídios diagnósticos.
     word: true
 
+  - trigger: "fistulaenterocolica3c"
+    label: "Fístula perianal (conclusão)"
+    replace: "Trajeto tubuliforme a partir do esfíncter anal interno até o sulco interglúteo, podendo corresponder a fístula perianal."
+    word: true
+
   - trigger: "perfuracaobloqueada1"
     label: "Abdome agudo perfurativo bloqueado por alça ileal"
     replace: Distensão hidroaérea de alças delgadas desde o íleo até o jejuno, notando-se na cavidade pélvica segmento ileal com aparente descontinuidade parietal, associada a pneumoperitônio locorregional (bloqueado) e pequena coleção adjacente, destacando-se densificação de planos adiposos adjacentes e líquido livre abdominal, bem como aumento do número de linfonodos regionais.
+    word: true
+
+  - trigger: "perfuracaobloqueada1c"
+    label: "Abdome agudo perfurativo bloqueado por alça ileal (conclusão)"
+    replace: "Segmento ileal com aparente descontinuidade parietal e pneumoperitônio bloqueado com pequena coleção, e distensão de alças delgadas."
     word: true
 
   - trigger: "herniainterna1"
@@ -4907,14 +5117,29 @@ matches:
     replace: Aglomerado de alças intestinais delgadas em posição não habitual na escavação pélvica direita, sem sinais de distensão, associado a discreta densificação focal dos planos mesentéricos e sinais de rotação do mesentério vascular, associada a distensão hidroaérea de alças delgadas a montante, achados que podem corresponder a hérnia interna (transmesossigmoide). Destacam-se ainda sinais de aparente intussuscepção ileoileal na pequena pelve. Não há hiporrealce parietal das alças descritas no presente estudo.
     word: true
 
+  - trigger: "herniainterna1c"
+    label: "Hérnia interna transmesossigmoide com intussuscepção (conclusão)"
+    replace: "Aglomerado de alças delgadas na escavação pélvica com rotação do mesentério, podendo corresponder a hérnia interna (transmesossigmoide), e aparente intussuscepção ileoileal."
+    word: true
+
   - trigger: "herniainterna2"
     label: "Hérnia interna supravesical com isquemia de alças"
     replace: Insinuação de segmento ileal através da fossa supravesical, notando-se distensão hidroaérea e hipocontrastação dessas alças, sugerindo hipoperfusão, associada a densificação da gordura adjacente e líquido livre na cavidade abdominal. O conjunto de achados é sugestivo de hérnia interna com sinais de isquemia de alças ileais. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "herniainterna2c"
+    label: "Hérnia interna supravesical com isquemia de alças (conclusão)"
+    replace: "Achados sugestivos de hérnia interna supravesical com sinais de isquemia de alças ileais."
+    word: true
+
   - trigger: "retocolitepancolite"
     label: "Retocolite ulcerativa com pancolite não estenosante"
     replace: Acentuado espessamento parietal circunferencial difuso não estenosante de todo o cólon, apresentando realce predominantemente da camada mucosa pelo meio de contraste endovenoso. Associam-se ingurgitamento dos vasos retos e aumento do número dos linfonodos mesentéricos e retroperitoneais, sem caracterizar linfonodomegalias. O conjunto de achados sugere a possibilidade de doença inflamatória intestinal, destacando-se a hipótese de retocolite. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "retocolitepancolitec"
+    label: "Retocolite ulcerativa com pancolite não estenosante (conclusão)"
+    replace: "Espessamento parietal difuso não estenosante de todo o cólon, sugerindo doença inflamatória intestinal, destacando-se a hipótese de retocolite."
     word: true
 
   - trigger: "neoplasiaascendente2"
@@ -4932,9 +5157,19 @@ matches:
     replace: Espessamento e realce parietal do íleo terminal (ileíte), associado a aumento do número e das dimensões de linfonodos regionais, bem como pequena quantidade de líquido livre na cavidade pélvica. O conjunto de achados sugere inicialmente a possibilidade de processo inflamatório/infeccioso local ou adenite mesentérica.
     word: true
 
+  - trigger: "ileiteterminal1c"
+    label: "Ileíte terminal com adenite mesentérica (conclusão)"
+    replace: "Ileíte terminal, sugerindo inicialmente processo inflamatório/infeccioso local ou adenite mesentérica."
+    word: true
+
   - trigger: "alcaaferente"
     label: "Síndrome da alça aferente pós Y de Roux"
     replace: Sinais de manipulação cirúrgica gastrointestinal, notando-se distensão líquida do segmento de alça biliopancreática/aferente, desde a área de afilamento junto à sua anastomose jejunojejunal até o ângulo de Treitz. Associam-se densificação difusa dos tecidos adiposos na raiz do mesentério, ingurgitamento vascular e aumento do número de linfonodos mesentéricos e retroperitoneais. Correlacionar com história cirúrgica e dados clínicos.
+    word: true
+
+  - trigger: "alcaaferentec"
+    label: "Síndrome da alça aferente pós Y de Roux (conclusão)"
+    replace: "Distensão líquida da alça biliopancreática/aferente até a área de afilamento junto à anastomose jejunojejunal."
     word: true
 
   - trigger: "neoplasiadescendente1"
@@ -4942,9 +5177,19 @@ matches:
     replace: Espessamento parietal circunferencial e irregular do cólon descendente, com extensão de _ cm, apresentando realce pelo meio de contraste endovenoso, com densificação do tecido adiposo e linfonodos adjacentes. Nota-se distensão hidroaérea de alças intestinais a montante, bem como pequena quantidade de líquido livre na cavidade abdominal e aumento do número de linfonodos regionais e da raiz do mesentério. O conjunto de achados sugere processo neoplásico primário colônico subestenosante, devendo-se correlacionar com dados clínicos e laboratoriais, não disponíveis.
     word: true
 
+  - trigger: "neoplasiadescendente1c"
+    label: "Neoplasia do cólon descendente subestenosante (conclusão)"
+    replace: "Achados sugerindo processo neoplásico primário do cólon descendente, subestenosante."
+    word: true
+
   - trigger: "volvodelgado2"
     label: "Volvo cecal com coleção pélvica indeterminada"
     replace: Sinais de volvo intestinal na topografia do ceco/íleo terminal, sem dilatação de alças a montante. Nota-se distensão segmentar de algumas alças delgadas, não sendo caracterizado ponto de obstrução abrupto no presente estudo (limitado pela não utilização de contraste endovenoso). Associam-se densificação difusa dos tecidos adiposos na raiz do mesentério, ingurgitamento de vasos e aumento do número de linfonodos mesentéricos, bem como pequena quantidade de líquido livre na cavidade abdominal, notando-se área ovalada com densidade líquida coletada na região pélvica, medindo _ cm, podendo corresponder a coleção ou distensão segmentar de alça delgada. Caso persista a indicação clínica, o estudo com contraste endovenoso poderá fornecer informações adicionais.
+    word: true
+
+  - trigger: "volvodelgado2c"
+    label: "Volvo cecal com coleção pélvica indeterminada (conclusão)"
+    replace: "Sinais de volvo na topografia do ceco/íleo terminal, sem dilatação de alças a montante."
     word: true
 
   - trigger: "neoplasiaceco1"
@@ -4952,14 +5197,29 @@ matches:
     replace: Lesão expansiva de aspecto infiltrativo, estenosante, determinando espessamento parietal circunferencial e irregular do ceco, da porção inferior do cólon ascendente e da válvula ileocecal, com extensão aproximada de _ cm. Há sinais de invasão da gordura pericolônica e linfonodomegalia regional. Essa lesão determina obstrução, com distensão hidroaérea dos segmentos ileais e do apêndice cecal. A possibilidade de neoplasia colônica primária deve ser considerada.
     word: true
 
+  - trigger: "neoplasiaceco1c"
+    label: "Neoplasia estenosante do ceco com distensão do apêndice (conclusão)"
+    replace: "Lesão estenosante do ceco, do cólon ascendente e da válvula ileocecal, devendo-se considerar neoplasia colônica primária."
+    word: true
+
   - trigger: "neoplasiatransverso3"
     label: "Neoplasia do cólon transverso complicada com coleções"
     replace: Espessamento parietal irregular do cólon transverso à direita, com extensão de cerca de _ cm, com densificação dos planos adiposos e aumento do número de linfonodos regionais, da raiz do mesentério e retroperitoneais. Destacam-se coleções hipodensas, com realce parietal pelo meio de contraste endovenoso, adjacentes à lesão, acometendo a musculatura da parede abdominal anterior direita, bem como apresentando íntimo contato com o corpo/antro gástrico, a maior medindo _ cm (volume de _ cm³). Associa-se ainda pequena/moderada quantidade de líquido livre na cavidade abdominal, notadamente na cavidade pélvica. A possibilidade de processo neoplásico colônico com formação de coleções pode ser considerada.
     word: true
 
+  - trigger: "neoplasiatransverso3c"
+    label: "Neoplasia do cólon transverso complicada com coleções (conclusão)"
+    replace: "Espessamento parietal irregular do cólon transverso com coleções adjacentes, podendo corresponder a processo neoplásico colônico com formação de coleções."
+    word: true
+
   - trigger: "neoplasiaceco2"
     label: "Neoplasia do ceco complicada com coleção"
     replace: Espessamento parietal irregular segmentar do ceco, do cólon ascendente e da válvula ileocecal, com realce pelo meio de contraste, destacando-se coleção hipodensa na borda antimesentérica, em íntimo contato com a parede abdominal anterior na região do flanco direito e com alças intestinais delgadas que se apresentam espessadas (possivelmente reacionais), medindo _ cm, com volume de _ cm³. Observam-se ainda distensão segmentar de algumas alças delgadas, densificação do tecido adiposo e aumento do número de linfonodos regionais, bem como pequena quantidade de líquido livre na cavidade abdominal. O conjunto de achados pode estar relacionado a neoplasia primária colônica complicada com coleção.
+    word: true
+
+  - trigger: "neoplasiaceco2c"
+    label: "Neoplasia do ceco complicada com coleção (conclusão)"
+    replace: "Espessamento parietal irregular do ceco com coleção adjacente, que pode estar relacionado a neoplasia primária colônica complicada com coleção."
     word: true
 
   - trigger: "perfuracaobloqueada2"
@@ -4982,6 +5242,11 @@ matches:
     replace: Resolução parcial do espessamento nodular da fáscia mesorretal, agora mais evidente à direita, associado a linfonodo retal inferior direito medindo _ cm (provavelmente reacional), achados que, no contexto pós-radioterápico, sugerem alterações actínicas locais.
     word: true
 
+  - trigger: "retoactinico1c"
+    label: "Alterações actínicas da fáscia mesorretal (conclusão)"
+    replace: "Espessamento nodular da fáscia mesorretal em resolução parcial, sugerindo alterações actínicas."
+    word: true
+
   - trigger: "reconstrucaotransito3"
     label: "Reconstrução do trânsito intestinal sem recidiva local"
     replace: Sinais de reconstrução do trânsito intestinal (status pós-retossigmoidectomia), com anastomose retodescendente, sem evidências macroscópicas de recidiva local.
@@ -4990,6 +5255,11 @@ matches:
   - trigger: "estenoseanastomose2"
     label: "Estenose de anastomose jejunojejunal pós Y de Roux"
     replace: Status pós-gastroplastia redutora com bypass gástrico em Y de Roux, observando-se distensão hidroaérea do segmento localizado entre as anastomoses gastrojejunal e jejunojejunal, sugerindo a possibilidade de estreitamento da anastomose jejunojejunal. Associam-se ingurgitamento da arcada vascular, discreta densificação de planos adiposos e aumento do número de linfonodos regionais e mesentéricos. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "estenoseanastomose2c"
+    label: "Estenose de anastomose jejunojejunal pós Y de Roux (conclusão)"
+    replace: "Status pós-bypass gástrico em Y de Roux com distensão do segmento entre as anastomoses, sugerindo a possibilidade de estreitamento da anastomose jejunojejunal."
     word: true
 
   - trigger: "reconstrucaotransito4"
@@ -5002,9 +5272,19 @@ matches:
     replace: Estreitamento abrupto do calibre, subestenosante, do íleo distal e de segmentos colônicos a partir da reconstrução do trânsito intestinal, determinando moderada distensão hidroaérea e espessamento parietal de alças delgadas a montante, por vezes formando nível. Há progressão do meio de contraste oral até o segmento colônico da loja retal.
     word: true
 
+  - trigger: "estenoseanastomose3c"
+    label: "Estreitamento subestenosante do íleo distal pós-reconstrução (conclusão)"
+    replace: "Estreitamento subestenosante do íleo distal e de segmentos colônicos a partir da reconstrução do trânsito, com distensão de alças delgadas a montante."
+    word: true
+
   - trigger: "colite4"
     label: "Colite de exclusão (derivação)"
     replace: Espessamento e proliferação gordurosa da submucosa do íleo distal e de segmentos colônicos, associados a ingurgitamento vascular e leve densificação da gordura mesentérica, achados que podem estar relacionados a colite de exclusão (derivação).
+    word: true
+
+  - trigger: "colite4c"
+    label: "Colite de exclusão (derivação) (conclusão)"
+    replace: "Achados que podem estar relacionados a colite de exclusão (derivação)."
     word: true
 
   - trigger: "coproestase2"
@@ -5027,9 +5307,19 @@ matches:
     replace: Divertículos colônicos esparsos, destacando-se espessamento parietal segmentar do sigmoide, associado a densificação dos planos gordurosos, lâminas líquidas adjacentes, ingurgitamento de vasos mesentéricos e aumento do número de linfonodos regionais e retroperitoneais. Observam-se coleções na cavidade abdominal com nível hidroaéreo, medindo em conjunto _ cm, com volume de _ cm³. O conjunto de achados é sugestivo de diverticulite aguda complicada. Não se pode excluir outra etiologia sobreposta.
     word: true
 
+  - trigger: "diverticulite2c"
+    label: "Diverticulite aguda complicada com coleções (conclusão)"
+    replace: "Diverticulite aguda complicada com coleções, não se podendo excluir outra etiologia sobreposta."
+    word: true
+
   - trigger: "estreitamentoretossigmoide2"
     label: "Espessamento retossigmoide inespecífico"
     replace: Espessamento parietal da transição retossigmoide, com extensão de cerca de _ cm, associado a tênue densificação do tecido adiposo e aumento do número de linfonodos adjacentes, sem linfonodomegalias. O conjunto de achados deve ser avaliado por colonoscopia, caso exista a indicação clínica.
+    word: true
+
+  - trigger: "estreitamentoretossigmoide2c"
+    label: "Espessamento retossigmoide inespecífico (conclusão)"
+    replace: "Espessamento parietal da transição retossigmoide, inespecífico."
     word: true
 
   - trigger: "neoplasiatransverso4"
@@ -5037,14 +5327,29 @@ matches:
     replace: Espessamento parietal irregular segmentar do cólon transverso, medindo _ cm de extensão, notando-se aparente descontinuidade parietal no cólon ascendente (provável local de perfuração). Associam-se acentuado pneumoperitônio, líquido livre e material de aspecto fecaloide na cavidade abdominal, bem como densificação de planos adiposos adjacentes e aumento do número e das dimensões de linfonodos regionais e retroperitoneais, medindo até _ cm no hilo hepático. O conjunto de achados sugere processo neoplásico primário complicado com abdome agudo perfurativo.
     word: true
 
+  - trigger: "neoplasiatransverso4c"
+    label: "Neoplasia do cólon transverso com abdome agudo perfurativo (conclusão)"
+    replace: "Achados sugerindo processo neoplásico primário do cólon transverso complicado com abdome agudo perfurativo."
+    word: true
+
   - trigger: "neoplasiaretossigmoide2"
     label: "Neoplasia polipoide do reto superior"
     replace: Espessamento parietal segmentar irregular com massa expansiva de aspecto polipoide, medindo cerca de _ cm, localizada no reto superior, distando aproximadamente _ cm da borda anal. A lesão é suboclusiva e apresenta realce heterogêneo pelo meio de contraste. Associam-se pequena quantidade de líquido livre na cavidade abdominal, bem como aumento do número de linfonodos retroperitoneais e na raiz do mesentério. O conjunto de achados sugere a possibilidade de neoplasia primária. Correlacionar com colonoscopia.
     word: true
 
+  - trigger: "neoplasiaretossigmoide2c"
+    label: "Neoplasia polipoide do reto superior (conclusão)"
+    replace: "Lesão polipoide suboclusiva no reto superior, sugerindo neoplasia primária."
+    word: true
+
   - trigger: "ileoparalitico1"
     label: "Íleo paralítico com distensão gástrica e esofágica"
     replace: Distensão líquida difusa de alças delgadas, câmara gástrica e esôfago torácico, por vezes com nível hidroaéreo, porém sem caracterização de fator mecânico obstrutivo ou pontos abruptos de redução de calibre, achados de provável natureza metabólica/hidroeletrolítica (íleo paralítico).
+    word: true
+
+  - trigger: "ileoparalitico1c"
+    label: "Íleo paralítico com distensão gástrica e esofágica (conclusão)"
+    replace: "Distensão de alças delgadas, da câmara gástrica e do esôfago sem fator mecânico obstrutivo, de provável natureza metabólica/hidroeletrolítica (íleo paralítico)."
     word: true
 
   - trigger: "coproestase3"
@@ -5057,9 +5362,19 @@ matches:
     replace: Espessamento parietal segmentar e circunferencial de alças delgadas jejunais, associado a densificação do tecido adiposo na raiz do mesentério, aumento do número de linfonodos regionais, espessamento e realce peritoneal, bem como pneumoperitônio e moderada quantidade de líquido livre na cavidade abdominal. O conjunto de achados é sugestivo de abdome agudo perfurativo.
     word: true
 
+  - trigger: "perfuracaobloqueada3c"
+    label: "Abdome agudo perfurativo de alças jejunais (conclusão)"
+    replace: "Espessamento parietal de alças jejunais com pneumoperitônio, sugestivo de abdome agudo perfurativo."
+    word: true
+
   - trigger: "ileoparalitico2"
     label: "Íleo paralítico de alças delgadas"
     replace: Distensão líquida difusa de alças delgadas, por vezes com nível hidroaéreo, porém sem caracterização de fator mecânico obstrutivo ou pontos abruptos de redução de calibre, achados de provável natureza metabólica/hidroeletrolítica (íleo paralítico).
+    word: true
+
+  - trigger: "ileoparalitico2c"
+    label: "Íleo paralítico de alças delgadas (conclusão)"
+    replace: "Distensão de alças delgadas sem fator mecânico obstrutivo, de provável natureza metabólica/hidroeletrolítica (íleo paralítico)."
     word: true
 
   - trigger: "enteritesalteada1"
@@ -5077,6 +5392,11 @@ matches:
     replace: Aparente espessamento parietal e distensão segmentar de algumas alças delgadas em topografia do abdome inferior, associados a ingurgitamento vascular, densificação do tecido adiposo adjacente e moderada quantidade de líquido livre na cavidade abdominal. Os achados podem estar associados a processo inflamatório/infeccioso intra-abdominal, presumivelmente de origem intestinal, de difícil avaliação no protocolo sem contraste.
     word: true
 
+  - trigger: "ileoespessado3c"
+    label: "Processo inflamatório intestinal indeterminado (sem contraste) (conclusão)"
+    replace: "Espessamento e distensão segmentar de alças delgadas, que podem estar associados a processo inflamatório/infeccioso de provável origem intestinal."
+    word: true
+
   - trigger: "herniainterna3"
     label: "Hérnia interna transmesentérica com sinal do redemoinho"
     replace: Transição abrupta do calibre de alças delgadas na região do hipogástrio, associada a rotação do mesentério vascular ("sinal do redemoinho"), com consequente distensão aérea, com calibre máximo de _ cm. Observam-se densificação difusa dos tecidos adiposos na raiz do mesentério, ingurgitamento da artéria mesentérica superior (medindo _ cm, normal até 0,8 cm), aumento do número de linfonodos mesentéricos e acentuada quantidade de líquido livre na cavidade peritoneal.
@@ -5090,6 +5410,11 @@ matches:
   - trigger: "estenoseanastomose4"
     label: "Obstrução na enteroenteroanastomose sem sofrimento vascular"
     replace: Transição abrupta do calibre de alças delgadas na pelve, na topografia da enteroenteroanastomose, associada a rotação do tecido adiposo e do mesentério vascular adjacente, com consequente distensão hidroaérea de alças delgadas a montante. Associa-se aumento do número de linfonodos mesentéricos e retroperitoneais. Não há sinais de sofrimento vascular das alças descritas no presente estudo.
+    word: true
+
+  - trigger: "estenoseanastomose4c"
+    label: "Obstrução na enteroenteroanastomose sem sofrimento vascular (conclusão)"
+    replace: "Transição abrupta de calibre na enteroenteroanastomose com rotação do mesentério e distensão de alças a montante, sem sinais de sofrimento vascular."
     word: true
 
   - trigger: "neoplasiatransverso5"
@@ -5107,6 +5432,11 @@ matches:
     replace: Área de espessamento parietal com estreitamento luminal no cólon sigmoide. Associam-se aumento do número de linfonodos regionais e acentuada distensão hidroaérea de alças colônicas a montante, com densificação da gordura perivisceral. A possibilidade de neoplasia colônica primária pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "neoplasiasigmoide2c"
+    label: "Neoplasia do sigmoide com distensão colônica a montante (conclusão)"
+    replace: "Espessamento parietal estenosante do sigmoide com distensão colônica a montante, podendo corresponder a neoplasia colônica primária."
+    word: true
+
   - trigger: "pneumatoseintestinal1"
     label: "Pneumatose do ceco e ascendente por isquemia"
     replace: Sinais de pneumatose no cólon ascendente e no ceco, achado que sugere estar relacionado a isquemia.
@@ -5115,6 +5445,11 @@ matches:
   - trigger: "marotacao1"
     label: "Má rotação intestinal"
     replace: Sinais de má rotação intestinal, caracterizados por ângulo de Treitz à direita, predominância de alças colônicas à esquerda e delgadas à direita, artéria mesentérica superior à direita da veia mesentérica superior e ausência da terceira porção do duodeno retroperitoneal.
+    word: true
+
+  - trigger: "marotacao1c"
+    label: "Má rotação intestinal (conclusão; também de marotacao2)"
+    replace: "Má rotação intestinal."
     word: true
 
   - trigger: "marotacao2"
@@ -5127,9 +5462,19 @@ matches:
     replace: Área de redução de calibre de alça ileal na fossa ilíaca direita, a partir de onde se observa distensão de alças delgadas a montante, notando-se material fecaloide e gás em alças a jusante, sugerindo suboclusão. Associam-se densificação do tecido adiposo mesentérico, bem como pequena quantidade de líquido livre na cavidade abdominal.
     word: true
 
+  - trigger: "suboclusaodelgado1c"
+    label: "Suboclusão de delgado com transição na fossa ilíaca direita (conclusão)"
+    replace: "Redução de calibre de alça ileal na fossa ilíaca direita com distensão a montante, sugerindo suboclusão."
+    word: true
+
   - trigger: "suboclusaodelgado2"
     label: "Suboclusão de delgado sem ponto abrupto de obstrução"
     replace: Área de redução de calibre de alça ileal distal na fossa ilíaca direita, a partir de onde se observa distensão de alças delgadas a montante, porém sem a caracterização de ponto abrupto de obstrução, notando-se material fecaloide e gás em alças a jusante, sugerindo suboclusão. Observam-se ainda áreas de espessamento parietal circunferencial de alças delgadas. Associam-se densificação do tecido adiposo mesentérico, bem como ingurgitamento da arcada vascular regional e moderada quantidade de líquido livre na cavidade abdominal. O conjunto de achados, embora inespecífico, pode estar relacionado a processo inflamatório/infeccioso. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "suboclusaodelgado2c"
+    label: "Suboclusão de delgado sem ponto abrupto de obstrução (conclusão)"
+    replace: "Suboclusão de delgado sem ponto abrupto de obstrução, com espessamento parietal de alças, que pode estar relacionado a processo inflamatório/infeccioso."
     word: true
 
   - trigger: "enteritesalteada2"
@@ -5137,9 +5482,19 @@ matches:
     replace: Heterogeneidade, espessamento e realce parietal circunferencial e segmentar na válvula ileocecal/íleo distal, subestenosante, determinando acentuada distensão de alças delgadas a montante até segmento de alça jejunal em flanco esquerdo, onde se observa outra área de espessamento parietal. Associam-se ingurgitamento dos vasos retos, discreta densificação da gordura mesentérica, bem como aumento do número de linfonodos na raiz do mesentério e mínima quantidade de líquido livre na cavidade abdominal. O conjunto de achados sugere processo inflamatório acometendo válvula ileocecal e alça jejunal (enterite), determinando abdome agudo suboclusivo. Não se pode excluir outro processo sobreposto.
     word: true
 
+  - trigger: "enteritesalteada2c"
+    label: "Enterite subestenosante ileocecal e jejunal com suboclusão (conclusão)"
+    replace: "Achados sugerindo enterite da válvula ileocecal e de alça jejunal, determinando abdome agudo suboclusivo, não se podendo excluir outro processo sobreposto."
+    word: true
+
   - trigger: "diverticulomeckel"
     label: "Divertículo de Meckel sem sinais inflamatórios"
     replace: Imagem tubuliforme adjacente ao íleo distal, que pode representar divertículo de Meckel, sem sinais tomográficos inflamatórios (com frequência achado incidental, correlação clínica).
+    word: true
+
+  - trigger: "diverticulomeckelc"
+    label: "Divertículo de Meckel sem sinais inflamatórios (conclusão)"
+    replace: "Imagem tubuliforme adjacente ao íleo distal, que pode representar divertículo de Meckel, sem sinais inflamatórios."
     word: true
 
   - trigger: "volvodelgado3"
@@ -5157,9 +5512,19 @@ matches:
     replace: Interposição de alças cólicas distendidas entre a borda hepática e a região subdiafragmática direita, caracterizando o sinal de Chilaiditi.
     word: true
 
+  - trigger: "interposicaochilaiditic"
+    label: "Sinal de Chilaiditi (interposição colônica) (conclusão)"
+    replace: "Sinal de Chilaiditi."
+    word: true
+
   - trigger: "volvodelgado4"
     label: "Volvo de sigmoide com sinal do grão de café"
     replace: Transição abrupta do calibre do cólon sigmoide no mesogástrio, onde se identifica torção da alça e do mesentério adjacente, determinando acentuada distensão gasosa e fecaloide dos segmentos cólicos a montante, em forma de arco ("sinal do grão de café"). Destaca-se também densificação do tecido adiposo da raiz do mesentério.
+    word: true
+
+  - trigger: "volvodelgado4c"
+    label: "Volvo de sigmoide com sinal do grão de café (conclusão)"
+    replace: "Volvo de sigmoide."
     word: true
 
   - trigger: "volvodelgado5"
@@ -5167,9 +5532,19 @@ matches:
     replace: Transição abrupta do calibre do cólon sigmoide no mesogástrio, onde se identifica torção da alça e do mesentério adjacente, determinando acentuada distensão gasosa e fecaloide dos segmentos cólicos a montante, em forma de arco. Destaca-se também densificação do tecido adiposo da raiz do mesentério. Há deslocamento do fígado para a esquerda, determinado pelo cólon distendido e interposto entre ele e a parede abdominal.
     word: true
 
+  - trigger: "volvodelgado5c"
+    label: "Volvo de sigmoide com deslocamento hepático (conclusão)"
+    replace: "Volvo de sigmoide com interposição colônica e deslocamento hepático."
+    word: true
+
   - trigger: "volvodelgado6"
     label: "Volvo do cólon ascendente/ceco"
     replace: Transição abrupta do calibre do cólon ascendente na região do mesogástrio, associada a rotação do mesentério vascular ("sinal do redemoinho"), determinando acentuada distensão gasosa e fecaloide dos segmentos a montante. Observam-se densificação difusa dos tecidos adiposos na raiz do mesentério, aumento do número de linfonodos mesentéricos e pequena quantidade de líquido livre na cavidade peritoneal, não sendo possível avaliar sofrimento de alças diante do protocolo sem contraste. O conjunto dos achados sugere abdome agudo obstrutivo, podendo-se admitir a possibilidade de volvo como principal hipótese dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "volvodelgado6c"
+    label: "Volvo do cólon ascendente/ceco (conclusão)"
+    replace: "Achados sugerindo abdome agudo obstrutivo, tendo como principal hipótese volvo do cólon ascendente/ceco."
     word: true
 
   - trigger: "pneumatoseintestinal2"
@@ -5177,9 +5552,19 @@ matches:
     replace: Pneumatose difusa gástrica e de alças intestinais delgadas, associada a gás no sistema venoso portal (veias porta, esplênica e mesentérica superior) e no baço. O conjunto de achados sugere abdome agudo vascular (isquemia mesentérica).
     word: true
 
+  - trigger: "pneumatoseintestinal2c"
+    label: "Pneumatose intestinal com gás no sistema porta (isquemia mesentérica) (conclusão)"
+    replace: "Pneumatose gástrica e intestinal com gás no sistema porta, sugerindo abdome agudo vascular (isquemia mesentérica)."
+    word: true
+
   - trigger: "colite6"
     label: "Processo inflamatório do sigmoide com perfuração"
     replace: Área de espessamento parietal segmentar do cólon sigmoide, com extensão de cerca de _ cm, com densificação de planos adiposos adjacentes, pequeno foco de pneumoperitônio e finas lâminas líquidas. O conjunto de achados sugere processo inflamatório/infeccioso local com perfuração.
+    word: true
+
+  - trigger: "colite6c"
+    label: "Processo inflamatório do sigmoide com perfuração (conclusão)"
+    replace: "Espessamento parietal do sigmoide com pneumoperitônio, sugerindo processo inflamatório/infeccioso com perfuração."
     word: true
 
   - trigger: "obstrucaobridas4"
@@ -5187,9 +5572,19 @@ matches:
     replace: Sinais de aderência entre alças intestinais no quadrante inferior esquerdo do abdome, onde se observa segmento de alça delgada com evidências de isquemia, representadas por redução da contrastação pelo meio de contraste endovenoso e densificação de planos gordurosos mesentéricos regionais. Há distensão hidroaérea da câmara gástrica e de alças intestinais a montante. Esse conjunto de achados sugere a possibilidade de brida complicada com isquemia de segmento de alça delgada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "obstrucaobridas4c"
+    label: "Brida complicada com isquemia de alça delgada (conclusão)"
+    replace: "Achados sugerindo brida complicada com isquemia de segmento de alça delgada."
+    word: true
+
   - trigger: "obstrucaobridas5"
     label: "Obstrução por brida com hipocontrastação de alças"
     replace: Transição abrupta de calibre em alça jejunoileal na região supraumbilical à esquerda, associada a distensão de segmentos de alças jejunais, com conteúdo líquido, por vezes formando nível hidroaéreo, associada a densificação dos planos adjacentes e lâminas líquidas, sugerindo a possibilidade de abdome agudo obstrutivo de provável natureza aderencial/brida. Associa-se hipocontrastação das alças distendidas.
+    word: true
+
+  - trigger: "obstrucaobridas5c"
+    label: "Obstrução por brida com hipocontrastação de alças (conclusão)"
+    replace: "Achados sugerindo abdome agudo obstrutivo de provável natureza aderencial/brida, com hipocontrastação das alças distendidas."
     word: true
 
   - trigger: "apendagiteepiploica1"
@@ -5197,9 +5592,19 @@ matches:
     replace: Imagem ovalada com densidade adiposa na borda antimesentérica do cólon sigmoide, associada a densificação dos planos gordurosos adjacentes. A possibilidade de apendagite epiploica pode ser considerada dentre os diagnósticos diferenciais, se dados clínicos e laboratoriais compatíveis.
     word: true
 
+  - trigger: "apendagiteepiploica1c"
+    label: "Apendagite epiploica do sigmoide (conclusão)"
+    replace: "Imagem com densidade adiposa e densificação adjacente junto ao sigmoide, podendo corresponder a apendagite epiploica."
+    word: true
+
   - trigger: "apendagiteepiploica2"
     label: "Apendagite epiploica do ceco"
     replace: Imagem ovalada com densidade de gordura e anel hiperdenso periférico na borda antimesentérica do ceco, sugerindo processo inflamatório/infeccioso do apêndice epiploico (apendagite).
+    word: true
+
+  - trigger: "apendagiteepiploica2c"
+    label: "Apendagite epiploica do ceco (conclusão)"
+    replace: "Imagem com densidade de gordura e anel hiperdenso junto ao ceco, sugerindo apendagite epiploica."
     word: true
 
   - trigger: "colite7"
@@ -5207,9 +5612,19 @@ matches:
     replace: Espessamento parietal e hiper-realce mucoso dos cólons sigmoide e descendente, associados a densificação do tecido adiposo adjacente, pequena quantidade de líquido livre na cavidade pélvica, linfonodos regionais aumentados em número e ingurgitamento dos vasos pericólicos. O conjunto de achados sugere processo inflamatório/infeccioso agudo inespecífico (colite). Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "colite7c"
+    label: "Colite do sigmoide e descendente (conclusão)"
+    replace: "Achados sugerindo colite aguda inespecífica do sigmoide e do descendente."
+    word: true
+
   - trigger: "colite8"
     label: "Colite direita com acometimento do íleo terminal"
     replace: Aparente estratificação e espessamento parietal do cólon transverso, ascendente, ceco e íleo terminal, associados a linfonodos regionais proeminentes, hiper-realce mucoso e ingurgitamento dos vasos pericólicos. O conjunto de achados sugere processo inflamatório/infeccioso agudo inespecífico (colite), porém melhor avaliado em protocolo específico (enterotomografia).
+    word: true
+
+  - trigger: "colite8c"
+    label: "Colite direita com acometimento do íleo terminal (conclusão)"
+    replace: "Achados sugerindo colite aguda inespecífica do cólon direito e transverso, com acometimento do íleo terminal."
     word: true
 
   - trigger: "ileiteterminal2"
@@ -5217,9 +5632,19 @@ matches:
     replace: Estratificação e espessamento parietal do íleo terminal, com densificação da gordura mesentérica adjacente, além de indefinição da válvula ileocecal, parcialmente caracterizados no presente protocolo de estudo, associados a linfonodomegalias regionais. O conjunto de achados sugere processo inflamatório/infeccioso agudo (ileíte terminal).
     word: true
 
+  - trigger: "ileiteterminal2c"
+    label: "Ileíte terminal com linfonodomegalias regionais (conclusão)"
+    replace: "Achados sugerindo ileíte terminal aguda, com linfonodomegalias regionais."
+    word: true
+
   - trigger: "ileoespessado4"
     label: "Processo inflamatório regional em fossa ilíaca direita"
     replace: Densificação de planos gordurosos mesentéricos, notadamente na fossa ilíaca direita, com ingurgitamento da arcada vascular e aumento do número de linfonodos regionais e retroperitoneais. Associa-se hiper-realce mucoso de alças intestinais, notadamente na região do íleo terminal e ceco. Nota-se ainda mínima quantidade de líquido livre na cavidade pélvica. Esse conjunto de achados, embora inespecífico, sugere a possibilidade de processo inflamatório regional. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "ileoespessado4c"
+    label: "Processo inflamatório regional em fossa ilíaca direita (conclusão)"
+    replace: "Densificação mesentérica e hiper-realce mucoso na fossa ilíaca direita, sugerindo a possibilidade de processo inflamatório regional."
     word: true
 
   - trigger: "intussuscepcao2"
@@ -5227,9 +5652,19 @@ matches:
     replace: Imagem com aspecto em "alvo" na transição ileocólica, associada a leve distensão líquida do íleo distal, podendo representar intussuscepção intestinal.
     word: true
 
+  - trigger: "intussuscepcao2c"
+    label: "Intussuscepção ileocólica (sinal do alvo) (conclusão)"
+    replace: "Imagem em alvo na transição ileocólica, podendo representar intussuscepção."
+    word: true
+
   - trigger: "colite9"
     label: "Colite do sigmoide com perfuração"
     replace: Espessamento parietal do cólon sigmoide, com ingurgitamento da vasa recta, linfonodomegalia regional e proliferação com densificação de planos gordurosos periviscerais, sugerindo processo inflamatório. Há espessamento das reflexões peritoneais adjacentes e pneumoperitônio, sugerindo perfuração.
+    word: true
+
+  - trigger: "colite9c"
+    label: "Colite do sigmoide com perfuração (conclusão)"
+    replace: "Espessamento parietal do sigmoide com pneumoperitônio, sugerindo processo inflamatório com perfuração."
     word: true
 
   - trigger: "estreitamentoretossigmoide3"
@@ -5237,9 +5672,19 @@ matches:
     replace: Espessamento e realce parietal do reto, do ceco e dos cólons transverso e ascendente, destacando-se linfonodomegalias perirretais, medindo até _ cm no menor eixo axial. Associa-se pequena quantidade de líquido livre na cavidade pélvica. Os achados podem corresponder a processo inflamatório/infeccioso, não se podendo excluir neoplasia sobreposta. Sugere-se prosseguir investigação.
     word: true
 
+  - trigger: "estreitamentoretossigmoide3c"
+    label: "Espessamento colorretal indeterminado com linfonodomegalias (conclusão)"
+    replace: "Espessamento parietal colorretal com linfonodomegalias perirretais, podendo corresponder a processo inflamatório/infeccioso, não se podendo excluir neoplasia sobreposta."
+    word: true
+
   - trigger: "colite10"
     label: "Espessamento retossigmoide e do descendente inflamatório"
     replace: Espessamento parietal circunferencial do reto e dos cólons sigmoide e descendente, associado a ingurgitamento dos vasos retos e hiper-realce mucoso após a administração do meio de contraste endovenoso. O conjunto de achados, embora indeterminado, sugere processo inflamatório/infeccioso, devendo-se correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "colite10c"
+    label: "Espessamento retossigmoide e do descendente inflamatório (conclusão)"
+    replace: "Espessamento parietal do reto, sigmoide e descendente, sugerindo processo inflamatório/infeccioso."
     word: true
 
   - trigger: "enteritesalteada3"
@@ -5262,9 +5707,19 @@ matches:
     replace: Redução do calibre/estenose da transição retossigmoidea, associada a consequente aumento do espaço pré-sacral, achados que sugerem processo inflamatório crônico (fase fibrocicatricial/estenosante), devendo-se considerar doença inflamatória intestinal como diferencial (Crohn/retocolite). Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "estenosecicatricial2c"
+    label: "Estenose retossigmoide com doença inflamatória intestinal como diferencial (conclusão)"
+    replace: "Estenose da transição retossigmoide, sugerindo processo inflamatório crônico fibrocicatricial, devendo-se considerar doença inflamatória intestinal (Crohn/retocolite) como diferencial."
+    word: true
+
   - trigger: "enteritesalteada4"
     label: "Enterite ileal em atividade com alça fechada"
     replace: Estratificação e espessamento parietal de alguns segmentos ileais, com área de redução de calibre na fossa ilíaca direita, associadas a hiper-realce mucoso pelo meio de contraste, ingurgitamento da vasa recta, discreta densificação dos planos gordurosos mesentéricos, bem como pequena quantidade de líquido livre na cavidade abdominal e aumento do número e do tamanho de linfonodos regionais, da raiz do mesentério e retroperitoneais. Destaca-se ainda distensão com nível hidroaéreo entre os segmentos espessados. O conjunto de achados sugere processo inflamatório/infeccioso em atividade. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "enteritesalteada4c"
+    label: "Enterite ileal em atividade com alça fechada (conclusão)"
+    replace: "Espessamento parietal de segmentos ileais com redução de calibre e distensão entre eles, sugerindo processo inflamatório/infeccioso em atividade."
     word: true
 
   - trigger: "ileiteterminal3"
@@ -5287,9 +5742,19 @@ matches:
     replace: Espessamento parietal do cólon sigmoide, com extensão aproximada de _ cm, apresentando trajeto fistuloso entre sua parede anteroinferior e a parede superior da bexiga urinária, distando aproximadamente _ cm da borda anal. A fístula apresenta extensão aproximada de _ cm e diâmetro de _ cm. Associam-se espessamento da parede superior da bexiga urinária e focos gasosos em seu interior, possivelmente reacional.
     word: true
 
+  - trigger: "fistulaenterocolica4c"
+    label: "Fístula colovesical extensa (conclusão)"
+    replace: "Espessamento parietal do sigmoide com fístula colovesical."
+    word: true
+
   - trigger: "neuroendocrinomesocolon2"
     label: "Tumor neuroendócrino do íleo terminal com metástase mesentérica"
     replace: Espessamento circunferencial e irregular do íleo terminal, não estenosante, associado a realce parietal. Nota-se ainda massa espiculada com estriações, heterogênea, predominantemente hipodensa, com calcificações de permeio, localizada junto ao íleo terminal, medindo _ cm (LL x CC x AP), com volume de _ cm³, com realce após a administração do meio de contraste endovenoso, bem como densificação da gordura circunjacente e aumento do número de linfonodos locorregionais. A possibilidade de tumor neuroendócrino do íleo terminal com metástase mesentérica pode ser considerada. Os diagnósticos diferenciais devem ser aplicados. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "neuroendocrinomesocolon2c"
+    label: "Tumor neuroendócrino do íleo terminal com metástase mesentérica (conclusão)"
+    replace: "Espessamento do íleo terminal com massa mesentérica espiculada, podendo corresponder a tumor neuroendócrino do íleo terminal com metástase mesentérica."
     word: true
 
   - trigger: "neuroendocrinomesocolon3"
@@ -5297,9 +5762,19 @@ matches:
     replace: Espessamento parietal circunferencial irregular subestenosante do íleo distal, em cerca de _ cm de extensão, distando _ cm da válvula ileocecal. Na topografia do mesentério adjacente ao segmento ileal acima descrito, destaca-se massa espiculada extraluminal com estriações (reação desmoplásica), com calcificações de permeio, medindo _ cm (LL x CC x AP), com volume de _ cm³, com realce após a administração do meio de contraste endovenoso, bem como densificação da gordura circunjacente, aumento do número de linfonodos locorregionais e pequena quantidade de líquido livre na cavidade peritoneal. Associa-se distensão hidroaérea de alças delgadas a montante. Achados tomográficos sugestivos de tumor neuroendócrino do íleo distal/terminal, com implante mesentérico secundário associado e sinais de abdome agudo suboclusivo.
     word: true
 
+  - trigger: "neuroendocrinomesocolon3c"
+    label: "Tumor neuroendócrino do íleo distal com reação desmoplásica (conclusão)"
+    replace: "Achados sugestivos de tumor neuroendócrino do íleo distal/terminal com implante mesentérico secundário e sinais de abdome agudo suboclusivo."
+    word: true
+
   - trigger: "neoplasiadescendente2"
     label: "Neoplasia do cólon descendente com invasão esplênica e perfuração"
     replace: Espessamento parietal circunferencial e irregular do cólon descendente, ao nível da flexura esplênica, com extensão craniocaudal de cerca de _ cm. Destaca-se área de descontinuidade focal da parede na borda antimesentérica da lesão, com coleção adjacente, medindo _ cm, com volume de _ cm³. Há sinais de invasão da lesão no parênquima esplênico, onde se observa coleção subcapsular heterogênea, medindo _ cm, com volume de _ cm³. Associam-se aumento do número e das dimensões de linfonodos regionais e retroperitoneais, densificação do tecido adiposo adjacente e moderada quantidade de líquido livre na cavidade abdominal e pélvica. Os achados sugerem neoplasia colônica primária complicada com extensão esplênica, perfuração e coleções.
+    word: true
+
+  - trigger: "neoplasiadescendente2c"
+    label: "Neoplasia do cólon descendente com invasão esplênica e perfuração (conclusão)"
+    replace: "Achados sugerindo neoplasia colônica primária complicada com extensão esplênica, perfuração e coleções."
     word: true
 
   - trigger: "colite12"
@@ -5307,9 +5782,19 @@ matches:
     replace: Aparente área de estreitamento focal do transverso (podendo ter origem neoplásica dentro do contexto clínico), com distensão de alças a montante, bem como espessamento parietal circunferencial da porção direita do cólon transverso, do ascendente e do ceco. Destaca-se ainda aumento do calibre do apêndice cecal, possivelmente reacional. Associam-se pequena quantidade de líquido livre na cavidade abdominal, densificação do tecido adiposo e aumento do número de linfonodos regionais.
     word: true
 
+  - trigger: "colite12c"
+    label: "Estreitamento do cólon transverso com colite direita (sem contraste) (conclusão)"
+    replace: "Aparente estreitamento focal do transverso com distensão a montante, podendo ter origem neoplásica, e espessamento parietal do cólon direito."
+    word: true
+
   - trigger: "estreitamentoretossigmoide4"
     label: "Espessamento do cólon transverso — neoplasia ou endometriose"
     replace: Espessamento parietal irregular segmentar do cólon transverso (em topografia pélvica), com extensão de cerca de _ cm, notando-se formações hipodensas heterogêneas adjacentes, que se estendem até a porção interna da parede abdominal anterior, destacando-se também densificação dos planos adiposos adjacentes, linfonodos regionais aumentados em número e pequena quantidade de líquido livre local. A lesão se apresenta em íntimo contato com alças delgadas locais, sem nítido plano de clivagem com elas, associada a pequena distensão segmentar. Dentre as hipóteses diagnósticas pode-se admitir inicialmente origem neoplásica, não se podendo descartar endometriose, caso exista estreita correlação clínica/cirúrgica pregressa.
+    word: true
+
+  - trigger: "estreitamentoretossigmoide4c"
+    label: "Espessamento do cólon transverso — neoplasia ou endometriose (conclusão)"
+    replace: "Espessamento parietal irregular do cólon transverso com formações adjacentes, admitindo-se inicialmente origem neoplásica, não se podendo descartar endometriose."
     word: true
 
   - trigger: "neoplasiasigmoide3"
@@ -5317,14 +5802,29 @@ matches:
     replace: Espessamento parietal circunferencial e irregular do cólon na transição sigmoide/descendente, com extensão de cerca de _ cm, associado a distensão de alças a montante (suboclusivo). Associam-se pequena quantidade de líquido livre na cavidade abdominal, densificação do tecido adiposo e aumento do número de linfonodos regionais. A possibilidade de lesão de natureza neoplásica pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "neoplasiasigmoide3c"
+    label: "Neoplasia da transição sigmoide/descendente suboclusiva (conclusão)"
+    replace: "Espessamento parietal irregular suboclusivo na transição sigmoide/descendente, podendo corresponder a lesão neoplásica."
+    word: true
+
   - trigger: "neoplasiaretossigmoide3"
     label: "Neoplasia retossigmoide infiltrativa com invasão prostática"
     replace: Lesão expansiva de aspecto infiltrativo, limites pouco definidos, medindo cerca de _ cm, localizada na ampola retal e na porção terminal do cólon sigmoide, com extensão para planos gordurosos regionais. A lesão é subestenosante, apresenta prováveis áreas de necrose e não exibe nítidos planos de clivagem com a próstata, as vesículas seminais e a parede posterior da bexiga urinária. A possibilidade de neoplasia deve ser considerada.
     word: true
 
+  - trigger: "neoplasiaretossigmoide3c"
+    label: "Neoplasia retossigmoide infiltrativa com invasão prostática (conclusão)"
+    replace: "Lesão infiltrativa subestenosante do reto e do sigmoide sem planos de clivagem com a próstata, as vesículas seminais e a bexiga, devendo-se considerar neoplasia."
+    word: true
+
   - trigger: "neoplasiasigmoide4"
     label: "Neoplasia do sigmoide com perfuração bloqueada"
     replace: Massa de contornos irregulares junto ao cólon sigmoide, que apresenta espessamento parietal, medindo _ cm, associada a densificação da gordura adjacente e aumento numérico dos linfonodos regionais, sem nítidos planos de clivagem com alças delgadas adjacentes. Observam-se focos de pneumoperitônio adjacentes à lesão. Os achados sugerem neoplasia primária colônica complicada com perfuração bloqueada. Os diagnósticos diferenciais devem ser aplicados.
+    word: true
+
+  - trigger: "neoplasiasigmoide4c"
+    label: "Neoplasia do sigmoide com perfuração bloqueada (conclusão)"
+    replace: "Achados sugerindo neoplasia primária do sigmoide complicada com perfuração bloqueada."
     word: true
 
   - trigger: "neoplasiasigmoide5"
@@ -5342,6 +5842,11 @@ matches:
     replace: Lesão expansiva de aspecto infiltrativo, estenosante, medindo _ cm de extensão, determinando espessamento parietal circunferencial na porção inferior do cólon descendente, promovendo distensão hidroaérea de alças colônicas e delgadas. Outra lesão semelhante, medindo _ cm de extensão, no sigmoide, próxima à transição com o cólon descendente. Associa-se ingurgitamento dos vasos mesentéricos e densificação dos planos gordurosos adjacentes às lesões, bem como linfonodomegalias regionais. A possibilidade de neoplasias colônicas primárias sincrônicas pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "neoplasiasincronicac"
+    label: "Neoplasias colônicas primárias sincrônicas (conclusão)"
+    replace: "Lesões estenosantes no cólon descendente e no sigmoide, podendo corresponder a neoplasias colônicas primárias sincrônicas."
+    word: true
+
   - trigger: "neoplasiaflexura1"
     label: "Neoplasia da flexura esplênica com espessamento ileal associado"
     replace: Espessamento parietal segmentar irregular com massa expansiva de aspecto exofítico, com necrose central e acentuada neoangiogênese adjacente, medindo cerca de _ cm, com epicentro na flexura esplênica, determinando acentuada distensão com coproestase de alças intestinais a montante. A lesão não apresenta nítidos planos de clivagem com a cauda do pâncreas e com o rim esquerdo, deslocando este posteriormente. Destaca-se ainda espessamento parietal circunferencial e regular acometendo a válvula ileocecal e o íleo terminal/distal, com extensão de aproximadamente _ cm. Associam-se moderada quantidade de líquido livre na cavidade abdominal, bem como aumento do número e das dimensões de linfonodos retroperitoneais e na raiz do mesentério, medindo até _ cm na cadeia ilíaca comum direita.
@@ -5357,6 +5862,11 @@ matches:
     replace: Espessamento parietal circunferencial e irregular do ceco, apresentando realce pelo meio de contraste endovenoso, estendendo-se para a válvula ileocecal e a base do apêndice cecal, que é preenchido por material hipodenso e apresenta espessamento parietal. Associam-se aumento do número e do tamanho de linfonodos regionais, densificação de tecidos adiposos adjacentes, lâminas líquidas que se estendem até a região pélvica, bem como espessamento parietal de alças delgadas ileais, provavelmente reacional à alteração inflamatória acima descrita. Notam-se ainda duas coleções adjacentes, uma medindo _ cm, com volume de _ cm³ (junto ao apêndice cecal), outra medindo _ cm, com volume de _ cm³ (localizada entre a borda antimesentérica do íleo e a parede abdominal na fossa ilíaca direita). Destaca-se hérnia umbilical com material hipodenso (provável coleção), medindo cerca de _ cm, com volume de _ cm³. O conjunto de achados sugere possível neoplasia local, com processo inflamatório/infeccioso apendicular complicado sobreposto. Correlacionar com dados clínicos e laboratoriais, não disponíveis no momento do laudo.
     word: true
 
+  - trigger: "neoplasiaceco3c"
+    label: "Neoplasia do ceco com apendicite complicada (conclusão)"
+    replace: "Espessamento parietal irregular do ceco, sugerindo possível neoplasia, com processo inflamatório/infeccioso apendicular complicado sobreposto."
+    word: true
+
   - trigger: "manipulacaoparede"
     label: "Manipulação cirúrgica da parede abdominal e região inguinal"
     replace: Sinais de manipulação cirúrgica na parede abdominal anterior e região inguinal direita.
@@ -5367,9 +5877,19 @@ matches:
     replace: Descontinuidade parietal da borda antimesentérica de alça intestinal do íleo terminal, onde se observa coleção adjacente com focos gasosos de permeio, sugestiva de material fecaloide, medindo _ cm, com volume de _ cm³. Associam-se hiper-realce mucoso e espessamento parietal das alças ileais, obliteração difusa dos planos adiposos, ingurgitamento dos vasos retos e aumento do número de linfonodos mesentéricos.
     word: true
 
+  - trigger: "deiscenciaanastomose2c"
+    label: "Deiscência de alça ileal com coleção fecaloide (conclusão)"
+    replace: "Descontinuidade parietal de alça do íleo terminal com coleção adjacente, sugestiva de conteúdo fecaloide."
+    word: true
+
   - trigger: "hemoperitoniopancreas2"
     label: "Hemoperitônio da região pancreatoduodenal à goteira parietocólica"
     replace: Líquido livre hiperdenso/hemático na cavidade abdominal, que se estende da região pancreatoduodenal até a goteira parietocólica direita, medindo _ cm, com volume de _ cm³.
+    word: true
+
+  - trigger: "hemoperitoniopancreas2c"
+    label: "Hemoperitônio da região pancreatoduodenal à goteira parietocólica (conclusão)"
+    replace: "Hemoperitônio da região pancreatoduodenal até a goteira parietocólica direita."
     word: true
 
   - trigger: "colecaofossailiaca3"
@@ -5377,14 +5897,29 @@ matches:
     replace: Coleção heterogênea localizada na região pélvica, com material hiperdenso/hemático e focos gasosos de permeio, medindo cerca de _ cm, com volume de _ cm³, apresentando contato com alças ileais. As possibilidades de abscesso ou de perfuração de alça podem ser consideradas. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "colecaofossailiaca3c"
+    label: "Coleção pélvica — abscesso ou perfuração de alça (conclusão)"
+    replace: "Coleção pélvica heterogênea com focos gasosos em contato com alças ileais, podendo corresponder a abscesso ou perfuração de alça."
+    word: true
+
   - trigger: "colecaofossailiaca4"
     label: "Coleção pré-sacral por provável deiscência de sutura"
     replace: Coleção heterogênea na região pré-sacral, adjacente ao sítio de manipulação cirúrgica, com material hiperdenso/hemático e focos gasosos de permeio, medindo cerca de _ cm, com volume de _ cm³, que se estende superiormente e comunica com outra pequena coleção em formação no nível de L5. Associa-se densificação dos planos adiposos adjacentes. A possibilidade de abscesso/deiscência de sutura pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "colecaofossailiaca4c"
+    label: "Coleção pré-sacral por provável deiscência de sutura (conclusão)"
+    replace: "Coleção pré-sacral adjacente ao sítio cirúrgico, podendo corresponder a abscesso/deiscência de sutura."
+    word: true
+
   - trigger: "deiscenciaanastomose3"
     label: "Deiscência de anastomose com extravasamento de contraste"
     replace: Sinais de manipulação cirúrgica abdominal, notando-se aparente espessamento parietal focal na transição descendente/sigmoide, onde se observa acentuada densificação do tecido adiposo adjacente, linfonodos regionais aumentados em número e espessamento e realce parietal de alças delgadas locais (possivelmente reacional). Associam-se moderado pneumoperitônio e pequena quantidade de líquido livre na cavidade abdominal, bem como dreno em região pélvica com extremidade distal na fossa ilíaca esquerda. Não se observa dilatação evidente de alças intestinais. Destaca-se extravasamento do contraste para a cavidade abdominal. O conjunto de achados pode estar associado a complicação pós-operatória (deiscência de anastomose).
+    word: true
+
+  - trigger: "deiscenciaanastomose3c"
+    label: "Deiscência de anastomose com extravasamento de contraste (conclusão)"
+    replace: "Pneumoperitônio e extravasamento de contraste junto à transição descendente/sigmoide, podendo estar associados a deiscência de anastomose."
     word: true
 
   - trigger: "fistulaenterocolica5"
@@ -5397,9 +5932,19 @@ matches:
     replace: Espessamento parietal focal no cólon ascendente, ao nível da flexura hepática, de caráter subestenosante, notando-se realce após a administração de meio de contraste endovenoso, com extensão de cerca de _ cm, promovendo distensão hidroaérea do intestino grosso e delgado a montante. Associa-se pequena quantidade de líquido livre adjacente e aumento do número de linfonodos regionais. O conjunto de achados sugere lesão de natureza neoplásica.
     word: true
 
+  - trigger: "neoplasiaflexura2c"
+    label: "Neoplasia subestenosante da flexura hepática (conclusão)"
+    replace: "Espessamento parietal subestenosante na flexura hepática com distensão a montante, sugerindo lesão de natureza neoplásica."
+    word: true
+
   - trigger: "neoplasiadescendente3"
     label: "Neoplasia da transição descendente/sigmoide com contato do psoas"
     replace: Espessamento parietal circunferencial e irregular do cólon na transição descendente/sigmoide, apresentando realce após a administração do meio de contraste endovenoso, com cerca de _ cm de extensão, determinando estreitamento luminal e apresentando contato com o psoas e a veia gonadal à esquerda. Notam-se lâminas líquidas e densificação dos planos adiposos adjacentes, bem como linfonodos regionais proeminentes e aumentados em número. O conjunto de achados sugere processo neoplásico primário colônico.
+    word: true
+
+  - trigger: "neoplasiadescendente3c"
+    label: "Neoplasia da transição descendente/sigmoide com contato do psoas (conclusão)"
+    replace: "Espessamento parietal irregular estenosante na transição descendente/sigmoide, sugerindo processo neoplásico primário."
     word: true
 
   - trigger: "diverticulite3"
@@ -5407,9 +5952,19 @@ matches:
     replace: Divertículos cólicos, destacando-se espessamento parietal segmentar do sigmoide, com densificação do tecido adiposo e lâminas líquidas adjacentes, bem como ingurgitamento dos vasos paracólicos e aumento do número de linfonodos regionais, porém sem a caracterização de coleções bem definidas, achados que podem estar relacionados a processo inflamatório/infeccioso agudo (diverticulite aguda Hinchey Ia), na dependência da correlação com dados clínicos/laboratoriais. Sugere-se controle pós-tratamento.
     word: true
 
+  - trigger: "diverticulite3c"
+    label: "Diverticulite aguda do sigmoide (Hinchey Ia) (conclusão)"
+    replace: "Achados que podem estar relacionados a diverticulite aguda (Hinchey Ia)."
+    word: true
+
   - trigger: "diverticulite4"
     label: "Diverticulite/colite aguda do cólon ascendente"
     replace: Divertículos cólicos esparsos, destacando-se espessamento parietal segmentar na borda mesentérica do terço proximal do cólon ascendente, com densificação dos planos gordurosos mesentéricos adjacentes, lâmina líquida na goteira paracólica e ingurgitamento dos vasos paracólicos, achados que sugerem processo inflamatório/infeccioso agudo (diverticulite/colite aguda), melhor caracterizado no estudo com contraste. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "diverticulite4c"
+    label: "Diverticulite/colite aguda do cólon ascendente (conclusão)"
+    replace: "Achados sugerindo diverticulite/colite aguda do cólon ascendente."
     word: true
 
   - trigger: "diverticulite5"
@@ -5417,9 +5972,19 @@ matches:
     replace: Divertículos cólicos, destacando-se espessamento parietal segmentar do sigmoide, com densificação do tecido adiposo e lâminas líquidas adjacentes, bem como ingurgitamento dos vasos paracólicos, porém sem a caracterização de coleções bem definidas, achados que podem estar relacionados a processo inflamatório/infeccioso agudo (diverticulite aguda), na dependência da correlação com dados clínicos/laboratoriais.
     word: true
 
+  - trigger: "diverticulite5c"
+    label: "Diverticulite aguda do sigmoide sem coleções (conclusão)"
+    replace: "Achados que podem estar relacionados a diverticulite aguda do sigmoide, sem coleções."
+    word: true
+
   - trigger: "diverticulite6"
     label: "Diverticulite complicada com fístula colovesical — com densificação e linfonodos"
     replace: Espessamento parietal segmentar circunferencial do cólon sigmoide e da parede superolateral esquerda da bexiga urinária, com trajeto fistuloso unindo essas estruturas. Há densificação do tecido adiposo adjacente e aumento do número de linfonodos regionais, bem como gás intravesical. A possibilidade de diverticulite complicada com fístula colovesical pode ser considerada como principal hipótese diagnóstica, não podendo ser afastada de forma inequívoca neoplasia vesical por esse estudo.
+    word: true
+
+  - trigger: "diverticulite6c"
+    label: "Diverticulite complicada com fístula colovesical — com densificação e linfonodos (conclusão)"
+    replace: "Fístula colovesical, tendo como principal hipótese diverticulite complicada, não se podendo afastar neoplasia vesical."
     word: true
 
   - trigger: "diverticulite7"
@@ -5427,9 +5992,19 @@ matches:
     replace: Leve obliteração dos planos gordurosos da borda mesentérica do cólon transverso, porém sem caracterização de coleções adjacentes, achados que podem estar relacionados a processo inflamatório/infeccioso agudo (diverticulite aguda), na dependência da correlação com dados clínicos.
     word: true
 
+  - trigger: "diverticulite7c"
+    label: "Obliteração da borda mesentérica do transverso (diverticulite) (conclusão)"
+    replace: "Leve obliteração da gordura na borda mesentérica do transverso, que pode estar relacionada a diverticulite aguda."
+    word: true
+
   - trigger: "diverticulite8"
     label: "Diverticulite complicada em controle evolutivo"
     replace: Divertículos colônicos esparsos, destacando-se espessamento parietal segmentar do sigmoide, associado a densificação dos planos gordurosos e lâminas líquidas adjacentes. Observa-se redução da coleção, medindo _ cm, com volume de _ cm³ (media _ cm, com volume de _ cm³), agora com menor área líquida e aumento dos focos gasosos. Associam-se ingurgitamento de vasos e aumento do número de linfonodos regionais e retroperitoneais. O conjunto de achados pode corresponder a diverticulite aguda complicada.
+    word: true
+
+  - trigger: "diverticulite8c"
+    label: "Diverticulite complicada em controle evolutivo (conclusão)"
+    replace: "Achados podendo corresponder a diverticulite aguda complicada, com redução da coleção."
     word: true
 
   - trigger: "diverticulite9"
@@ -5437,9 +6012,19 @@ matches:
     replace: Divertículos colônicos esparsos, destacando-se espessamento parietal segmentar do sigmoide, associado a densificação dos planos gordurosos, lâminas líquidas e diminutos focos gasosos adjacentes. Associam-se ingurgitamento de vasos e aumento do número de linfonodos regionais e retroperitoneais. O conjunto de achados é compatível com diverticulite aguda. Correlacionar com dados clínicos e laboratoriais. Sugere-se controle pós-tratamento.
     word: true
 
+  - trigger: "diverticulite9c"
+    label: "Diverticulite aguda do sigmoide com focos gasosos (conclusão)"
+    replace: "Diverticulite aguda do sigmoide."
+    word: true
+
   - trigger: "diverwses0"
     label: "Diverticulite aguda não complicada, estágio 0 da WSES"
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar e densificação da gordura pericólica, sem gás extraluminal ou coleções, compatível com diverticulite aguda não complicada, estágio 0 da WSES."
+    word: true
+
+  - trigger: "diverwses0c"
+    label: "Diverticulite aguda não complicada, estágio 0 da WSES (conclusão)"
+    replace: "Diverticulite aguda não complicada, estágio 0 da WSES."
     word: true
 
   - trigger: "diverwses1a"
@@ -5447,9 +6032,19 @@ matches:
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar e densificação da gordura pericólica, associados a pequenas bolhas gasosas extraluminais ou pequena quantidade de líquido pericólico a até 5 cm do segmento inflamado, sem abscesso, compatível com diverticulite aguda complicada, estágio 1A da WSES."
     word: true
 
+  - trigger: "diverwses1ac"
+    label: "Diverticulite complicada, estágio 1A da WSES (gás/líquido pericólico até 5 cm, sem abscesso) (conclusão)"
+    replace: "Diverticulite aguda complicada, estágio 1A da WSES."
+    word: true
+
   - trigger: "diverwses1b"
     label: "Diverticulite complicada, estágio 1B da WSES (abscesso até 4 cm)"
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar e densificação da gordura pericólica, associados a abscesso pericólico de _ cm (igual ou inferior a 4 cm), compatível com diverticulite aguda complicada, estágio 1B da WSES."
+    word: true
+
+  - trigger: "diverwses1bc"
+    label: "Diverticulite complicada, estágio 1B da WSES (abscesso até 4 cm) (conclusão)"
+    replace: "Diverticulite aguda complicada, estágio 1B da WSES."
     word: true
 
   - trigger: "diverwses2a"
@@ -5457,9 +6052,19 @@ matches:
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar e densificação da gordura pericólica, associados a abscesso de _ cm (superior a 4 cm), compatível com diverticulite aguda complicada, estágio 2A da WSES."
     word: true
 
+  - trigger: "diverwses2ac"
+    label: "Diverticulite complicada, estágio 2A da WSES (abscesso > 4 cm) (conclusão)"
+    replace: "Diverticulite aguda complicada, estágio 2A da WSES."
+    word: true
+
   - trigger: "diverwses2b"
     label: "Diverticulite complicada, estágio 2B da WSES (gás a mais de 5 cm)"
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar e densificação da gordura pericólica, associados a gás extraluminal a mais de 5 cm do segmento inflamado, compatível com diverticulite aguda complicada, estágio 2B da WSES."
+    word: true
+
+  - trigger: "diverwses2bc"
+    label: "Diverticulite complicada, estágio 2B da WSES (gás a mais de 5 cm) (conclusão)"
+    replace: "Diverticulite aguda complicada, estágio 2B da WSES."
     word: true
 
   - trigger: "diverwses3"
@@ -5467,9 +6072,19 @@ matches:
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar, associados a líquido livre difuso na cavidade peritoneal, sem gás livre distante, compatível com diverticulite aguda complicada com peritonite difusa, estágio 3 da WSES."
     word: true
 
+  - trigger: "diverwses3c"
+    label: "Diverticulite complicada, estágio 3 da WSES (líquido difuso sem gás distante) (conclusão)"
+    replace: "Diverticulite aguda complicada com peritonite difusa, estágio 3 da WSES."
+    word: true
+
   - trigger: "diverwses4"
     label: "Diverticulite complicada, estágio 4 da WSES (líquido difuso com gás distante)"
     replace: "Divertículos no _ (segmento cólico), com espessamento parietal segmentar, associados a líquido livre difuso e gás livre distante na cavidade peritoneal, compatível com diverticulite aguda complicada com peritonite difusa, estágio 4 da WSES."
+    word: true
+
+  - trigger: "diverwses4c"
+    label: "Diverticulite complicada, estágio 4 da WSES (líquido difuso com gás distante) (conclusão)"
+    replace: "Diverticulite aguda complicada com peritonite difusa, estágio 4 da WSES."
     word: true
 
   - trigger: "diverticulite10"
@@ -5477,9 +6092,19 @@ matches:
     replace: Múltiplos divertículos cólicos esparsos, destacando-se espessamento parietal nas bordas mesentérica e antimesentérica do sigmoide, achados de natureza inflamatória/infecciosa (diverticulite aguda), destacando-se descontinuidade parietal/perfuração na borda mesentérica do sigmoide (descontinuidade de _ cm), com consequente pneumoperitônio e conteúdo fecal na cavidade abdominal. Associa-se espessamento parietal subestenosante das alças ileais adjacentes, de aspecto reacional (alças de bloqueio), determinando distensão hidroaérea a montante das alças delgadas.
     word: true
 
+  - trigger: "diverticulite10c"
+    label: "Diverticulite perfurada com alças de bloqueio (conclusão)"
+    replace: "Diverticulite aguda do sigmoide complicada com perfuração e conteúdo fecal na cavidade, com alças de bloqueio e distensão de delgado a montante."
+    word: true
+
   - trigger: "diverticulite11"
     label: "Diverticulite perfurada com coleções não organizadas"
     replace: Divertículos cólicos difusos, localizados no terço médio/distal do segmento descendente e em todo o sigmoide. Destaca-se descontinuidade parietal em divertículo da borda mesentérica da transição descendente/sigmoide, associada a obliteração difusa dos planos gordurosos, ingurgitamento dos vasos paracólicos, focos de pneumoperitônio e coleções líquidas/fluidas livres na cavidade abdominal, porém sem caracterizar abscessos, a maior delas na escavação pélvica direita, medindo _ cm, com volume de _ cm³. O conjunto de achados sugere processo inflamatório/infeccioso agudo dos divertículos, complicado com perfuração (pneumoperitônio) e coleções intracavitárias não organizadas.
+    word: true
+
+  - trigger: "diverticulite11c"
+    label: "Diverticulite perfurada com coleções não organizadas (conclusão)"
+    replace: "Achados sugerindo diverticulite aguda complicada com perfuração e coleções intracavitárias não organizadas."
     word: true
 
   - trigger: "diverticulite12"
@@ -5487,9 +6112,19 @@ matches:
     replace: Espessamento parietal com estreitamento do cólon sigmoide proximal, acompanhado de coleção hidroaérea junto à raiz do mesentério à esquerda, medindo _ cm, com volume de _ cm³, ingurgitamento de vasos pericólicos, densificação da gordura adjacente e aumento do número de linfonodos regionais. Associam-se ainda pneumoperitônio, pneumatose intestinal e gás em vasos cólicos, mesentéricos e na veia porta, achados sugestivos de isquemia mesentérica.
     word: true
 
+  - trigger: "diverticulite12c"
+    label: "Isquemia mesentérica como complicação de diverticulite (conclusão)"
+    replace: "Espessamento parietal do sigmoide com coleção hidroaérea, pneumatose e gás portomesentérico, sugestivos de isquemia mesentérica."
+    word: true
+
   - trigger: "retoactinico2"
     label: "Retossigmoidite inflamatória ou actínica"
     replace: Estratificação, espessamento parietal e hiper-realce mucoso do retossigmoide, associados a ingurgitamento dos vasos pericólicos e leve obliteração dos planos gordurosos adjacentes. O conjunto de achados descritos, embora inespecífico, pode estar relacionado a processo inflamatório/infeccioso ou a alterações actínicas, no contexto de radioterapia prévia local.
+    word: true
+
+  - trigger: "retoactinico2c"
+    label: "Retossigmoidite inflamatória ou actínica (conclusão)"
+    replace: "Espessamento parietal do retossigmoide, inespecífico, que pode estar relacionado a processo inflamatório/infeccioso ou a alterações actínicas."
     word: true
 
   - trigger: "ileoparalitico3"
@@ -5497,9 +6132,19 @@ matches:
     replace: Distensão difusa de alças intestinais delgadas, sem a caracterização de ponto de obstrução, notando-se densificação do tecido adiposo na raiz do mesentério e pequena quantidade de líquido livre na cavidade abdominal. Achados possivelmente associados a manipulação cirúrgica.
     word: true
 
+  - trigger: "ileoparalitico3c"
+    label: "Íleo adinâmico pós-cirúrgico (conclusão)"
+    replace: "Distensão de alças delgadas sem ponto de obstrução, possivelmente associada a manipulação cirúrgica."
+    word: true
+
   - trigger: "herniaparaumbilical"
     label: "Abdome agudo obstrutivo por hérnia paraumbilical"
     replace: Hérnia paraumbilical direita, com protrusão de conteúdo gorduroso e de alça jejunal, notando-se estreitamento abrupto de calibre com dilatação de alças delgadas a montante. Associam-se densificação do tecido adiposo adjacente e pequena quantidade de líquido no saco herniário. Não se observam focos de pneumoperitônio. O conjunto de achados sugere abdome agudo obstrutivo por hérnia.
+    word: true
+
+  - trigger: "herniaparaumbilicalc"
+    label: "Abdome agudo obstrutivo por hérnia paraumbilical (conclusão)"
+    replace: "Achados sugerindo abdome agudo obstrutivo por hérnia paraumbilical direita."
     word: true
 
   - trigger: "herniainguinal6"
@@ -5507,14 +6152,29 @@ matches:
     replace: Hérnia inguinal direita, com protrusão de conteúdo gorduroso e de alça ileal, notando-se estreitamento abrupto de calibre com dilatação de alças delgadas e da câmara gástrica. Associa-se densificação do tecido adiposo adjacente. Não se observam focos de pneumoperitônio.
     word: true
 
+  - trigger: "herniainguinal6c"
+    label: "Abdome agudo obstrutivo por hérnia inguinal (alça ileal) (conclusão)"
+    replace: "Hérnia inguinal direita com alça ileal e estreitamento abrupto, com dilatação de alças delgadas e da câmara gástrica."
+    word: true
+
   - trigger: "coproestase4"
     label: "Pseudo-obstrução intestinal com fecaloma"
     replace: Coproestase colorretal, com acentuada distensão do reto (fecaloma). Associa-se distensão líquida difusa de alças delgadas e da câmara gástrica, com nível hidroaéreo, sem caracterização de fator obstrutivo mecânico, e pequena ascite. O conjunto de achados é compatível com abdome agudo obstrutivo, devendo-se considerar etiologias metabólico-medicamentosas (pseudo-obstrução intestinal), não se excluindo etiologia vascular dentre as possibilidades.
     word: true
 
+  - trigger: "coproestase4c"
+    label: "Pseudo-obstrução intestinal com fecaloma (conclusão)"
+    replace: "Fecaloma retal com distensão de alças delgadas sem fator mecânico, devendo-se considerar pseudo-obstrução intestinal, não se excluindo etiologia vascular."
+    word: true
+
   - trigger: "coproestase5"
     label: "Fecaloma retal com distensão de alças a montante"
     replace: Coproestase com distensão focal do reto (fecaloma), a partir de onde se observa distensão hidroaérea de alças intestinais cólicas e delgadas. Associam-se pequena quantidade de líquido livre na cavidade abdominal, bem como aumento do número de linfonodos na raiz do mesentério e retroperitoneais.
+    word: true
+
+  - trigger: "coproestase5c"
+    label: "Fecaloma retal com distensão de alças a montante (conclusão)"
+    replace: "Fecaloma retal com distensão de alças a montante."
     word: true
 
   - trigger: "obstrucaoileal2"
@@ -5532,9 +6192,19 @@ matches:
     replace: Transição abrupta de calibre em alça jejunal na região pélvica, associada a distensão de alças a montante, com conteúdo líquido, por vezes formando nível hidroaéreo. Destaca-se ainda, nessa topografia, descontinuidade parietal da alça intestinal, onde se nota coleção com nível hidroaéreo, medindo cerca de _ cm, com volume de _ cm³, bem como aumento do número de linfonodos regionais, densificação dos planos adiposos adjacentes e espessamento parietal de alça de sigmoide nessa topografia (reacional). O conjunto de achados sugere a possibilidade de abdome agudo obstrutivo complicado com perfuração e coleção.
     word: true
 
+  - trigger: "obstrucaoileal3c"
+    label: "Obstrução jejunal com perfuração e coleção (conclusão)"
+    replace: "Achados sugerindo a possibilidade de abdome agudo obstrutivo complicado com perfuração e coleção."
+    word: true
+
   - trigger: "perfuracaobloqueada4"
     label: "Perfuração jejunal com coleções intracavitárias"
     replace: Distensão hidroaérea da câmara gástrica e de alças delgadas até o jejuno, sem caracterização de ponto abrupto de transição, notando-se aparente descontinuidade parietal de segmento jejunal no flanco esquerdo, associada a pneumoperitônio e volumosa coleção hidroaérea entre alças jejunais, estendendo-se até o espaço retovesical. Destacam-se ainda outras coleções intracavitárias, de menores dimensões, leve espessamento parietal de alças delgadas no flanco esquerdo (reacional), bem como densificação do tecido gorduroso da raiz do mesentério e aumento do número de linfonodos retroperitoneais e mesentéricos. O conjunto de achados sugere a possibilidade de abdome agudo obstrutivo complicado com perfuração e coleções intracavitárias.
+    word: true
+
+  - trigger: "perfuracaobloqueada4c"
+    label: "Perfuração jejunal com coleções intracavitárias (conclusão)"
+    replace: "Achados sugerindo a possibilidade de abdome agudo obstrutivo complicado com perfuração e coleções intracavitárias."
     word: true
 
   - trigger: "perfuracaobloqueada5"
@@ -5542,14 +6212,29 @@ matches:
     replace: Espessamento parietal irregular e segmentar do cólon descendente em sua porção cranial, notando-se também espessamento parietal segmentar de alça jejunal proximal (próximo ao ângulo de Treitz). Associam-se pequena coleção líquida (medindo _ cm, com volume de _ cm³) com focos gasosos extraluminais de permeio (pneumoperitônio) entre os dois segmentos supracitados, bem como densificação de planos adiposos adjacentes e aumento do número de linfonodos regionais e celíacos, onde se observa um deles no limite superior da normalidade. O conjunto de achados sugere abdome agudo perfurativo de etiologia a esclarecer, podendo-se admitir a possibilidade de processo neoplásico dentre os diferenciais.
     word: true
 
+  - trigger: "perfuracaobloqueada5c"
+    label: "Abdome agudo perfurativo com coleção entre cólon e jejuno (conclusão)"
+    replace: "Achados sugerindo abdome agudo perfurativo de etiologia a esclarecer, admitindo-se processo neoplásico dentre os diferenciais."
+    word: true
+
   - trigger: "recidivaostomia"
     label: "Recidiva tumoral junto à ostomia"
     replace: Status pós-colectomia parcial direita, com ileostomia e colostomia à direita, notando-se massa heterogênea junto ao segmento colônico em topografia de manipulação cirúrgica (próximo à ostomia), sem nítidos planos de clivagem com ele, medindo cerca de _ cm. Associam-se aumento do número de linfonodos adjacentes, alguns com centro hipodenso/necrótico, o maior medindo _ cm no menor eixo axial. Os achados sugerem recidiva tumoral.
     word: true
 
+  - trigger: "recidivaostomiac"
+    label: "Recidiva tumoral junto à ostomia (conclusão)"
+    replace: "Massa junto à ostomia, sugerindo recidiva tumoral."
+    word: true
+
   - trigger: "enfisemagastrico"
     label: "Enfisema gástrico por hiperpressão ou isquemia"
     replace: Acentuada distensão da câmara gástrica, com focos gasosos em provável topografia parietal das regiões fúndica e posterior, bem como alguns focos gasosos em pequenos vasos adjacentes. Sugere-se prosseguir investigação de etiologia, podendo-se considerar aumento da pressão da câmara gástrica dentre os diagnósticos diferenciais, ou mesmo processo isquêmico.
+    word: true
+
+  - trigger: "enfisemagastricoc"
+    label: "Enfisema gástrico por hiperpressão ou isquemia (conclusão)"
+    replace: "Distensão gástrica com gás parietal e em pequenos vasos adjacentes, podendo corresponder a aumento da pressão intragástrica ou processo isquêmico."
     word: true
 
   - trigger: "pentecrohn"
@@ -5567,14 +6252,29 @@ matches:
     replace: "Espessamento parietal circunferencial de alças _ (jejunais; ileais; ou cólicas), com estratificação em camadas (mucosa e serosa hiperatenuantes, submucosa hipoatenuante por edema), configurando padrão em alvo. Os diagnósticos diferenciais incluem doença inflamatória intestinal, isquemia, infecção e enterite actínica, entre outros."
     word: true
 
+  - trigger: "alcaalvoc"
+    label: "Espessamento parietal em alvo (conclusão)"
+    replace: "Espessamento parietal de alças com padrão em alvo, tendo como diferenciais doença inflamatória intestinal, isquemia, infecção e enterite actínica."
+    word: true
+
   - trigger: "colonacordeao"
     label: "Sinal do acordeão (colite pseudomembranosa)"
     replace: "Acentuado espessamento parietal do cólon, com pregas haustrais edemaciadas alternando com contraste retido entre elas, sugerindo colite pseudomembranosa. Os diagnósticos diferenciais incluem outras colites infecciosas e isquêmicas, entre outros."
     word: true
 
+  - trigger: "colonacordeaoc"
+    label: "Sinal do acordeão (colite pseudomembranosa) (conclusão)"
+    replace: "Espessamento parietal do cólon com sinal do acordeão, sugerindo colite pseudomembranosa."
+    word: true
+
   - trigger: "alcaaneurisma"
     label: "Dilatação aneurismática de alça (linfoma)"
     replace: "Espessamento parietal circunferencial de segmento de alça _ (jejunal; ou ileal), com dilatação luminal no segmento acometido (dilatação aneurismática), sem obstrução a montante. Admite-se inicialmente a hipótese de linfoma intestinal. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de tumor estromal ou metástase."
+    word: true
+
+  - trigger: "alcaaneurismac"
+    label: "Dilatação aneurismática de alça (linfoma) (conclusão)"
+    replace: "Espessamento parietal com dilatação aneurismática de alça, admitindo-se inicialmente linfoma intestinal, não se podendo excluir tumor estromal ou metástase."
     word: true
 
   # ==========================================================================
@@ -5586,9 +6286,19 @@ matches:
     replace: Múltiplas massas, confluentes, de aspecto sólido-cístico, com componente sólido heterogêneo exibindo realce pelo meio de contraste endovenoso, as maiores localizadas no hemiabdome direito, em regiões de hipocôndrio, flanco e fossa ilíaca, determinando efeito expansivo sobre as estruturas adjacentes e promovendo acentuada dilatação de vias biliares intra- e extra-hepáticas. Parte das lesões promove impressão/lobulação junto à borda do lobo hepático direito. Associam-se ascite volumosa e linfonodomegalias retrocrurais, intraperitoneais e retroperitoneais, bem como na região inguinal direita, por vezes de aspecto necrótico, medindo até _ cm, e nódulos esparsos na superfície peritoneal. O conjunto de achados sugere pseudomixoma/carcinomatose peritoneal, de origem indeterminada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "pseudomixomaperitoneal2c"
+    label: "Pseudomixoma e carcinomatose peritoneal de origem indeterminada (conclusão)"
+    replace: "Achados sugerindo pseudomixoma/carcinomatose peritoneal, de origem indeterminada."
+    word: true
+
   - trigger: "metastasehipovascular3"
     label: "Nódulos hepáticos secundários hipovasculares"
     replace: Dois nódulos hipovasculares, de limites parcialmente definidos, localizados nos segmentos hepáticos IVa/VIII e VII, medindo _ cm e _ cm no eixo axial, respectivamente, sugestivos de acometimento neoplásico secundário.
+    word: true
+
+  - trigger: "metastasehipovascular3c"
+    label: "Nódulos hepáticos secundários hipovasculares (conclusão)"
+    replace: "Nódulos hepáticos hipovasculares sugestivos de acometimento neoplásico secundário."
     word: true
 
   - trigger: "hemorretroperitonio1"
@@ -5596,14 +6306,29 @@ matches:
     replace: Volumoso hemorretroperitônio, por vezes formando coleções, a maior localizada no espaço pararrenal posterior esquerdo, medindo até _ cm, com volume de cerca de _ cm³, estendendo-se para os músculos psoas e obturador interno ipsilaterais, bem como para a pelve. Destaca-se ainda moderada quantidade de líquido livre na cavidade abdominal.
     word: true
 
+  - trigger: "hemorretroperitonio1c"
+    label: "Hemorretroperitônio volumoso (conclusão)"
+    replace: "Volumoso hemorretroperitônio."
+    word: true
+
   - trigger: "hemorretroperitonio2"
     label: "Hematoma retroperitoneal sem sangramento ativo"
     replace: Coleção densa/hemática de moderado volume, localizada no retroperitônio à direita, com extensão para a fossa ilíaca, o hipocôndrio, as regiões inguinal e pélvica, bem como para a musculatura do iliopsoas ipsilateral. Associa-se densificação de partes moles locais. Não há sinais de sangramento ativo no presente estudo.
     word: true
 
+  - trigger: "hemorretroperitonio2c"
+    label: "Hematoma retroperitoneal sem sangramento ativo (conclusão)"
+    replace: "Hematoma retroperitoneal à direita, sem sinais de sangramento ativo."
+    word: true
+
   - trigger: "neoplasiaretro"
     label: "Neoplasia retroperitoneal infiltrativa com trombose da cava"
     replace: Lesão com densidade de partes moles retroperitoneal, de aspecto infiltrativo, junto aos grandes vasos (aorta e veia cava inferior) e sem planos de clivagem com o músculo psoas bilateralmente e a musculatura paravertebral esquerda, determinando afilamento da artéria renal direita e das veias renais, bem como promovendo acentuada dilatação pielocalicinal à direita e moderada à esquerda. Associam-se espessamento e realce peritoneal, densificação do tecido adiposo intra-abdominal, ingurgitamento da arcada vascular mesentérica, bem como moderada quantidade de líquido livre na cavidade abdominal e linfonodos aumentados em número. Nota-se ainda falha de opacificação da veia cava inferior, sugestiva de trombose. O conjunto de achados pode corresponder a neoplasia com acometimento peritoneal e retroperitoneal.
+    word: true
+
+  - trigger: "neoplasiaretroc"
+    label: "Neoplasia retroperitoneal infiltrativa com trombose da cava (conclusão)"
+    replace: "Lesão retroperitoneal infiltrativa com trombose da veia cava inferior e acometimento peritoneal, podendo corresponder a neoplasia."
     word: true
 
   - trigger: "linfonodocalcificado"
@@ -5616,9 +6341,19 @@ matches:
     replace: Moderada/acentuada quantidade de líquido coletado na cavidade peritoneal, com espessamento e realce peritoneal, notando-se aumento numérico de linfonodos retroperitoneais e mesentéricos.
     word: true
 
+  - trigger: "peritonitecoletadac"
+    label: "Líquido coletado com espessamento e realce peritoneal (conclusão)"
+    replace: "Líquido coletado na cavidade peritoneal com espessamento e realce peritoneal."
+    word: true
+
   - trigger: "peritoniteesclerosante"
     label: "Peritonite esclerosante encapsulante"
     replace: Dilatação segmentar de alças delgadas sem caracterização de ponto de transição abrupta de calibre, notando-se espessamento e realce peritoneal adjacente a essas alças, com moderada quantidade de líquido coletado nessa topografia, sendo maior à esquerda. Segmentos de espessamento parietal colônicos, inespecíficos. Sugere-se prosseguir investigação diagnóstica.
+    word: true
+
+  - trigger: "peritoniteesclerosantec"
+    label: "Peritonite esclerosante encapsulante (conclusão)"
+    replace: "Dilatação segmentar de alças delgadas com espessamento e realce peritoneal adjacentes e líquido coletado, de etiologia a esclarecer."
     word: true
 
   - trigger: "fibroseretro"
@@ -5631,9 +6366,19 @@ matches:
     replace: Formação cística lobulada, de aspecto retroperitoneal, que não exibe realce significativo pelo meio de contraste endovenoso, localizada no hemiabdome esquerdo, medindo _ cm, que se estende da região periesplênica até a goteira parietocólica ipsilateral e desloca o cólon descendente contralateralmente. Nódulo hipodenso na formação cística, junto à parede abdominal, medindo _ cm, apresentando realce pelo meio de contraste. Foi realizado estudo ultrassonográfico da lesão na mesma data, identificando múltiplas septações internas. A possibilidade de linfangioma retroperitoneal pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "linfangiomaretroc"
+    label: "Linfangioma retroperitoneal volumoso (conclusão)"
+    replace: "Formação cística retroperitoneal, podendo corresponder a linfangioma."
+    word: true
+
   - trigger: "hemorretroperitonio3"
     label: "Hematoma retroperitoneal com sangramento ativo"
     replace: Formação heterogênea com focos hiperdensos e extravasamento de contraste, medindo _ cm, com volume de _ cm³, localizada no retroperitônio à esquerda e junto ao músculo psoas, deslocando anteriormente o rim ipsilateral, podendo corresponder a coleção hemorrágica com sangramento ativo.
+    word: true
+
+  - trigger: "hemorretroperitonio3c"
+    label: "Hematoma retroperitoneal com sangramento ativo (conclusão)"
+    replace: "Formação retroperitoneal à esquerda com extravasamento de contraste, podendo corresponder a coleção hemorrágica com sangramento ativo."
     word: true
 
   - trigger: "infartoomental1"
@@ -5646,14 +6391,29 @@ matches:
     replace: Densificação focal do tecido adiposo na borda mesentérica de alça intestinal delgada localizada no hipogástrio, notando-se imagem linear densa no seu interior, que não apresenta opacificação após a administração do meio de contraste endovenoso, podendo corresponder a infarto omental.
     word: true
 
+  - trigger: "infartoomental2c"
+    label: "Infarto omental (conclusão)"
+    replace: "Densificação focal do tecido adiposo no hipogástrio, podendo corresponder a infarto omental."
+    word: true
+
   - trigger: "paniculitemesenterica1"
     label: "Paniculite mesentérica — sem significado clínico relevante"
     replace: Densificação dos planos gordurosos na raiz do mesentério, associada a linfonodos aumentados em número nessa topografia, achados indeterminados e sem significado clínico relevante, mas relacionados a paniculite mesentérica.
     word: true
 
+  - trigger: "paniculitemesenterica1c"
+    label: "Paniculite mesentérica — sem significado clínico relevante (conclusão; também de paniculitemesenterica2)"
+    replace: "Paniculite mesentérica."
+    word: true
+
   - trigger: "mesenterioturvo"
     label: "Espessamento de alças com misty mesentery"
     replace: Espessamento de algumas alças delgadas com realce parietal pelo meio de contraste endovenoso, associado a tênue densificação dos planos adiposos adjacentes, que pode estar associada a processo inflamatório/infeccioso, na dependência de correlação clínica/laboratorial. Notam-se ainda linfonodos proeminentes na raiz do mesentério com densificação do tecido adiposo local, de possível natureza reacional ou associados às doenças do complexo "misty mesentery", mais comumente paniculite.
+    word: true
+
+  - trigger: "mesenterioturvoc"
+    label: "Espessamento de alças com misty mesentery (conclusão)"
+    replace: "Espessamento de alças delgadas que pode estar associado a processo inflamatório/infeccioso, e densificação da raiz do mesentério de possível natureza reacional ou do complexo \"misty mesentery\"."
     word: true
 
   - trigger: "paniculitemesenterica2"
@@ -5666,9 +6426,19 @@ matches:
     replace: Aumento do número e do tamanho de linfonodos da raiz do mesentério, paracólicos e anteriores ao músculo psoas à direita. O conjunto de achados pode representar adenite mesentérica, na dependência de estreita correlação clínica e laboratorial.
     word: true
 
+  - trigger: "adenitemesenterica1c"
+    label: "Adenite mesentérica — raiz do mesentério, paracólicos e pré-psoas direitos (conclusão)"
+    replace: "Linfonodomegalias mesentéricas, podendo representar adenite mesentérica."
+    word: true
+
   - trigger: "adenitemesenterica2"
     label: "Adenite e paniculite mesentérica"
     replace: Densificação da gordura mesentérica, associada a aumento do número e do tamanho de linfonodos da raiz do mesentério, bem como aumento do número de linfonodos paracólicos e da cadeia anterior ao músculo psoas à direita. O conjunto de achados pode representar processo inflamatório/infeccioso (adenite/paniculite mesentérica), na dependência de estreita correlação clínica e laboratorial.
+    word: true
+
+  - trigger: "adenitemesenterica2c"
+    label: "Adenite e paniculite mesentérica (conclusão)"
+    replace: "Achados podendo representar adenite/paniculite mesentérica."
     word: true
 
   - trigger: "implanteperitoneal1"
@@ -5676,14 +6446,29 @@ matches:
     replace: Sinais de manipulação cirúrgica em alças delgadas e na cavidade pélvica (histerectomia), destacando-se áreas hipodensas lineares, de aspecto retrátil, adjacentes a alças de intestino delgado e ao cólon sigmoide, podendo estar relacionadas a fibrose/aderência, não se podendo descartar componente neoplásico. Observam-se múltiplos nódulos peritoneais nas regiões periumbilical, flanco e pelve à direita, associados a densificação dos planos gordurosos adjacentes e da raiz do mesentério, bem como pequena quantidade de líquido livre na cavidade pélvica. O conjunto de achados pode estar associado a implantes peritoneais neoplásicos (carcinomatose), devendo-se correlacionar com história clínica e exames anteriores. O estudo com contraste endovenoso poderá fornecer informações adicionais.
     word: true
 
+  - trigger: "implanteperitoneal1c"
+    label: "Implantes peritoneais com aderências pós-cirúrgicas (conclusão)"
+    replace: "Nódulos peritoneais que podem estar associados a implantes neoplásicos (carcinomatose), e alterações retráteis adjacentes a alças, podendo estar relacionadas a fibrose/aderências."
+    word: true
+
   - trigger: "carcinomatoseperitoneal1"
     label: "Carcinomatose peritoneal com neoangiogênese"
     replace: Pequena quantidade de líquido livre na cavidade peritoneal, associada a nódulos e massas omentais e na superfície peritoneal, bem como espessamento nodular da raiz do mesentério, com intensa neoangiogênese e linfonodomegalias peritoneais e retroperitoneais, medindo até _ cm na cadeia para-aórtica esquerda. Esse conjunto de achados sugere carcinomatose peritoneal.
     word: true
 
+  - trigger: "carcinomatoseperitoneal1c"
+    label: "Carcinomatose peritoneal com neoangiogênese (conclusão)"
+    replace: "Achados sugerindo carcinomatose peritoneal."
+    word: true
+
   - trigger: "carcinomatoseperitoneal2"
     label: "Carcinomatose peritoneal com omental cake e massa pélvica"
     replace: Acentuada ascite de aspecto espesso, com realce nodular do peritônio, notadamente em topografias peri-hepática e periesplênica, onde se observam formações nodulares periféricas, determinando impressão/efeito de massa sobre o parênquima do fígado e do baço. Destacam-se nódulos peritoneais confluentes, formando massas ("omental cake"). Observa-se ainda massa heterogênea pélvica, apresentando realce pelo meio de contraste endovenoso, medindo _ cm, com linfonodomegalias retroperitoneais, perirretais, inguinais, mediastinais, ilíacas, epifrênicas e no hilo pulmonar direito, medindo até _ cm no menor eixo axial. Os achados sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose/pseudomixoma peritoneal).
+    word: true
+
+  - trigger: "carcinomatoseperitoneal2c"
+    label: "Carcinomatose peritoneal com omental cake e massa pélvica (conclusão)"
+    replace: "Achados sugerindo disseminação neoplásica secundária omentoperitoneal (carcinomatose/pseudomixoma peritoneal), com massa pélvica."
     word: true
 
   - trigger: "mesenteriodenso"
@@ -5696,9 +6481,19 @@ matches:
     replace: Acentuada quantidade de líquido na cavidade peritoneal, determinando abaulamento sobre estruturas intra-abdominais, notadamente sobre a superfície hepática, associada a múltiplas áreas de espessamento nodular do peritônio parietal, mais evidentes nas regiões subfrênicas e na pelve. Observa-se ainda espessamento do grande omento. Esses achados são compatíveis com carcinomatose peritoneal.
     word: true
 
+  - trigger: "ascitevolumosa1c"
+    label: "Ascite volumosa com espessamento nodular do peritônio parietal (conclusão)"
+    replace: "Ascite volumosa com espessamento nodular do peritônio e do grande omento, compatível com carcinomatose peritoneal."
+    word: true
+
   - trigger: "ascitevolumosa2"
     label: "Espessamento nodular do grande omento com pequena ascite"
     replace: Espessamento/obliteração nodular do grande omento e pequena ascite, achados que, no contexto neoplásico primário conhecido, sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose peritoneal).
+    word: true
+
+  - trigger: "ascitevolumosa2c"
+    label: "Espessamento nodular do grande omento com pequena ascite (conclusão)"
+    replace: "Achados sugerindo disseminação neoplásica secundária omentoperitoneal (carcinomatose peritoneal)."
     word: true
 
   - trigger: "linfonodoparaortico"
@@ -5706,14 +6501,29 @@ matches:
     replace: Aumento da linfonodomegalia na região para-aórtica esquerda, a maior agora medindo _ cm no menor eixo, no plano axial (antes media _ cm).
     word: true
 
+  - trigger: "linfonodoparaorticoc"
+    label: "Aumento de linfonodomegalia para-aórtica em controle (conclusão)"
+    replace: "Aumento da linfonodomegalia para-aórtica esquerda."
+    word: true
+
   - trigger: "ascitevolumosa3"
     label: "Ascite loculada com espessamento nodular do peritônio"
     replace: Volumosa quantidade de líquido livre intraperitoneal, de aspecto loculado, com espessamento nodular do peritônio, sugerindo carcinomatose peritoneal.
     word: true
 
+  - trigger: "ascitevolumosa3c"
+    label: "Ascite loculada com espessamento nodular do peritônio (conclusão)"
+    replace: "Ascite volumosa loculada com espessamento nodular do peritônio, sugerindo carcinomatose peritoneal."
+    word: true
+
   - trigger: "colonperitoneal"
     label: "Espessamento do cólon transverso com possível carcinomatose"
     replace: Espessamento parietal segmentar do cólon transverso, com densificação do tecido adiposo e espessamento e realce peritoneal (possível carcinomatose), por vezes de aspecto nodular. Associam-se moderada ascite e aumento do número de linfonodos mesentéricos. A possibilidade de processo neoplásico com inflamatório/infeccioso sobreposto pode ser considerada. Correlacionar com história clínica.
+    word: true
+
+  - trigger: "colonperitonealc"
+    label: "Espessamento do cólon transverso com possível carcinomatose (conclusão)"
+    replace: "Espessamento parietal do cólon transverso com espessamento peritoneal (possível carcinomatose) e ascite, podendo corresponder a processo neoplásico com processo inflamatório/infeccioso sobreposto."
     word: true
 
   - trigger: "alcaspelvicas"
@@ -5726,14 +6536,29 @@ matches:
     replace: Aumento do número e do tamanho dos nódulos peritoneais da região anterior dos hipocôndrios, região periumbilical e cavidade pélvica, notadamente na borda antimesentérica, associados a densificação dos planos adiposos adjacentes. O conjunto de achados sugere implantes peritoneais secundários (carcinomatose).
     word: true
 
+  - trigger: "implanteperitoneal2c"
+    label: "Aumento dos implantes peritoneais em controle evolutivo (conclusão)"
+    replace: "Aumento dos nódulos peritoneais, sugerindo implantes secundários (carcinomatose)."
+    word: true
+
   - trigger: "pseudomixomaperitoneal3"
     label: "Pseudomixoma peritoneal peri-hepático"
     replace: Imagens hipodensas circunjacentes a toda a borda hepática do lobo direito, determinando impressão sobre o parênquima, que, no contexto da neoplasia primária, podem estar relacionadas a pseudomixoma peritoneal.
     word: true
 
+  - trigger: "pseudomixomaperitoneal3c"
+    label: "Pseudomixoma peritoneal peri-hepático (conclusão)"
+    replace: "Imagens hipodensas peri-hepáticas, que podem estar relacionadas a pseudomixoma peritoneal."
+    word: true
+
   - trigger: "pseudomixomaperitoneal4"
     label: "Pseudomixoma peritoneal com ascite de aspecto espesso"
     replace: Ascite de aspecto espesso, notadamente em topografias peri-hepática, periesplênica, ligamento falciforme, hilo esplênico e na pelve, determinando impressão/efeito de massa sobre o parênquima hepático e esplênico, bem como sobre alças intestinais. Associam-se nódulos peritoneais e espessamento/obliteração nodular do grande omento, achados que, no contexto neoplásico primário conhecido, sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose/pseudomixoma peritoneal).
+    word: true
+
+  - trigger: "pseudomixomaperitoneal4c"
+    label: "Pseudomixoma peritoneal com ascite de aspecto espesso (conclusão)"
+    replace: "Achados sugerindo disseminação neoplásica secundária omentoperitoneal (carcinomatose/pseudomixoma peritoneal)."
     word: true
 
   - trigger: "alteracaoreacional"
@@ -5751,9 +6576,19 @@ matches:
     replace: "Linfonodomegalias mesentéricas confluentes envolvendo os vasos mesentéricos, com preservação da gordura perivascular. Admite-se inicialmente a hipótese de linfoma. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais, não sendo possível afastar de forma inequívoca a possibilidade de doença metastática."
     word: true
 
+  - trigger: "sanduichelinfomac"
+    label: "Sinal do sanduíche (linfoma mesentérico) (conclusão)"
+    replace: "Linfonodomegalias mesentéricas confluentes envolvendo os vasos, admitindo-se inicialmente linfoma, não se podendo afastar doença metastática."
+    word: true
+
   - trigger: "paniculitecoulier"
     label: "Paniculite mesentérica (critérios de Coulier)"
     replace: "Massa gordurosa bem delimitada na raiz do mesentério, com atenuação maior que a da gordura adjacente, envolvendo vasos e pequenos linfonodos, que são circundados por halo de gordura preservada, com pseudocápsula hiperatenuante periférica. Achados compatíveis com paniculite mesentérica, segundo os critérios de Coulier."
+    word: true
+
+  - trigger: "paniculitecoulierc"
+    label: "Paniculite mesentérica (critérios de Coulier) (conclusão)"
+    replace: "Paniculite mesentérica (critérios de Coulier)."
     word: true
 
   # ==========================================================================
@@ -5765,14 +6600,29 @@ matches:
     replace: Descontinuidade da pele e do tecido subcutâneo, com densificação de partes moles e focos gasosos de permeio, localizadas nas regiões trocantérica esquerda e sacral, nesta última estendendo-se até a cortical óssea, que se apresenta irregular. Os achados sugerem processo inflamatório/infeccioso local com possível comprometimento ósseo.
     word: true
 
+  - trigger: "ulceratrocanterc"
+    label: "Úlceras de pressão trocantérica e sacral com acometimento ósseo (conclusão)"
+    replace: "Úlceras de pressão trocantérica esquerda e sacral, sugerindo processo inflamatório/infeccioso com possível comprometimento ósseo sacral."
+    word: true
+
   - trigger: "osteomieliteisquiatica1"
     label: "Osteomielite sacrococcígea e isquiática (sem contraste)"
     replace: Aumento e densificação de partes moles na região posterior sacrococcígea (com provável excisão cirúrgica das últimas peças), estendendo-se para os planos mioadiposos da tuberosidade isquiática esquerda, com áreas hipodensas de limites parcialmente definidos no estudo sem contraste. O processo estende-se para a pele e as estruturas ósseas sacrais inferiores, coccígeas e tuberosidade isquiática esquerda, com aspecto permeativo, determinando esclerose, deformidade e perda de substância óssea. O conjunto de achados sugere processo inflamatório/infeccioso com possível coleção e acometimento ósseo (osteomielite).
     word: true
 
+  - trigger: "osteomieliteisquiatica1c"
+    label: "Osteomielite sacrococcígea e isquiática (sem contraste) (conclusão)"
+    replace: "Achados sugerindo processo inflamatório/infeccioso sacrococcígeo e isquiático esquerdo, com possível coleção e acometimento ósseo (osteomielite)."
+    word: true
+
   - trigger: "osteomieliteisquiatica2"
     label: "Osteomielite da tuberosidade isquiática com fístula cutânea"
     replace: Obliteração dos planos mioadiposos junto à tuberosidade isquiática esquerda, com área hipodensa/líquida e focos gasosos de permeio, apresentando contato com a cortical óssea local, onde se observam fragmentação, irregularidades e esclerose óssea. O processo apresenta aparente extensão para a superfície cutânea. O conjunto de achados sugere processo inflamatório/infeccioso com acometimento ósseo (osteomielite).
+    word: true
+
+  - trigger: "osteomieliteisquiatica2c"
+    label: "Osteomielite da tuberosidade isquiática com fístula cutânea (conclusão)"
+    replace: "Achados sugerindo processo inflamatório/infeccioso junto à tuberosidade isquiática esquerda com acometimento ósseo (osteomielite)."
     word: true
 
   - trigger: "fossetasinovial"
@@ -5785,9 +6635,19 @@ matches:
     replace: Aumento da coleção hipodensa com epicentro no retroperitônio à esquerda, apresentando realce parietal, ocupando o espaço pararrenal posterior, estendendo-se para o músculo iliopsoas e a musculatura paravertebral posterior ipsilaterais, bem como para planos musculoadiposos da região lombar esquerda, medindo agora _ cm (volume de _ cm³), media _ cm (volume de _ cm³).
     word: true
 
+  - trigger: "colecaoiliopsoasc"
+    label: "Coleção retroperitoneal com extensão ao iliopsoas em controle (conclusão)"
+    replace: "Aumento da coleção retroperitoneal à esquerda com extensão ao iliopsoas e à musculatura paravertebral."
+    word: true
+
   - trigger: "abscessoparavertebral"
     label: "Abscesso paravertebral com osteomielite e fístula cutânea"
     replace: Volumosa coleção localizada em planos profundos/musculatura paravertebral posterior esquerda das regiões lombar inferior e sacral, medindo cerca de _ cm (CC x LL x AP), com volume de _ cm³, com extensão para o glúteo esquerdo (medindo _ cm, volume de _ cm³) e para a face lateral da coxa, parcialmente visualizada (medindo cerca de _ cm), associada a focos gasosos de permeio, pequenas septações internas e densificação dos planos gordurosos adjacentes. A coleção apresenta íntimo contato com estruturas do arco posterior de L2 até a última peça sacral, onde se notam irregularidades corticais, sugerindo acometimento ósseo. Observa-se ainda trajeto da coleção para a pele da região sacral. Após a administração do meio de contraste endovenoso, houve realce capsular da coleção, bem como da fáscia muscular circunjacente, que se apresenta espessada. O conjunto de achados acima descrito sugere a possibilidade de processo de natureza inflamatória/infecciosa (abscesso), com extensão para estruturas ósseas (osteomielite), em contexto clínico e laboratorial apropriados.
+    word: true
+
+  - trigger: "abscessoparavertebralc"
+    label: "Abscesso paravertebral com osteomielite e fístula cutânea (conclusão)"
+    replace: "Achados sugerindo abscesso paravertebral lombossacral com extensão glútea e à coxa, acometimento ósseo (osteomielite) e trajeto para a pele."
     word: true
 
   - trigger: "sarcomalombar1"
@@ -5795,9 +6655,19 @@ matches:
     replace: Surgimento de formação expansiva sólida e com realce pelo meio de contraste endovenoso, com pequenos focos liquefeitos/necróticos de permeio, com epicentro nos planos musculoaponeuróticos na região lombar direita, obliterando os planos gordurosos subcutâneos, por vezes com lâminas líquidas subcutâneas (linfedema/edema), determinando espessamento da pele e indefinindo os ventres musculares no triângulo lombar superior. Há extensão da lesão para a cavidade abdominal retroperitoneal, na topografia do espaço pararrenal posterior e da fáscia lateroconal direitas. Destaca-se tênue plano de clivagem da lesão com a cortical renal ipsilateral, porém desloca o rim direito anterior e medialmente, assim como neoangiogênese perilesional. A lesão mede cerca de _ cm e dista _ cm da pele. O conjunto de achados sugere como possibilidades diagnósticas processo neoplásico primário de partes moles (sarcoma) e processo inflamatório/infeccioso organizado (crônico). Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "sarcomalombar1c"
+    label: "Sarcoma de partes moles da região lombar (conclusão)"
+    replace: "Formação expansiva na região lombar direita com extensão retroperitoneal, tendo como possibilidades sarcoma de partes moles e processo inflamatório/infeccioso organizado (crônico)."
+    word: true
+
   - trigger: "sarcomalombar2"
     label: "Massa glútea de provável natureza sarcomatosa"
     replace: Massa com realce heterogêneo após a administração do contraste endovenoso, localizada na região glútea direita, envolvendo planos mioadiposos e em contato com o trocanter maior, medindo _ cm. Considerar a possibilidade de lesão de natureza neoplásica (possível sarcoma). Associam-se linfonodos atípicos junto às veias femoral comum e femoral direitas, notando-se aparente falha de enchimento na veia femoral homolateral, melhor avaliado por estudo dirigido.
+    word: true
+
+  - trigger: "sarcomalombar2c"
+    label: "Massa glútea de provável natureza sarcomatosa (conclusão)"
+    replace: "Massa glútea direita, podendo corresponder a lesão neoplásica (possível sarcoma)."
     word: true
 
   - trigger: "armabranca"
@@ -5810,14 +6680,29 @@ matches:
     replace: Dois ferimentos cortocontusos na parede lateral esquerda da transição toracoabdominal, com extenso hematoma entre os planos mioadiposos locais, que apresenta sinais de sangramento ativo em mais de um ponto (spot sign), focos gasosos de permeio e que se estende em pequena quantidade para a cavidade abdominal.
     word: true
 
+  - trigger: "ferimentocortocontusoc"
+    label: "Ferimentos cortocontusos com sangramento ativo (spot sign) (conclusão)"
+    replace: "Ferimentos cortocontusos na transição toracoabdominal esquerda com hematoma de parede e sangramento ativo."
+    word: true
+
   - trigger: "armafogo"
     label: "Ferimento por arma de fogo na região glútea"
     replace: Aumento volumétrico e densificação do ventre dos músculos piriforme e porção mediana do glúteo médio à direita, sugerindo hematoma/área de laceração. Associam-se partículas metálicas de permeio, que podem corresponder a fragmentos de projétil de arma de fogo. Observa-se ainda hematoma e enfisema subcutâneo em região glútea direita e retrossacral esquerda, sugerindo provável trajeto de passagem do projétil.
     word: true
 
+  - trigger: "armafogoc"
+    label: "Ferimento por arma de fogo na região glútea (conclusão)"
+    replace: "Hematoma/laceração muscular glútea direita com prováveis fragmentos de projétil de arma de fogo."
+    word: true
+
   - trigger: "abscessosubcutaneo"
     label: "Abscesso subcutâneo volumoso da parede abdominal"
     replace: Volumosa coleção localizada no subcutâneo da parede abdominal anterior paramediana direita, infraumbilical, medindo _ cm (LL x CC x AP), com volume de _ cm³, associada a focos gasosos de permeio, pequenas septações internas e densificação dos planos gordurosos adjacentes. Após a administração do meio de contraste endovenoso, houve realce capsular da coleção, bem como da fáscia muscular circunjacente, que se apresenta espessada. Associa-se ainda deslocamento posterior dos planos musculares abdominais, porém sem nítidos planos de clivagem com eles ou comunicação direta com a cavidade intra-abdominal. Nota-se discreto espessamento e realce parietal de alças intestinais adjacentes, de provável natureza reacional. Há linfonodos aumentados em número na cadeia mesentérica, sem determinar linfonodomegalia, além de densificação da gordura mesentérica e pequena quantidade de líquido livre na cavidade abdominal. O conjunto de achados acima descrito sugere as possibilidades de natureza inflamatória/infecciosa (abscesso), com extensão reacional para a cavidade intra-abdominal, ou de doença metastática/carcinomatose peritoneal, em contexto clínico e laboratorial apropriados.
+    word: true
+
+  - trigger: "abscessosubcutaneoc"
+    label: "Abscesso subcutâneo volumoso da parede abdominal (conclusão)"
+    replace: "Coleção no subcutâneo da parede abdominal, sugerindo abscesso, não se podendo afastar doença metastática/carcinomatose peritoneal."
     word: true
 
   - trigger: "colecaoinguinal"
@@ -5829,6 +6714,11 @@ matches:
       - tecido subcutâneo na linha média da região perivertebral sacrococcígea, sem evidências de acometimento dos elementos vertebrais posteriores e/ou dos ligamentos supraespinhosos, medindo _ cm (volume estimado em _ cm³).
     word: true
 
+  - trigger: "colecaoinguinalc"
+    label: "Coleções inflamatórias inguinal, perianal e sacrococcígea (conclusão)"
+    replace: "Pequenas coleções inflamatórias/infecciosas inguinal direita, perianal direita e sacrococcígea."
+    word: true
+
   # ==========================================================================
   # HÉRNIAS
   # ==========================================================================
@@ -5838,9 +6728,19 @@ matches:
     replace: Hérnia obturatória à direita, com protrusão de alça intestinal ileal, pequena quantidade de líquido no saco herniário e densificação dos planos adiposos adjacentes, determinando distensão de segmentos de alças intestinais delgadas e da câmara gástrica a montante, com conteúdo líquido, formando nível hidroaéreo. Não se observam sinais de pneumoperitônio ou pneumatose. O conjunto de achados é compatível com abdome agudo obstrutivo por hérnia obturatória.
     word: true
 
+  - trigger: "herniaobturatoriac"
+    label: "Abdome agudo obstrutivo por hérnia obturatória (conclusão)"
+    replace: "Abdome agudo obstrutivo por hérnia obturatória direita."
+    word: true
+
   - trigger: "herniafemoralobstrutiva"
     label: "Abdome agudo obstrutivo por hérnia femoral"
     replace: Hérnia femoral à direita, com protrusão de alça intestinal ileal, pequena quantidade de líquido no saco herniário e densificação dos planos adiposos adjacentes, determinando distensão de segmentos de alças intestinais delgadas a montante, com conteúdo líquido, formando nível hidroaéreo, associado a líquido livre na cavidade peritoneal. Não se observam sinais de hipocontrastação de alças intestinais, pneumoperitônio ou pneumatose. O conjunto de achados é compatível com abdome agudo obstrutivo por hérnia femoral.
+    word: true
+
+  - trigger: "herniafemoralobstrutivac"
+    label: "Abdome agudo obstrutivo por hérnia femoral (conclusão)"
+    replace: "Abdome agudo obstrutivo por hérnia femoral direita."
     word: true
 
   - trigger: "herniainguinal1"
@@ -5858,14 +6758,29 @@ matches:
     replace: Descontinuidades da parede abdominal anterior na linha média supraumbilical, com protrusão de conteúdo gorduroso e alças intestinais (cólon transverso), a maior medindo cerca de _ cm. Observa-se tecido com densidade de partes moles localizado na tela subcutânea profunda e em planos musculares da parede abdominal, notando-se alças intestinais junto a essa topografia, podendo corresponder a aderências.
     word: true
 
+  - trigger: "herniaincisional1c"
+    label: "Hérnias incisionais supraumbilicais com aderências (conclusão)"
+    replace: "Hérnias incisionais supraumbilicais com alças intestinais, e possíveis aderências."
+    word: true
+
   - trigger: "retodenervado"
     label: "Denervação do reto abdominal pós-cirúrgica"
     replace: Sinais de manipulação cirúrgica no músculo reto abdominal direito, com lipossubstituição parcial de seu ventre, presumivelmente representando área de denervação. À manobra de esforço, nota-se abaulamento dessa região, sugerindo frouxidão local, sem falhas aponeuróticas. Correlacionar com dados clínicos e estudo anatomopatológico.
     word: true
 
+  - trigger: "retodenervadoc"
+    label: "Denervação do reto abdominal pós-cirúrgica (conclusão)"
+    replace: "Lipossubstituição parcial do reto abdominal direito pós-cirúrgica, presumivelmente por denervação, com frouxidão local, sem falha aponeurótica."
+    word: true
+
   - trigger: "herniaincisional2"
     label: "Hérnias incisionais bilaterais sem complicações"
     replace: Descontinuidades da parede abdominal anterior, ambas com protrusão de conteúdo adiposo e alças intestinais, sem sinais de complicação, com colo de _ cm à direita e _ cm à esquerda, prováveis hérnias incisionais.
+    word: true
+
+  - trigger: "herniaincisional2c"
+    label: "Hérnias incisionais bilaterais sem complicações (conclusão)"
+    replace: "Prováveis hérnias incisionais bilaterais, sem sinais de complicação."
     word: true
 
   - trigger: "paredeafilada"
@@ -5876,6 +6791,11 @@ matches:
   - trigger: "herniaepigastrica1"
     label: "Hérnia epigástrica com abdome agudo obstrutivo"
     replace: Hérnia epigástrica com colo de _ cm e protrusão de alça delgada e conteúdo gorduroso, com densificação do tecido adiposo adjacente, notando-se estreitamento abrupto de calibre com dilatação segmentar de algumas alças delgadas a montante. Não se observam focos de pneumoperitônio, permanecendo a alça herniada com contrastação preservada. O conjunto de achados sugere abdome agudo obstrutivo.
+    word: true
+
+  - trigger: "herniaepigastrica1c"
+    label: "Hérnia epigástrica com abdome agudo obstrutivo (conclusão)"
+    replace: "Hérnia epigástrica com alça delgada, sugerindo abdome agudo obstrutivo."
     word: true
 
   - trigger: "herniainterna4"
@@ -5898,6 +6818,11 @@ matches:
       - mediana infraumbilical, com conteúdo de alça delgada ileal e colo de _ cm. Associam-se distensão com nível hidroaéreo das alças herniadas e dos segmentos a montante, assim como espessamento parietal e hiper-realce mucoso do segmento herniado, sugerindo alterações obstrutivas e inflamatórias.
     word: true
 
+  - trigger: "herniaincisional3c"
+    label: "Hérnias incisionais ventrais múltiplas complicadas (conclusão)"
+    replace: "Hérnias incisionais ventrais múltiplas, com sinais de alterações obstrutivas e inflamatórias."
+    word: true
+
   - trigger: "herniaincisional4"
     label: "Hérnias incisionais ventrais múltiplas, uma com sinais obstrutivos"
     replace: |-
@@ -5907,9 +6832,19 @@ matches:
       - infraumbilical paramediana esquerda, com conteúdo de alça delgada ileal e colo de _ cm. Associa-se leve distensão com nível hidroaéreo das alças herniadas e dos segmentos a montante, assim como espessamento parietal e hiper-realce mucoso do segmento herniado, sugerindo alterações obstrutivas e inflamatórias.
     word: true
 
+  - trigger: "herniaincisional4c"
+    label: "Hérnias incisionais ventrais múltiplas, uma com sinais obstrutivos (conclusão)"
+    replace: "Hérnias incisionais ventrais múltiplas, uma delas com sinais de alterações obstrutivas e inflamatórias."
+    word: true
+
   - trigger: "herniainguinal2"
     label: "Hérnia inguinal com obstrução (estudo sem contraste)"
     replace: Hérnia inguinal direita, com protrusão de conteúdo gorduroso e de alça ileal, notando-se estreitamento abrupto de calibre com dilatação de alças delgadas a montante. Associa-se tênue densificação do tecido adiposo adjacente. Não se observam focos de pneumoperitônio ou outros sinais de sofrimento de alça no estudo sem contraste. O conjunto de achados sugere abdome agudo obstrutivo. Caso persista a indicação clínica, o estudo com contraste poderá fornecer informações adicionais.
+    word: true
+
+  - trigger: "herniainguinal2c"
+    label: "Hérnia inguinal com obstrução (estudo sem contraste) (conclusão)"
+    replace: "Hérnia inguinal direita com alça ileal, sugerindo abdome agudo obstrutivo."
     word: true
 
   - trigger: "herniolombar1"
@@ -5917,9 +6852,19 @@ matches:
     replace: Protrusão de conteúdo abdominal (gordura peritoneal) através do triângulo lombar superior esquerdo, com diástase de até _ cm, achados compatíveis com hérnia lombar.
     word: true
 
+  - trigger: "herniolombar1c"
+    label: "Hérnia lombar do triângulo lombar superior (conclusão)"
+    replace: "Hérnia lombar do triângulo lombar superior esquerdo."
+    word: true
+
   - trigger: "herniadespiegel"
     label: "Hérnia de Spiegel"
     replace: Protrusão de conteúdo abdominal (gordura omental) através do espaço semilunar esquerdo, com colo medindo cerca de _ cm, compatível com hérnia de Spiegel.
+    word: true
+
+  - trigger: "herniadespiegelc"
+    label: "Hérnia de Spiegel (conclusão)"
+    replace: "Hérnia de Spiegel à esquerda."
     word: true
 
   - trigger: "herniaincisional5"
@@ -5927,9 +6872,19 @@ matches:
     replace: Defeito no músculo reto abdominal direito, na região de flanco direito, com insinuação de alças cólicas e delgadas e conteúdo gorduroso, representando hérnia de parede abdominal com colo de aproximadamente _ cm.
     word: true
 
+  - trigger: "herniaincisional5c"
+    label: "Hérnia incisional do flanco direito (conclusão)"
+    replace: "Hérnia de parede abdominal no flanco direito com alças cólicas e delgadas."
+    word: true
+
   - trigger: "herniaumbilical"
     label: "Volumosa hérnia umbilical sem alteração à manobra de esforço"
     replace: Volumosa hérnia umbilical, com insinuação de conteúdo adiposo e de alça intestinal do cólon transverso, com colo de _ cm, notando-se tênue densificação do tecido adiposo local. O saco herniário mede cerca de _ cm, com volume de _ cm³, não apresentando alteração significativa à manobra de esforço.
+    word: true
+
+  - trigger: "herniaumbilicalc"
+    label: "Volumosa hérnia umbilical sem alteração à manobra de esforço (conclusão)"
+    replace: "Volumosa hérnia umbilical com conteúdo adiposo e alça do cólon transverso."
     word: true
 
   - trigger: "herniolombar2"
@@ -5937,9 +6892,19 @@ matches:
     replace: Sinais de manipulação cirúrgica com formação de hérnia na parede lombar superior direita (Grynfeltt-Lesshaft), por nefrectomia parcial direita. Há insinuação de vísceras abdominais.
     word: true
 
+  - trigger: "herniolombar2c"
+    label: "Hérnia de Grynfeltt-Lesshaft pós-nefrectomia (conclusão)"
+    replace: "Hérnia lombar superior direita (Grynfeltt-Lesshaft) pós-nefrectomia parcial."
+    word: true
+
   - trigger: "herniaepigastrica2"
     label: "Hérnia epigástrica com conteúdo adiposo"
     replace: Hérnia de parede abdominal anterior em região epigástrica, com colo de _ cm, através da qual há protrusão de gordura intra-abdominal.
+    word: true
+
+  - trigger: "herniaepigastrica2c"
+    label: "Hérnia epigástrica com conteúdo adiposo (conclusão)"
+    replace: "Hérnia epigástrica com conteúdo adiposo."
     word: true
 
   - trigger: "herniainguinal3"
@@ -5952,6 +6917,11 @@ matches:
     replace: Hérnia diafragmática paravertebral direita, com colo medindo cerca de _ cm, através da qual há protrusão de gordura intra-abdominal para o mediastino posterior.
     word: true
 
+  - trigger: "herniadiafragmaticac"
+    label: "Hérnia diafragmática paravertebral (conclusão)"
+    replace: "Hérnia diafragmática paravertebral direita com conteúdo adiposo."
+    word: true
+
   # ==========================================================================
   # OUTROS
   # ==========================================================================
@@ -5961,14 +6931,29 @@ matches:
     replace: Aparente hipocontrastação focal (subendocárdica) do ventrículo esquerdo em território da descendente anterior, devendo-se correlacionar com estudo eletrocardiográfico e história clínica.
     word: true
 
+  - trigger: "subendocardicoc"
+    label: "Hipocontrastação subendocárdica do ventrículo esquerdo (conclusão)"
+    replace: "Aparente hipocontrastação subendocárdica do ventrículo esquerdo no território da descendente anterior."
+    word: true
+
   - trigger: "sindromecockett"
     label: "Síndrome de May-Thurner/Cockett (estudo sem contraste)"
     replace: Aumento da densidade e do calibre da veia ilíaca comum esquerda, associado a densificação do tecido adiposo e lâminas líquidas adjacentes, achados de difícil avaliação no estudo sem contraste, mas que podem corresponder a trombose venosa profunda, possivelmente relacionada a compressão vascular (síndrome de Cockett/May-Thurner).
     word: true
 
+  - trigger: "sindromecockettc"
+    label: "Síndrome de May-Thurner/Cockett (estudo sem contraste) (conclusão)"
+    replace: "Achados que podem corresponder a trombose da veia ilíaca comum esquerda, possivelmente relacionada a compressão vascular (síndrome de Cockett/May-Thurner)."
+    word: true
+
   - trigger: "laringocele"
     label: "Laringocele mista"
     replace: Formação cística/gasosa que se estende do vestíbulo laríngeo até o espaço paralaríngeo esquerdo, em íntimo contato com o seio piriforme ipsilateral, supra e infra-hióidea, medindo _ cm. Associa-se efeito de deslocamento/diminuição da luz laríngea exercido pela lesão. Lateralmente, a lesão é vista estendendo-se para fora da estrutura cartilaginosa laríngea, aparentemente através da membrana tíreo-hióidea.
+    word: true
+
+  - trigger: "laringocelec"
+    label: "Laringocele mista (conclusão)"
+    replace: "Laringocele mista à esquerda."
     word: true
 
   - trigger: "criptorquidiamassa1"
@@ -5992,9 +6977,19 @@ matches:
     replace: Artrodese bipediculada toracolombar dos corpos vertebrais de T9 a L2, sem sinais de fratura ou soltura do material, determinando artefatos de endurecimento dos feixes de raios X e dificultando a avaliação anatômica das estruturas adjacentes. Os parafusos pediculares à esquerda de T9 e T10 atravessam a cortical anterior dos corpos vertebrais.
     word: true
 
+  - trigger: "artrodesetoracolombar1c"
+    label: "Artrodese toracolombar com parafusos transcorticais (conclusão)"
+    replace: "Artrodese toracolombar de T9 a L2, com parafusos pediculares de T9 e T10 à esquerda atravessando a cortical anterior."
+    word: true
+
   - trigger: "sangramentomesenterico"
     label: "Sangramento ativo mesentérico nas fases arterial e portal"
     replace: Pequeno hemoperitônio na fase pré-contraste, com maiores componentes na pelve e no mesentério inferior, porém destaca-se aumento volumétrico do componente hemático mesentérico inferior após as fases arterial e portal, assim como indefinição dos ramos esplâncnicos mesentéricos arteriais nessa localização, sugerindo sangramento ativo.
+    word: true
+
+  - trigger: "sangramentomesentericoc"
+    label: "Sangramento ativo mesentérico nas fases arterial e portal (conclusão)"
+    replace: "Hemoperitônio com sinais de sangramento ativo mesentérico."
     word: true
 
   - trigger: "hemoperitoniopancreas"
@@ -6002,14 +6997,29 @@ matches:
     replace: Na fase excretora houve aumento moderado do hemoperitônio, agora também com componentes peri-hepático e periesplênico. Nota-se ainda colabamento da veia cava inferior.
     word: true
 
+  - trigger: "hemoperitoniopancreasc"
+    label: "Aumento do hemoperitônio na fase excretora (conclusão)"
+    replace: "Aumento do hemoperitônio na fase excretora, com colabamento da veia cava inferior."
+    word: true
+
   - trigger: "artrodesetoracolombar2"
     label: "Artrodese lombar com coleção paravertebral"
     replace: Artrodese bipediculada em L5 e S1, sem sinais de soltura ou fratura dos materiais, promovendo artefatos de endurecimento de feixes de raios X que prejudicam a avaliação das estruturas adjacentes. Associam-se cage intradiscal em L5-S1, bem como sinais de laminectomia. Destaca-se formação hipodensa (provável coleção), de limites mal definidos, localizada em planos mioadiposos paravertebrais posteriores de L3 a S2, apresentando contato com a porção posterior do canal vertebral na altura de L5, medindo _ cm, com volume de _ cm³.
     word: true
 
+  - trigger: "artrodesetoracolombar2c"
+    label: "Artrodese lombar com coleção paravertebral (conclusão)"
+    replace: "Artrodese em L5-S1 com provável coleção paravertebral posterior."
+    word: true
+
   - trigger: "fraturaexplosiva12"
     label: "Fratura explosiva de T12 com retrolistese"
     replace: Fratura explosiva da vértebra de T12, notadamente da placa terminal superior, com múltiplos fragmentos migrados e reduzindo o canal vertebral, associada a retrolistese de T11.
+    word: true
+
+  - trigger: "fraturaexplosiva12c"
+    label: "Fratura explosiva de T12 com retrolistese (conclusão)"
+    replace: "Fratura explosiva de T12 com redução do canal vertebral e retrolistese de T11."
     word: true
 
   - trigger: "trajetoprojetil1"
@@ -6018,6 +7028,11 @@ matches:
       Múltiplos trajetos de projétil de arma de fogo, assim caracterizados e determinando:
       - aumento de volume do ventre muscular do psoas direito, com áreas densas/hemáticas adjacentes, diminutos focos gasosos e densificação do tecido adiposo em todo o trajeto. Destaca-se material denso/hemático, por vezes coletado, localizado inferiormente ao corpo do pâncreas, junto à aorta abdominal e à veia cava inferior, posteriormente à terceira porção do duodeno, inferiormente ao corpo gástrico e nas regiões peri-hepática e periesplênica, notando-se provável hematoma apresentando pequenos focos de extravasamento do meio de contraste (spot sign), localizado entre a veia renal esquerda e a porção inferior da cauda pancreática, medindo cerca de _ cm, com volume de _ cm³. Observa-se ainda heterogeneidade do corpo e da cauda pancreáticos, possivelmente lesão traumática. Não foram caracterizadas ao método lesões da aorta, da veia cava inferior ou perfurações em vísceras ocas;
       - densificação e enfisema de tecido celular subcutâneo nas regiões dorsal e lateral direita do abdome.
+    word: true
+
+  - trigger: "trajetoprojetil1c"
+    label: "Trajetos de projétil com hematoma retroperitoneal e sangramento ativo (conclusão)"
+    replace: "Trajetos de projétil de arma de fogo com hematoma retroperitoneal e sinais de sangramento ativo, e possível lesão traumática pancreática."
     word: true
 
   - trigger: "visceradistribuicao"
@@ -6030,9 +7045,19 @@ matches:
     replace: Coleção espontaneamente hiperdensa localizada junto ao hipocôndrio/flanco direito, entre os músculos oblíquo externo e interno ipsilaterais, medindo cerca de _ cm, com volume estimado de _ cm³. Notam-se focos hiperdensos após a administração do contraste endovenoso, sugestivos de sangramento ativo local. Associa-se aumento de volume e densificação do tecido subcutâneo e mioadiposo adjacentes. Os achados são sugestivos de coleção hemática/hematoma com sangramento ativo.
     word: true
 
+  - trigger: "hematomaparedec"
+    label: "Hematoma de parede abdominal com sangramento ativo (conclusão)"
+    replace: "Hematoma da parede abdominal à direita com sangramento ativo."
+    word: true
+
   - trigger: "hematomareto"
     label: "Coleção hemática dos retos abdominais com infecção sobreposta"
     replace: Formação heterogênea com componentes espontaneamente hiperdensos de permeio, centrada nos ventres musculares dos retos abdominais em topografia infraumbilical, com áreas liquefeitas e focos gasosos de permeio, com áreas com realce parietal, medindo cerca de _ cm, com volume estimado de _ cm³, associada a aumento do número de linfonodos pélvicos/inguinais e pequena quantidade de líquido livre na pelve, achados que sugerem coleção hemática aguda/subaguda com sinais de processo inflamatório/infeccioso sobreposto. Destacam-se ainda focos espontaneamente hiperdensos (prováveis coleções hemáticas agudas/subagudas) nos planos subcutâneos no hipogástrio. Correlacionar com dados clínicos e laboratoriais.
+    word: true
+
+  - trigger: "hematomaretoc"
+    label: "Coleção hemática dos retos abdominais com infecção sobreposta (conclusão)"
+    replace: "Achados sugerindo coleção hemática dos retos abdominais com processo inflamatório/infeccioso sobreposto."
     word: true
 
   - trigger: "sangramentoadutor"
@@ -6040,9 +7065,19 @@ matches:
     replace: Aumento e densificação de partes moles na musculatura adutora esquerda, notando-se áreas com sinais de sangramento ativo (spot sign), bem como continuidade até a superfície cutânea da região inguinal homolateral.
     word: true
 
+  - trigger: "sangramentoadutorc"
+    label: "Sangramento ativo na musculatura adutora (conclusão)"
+    replace: "Hematoma da musculatura adutora esquerda com sinais de sangramento ativo."
+    word: true
+
   - trigger: "ferimentosubxifoide"
     label: "Ferimento subxifóideo com pneumoperitônio mínimo"
     replace: Descontinuidade de partes moles da parede abdominal na região subxifóidea, com focos gasosos de permeio, que se estendem até a cavidade abdominal (mínimo pneumoperitônio).
+    word: true
+
+  - trigger: "ferimentosubxifoidec"
+    label: "Ferimento subxifóideo com pneumoperitônio mínimo (conclusão)"
+    replace: "Ferimento subxifóideo penetrante com mínimo pneumoperitônio."
     word: true
 
   - trigger: "corpoestranhocolon"
@@ -6050,14 +7085,29 @@ matches:
     replace: Imagem linear densa (possível corpo estranho) localizada na luz intestinal, junto à válvula ileocecal, transfixando o íleo terminal, associada a densificação do tecido adiposo adjacente, lâminas líquidas e aumento do número e das dimensões de linfonodos regionais. O conjunto de achados, dentro do contexto clínico adequado, pode estar associado a perfuração intestinal por corpo estranho.
     word: true
 
+  - trigger: "corpoestranhocolonc"
+    label: "Corpo estranho transfixando o íleo terminal (conclusão)"
+    replace: "Possível corpo estranho transfixando o íleo terminal, que pode estar associado a perfuração intestinal."
+    word: true
+
   - trigger: "corpoestranhocirurgico2"
     label: "Gossipiboma vesicouterino com processo inflamatório reacional"
     replace: Imagem ovalada de aspecto espongiforme, com focos gasosos de permeio e áreas lineares densas, medindo _ cm, localizada no espaço vesicouterino, notando-se densificação do tecido adiposo com lâminas líquidas adjacentes, bem como linfonodos regionais aumentados em número. Associa-se espessamento parietal vesical de provável natureza reacional. O conjunto de achados pode corresponder a gossipiboma com processo inflamatório/infeccioso reacional, caso exista estreita correlação clínica.
     word: true
 
+  - trigger: "corpoestranhocirurgico2c"
+    label: "Gossipiboma vesicouterino com processo inflamatório reacional (conclusão)"
+    replace: "Imagem espongiforme no espaço vesicouterino, podendo corresponder a gossipiboma com processo inflamatório/infeccioso reacional."
+    word: true
+
   - trigger: "seiouracal1"
     label: "Seio umbilical-uracal"
     replace: Imagem ovalada, levemente heterogênea, na cavidade abdominal, junto e profundamente à cicatriz umbilical, medindo cerca de _ cm, inespecífica, podendo corresponder a seio umbilical-uracal.
+    word: true
+
+  - trigger: "seiouracal1c"
+    label: "Seio umbilical-uracal (conclusão)"
+    replace: "Imagem junto à cicatriz umbilical, inespecífica, podendo corresponder a seio umbilical-uracal."
     word: true
 
   - trigger: "seiouracal2"
@@ -6068,6 +7118,11 @@ matches:
   - trigger: "linfonodoretrocrural"
     label: "Múltiplas linfonodomegalias retrocrurais e retroperitoneais"
     replace: Múltiplas linfonodomegalias, por vezes confluentes formando massa (medindo até _ cm), algumas com centro necrótico, localizadas em região retrocrural e no retroperitônio, envolvendo em mais de 180° a aorta, iniciando-se na altura das artérias renais, onde mantém íntimo contato com a direita, envolve em 360° a esquerda e estende-se até a cadeia ilíaca comum bilateralmente. O conjunto de achados sugere processo neoplásico secundário.
+    word: true
+
+  - trigger: "linfonodoretrocruralc"
+    label: "Múltiplas linfonodomegalias retrocrurais e retroperitoneais (conclusão)"
+    replace: "Linfonodomegalias retrocrurais e retroperitoneais, sugerindo processo neoplásico secundário."
     word: true
 
   - trigger: "diverticulozenker"
@@ -6093,6 +7148,11 @@ matches:
   - trigger: "trajetoprojetil2"
     label: "Fraturas costais com fragmentos de projétil de arma de fogo"
     replace: Fraturas do 9º e 11º arcos costais à esquerda, onde se observam partículas metálicas, sugerindo fragmentos de projétil de arma de fogo, uma alojada no 9º espaço intercostal e outra em região dorsal, posteriormente ao músculo latíssimo do dorso, na altura da transição toracoabdominal esquerda.
+    word: true
+
+  - trigger: "trajetoprojetil2c"
+    label: "Fraturas costais com fragmentos de projétil de arma de fogo (conclusão)"
+    replace: "Fraturas do 9º e 11º arcos costais à esquerda com prováveis fragmentos de projétil de arma de fogo."
     word: true
 
   - trigger: "trajetoprojetil3"

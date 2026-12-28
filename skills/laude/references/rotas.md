@@ -141,11 +141,11 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Abdome / Pelve | APÊNDICE CECAL | `tc_abd__bexiga-ureteres` | 48 | 0 |
 | TC | Abdome / Pelve | VASCULAR | `tc_abd__vascular__1` a `__2` | 97 | 0 |
 | TC | Abdome / Pelve | PELVE | `tc_abd__pelve` | 57 | 0 |
-| TC | Abdome / Pelve | INTESTINO | `tc_abd__intestino__1` a `__2` | 190 | 0 |
-| TC | Abdome / Pelve | PERITÔNIO / RETROPERITÔNIO / MESENTÉRIO | `tc_abd__peritonio-retroperitonio-mesenterio` | 35 | 0 |
-| TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__peritonio-retroperitonio-mesenterio` | 13 | 0 |
-| TC | Abdome / Pelve | HÉRNIAS | `tc_abd__peritonio-retroperitonio-mesenterio` | 22 | 0 |
-| TC | Abdome / Pelve | OUTROS | `tc_abd__peritonio-retroperitonio-mesenterio` | 28 | 0 |
+| TC | Abdome / Pelve | INTESTINO | `tc_abd__intestino__1` a `__4` | 330 | 0 |
+| TC | Abdome / Pelve | PERITÔNIO / RETROPERITÔNIO / MESENTÉRIO | `tc_abd__peritonio-retroperitonio-mesenterio` | 62 | 0 |
+| TC | Abdome / Pelve | OSSO / PARTES MOLES | `tc_abd__osso-partes-moles` | 24 | 0 |
+| TC | Abdome / Pelve | HÉRNIAS | `tc_abd__osso-partes-moles` | 38 | 0 |
+| TC | Abdome / Pelve | OUTROS | `tc_abd__outros` | 46 | 0 |
 | US | Abdome / Pelve | ABDOME TOTAL / SUPERIOR — FÍGADO, VIAS BILIARES, VESÍCULA BILIAR, BAÇO E APÊNDICE | `us__abdome-total-superior-figado-vias-biliares-vesicula-biliar-baco-e-apendice__1` a `__2` | 104 | 4 |
 | US | Abdome / Pelve | RINS, VIAS URINÁRIAS, BEXIGA E PRÓSTATA | `us__rins-vias-urinarias-bexiga-e-prostata` | 79 | 6 |
 | US | Abdome / Pelve | PÉLVICA GINECOLÓGICA E TRANSVAGINAL | `us__pelvica-ginecologica-e-transvaginal__1` a `__2` | 155 | 4 |
