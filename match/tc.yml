@@ -8916,14 +8916,29 @@ matches:
     replace: "Nódulo na glândula adrenal direita, medindo _ cm, com densidade de _ UH, sugestivo de adenoma."
     word: true
 
+  - trigger: "adenomc"
+    label: "Adenoma adrenal direito (conclusão)"
+    replace: "Nódulo adrenal direito sugestivo de adenoma."
+    word: true
+
   - trigger: "adenom1"
     label: "Nódulo adrenal indeterminado — direito"
     replace: "Nódulo na glândula adrenal direita, medindo _ cm, com densidade de _ UH, indeterminado."
     word: true
 
+  - trigger: "adenom1c"
+    label: "Nódulo adrenal indeterminado — direito (conclusão)"
+    replace: "Nódulo adrenal direito indeterminado."
+    word: true
+
   - trigger: "adenoms"
     label: "Adenomas adrenais bilaterais"
     replace: "Nódulos nas glândulas adrenais, à direita medindo _ cm, com densidade de _ UH e à esquerda medindo _ cm, com densidade de _ UH, sugestivos de adenomas."
+    word: true
+
+  - trigger: "adenomsc"
+    label: "Adenomas adrenais bilaterais (conclusão)"
+    replace: "Nódulos adrenais bilaterais sugestivos de adenomas."
     word: true
 
   - trigger: "alarg1"
@@ -8946,6 +8961,11 @@ matches:
     replace: "Pequena área de realce pelo meio de contraste endovenoso no segmento hepático VI, sugerindo alteração perfusional (com frequência achado incidental, sem correlação clínica)."
     word: true
 
+  - trigger: "alterperfusionalc"
+    label: "Alteração perfusional hepática focal (conclusão)"
+    replace: "Pequena área de realce no segmento hepático VI, sugerindo alteração perfusional."
+    word: true
+
   - trigger: "anna"
     label: "Sobrecarga hídrica (densificação mesentérica e ascite)"
     replace: "Densificação difusa dos planos gordurosos mesentéricos e subcutâneos além de líquido livre na cavidade abdominal, achados que sugerem sobrecarga hídrica."
@@ -8956,8 +8976,13 @@ matches:
     replace: "Apêndice cecal espessado com obliteração da gordura perivisceral e aumento do número de linfonodos regionais. Observam-se pequenas coleções periapendiculares, pneumoperitônio e mínima quantidade de líquido livre na cavidade pélvica. A possibilidade de processo inflamatório/infeccioso do apêndice cecal complicado com perfuração e abscessos periapendiculares pode ser considerada dentre os diagnósticos diferenciais, diante de um contexto clínico e laboratorial compatível."
     word: true
 
+  - trigger: "apendicitegrau4c"
+    label: "Apendicite perfurada com abscessos periapendiculares (conclusão)"
+    replace: "Apêndice cecal espessado com coleções periapendiculares e pneumoperitônio, podendo corresponder a processo inflamatório/infeccioso do apêndice cecal complicado com perfuração e abscessos periapendiculares."
+    word: true
+
   - trigger: "apni"
-    label: "Apêndice cecal não individualizado"
+    label: "Apêndice cecal não individualizado (conclusão de apni1)"
     replace: Apêndice cecal não individualizado.
     word: true
 
@@ -8976,6 +9001,11 @@ matches:
     replace: "Apêndice cecal com calibre no limite superior da normalidade (0,7 cm). Gordura perivisceral preservada. Correlacionar com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "apnl1c"
+    label: "Apêndice cecal no limite superior da normalidade (conclusão)"
+    replace: "Apêndice cecal com calibre no limite superior da normalidade, com gordura perivisceral preservada."
+    word: true
+
   - trigger: "artebra1"
     label: "Artefatos por posicionamento dos braços (limitando fígado/baço/rins)"
     replace: "Artefatos promovidos pelo posicionamento dos membros superiores do paciente junto ao abdome, limitando o estudo, especialmente na pesquisa de lesões hepáticas, esplênicas e renais."
@@ -8986,6 +9016,11 @@ matches:
     replace: "Esplenomegalia homogênea (volume de _ cm³)."
     word: true
 
+  - trigger: "bacaoc"
+    label: "Esplenomegalia homogênea — com volume (conclusão)"
+    replace: "Esplenomegalia homogênea."
+    word: true
+
   - trigger: "bari"
     label: "Gastroplastia redutora (bariátrica)"
     replace: Sinais de gastroplastia redutora com gastroenteroanastomose.
@@ -8994,6 +9029,11 @@ matches:
   - trigger: "bariatricacomp1"
     label: "Complicação pós-bypass gástrico (hérnia interna?)"
     replace: Status pós-gastroplastia redutora com anastomose gastrojejunal (bypass gástrico em Y de Roux anterocólico-anterogástrico). Observa-se distensão hidroaérea da alça eferente, com ingurgitamento da arcada vascular regional e densificação da gordura mesentérica adjacente. Hérnia interna? Brida? Estenose? Alterações isquêmicas?
+    word: true
+
+  - trigger: "bariatricacomp1c"
+    label: "Complicação pós-bypass gástrico (hérnia interna?) (conclusão)"
+    replace: "Status pós-gastroplastia redutora com distensão hidroaérea da alça eferente e ingurgitamento da arcada vascular regional, tendo como hipóteses hérnia interna, brida, estenose ou alterações isquêmicas."
     word: true
 
   - trigger: "bigpros"
@@ -9026,9 +9066,19 @@ matches:
     replace: "Pequenas calcificações no parênquima esplênico, de aspecto residual. Restante do parênquima esplênico sem particularidades."
     word: true
 
+  - trigger: "cabacoc"
+    label: "Calcificações esplênicas residuais (conclusão)"
+    replace: "Calcificações esplênicas residuais."
+    word: true
+
   - trigger: "cabaco1"
     label: "Calcificação esplênica residual"
     replace: "Pequena calcificação no parênquima esplênico, de aspecto residual. Restante do parênquima esplênico sem particularidades."
+    word: true
+
+  - trigger: "cabaco1c"
+    label: "Calcificação esplênica residual (conclusão)"
+    replace: "Calcificação esplênica residual."
     word: true
 
   - trigger: "cabaco1f"
@@ -9051,9 +9101,19 @@ matches:
     replace: Rim _ com redução das suas dimensões, perda da morfologia habitual e caliectasias. Cálculos de aspecto coraliforme, que se amoldam aos contornos do sistema coletor do rim, medindo até _ cm, com densidade média de _ UH. Associa-se densificação dos planos gordurosos periureterais e perirrenais, assim como espessamento das fáscias pararrenais, achados indeterminados no estudo sem contraste, mas podendo estar relacionados à uropatia obstrutiva prévia ou processo inflamatório/infeccioso sobreposto (pielonefrite/pelveureterite).
     word: true
 
+  - trigger: "calccoraliformec"
+    label: "Rim reduzido com cálculo coraliforme (uropatia obstrutiva crônica) (conclusão)"
+    replace: "Rim _ reduzido, com caliectasias e cálculos coraliformes, podendo estar relacionado a uropatia obstrutiva prévia, não se podendo excluir processo inflamatório/infeccioso sobreposto (pielonefrite/pelveureterite)."
+    word: true
+
   - trigger: "calcdistal"
     label: "Cálculo no ureter distal com hidroureteronefrose — com densidade em UH"
     replace: "Cálculo no ureter distal _, distando _ cm da junção ureterovesical, medindo _ cm, com densidade de _ UH, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
+    word: true
+
+  - trigger: "calcdistalc"
+    label: "Cálculo no ureter distal com hidroureteronefrose — com densidade em UH (conclusão)"
+    replace: "Cálculo no ureter distal _, determinando discreta hidroureteronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
     word: true
 
   - trigger: "calcdistald"
@@ -9061,14 +9121,29 @@ matches:
     replace: "Cálculo no ureter distal direito, distando _ cm da junção ureterovesical, medindo _ cm, com densidade de _ UH, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
     word: true
 
+  - trigger: "calcdistaldc"
+    label: "Cálculo no ureter distal direito — fase sem contraste (conclusão)"
+    replace: "Cálculo no ureter distal direito, determinando discreta hidroureteronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
+    word: true
+
   - trigger: "calcdistale"
     label: "Cálculo no ureter distal esquerdo"
     replace: "Cálculo no ureter distal esquerdo, distando _ cm da junção ureterovesical, medindo _ cm, com densidade de _ UH, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
     word: true
 
+  - trigger: "calcdistalec"
+    label: "Cálculo no ureter distal esquerdo (conclusão)"
+    replace: "Cálculo no ureter distal esquerdo, determinando discreta hidroureteronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
+    word: true
+
   - trigger: "calcfoi"
     label: "Hidroureteronefrose sem cálculo visível (passagem recente)"
     replace: "Discreta hidroureteronefrose à _, sem caracterização de fator obstrutivo no presente estudo. Associa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados à passagem recente de cálculo, não podendo ser descartado processo inflamatório/infeccioso associado."
+    word: true
+
+  - trigger: "calcfoic"
+    label: "Hidroureteronefrose sem cálculo visível (passagem recente) (conclusão)"
+    replace: "Discreta hidroureteronefrose à _, sem fator obstrutivo caracterizado, podendo estar relacionada à passagem recente de cálculo, não se podendo descartar processo inflamatório/infeccioso associado."
     word: true
 
   - trigger: "calcioio"
@@ -9078,9 +9153,19 @@ matches:
       Ectasia e espessamento das paredes da pelve renal e do ureter proximal à _, com realce pelo meio de contraste endovenoso, acompanhado de densificação da gordura adjacente. Admite-se inicialmente a possibilidade de pielonefrite com possível processo obstrutivo intermitente ocasionado pelo deslocamento do cálculo, devendo o diagnóstico diferencial ser feito com neoplasia de vias urinárias. Recomenda-se controle do estudo após a terapêutica estabelecida.
     word: true
 
+  - trigger: "calcioioc"
+    label: "Cálculo em pelve renal com possível pielonefrite (conclusão)"
+    replace: "Cálculo na pelve renal _, com espessamento e realce das paredes da pelve renal e do ureter proximal, admitindo-se inicialmente pielonefrite com possível obstrução intermitente, tendo como diferencial neoplasia de vias urinárias."
+    word: true
+
   - trigger: "calcjup"
     label: "Cálculo obstrutivo ureteral próximo à JUP"
     replace: "Cálculo obstrutivo no ureter _, medindo _ cm, com densidade de _ UH, distando _ cm da junção ureteropiélica, promovendo discreta hidroureteronefrose. Há densificação da gordura perirrenal, achado que pode estar relacionado à obstrução, não podendo ser afastado processo inflamatório/infeccioso sobreposto."
+    word: true
+
+  - trigger: "calcjupc"
+    label: "Cálculo obstrutivo ureteral próximo à JUP (conclusão)"
+    replace: "Cálculo obstrutivo no ureter _, próximo à junção ureteropiélica, promovendo discreta hidroureteronefrose, não se podendo afastar processo inflamatório/infeccioso sobreposto."
     word: true
 
   - trigger: "calcjuv"
@@ -9088,9 +9173,19 @@ matches:
     replace: "Cálculo na junção ureterovesical _, medindo _ cm, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
     word: true
 
+  - trigger: "calcjuvc"
+    label: "Cálculo na junção ureterovesical (conclusão)"
+    replace: "Cálculo na junção ureterovesical _, determinando discreta hidroureteronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
+    word: true
+
   - trigger: "calcjuv1"
     label: "Cálculo na JUV/óstio ureteral"
     replace: "Cálculo na junção ureterovesical/óstio ureteral à _, medindo _ cm, determinando discreta hidroureteronefrose. Observa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
+    word: true
+
+  - trigger: "calcjuv1c"
+    label: "Cálculo na JUV/óstio ureteral (conclusão)"
+    replace: "Cálculo na junção ureterovesical/óstio ureteral à _, determinando discreta hidroureteronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
     word: true
 
   - trigger: "calcnajup"
@@ -9098,9 +9193,19 @@ matches:
     replace: "Cálculo obstrutivo na junção ureteropiélica _, medindo _ cm, com densidade de _ UH, promovendo discreta hidroureteronefrose. Há densificação da gordura perirrenal e periureteral, achado que pode estar relacionado à obstrução, não podendo ser afastado processo inflamatório/infeccioso sobreposto."
     word: true
 
+  - trigger: "calcnajupc"
+    label: "Cálculo obstrutivo na junção ureteropiélica (conclusão)"
+    replace: "Cálculo obstrutivo na junção ureteropiélica _, promovendo discreta hidroureteronefrose, não se podendo afastar processo inflamatório/infeccioso sobreposto."
+    word: true
+
   - trigger: "calcoral"
     label: "Cálculo coraliforme obstrutivo na JUP"
     replace: "Cálculo obstrutivo, medindo _ cm, com densidade de _ UH, de aspecto coraliforme, ocupando a pelve renal e estendendo-se à junção ureteropiélica _, promovendo discreta hidroureteronefrose."
+    word: true
+
+  - trigger: "calcoralc"
+    label: "Cálculo coraliforme obstrutivo na JUP (conclusão)"
+    replace: "Cálculo coraliforme obstrutivo na pelve renal e na junção ureteropiélica _, promovendo discreta hidroureteronefrose."
     word: true
 
   - trigger: "calccoral"
@@ -9113,9 +9218,19 @@ matches:
     replace: "Cálculo coraliforme, medindo _ cm, com densidade de _ UH, amoldando-se à pelve e aos cálices do rim _. Associa-se redução volumétrica e afilamento cortical renal, presumivelmente representando uropatia obstrutiva crônica."
     word: true
 
+  - trigger: "calcoral1c"
+    label: "Cálculo coraliforme com uropatia obstrutiva crônica (conclusão)"
+    replace: "Cálculo coraliforme no rim _, com redução volumétrica e afilamento cortical renal, presumivelmente representando uropatia obstrutiva crônica."
+    word: true
+
   - trigger: "calcorali"
     label: "Cálculo coraliforme com possível pielonefrite"
     replace: "Cálculo coraliforme ocupando a pelve e cálices renais à _, medindo _ cm em seu maior eixo, com densidade de _ UH. Há densificação da gordura perirrenal e espessamento das paredes da pelve e ureter proximal, achado que pode estar relacionado à obstrução, não podendo ser afastado processo inflamatório/infeccioso sobreposto (pielonefrite/pelveureterite)."
+    word: true
+
+  - trigger: "calcoralic"
+    label: "Cálculo coraliforme com possível pielonefrite (conclusão)"
+    replace: "Cálculo coraliforme no rim _, com espessamento das paredes da pelve e do ureter proximal, podendo estar relacionado à obstrução, não se podendo afastar processo inflamatório/infeccioso sobreposto (pielonefrite/pelveureterite)."
     word: true
 
   - trigger: "calcpode"
@@ -9123,9 +9238,19 @@ matches:
     replace: "Calcificação na pelve à _, medindo cerca de _ cm, que, diante do contexto clínico e laboratorial, pode representar cálculo no ureter distal, próximo à junção ureterovesical. Observa-se discreta hidronefrose e densificação da gordura perirrenal ipsilateral, achados que podem estar relacionados ao processo obstrutivo, não podendo ser descartado processo inflamatório/infeccioso associado."
     word: true
 
+  - trigger: "calcpodec"
+    label: "Calcificação pélvica - possível cálculo ureteral distal (conclusão)"
+    replace: "Calcificação na pelve à _, que pode representar cálculo no ureter distal, com discreta hidronefrose, não se podendo descartar processo inflamatório/infeccioso associado."
+    word: true
+
   - trigger: "calcpode1"
     label: "Calcificação pélvica - possível cálculo ureteral (recomenda contraste)"
     replace: "Calcificação na pelve à _, medindo cerca de _ cm, que, diante do contexto clínico e laboratorial, pode representar cálculo no ureter distal, próximo à junção ureterovesical. A critério clínico, se possível, a fase contrastada do exame poderá fornecer maiores subsídios diagnósticos na diferenciação de calcificação extraureteral."
+    word: true
+
+  - trigger: "calcpode1c"
+    label: "Calcificação pélvica - possível cálculo ureteral (recomenda contraste) (conclusão)"
+    replace: "Calcificação na pelve à _, que pode representar cálculo no ureter distal, não se podendo excluir calcificação extraureteral."
     word: true
 
   - trigger: "calculoduvidosojuv"
@@ -9133,9 +9258,19 @@ matches:
     replace: "Discreta hidroureteronefrose à _. Associa-se densificação da gordura perirrenal e periureteral ipsilaterais, achados que podem estar relacionados à passagem recente de cálculo, não podendo ser descartado processo inflamatório/infeccioso associado. Nota-se ainda calcificação na pelve à direita, na região da junção ureterovesical, medindo _ cm. Caso persista a indicação clínica, recomenda-se a complementação com a fase contrastada do exame para a diferenciação entre flebólito e possível cálculo ureteral."
     word: true
 
+  - trigger: "calculoduvidosojuvc"
+    label: "Hidroureteronefrose com calcificação duvidosa (flebólito vs cálculo) (conclusão)"
+    replace: "Discreta hidroureteronefrose à _, podendo estar relacionada à passagem recente de cálculo, não se podendo descartar processo inflamatório/infeccioso associado. Calcificação na região da junção ureterovesical direita, podendo corresponder a flebólito ou cálculo ureteral."
+    word: true
+
   - trigger: "calculojuv"
     label: "Cálculo no ureter distal com hidroureteronefrose — com aumento volumétrico renal"
     replace: "Cálculo no ureter distal _, medindo _ cm, distando _ cm da junção ureterovesical, promovendo discreta hidroureteronefrose. Associa-se discreto aumento volumétrico renal com densificação dos planos gordurosos perirrenais, achado que pode estar relacionado ao processo obstrutivo, não se podendo descartar processo inflamatório/infeccioso associado."
+    word: true
+
+  - trigger: "calculojuvc"
+    label: "Cálculo no ureter distal com hidroureteronefrose — com aumento volumétrico renal (conclusão)"
+    replace: "Cálculo no ureter distal _, promovendo discreta hidroureteronefrose e discreto aumento volumétrico renal, não se podendo descartar processo inflamatório/infeccioso associado."
     word: true
 
   - trigger: "calfig"
@@ -9148,9 +9283,19 @@ matches:
     replace: "Lesão cística de paredes finas e regulares, medindo cerca de _ cm, com volume de _ cm³ e origem presumida em região ovariana direita. A possibilidade de neoplasia epitelial ovariana pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "caovarioc"
+    label: "Lesão cística ovariana (possível neoplasia epitelial) (conclusão)"
+    replace: "Lesão cística de paredes finas e regulares em região ovariana direita, podendo corresponder a neoplasia epitelial ovariana."
+    word: true
+
   - trigger: "carcinomatoseperitoneal"
     label: "Carcinomatose peritoneal — TC, ascite acentuada e massas omentais"
     replace: "Acentuada quantidade de líquido livre na cavidade peritoneal, associada a nódulos e massas omentais e na superfície peritoneal, bem como espessamento nodular da raiz do mesentério. Esse conjunto de achados sugere carcinomatose peritoneal."
+    word: true
+
+  - trigger: "carcinomatoseperitonealc"
+    label: "Carcinomatose peritoneal — TC, ascite acentuada e massas omentais (conclusão)"
+    replace: "Ascite acentuada, com nódulos e massas omentais e peritoneais, sugerindo carcinomatose peritoneal."
     word: true
 
   - trigger: "castor"
@@ -9161,6 +9306,11 @@ matches:
   - trigger: "cct"
     label: "Suspeita de carcinoma de células transicionais (pelve renal)"
     replace: "Lesão isodensa e hipovascular, medindo _ cm, localizada na pelve renal _, na altura do terço médio e polo superior. A possibilidade de neoplasia primária, destacando-se a hipótese de carcinoma de células transicionais, pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "cctc"
+    label: "Suspeita de carcinoma de células transicionais (pelve renal) (conclusão)"
+    replace: "Lesão hipovascular na pelve renal _, podendo corresponder a neoplasia primária, destacando-se carcinoma de células transicionais."
     word: true
 
   - trigger: "chila"
@@ -9188,14 +9338,29 @@ matches:
     replace: "Cisto no segmento hepático _, medindo _ cm."
     word: true
 
+  - trigger: "cibo1fc"
+    label: "Cisto hepático (template genérico) (conclusão)"
+    replace: "Cisto hepático."
+    word: true
+
   - trigger: "cibod"
     label: "Cisto renal cortical direito (Bosniak I) — com medida"
     replace: "Cisto renal cortical à direita, medindo _ cm (Bosniak I)."
     word: true
 
+  - trigger: "cibodc"
+    label: "Cisto renal cortical direito (Bosniak I) — com medida (conclusão)"
+    replace: "Cisto renal cortical à direita (Bosniak I)."
+    word: true
+
   - trigger: "ciboe"
     label: "Cisto renal cortical esquerdo (Bosniak I) — com medida"
     replace: "Cisto renal cortical à esquerda, medindo _ cm (Bosniak I)."
+    word: true
+
+  - trigger: "ciboec"
+    label: "Cisto renal cortical esquerdo (Bosniak I) — com medida (conclusão)"
+    replace: "Cisto renal cortical à esquerda (Bosniak I)."
     word: true
 
   - trigger: "cibos"
@@ -9208,9 +9373,19 @@ matches:
     replace: "Cistos renais corticais à direita, medindo até _ cm (Bosniak I)."
     word: true
 
+  - trigger: "cibos1c"
+    label: "Cistos renais corticais à direita (Bosniak I) (conclusão)"
+    replace: "Cistos renais corticais à direita (Bosniak I)."
+    word: true
+
   - trigger: "cibos2"
     label: "Cistos renais corticais à esquerda (Bosniak I)"
     replace: "Cistos renais corticais à esquerda, medindo até _ cm (Bosniak I)."
+    word: true
+
+  - trigger: "cibos2c"
+    label: "Cistos renais corticais à esquerda (Bosniak I) (conclusão)"
+    replace: "Cistos renais corticais à esquerda (Bosniak I)."
     word: true
 
   - trigger: "cibos22"
@@ -9223,6 +9398,11 @@ matches:
     replace: "Cistos renais corticais bilaterais, o maior à direita medindo _ cm (Bosniak I)."
     word: true
 
+  - trigger: "cibosdirc"
+    label: "Cistos renais bilaterais, maior à direita (Bosniak I) (conclusão; também de cibosesq, cibosx)"
+    replace: "Cistos renais corticais bilaterais (Bosniak I)."
+    word: true
+
   - trigger: "cibosesq"
     label: "Cistos renais bilaterais, maior à esquerda (Bosniak I)"
     replace: "Cistos renais corticais bilaterais, o maior à esquerda medindo _ cm (Bosniak I)."
@@ -9231,6 +9411,11 @@ matches:
   - trigger: "cibosf"
     label: "Cistos hepáticos isolados (template genérico)"
     replace: "Cistos hepáticos isolados, o maior localizado no segmento _, medindo _ cm."
+    word: true
+
+  - trigger: "cibosfc"
+    label: "Cistos hepáticos isolados (template genérico) (conclusão)"
+    replace: "Cistos hepáticos isolados."
     word: true
 
   - trigger: "cibosfig"
@@ -9258,9 +9443,19 @@ matches:
     replace: "Formação cística no introito vaginal à direita, medindo _ cm. A possibilidade de cisto de Bartholin pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "cistobartholinc"
+    label: "Cisto de Bartholin — TC, introito vaginal (conclusão)"
+    replace: "Formação cística no introito vaginal à direita, podendo corresponder a cisto de Bartholin."
+    word: true
+
   - trigger: "cistofora"
     label: "Cisto renal cortical exofítico (Bosniak I)"
     replace: "Cisto cortical exofítico no mesorrenal esquerdo, medindo _ cm (Bosniak I)."
+    word: true
+
+  - trigger: "cistoforac"
+    label: "Cisto renal cortical exofítico (Bosniak I) (conclusão)"
+    replace: "Cisto cortical exofítico no mesorrenal esquerdo (Bosniak I)."
     word: true
 
   - trigger: "cistohiper"
@@ -9273,9 +9468,19 @@ matches:
     replace: "Imagem hipodensa em região ovariana/anexial _, medindo _ cm, melhor avaliada por estudo dirigido."
     word: true
 
+  - trigger: "cistovc"
+    label: "Imagem hipodensa ovariana/anexial (template genérico) (conclusão)"
+    replace: "Imagem hipodensa em região ovariana/anexial _."
+    word: true
+
   - trigger: "cistovd"
     label: "Imagem cística ovariana/anexial direita"
     replace: "Imagem cística em região ovariana/anexial direita, medindo _ cm, melhor avaliada por estudo dirigido."
+    word: true
+
+  - trigger: "cistovdc"
+    label: "Imagem cística ovariana/anexial direita (conclusão)"
+    replace: "Imagem cística em região ovariana/anexial direita."
     word: true
 
   - trigger: "cistove"
@@ -9283,9 +9488,19 @@ matches:
     replace: "Imagem cística em região ovariana/anexial esquerda, medindo _ cm, melhor avaliada por estudo dirigido."
     word: true
 
+  - trigger: "cistovec"
+    label: "Imagem cística ovariana/anexial esquerda (conclusão)"
+    replace: "Imagem cística em região ovariana/anexial esquerda."
+    word: true
+
   - trigger: "cistovs"
     label: "Cistos ovarianos funcionais bilaterais"
     replace: "Imagens císticas em região ovariana/anexial bilateralmente, à direita medindo _ cm e à esquerda medindo _ cm (prováveis cistos funcionais)."
+    word: true
+
+  - trigger: "cistovsc"
+    label: "Cistos ovarianos funcionais bilaterais (conclusão)"
+    replace: "Imagens císticas em região ovariana/anexial bilateralmente, prováveis cistos funcionais."
     word: true
 
   - trigger: "colitepseudomembranosa"
@@ -9293,9 +9508,19 @@ matches:
     replace: "Espessamento parietal do ceco e do cólon ascendente, com densificação da gordura pericolônica, ingurgitamento da arcada vascular regional e aumento do número de linfonodos adjacentes, sem caracterizar linfonodomegalias. A possibilidade de colite pseudomembranosa pode ser considerada, diante do contexto clínico. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "colitepseudomembranosac"
+    label: "Colite pseudomembranosa (conclusão)"
+    replace: "Espessamento parietal do ceco e do cólon ascendente com densificação da gordura pericolônica, podendo corresponder a colite pseudomembranosa."
+    word: true
+
   - trigger: "cologordo"
     label: "Lipomatose submucosa do ceco/cólon ascendente"
     replace: "Acúmulo de gordura submucosa no ceco e cólon ascendente, com frequência achado incidental. Correlacionar com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "cologordoc"
+    label: "Lipomatose submucosa do ceco/cólon ascendente (conclusão)"
+    replace: "Acúmulo de gordura submucosa no ceco e no cólon ascendente."
     word: true
 
   - trigger: "colongordo"
@@ -9306,6 +9531,11 @@ matches:
   - trigger: "coringapelve"
     label: "Achados inflamatórios pélvicos/enterite (DII?)"
     replace: "Distensão hidroaérea de alças jejunais e ileais, com áreas de espessamento e hiper-realce segmentar, acompanhadas de ingurgitamento da arcada vascular adjacente, pequena quantidade de líquido livre na cavidade pélvica, densificação da gordura mesentérica e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias. A possibilidade de processo inflamatório/infeccioso regional, destacando-se as hipóteses de doença inflamatória intestinal, enterite ou doença inflamatória pélvica aguda de origem ginecológica, pode ser considerada. Outros diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "coringapelvec"
+    label: "Achados inflamatórios pélvicos/enterite (DII?) (conclusão)"
+    replace: "Distensão de alças jejunais e ileais com espessamento e hiper-realce segmentar, podendo corresponder a processo inflamatório/infeccioso regional, destacando-se doença inflamatória intestinal, enterite ou doença inflamatória pélvica aguda de origem ginecológica."
     word: true
 
   - trigger: "cotuba"
@@ -9373,6 +9603,11 @@ matches:
     replace: "Espessamento parietal segmentar do sigmoide, com lâminas líquidas e densificação dos planos gordurosos adjacentes, notando-se linfonodos proeminentes e aumentados em número e ingurgitamento da arcada vascular regional. Associa-se pequena quantidade de líquido livre na cavidade pélvica. A possibilidade de processo inflamatório/infeccioso local (diverticulite aguda) pode ser considerada, não se podendo excluir processo neoplásico sobreposto, devendo-se realizar controle pós-tratamento do quadro agudo e prosseguir investigação."
     word: true
 
+  - trigger: "divercontrolec"
+    label: "Diverticulite aguda vs neoplasia (controle pós-tratamento) (conclusão)"
+    replace: "Espessamento parietal segmentar do sigmoide com densificação dos planos gordurosos adjacentes, podendo corresponder a diverticulite aguda, não se podendo excluir processo neoplásico sobreposto."
+    word: true
+
   - trigger: "divergas"
     label: "Divertículo do fundo gástrico"
     replace: Imagem sugestiva de divertículo no fundo gástrico.
@@ -9383,9 +9618,19 @@ matches:
     replace: 'Calcificação alongada, medindo _ cm, localizada junto ao grupamento calicinal médio do rim esquerdo, onde se observa formação cística que mediu _ cm. Após a administração do meio de contraste endovenoso, observa-se opacificação parcial dessa formação cística. Divertículo calicinal contendo cálculo ou "leite de cálcio"?'
     word: true
 
+  - trigger: "diverticulocalicinalc"
+    label: "Divertículo calicinal com cálculo/leite de cálcio (conclusão)"
+    replace: "Formação cística junto ao grupamento calicinal médio do rim esquerdo, com calcificação, provavelmente divertículo calicinal contendo cálculo ou leite de cálcio."
+    word: true
+
   - trigger: "diverticulutedemeckel"
     label: "Suspeita de divertículo de Meckel"
     replace: "Formação alongada, de limites mal definidos, projetando-se anteriormente do íleo terminal, com obliteração dos planos gordurosos adjacentes, ingurgitamento da arcada vascular mesentérica e aumento do número de linfonodos regionais. Associa-se espessamento focal do íleo terminal e agrupamento de alças regionais. A possibilidade de processo inflamatório/infeccioso pode ser considerada, destacando-se a hipótese de diverticulite de Meckel. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "diverticulutedemeckelc"
+    label: "Suspeita de divertículo de Meckel (conclusão)"
+    replace: "Formação alongada projetando-se do íleo terminal, com densificação dos planos gordurosos adjacentes, podendo corresponder a processo inflamatório/infeccioso, destacando-se diverticulite de Meckel."
     word: true
 
   - trigger: "dubofe"
@@ -9434,7 +9679,7 @@ matches:
     word: true
 
   - trigger: "esteat1c"
-    label: "Esteatose hepática leve (conclusão)"
+    label: "Esteatose hepática leve (conclusão; também de esteatl)"
     replace: Esteatose hepática leve.
     word: true
 
@@ -9465,9 +9710,19 @@ matches:
       Não se observou contrastação do sistema coletor renal direito durante o estudo.
     word: true
 
+  - trigger: "estenosejupc"
+    label: "Estenose de junção ureteropiélica com hidronefrose (conclusão)"
+    replace: "Afilamento abrupto da junção ureteropiélica direita, com acentuada hidronefrose e afilamento cortical, podendo corresponder a estenose de junção ureteropiélica."
+    word: true
+
   - trigger: "fecaloma"
     label: "Fecaloma com coproestase"
     replace: "Coproestase com distensão focal do reto (fecaloma) e discreta densificação do tecido adiposo perirretal, a partir de onde se observa leve distensão fecaloide de alças intestinais cólicas."
+    word: true
+
+  - trigger: "fecalomac"
+    label: "Fecaloma com coproestase (conclusão)"
+    replace: "Coproestase com fecaloma no reto."
     word: true
 
   - trigger: "ferradu"
@@ -9480,14 +9735,29 @@ matches:
     replace: "Fígado com dimensões normais, contornos regulares e atenuação do parênquima difusamente aumentada (_ UH), achado que pode estar relacionado a doença metabólica/uso medicamentoso. Correlacionar com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "figadobrancoc"
+    label: "Fígado hiperdenso (depósito/uso medicamentoso) (conclusão)"
+    replace: "Fígado com atenuação difusamente aumentada, que pode estar relacionada a doença metabólica/uso medicamentoso."
+    word: true
+
   - trigger: "figocis"
     label: "Cistos hepáticos múltiplos — frase curta com o maior"
     replace: "Múltiplos cistos hepáticos, o maior localizado no segmento _, medindo _ cm."
     word: true
 
+  - trigger: "figocisc"
+    label: "Cistos hepáticos múltiplos — frase curta com o maior (conclusão)"
+    replace: "Múltiplos cistos hepáticos."
+    word: true
+
   - trigger: "finesp"
     label: "Imagem hepática hipodensa inespecífica"
     replace: "Fígado com dimensões, contornos e densidade normais, exceto por imagem hipodensa, medindo _ cm, localizada no segmento VII, inespecífica no protocolo empregado."
+    word: true
+
+  - trigger: "finespc"
+    label: "Imagem hepática hipodensa inespecífica (conclusão)"
+    replace: "Imagem hipodensa no segmento hepático VII, inespecífica no protocolo empregado."
     word: true
 
   - trigger: "fiobucho"
@@ -9510,14 +9780,29 @@ matches:
     replace: 'Imagem com configuração nodular, localizada no segmento hepático V, medindo _ cm, que apresenta realce arterial pelo meio de contraste endovenoso, com homogeneização ao parênquima nas fases seguintes, inespecífica dadas as dimensões reduzidas. Admitem-se inicialmente as possibilidades de hemangioma hepático com preenchimento súbito ("flash filling hepatic venous malformations") ou metástase. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
     word: true
 
+  - trigger: "flashfc"
+    label: "Nódulo hepático com flash filling (hemangioma x metástase) (conclusão)"
+    replace: "Imagem nodular com realce arterial no segmento hepático V, inespecífica dadas as dimensões reduzidas, podendo corresponder a hemangioma com preenchimento súbito ou metástase."
+    word: true
+
   - trigger: "flebocu"
     label: "Calcificações pélvicas (flebólito x cálculo ureteral)"
     replace: "Calcificações na pelve, bilateralmente. Caso persista a indicação clínica, recomenda-se a complementação com a fase contrastada do exame para a diferenciação entre flebólitos e possíveis cálculos ureterais."
     word: true
 
+  - trigger: "flebocuc"
+    label: "Calcificações pélvicas (flebólito x cálculo ureteral) (conclusão)"
+    replace: "Calcificações na pelve bilateralmente, não sendo possível diferenciar flebólitos de cálculos ureterais."
+    word: true
+
   - trigger: "flebocu1"
     label: "Calcificação pélvica à esquerda (flebólito x cálculo)"
     replace: "Calcificação na pelve à esquerda, medindo _ cm. Caso persista a indicação clínica, recomenda-se a complementação com a fase contrastada do exame para a diferenciação entre flebólito e possível cálculo ureteral."
+    word: true
+
+  - trigger: "flebocu1c"
+    label: "Calcificação pélvica à esquerda (flebólito x cálculo) (conclusão)"
+    replace: "Calcificação na pelve à esquerda, não sendo possível diferenciar flebólito de cálculo ureteral."
     word: true
 
   - trigger: "flebocu2"
@@ -9535,9 +9820,19 @@ matches:
     replace: "Calcificação na pelve à esquerda, medindo _ cm. Caso persista a indicação clínica, recomenda-se a complementação com a fase contrastada do exame para a diferenciação entre flebólito e possível cálculo ureteral, tendo em vista a discreta hidroureteronefrose ipsilateral."
     word: true
 
+  - trigger: "flebocu4c"
+    label: "Calcificação pélvica com hidroureteronefrose (conclusão)"
+    replace: "Calcificação na pelve à esquerda, com discreta hidroureteronefrose ipsilateral, não sendo possível diferenciar flebólito de cálculo ureteral."
+    word: true
+
   - trigger: "flebocuzim"
     label: "Hidroureteronefrose direita com calcificação pélvica"
     replace: "Discreta hidroureteronefrose à direita, não sendo possível determinar de forma inequívoca o fator obstrutivo. Há densificação da gordura perirrenal ipsilateral que pode estar relacionada a processo obstrutivo e/ou processo inflamatório/infeccioso. Observa-se calcificação na pelve à direita, medindo _ cm. Caso persista a indicação clínica, recomenda-se a complementação com a fase contrastada do exame para a diferenciação entre cálculo ureteral e flebólito."
+    word: true
+
+  - trigger: "flebocuzimc"
+    label: "Hidroureteronefrose direita com calcificação pélvica (conclusão)"
+    replace: "Discreta hidroureteronefrose à direita, sem fator obstrutivo definido, e calcificação na pelve à direita, não sendo possível diferenciar cálculo ureteral de flebólito."
     word: true
 
   - trigger: "flebopos"
@@ -9545,9 +9840,19 @@ matches:
     replace: "Contrastação dos ureteres pelo meio de contraste endovenoso, permitindo a definição de cálculo no ureter distal direito, medindo _ cm, com densidade de _ UH, distando _ cm da junção ureterovesical."
     word: true
 
+  - trigger: "fleboposc"
+    label: "Cálculo no ureter distal direito — fase excretora (conclusão)"
+    replace: "Cálculo no ureter distal direito."
+    word: true
+
   - trigger: "halogordo"
     label: "Sinal do halo de gordura colônico"
     replace: "Infiltração da submucosa com gordura, entre a muscular própria e a mucosa, em toda a extensão do cólon, achado que pode estar associado a colite crônica, todavia podendo representar achado incidental, sem correlação clínica. Correlacionar com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "halogordoc"
+    label: "Sinal do halo de gordura colônico (conclusão)"
+    replace: "Infiltração gordurosa da submucosa em toda a extensão do cólon, que pode estar associada a colite crônica ou representar achado incidental."
     word: true
 
   - trigger: "halogordura"
@@ -9555,14 +9860,29 @@ matches:
     replace: "Infiltração gordurosa difusa da submucosa intestinal. Na ausência de evidência clínica ou radiológica de doença inflamatória intestinal, a presença do sinal do halo de gordura pode representar um achado normal que possivelmente está relacionado à obesidade."
     word: true
 
+  - trigger: "halogordurac"
+    label: "Sinal do halo de gordura (achado normal) (conclusão)"
+    replace: "Sinal do halo de gordura intestinal, que pode representar achado normal, possivelmente relacionado à obesidade."
+    word: true
+
   - trigger: "hemangiomapequenofigado"
     label: "Hemangioma hepático pequeno"
     replace: "Fígado com dimensões, contornos e densidade normais, exceto por imagem nodular hipodensa no segmento VI, medindo _ cm, apresentando homogeneização tardia após a administração do meio de contraste endovenoso, inespecífica, porém sugestiva de hemangioma. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "hemangiomapequenofigadoc"
+    label: "Hemangioma hepático pequeno (conclusão; também de tchemangioma)"
+    replace: "Imagem nodular hipodensa no segmento hepático VI, sugestiva de hemangioma."
+    word: true
+
   - trigger: "herniaep"
     label: "Hérnia de parede epigástrica"
     replace: "Hérnia de parede abdominal anterior em região epigástrica, com colo de _ cm, através da qual há protrusão de gordura abdominal sob a tela subcutânea."
+    word: true
+
+  - trigger: "herniaepc"
+    label: "Hérnia de parede epigástrica (conclusão)"
+    replace: "Hérnia de parede abdominal anterior em região epigástrica, com conteúdo adiposo."
     word: true
 
   - trigger: "herniaepi"
@@ -9575,10 +9895,20 @@ matches:
     replace: "Hérnias de parede abdominal anterior em região epigástrica, uma com colo de _ cm e outra com colo de _ cm, através das quais há protrusão de gordura abdominal sob a tela subcutânea."
     word: true
 
+  - trigger: "herniaepisc"
+    label: "Hérnias epigástricas múltiplas (conclusão)"
+    replace: "Hérnias de parede abdominal anterior em região epigástrica, com conteúdo adiposo."
+    word: true
+
   - trigger: "herniafemoral"
     label: "Hérnia femoral encarcerada com obstrução"
     replace: |
       Hérnia femoral direita com protrusão de conteúdo gorduroso e segmento de alça ileal, determinando estreitamento abrupto de calibre com distensão hidroaérea de alças delgadas e câmara gástrica. Associa-se densificação do tecido adiposo adjacente no saco herniário. Não se observam focos de pneumoperitônio.
+    word: true
+
+  - trigger: "herniafemoralc"
+    label: "Hérnia femoral encarcerada com obstrução (conclusão)"
+    replace: "Hérnia femoral direita com conteúdo gorduroso e alça ileal, com sinais de obstrução intestinal."
     word: true
 
   - trigger: "herniaincisional"
@@ -9591,9 +9921,19 @@ matches:
     replace: "Hérnia inguinal direita com protrusão de conteúdo gorduroso e segmento de alça ileal, determinando estreitamento abrupto de calibre com distensão hidroaérea de alças delgadas. Associa-se densificação do tecido adiposo adjacente e líquido livre no saco herniário. Não se observam focos de pneumoperitônio. A possibilidade de abdome agudo obstrutivo por hérnia inguinal encarcerada pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "herniainguinalc"
+    label: "Hérnia inguinal encarcerada com obstrução (conclusão)"
+    replace: "Hérnia inguinal direita com alça ileal, podendo corresponder a abdome agudo obstrutivo por hérnia inguinal encarcerada."
+    word: true
+
   - trigger: "herniainterna"
     label: "Hérnia interna/brida com obstrução"
     replace: "Rotação interna do mesentério na região do mesogastro com distensão hidroaérea de alças intestinais a montante e ingurgitamento da arcada vascular adjacente. Admite-se inicialmente a possibilidade de abdome agudo obstrutivo, destacando-se as hipóteses de hérnia interna e/ou brida. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "herniainternac"
+    label: "Hérnia interna/brida com obstrução (conclusão)"
+    replace: "Rotação interna do mesentério com distensão de alças a montante, podendo corresponder a abdome agudo obstrutivo, destacando-se hérnia interna e/ou brida."
     word: true
 
   - trigger: "herniaobstru"
@@ -9601,9 +9941,19 @@ matches:
     replace: "Volumosa hérnia de parede abdominal anterior, infraumbilical, paramediana direita, com colo de _ cm, através da qual há insinuação do cólon direito, do ceco e de parte do íleo terminal. Há sinais de obstrução intestinal evidenciados por distensão hidroaérea de alças intestinais a montante do segmento delgado contido no saco herniário, bem como da câmara gástrica."
     word: true
 
+  - trigger: "herniaobstruc"
+    label: "Hérnia de parede abdominal obstrutiva (conclusão)"
+    replace: "Volumosa hérnia de parede abdominal anterior infraumbilical paramediana direita, contendo cólon direito, ceco e íleo terminal, com sinais de obstrução intestinal."
+    word: true
+
   - trigger: "herniaparede1"
     label: "Hérnia periumbilical obstrutiva"
     replace: "Hérnia de parede abdominal anterior mediana, periumbilical, com saco herniário de _ cm e colo de _ cm, através do qual há protrusão de gordura intra-abdominal e segmento ileal sob a tela subcutânea. Associa-se densificação da gordura do saco herniário e distensão hidroaérea dos segmentos delgados a montante, bem como da câmara gástrica, indicando obstrução intestinal."
+    word: true
+
+  - trigger: "herniaparede1c"
+    label: "Hérnia periumbilical obstrutiva (conclusão)"
+    replace: "Hérnia de parede abdominal periumbilical, contendo gordura e segmento ileal, com sinais de obstrução intestinal."
     word: true
 
   - trigger: "herniaparede2"
@@ -9611,9 +9961,19 @@ matches:
     replace: "Hérnia de parede abdominal anterior mediana, infraumbilical, com colo de _ cm, através da qual há protrusão de gordura intra-abdominal e alça intestinal sob a tela subcutânea."
     word: true
 
+  - trigger: "herniaparede2c"
+    label: "Hérnia de parede infraumbilical (conclusão)"
+    replace: "Hérnia de parede abdominal anterior infraumbilical, contendo gordura e alça intestinal."
+    word: true
+
   - trigger: "herniaspiegel"
     label: "Hérnia de Spiegel à direita"
     replace: "Hérnia de parede abdominal anterior na altura da linha semilunar direita, com colo de _ cm, através da qual há protrusão de gordura intra-abdominal e alça ileal sob a aponeurose da musculatura regional. Não há sinais de obstrução intestinal no saco herniário."
+    word: true
+
+  - trigger: "herniaspiegelc"
+    label: "Hérnia de Spiegel à direita (conclusão)"
+    replace: "Hérnia de parede abdominal na linha semilunar direita (hérnia de Spiegel), contendo gordura e alça ileal, sem sinais de obstrução."
     word: true
 
   - trigger: "herniaspieguel"
@@ -9626,9 +9986,19 @@ matches:
     replace: "Hérnia umbilical/paraumbilical direita, com colo de _ cm, através da qual há protrusão de gordura intra-abdominal e segmento de alça intestinal. Não há sinais tomográficos de isquemia ou obstrução intestinal."
     word: true
 
+  - trigger: "herniaumbc"
+    label: "Hérnia umbilical/paraumbilical (conclusão)"
+    replace: "Hérnia umbilical/paraumbilical direita, contendo gordura e alça intestinal, sem sinais de isquemia ou obstrução."
+    word: true
+
   - trigger: "hidrodu"
     label: "Hidroureteronefrose leve à esquerda"
     replace: "Discreta hidroureteronefrose à esquerda, não sendo identificado o fator obstrutivo. Caso persista a indicação clínica, recomenda-se, se possível, complementação com a fase contrastada do exame."
+    word: true
+
+  - trigger: "hidroduc"
+    label: "Hidroureteronefrose leve à esquerda (conclusão)"
+    replace: "Discreta hidroureteronefrose à esquerda, sem fator obstrutivo identificado."
     word: true
 
   - trigger: "hidrorim"
@@ -9644,6 +10014,11 @@ matches:
   - trigger: "hiperport"
     label: "Sinais de hipertensão portal"
     replace: "Esplenomegalia homogênea (_ cm³), circulação colateral portossistêmica e ascite discreta, sinais indiretos de hipertensão portal."
+    word: true
+
+  - trigger: "hiperportc"
+    label: "Sinais de hipertensão portal (conclusão)"
+    replace: "Esplenomegalia homogênea, circulação colateral portossistêmica e ascite discreta, sinais indiretos de hipertensão portal."
     word: true
 
   - trigger: "hipo4"
@@ -9726,9 +10101,19 @@ matches:
     replace: "Distensão hidroaérea da câmara gástrica e de alças intestinais delgadas a montante de alça ileal localizada no flanco e fossa ilíaca direitos, alça essa que apresenta sinais de fecalização do conteúdo. Associa-se ingurgitamento da arcada vascular mesentérica. Admite-se inicialmente a hipótese de íleo adinâmico/metabólico, não sendo possível afastar de forma inequívoca as hipóteses de abdome agudo obstrutivo (brida/hérnia interna) ou vascular."
     word: true
 
+  - trigger: "ileoadinamicoc"
+    label: "Íleo adinâmico/metabólico (conclusão)"
+    replace: "Distensão hidroaérea gástrica e de alças delgadas, com fecalização do conteúdo ileal, admitindo-se inicialmente íleo adinâmico/metabólico, não se podendo afastar abdome agudo obstrutivo (brida/hérnia interna) ou vascular."
+    word: true
+
   - trigger: "isquemiamesenterica"
     label: "Isquemia mesentérica aguda"
     replace: "Ausência de opacificação pelo meio de contraste endovenoso dos segmentos médio e distal da artéria mesentérica superior. Associa-se hipocontrastação de alças jejunoileais e do cólon direito, com sinais de pneumatose em alças ileais. Esse conjunto de achados é sugestivo de abdome agudo vascular com sinais de isquemia mesentérica."
+    word: true
+
+  - trigger: "isquemiamesentericac"
+    label: "Isquemia mesentérica aguda (conclusão)"
+    replace: "Ausência de opacificação dos segmentos médio e distal da artéria mesentérica superior, com hipocontrastação de alças e pneumatose ileal, sugerindo abdome agudo vascular com isquemia mesentérica."
     word: true
 
   - trigger: "jj1"
@@ -9761,6 +10146,11 @@ matches:
     replace: Lesão promovendo espessamento parietal regular de segmento do intestino delgado, aparentemente no íleo, por extensão aproximada de _ cm, com dilatação regional dessa alça. A lesão estende-se para o mesentério adjacente, com envolvimento de vasos regionais. Associam-se linfonodomegalias mesentéricas, medindo até _ cm, com densificação da gordura na raiz do mesentério. A possibilidade de linfoma intestinal e mesentérico pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "linfomaintestinalc"
+    label: "Linfoma intestinal e mesentérico (conclusão)"
+    replace: "Espessamento parietal de segmento ileal com extensão ao mesentério e linfonodomegalias mesentéricas, podendo corresponder a linfoma intestinal e mesentérico."
+    word: true
+
   - trigger: "lipel"
     label: "Líquido livre pélvico mínimo"
     replace: Mínima quantidade de líquido livre na cavidade pélvica.
@@ -9781,9 +10171,19 @@ matches:
     replace: "Múltiplas lesões nodulares hipovasculares, de tamanhos variados, com distribuição randômica pelo parênquima hepático, sugerindo metástases, sendo as maiores localizadas nos segmentos _ e _, medindo, respectivamente, _ cm e _ cm."
     word: true
 
+  - trigger: "metahepac"
+    label: "Metástases hepáticas múltiplas (conclusão)"
+    replace: "Múltiplas lesões hepáticas hipovasculares, sugerindo metástases."
+    word: true
+
   - trigger: "metahepa1"
     label: "Metástase hepática (nódulo único)"
     replace: "Lesão nodular medindo _ cm, com realce periférico pelo meio de contraste endovenoso, localizada no segmento hepático VII. A possibilidade de metástase pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "metahepa1c"
+    label: "Metástase hepática (nódulo único) (conclusão)"
+    replace: "Nódulo hepático com realce periférico no segmento VII, podendo corresponder a metástase."
     word: true
 
   - trigger: "micro"
@@ -9794,6 +10194,11 @@ matches:
   - trigger: "micro1"
     label: "Microcálculo renal não obstrutivo"
     replace: "Microcálculo renal _, menor que 0,3 cm, não obstrutivo."
+    word: true
+
+  - trigger: "micro1c"
+    label: "Microcálculo renal não obstrutivo (conclusão; também de pcno, calcal)"
+    replace: "Nefrolitíase à _."
     word: true
 
   - trigger: "micro1d"
@@ -9850,9 +10255,19 @@ matches:
     replace: "Acentuada dilatação de vias biliares intra e extra-hepáticas, vesícula biliar hidrópica e dilatação do ducto pancreático principal, com relativa atrofia do parênquima glandular. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética e colangiorressonância poderá fornecer maiores subsídios diagnósticos, especialmente na pesquisa de neoplasia de pâncreas e/ou periampular."
     word: true
 
+  - trigger: "neoampolac"
+    label: "Suspeita de neoplasia periampular/pancreática (conclusão)"
+    replace: "Acentuada dilatação das vias biliares intra e extra-hepáticas e do ducto pancreático principal, com vesícula biliar hidrópica e atrofia relativa do parênquima pancreático."
+    word: true
+
   - trigger: "neoampola1"
     label: "Dilatação biliar suspeita de neoplasia periampular"
     replace: "Dilatação das vias biliares intra e extra-hepáticas, com vesícula biliar hidrópica. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética e colangiorressonância poderá fornecer maiores subsídios diagnósticos, especialmente na pesquisa de neoplasia de pâncreas e/ou periampular."
+    word: true
+
+  - trigger: "neoampola1c"
+    label: "Dilatação biliar suspeita de neoplasia periampular (conclusão)"
+    replace: "Dilatação das vias biliares intra e extra-hepáticas, com vesícula biliar hidrópica."
     word: true
 
   - trigger: "neoceco"
@@ -9860,9 +10275,19 @@ matches:
     replace: "Lesão expansiva de aspecto infiltrativo, subestenosante, determinando espessamento parietal circunferencial e irregular do ceco e da válvula ileocecal, com extensão aproximada de _ cm. Há sinais de invasão da gordura perivisceral e linfonodomegalia regional. A possibilidade de neoplasia colônica primária pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "neocecoc"
+    label: "Neoplasia primária do ceco (conclusão)"
+    replace: "Lesão expansiva infiltrativa e subestenosante do ceco e da válvula ileocecal, com invasão da gordura perivisceral e linfonodomegalia regional, podendo corresponder a neoplasia colônica primária."
+    word: true
+
   - trigger: "neocolon"
     label: "Neoplasia colônica obstrutiva (flexura esplênica)"
     replace: "Lesão expansiva de aspecto infiltrativo, estenosante, determinando espessamento parietal circunferencial e irregular de segmento colônico próximo à flexura esplênica, com extensão aproximada de _ cm. Há sinais de invasão da gordura pericolônica e linfonodomegalia regional. Essa lesão determina obstrução com acentuada distensão hidroaérea dos segmentos colônicos a montante. A possibilidade de neoplasia colônica primária deve ser considerada."
+    word: true
+
+  - trigger: "neocolonc"
+    label: "Neoplasia colônica obstrutiva (flexura esplênica) (conclusão)"
+    replace: "Lesão expansiva infiltrativa e estenosante próxima à flexura esplênica, com invasão da gordura pericolônica, linfonodomegalia regional e obstrução colônica, devendo-se considerar neoplasia colônica primária."
     word: true
 
   - trigger: "neogastrico"
@@ -9870,9 +10295,19 @@ matches:
     replace: Lesão expansiva, de aspecto infiltrativo, com limites parcialmente definidos, determinando espessamento irregular das paredes do fundo e corpo gástrico. A lesão estende-se além dos limites da serosa, comprometendo a gordura perivisceral com sinais de invasão do corpo e da cauda do pâncreas, sem nítidos planos de clivagem com pequeno segmento de alça jejunal. Há envolvimento circunferencial das artérias gástrica esquerda e esplênica. A possibilidade de neoplasia primária gástrica pode ser considerada dentre os diagnósticos diferenciais.
     word: true
 
+  - trigger: "neogastricoc"
+    label: "Neoplasia gástrica com invasão local (conclusão)"
+    replace: "Lesão expansiva infiltrativa do fundo e do corpo gástricos, com invasão do corpo e da cauda do pâncreas e envolvimento das artérias gástrica esquerda e esplênica, podendo corresponder a neoplasia gástrica primária."
+    word: true
+
   - trigger: "neopancreas"
     label: "Neoplasia da cabeça do pâncreas"
     replace: "Lesão expansiva, de aspecto infiltrativo, limites mal definidos, localizada na região da cabeça/processo uncinado do pâncreas, acompanhada de atrofia do restante da glândula com dilatação do ducto pancreático principal. Associa-se aumento do número de linfonodos regionais. A possibilidade de neoplasia primária do pâncreas pode ser considerada."
+    word: true
+
+  - trigger: "neopancreasc"
+    label: "Neoplasia da cabeça do pâncreas (conclusão)"
+    replace: "Lesão expansiva infiltrativa na cabeça/processo uncinado do pâncreas, com dilatação do ducto pancreático principal e atrofia glandular, podendo corresponder a neoplasia primária do pâncreas."
     word: true
 
   - trigger: "neoplasiaepitelialovariana"
@@ -9880,9 +10315,19 @@ matches:
     replace: Lesão cística abdominopélvica, de paredes finas e conteúdo com densidade homogênea, apresentando epicentro presumido em ovário/anexo, de lateralidade indefinida, medindo _ cm (CC x LL x AP), com volume de _ cm³. A possibilidade de neoplasia epitelial ovariana pode ser considerada. Os diagnósticos diferenciais devem ser aplicados.
     word: true
 
+  - trigger: "neoplasiaepitelialovarianac"
+    label: "Neoplasia epitelial ovariana (suspeita) (conclusão)"
+    replace: "Lesão cística abdominopélvica de paredes finas, com epicentro presumido em ovário/anexo, podendo corresponder a neoplasia epitelial ovariana."
+    word: true
+
   - trigger: "neorim"
     label: "Neoplasia renal à esquerda (baixa complexidade)"
     replace: "Lesão expansiva, predominantemente exofítica, localizada totalmente abaixo da linha polar inferior no rim esquerdo, medindo _ cm nos maiores eixos (CC x LL x AP), distando _ cm do sistema coletor (pontuação de nefrometria RENAL 4 - baixa complexidade)."
+    word: true
+
+  - trigger: "neorimc"
+    label: "Neoplasia renal à esquerda (baixa complexidade) (conclusão)"
+    replace: "Lesão expansiva exofítica no polo inferior do rim esquerdo (nefrometria RENAL 4, baixa complexidade)."
     word: true
 
   - trigger: "neotransverso"
@@ -9890,9 +10335,19 @@ matches:
     replace: Lesão expansiva de aspecto infiltrativo, limites mal definidos, com extensão aproximada de _ cm, localizada no cólon transverso, adjacente à flexura esplênica, com invasão da gordura pericolônica, compatível com neoplasia primária.
     word: true
 
+  - trigger: "neotransversoc"
+    label: "Neoplasia do cólon transverso (conclusão)"
+    replace: "Neoplasia primária do cólon transverso, com invasão da gordura pericolônica."
+    word: true
+
   - trigger: "nonastripas2"
     label: "Isquemia intestinal com pneumatose e portograma aéreo"
     replace: "Distensão hidroaérea de alças intestinais jejunoileais, com gás na parede de parte dessas alças (pneumatose) e no sistema porta (portograma aéreo). Observa-se rotação interna do mesentério, com aparentes pontos de obstrução/afilamento abrupto nesses segmentos. As possibilidades de abdome agudo obstrutivo por hérnia interna e/ou brida com prováveis áreas de isquemia intestinal podem ser consideradas. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "nonastripas2c"
+    label: "Isquemia intestinal com pneumatose e portograma aéreo (conclusão)"
+    replace: "Distensão de alças jejunoileais com pneumatose e portograma aéreo, podendo corresponder a abdome agudo obstrutivo por hérnia interna e/ou brida com prováveis áreas de isquemia intestinal."
     word: true
 
   - trigger: "nonatripa"
@@ -9905,9 +10360,19 @@ matches:
     replace: "Agrupamento de alças ileais na fossa ilíaca direita, acompanhado de rotação da arcada vascular regional, densificação da gordura mesentérica, moderada quantidade de líquido livre na cavidade abdominal e distensão hidroaérea de alças intestinais delgadas a montante e da câmara gástrica. Após a administração do meio de contraste endovenoso, não se observa realce significativo das paredes dessas alças. A possibilidade de abdome agudo obstrutivo com sinais de isquemia intestinal por hérnia interna/brida pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
     word: true
 
+  - trigger: "nonatripa1c"
+    label: "Suboclusão com isquemia intestinal (fossa ilíaca direita) (conclusão)"
+    replace: "Agrupamento de alças ileais na fossa ilíaca direita, com rotação da arcada vascular e ausência de realce parietal significativo, podendo corresponder a abdome agudo obstrutivo com sinais de isquemia intestinal por hérnia interna/brida."
+    word: true
+
   - trigger: "nonatripa2"
     label: "Obstrução intestinal no íleo terminal (etiologia indeterminada)"
     replace: "Acentuada distensão hidroaérea de alças intestinais delgadas, da câmara gástrica e do esôfago, com aparente ponto de obstrução na região do íleo terminal. Associa-se densificação da gordura mesentérica na fossa ilíaca direita, com ingurgitamento da arcada vascular regional/rotação de vasos mesentéricos e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias. Nota-se ainda pequena quantidade de líquido livre na cavidade abdominal. Brida/aderência? Processo inflamatório/infeccioso regional complicado com obstrução intestinal? Lesão de outra natureza? Recomenda-se prosseguir a investigação diagnóstica."
+    word: true
+
+  - trigger: "nonatripa2c"
+    label: "Obstrução intestinal no íleo terminal (etiologia indeterminada) (conclusão)"
+    replace: "Distensão hidroaérea de alças delgadas, da câmara gástrica e do esôfago, com aparente ponto de obstrução no íleo terminal, tendo como hipóteses brida/aderência ou processo inflamatório/infeccioso regional complicado, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "nonatripa3"
@@ -9915,9 +10380,19 @@ matches:
     replace: "Distensão hidroaérea da câmara gástrica e de alças intestinais duodenais e jejunoileais. A despeito de não se definir ponto obstrutivo nesse estudo, admite-se inicialmente a possibilidade de processo fibroaderencial/brida, tendo em vista o relato de antecedente cirúrgico regional. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "nonatripa3c"
+    label: "Suboclusão por provável brida/aderência (conclusão)"
+    replace: "Distensão hidroaérea gástrica e de alças delgadas, sem ponto obstrutivo definido, admitindo-se inicialmente processo fibroaderencial/brida."
+    word: true
+
   - trigger: "nonatripaduv"
     label: "Distensão intestinal de causa indeterminada"
     replace: "Distensão hidroaérea de alças intestinais jejunoileais, não sendo possível determinar eventual fator obstrutivo nesse estudo. Brida? Lesão de outra natureza?"
+    word: true
+
+  - trigger: "nonatripaduvc"
+    label: "Distensão intestinal de causa indeterminada (conclusão)"
+    replace: "Distensão hidroaérea de alças jejunoileais, sem fator obstrutivo definido, possivelmente relacionada a brida, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "novoneopancreas"
@@ -9925,9 +10400,19 @@ matches:
     replace: "Formação expansiva infiltrativa, heterogênea, localizada no corpo pancreático, promovendo mínima dilatação do ducto pancreático principal e atrofia relativa da cauda do pâncreas. A lesão envolve circunferencialmente o tronco celíaco e porção proximal da artéria mesentérica superior, promovendo afilamento na origem da artéria hepática comum, da artéria esplênica, bem como do terço proximal da artéria mesentérica superior e importante afilamento da porção proximal da artéria gástrica esquerda. Nota-se envolvimento circunferencial, com importante afilamento da porção distal da veia mesentérica superior. Observam-se ainda colaterais venosas perigástricas."
     word: true
 
+  - trigger: "novoneopancreasc"
+    label: "Neoplasia do corpo do pâncreas com invasão vascular (conclusão)"
+    replace: "Formação expansiva infiltrativa no corpo pancreático, com envolvimento circunferencial do tronco celíaco, da artéria mesentérica superior e da veia mesentérica superior."
+    word: true
+
   - trigger: "ovariopolicistico"
     label: "Ovários com aspecto policístico"
     replace: "Ovários na topografia habitual, de dimensões aumentadas (VR: até 10 cm³), apresentando múltiplas formações císticas, menores que 0,9 cm, de localização predominantemente periférica, assumindo aspecto policístico."
+    word: true
+
+  - trigger: "ovariopolicisticoc"
+    label: "Ovários com aspecto policístico (conclusão)"
+    replace: "Ovários aumentados, de aspecto policístico."
     word: true
 
   - trigger: "pancreasmaico"
@@ -9935,9 +10420,19 @@ matches:
     replace: "Aumento volumétrico focal da cabeça e processo uncinado do pâncreas, evidenciando-se nessa região área de realce heterogêneo, com aspecto nodular, medindo cerca de _ cm. Associa-se densificação da gordura perivisceral e do sulco pancreatoduodenal com aumento do número de linfonodos regionais e ingurgitamento da arcada vascular mesentérica. A possibilidade de pancreatite aguda focal (Balthazar C) pode ser considerada como principal hipótese diagnóstica diante do contexto clínico e laboratorial, todavia, não podendo ser afastada de forma inequívoca a possibilidade de processo neoplásico. Logo, a critério clínico, recomenda-se controle do estudo após a terapêutica estabelecida."
     word: true
 
+  - trigger: "pancreasmaicoc"
+    label: "Pancreatite aguda focal vs neoplasia (conclusão)"
+    replace: "Aumento volumétrico focal da cabeça e do processo uncinado do pâncreas, com realce heterogêneo, tendo como principal hipótese pancreatite aguda focal (Balthazar C), não se podendo afastar processo neoplásico."
+    word: true
+
   - trigger: "pancreatitecronica"
     label: "Pancreatite crônica reagudizada"
     replace: "Aumento volumétrico difuso do pâncreas com perda do padrão acinar, calcificações grosseiras parenquimatosas esparsas, dilatação do ducto pancreático principal e densificação da gordura perivisceral. A possibilidade de pancreatite crônica reagudizada pode ser considerada, diante de um contexto clínico e laboratorial adequado."
+    word: true
+
+  - trigger: "pancreatitecronicac"
+    label: "Pancreatite crônica reagudizada (conclusão)"
+    replace: "Pâncreas aumentado, com calcificações parenquimatosas e dilatação do ducto pancreático principal, podendo corresponder a pancreatite crônica reagudizada."
     word: true
 
   - trigger: "pancreatitedesulco"
@@ -9945,9 +10440,19 @@ matches:
     replace: "Densificação de planos adiposos na região do sulco pancreatoduodenal, com discreto espessamento parietal focal da segunda porção do duodeno e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias. A possibilidade de pancreatite paraduodenal pode ser inicialmente considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "pancreatitedesulcoc"
+    label: "Pancreatite paraduodenal (sulco pancreatoduodenal) (conclusão)"
+    replace: "Densificação no sulco pancreatoduodenal com espessamento focal da segunda porção duodenal, podendo corresponder a pancreatite paraduodenal."
+    word: true
+
   - trigger: "pancreatitesulco"
     label: "Pancreatite aguda edematosa intersticial (Balthazar C)"
     replace: "Aumento volumétrico da cabeça e do processo uncinado do pâncreas, com densificação do tecido adiposo perivisceral e do sulco pancreatoduodenal, lâminas líquidas de permeio e aumento do número de linfonodos regionais, sem linfonodomegalias. Admite-se inicialmente a possibilidade de pancreatite aguda edematosa intersticial (Balthazar C - CTSI leve) dentre os diagnósticos diferenciais. Recomenda-se controle do estudo após a terapêutica estabelecida, para afastar possíveis lesões subjacentes de outra natureza."
+    word: true
+
+  - trigger: "pancreatitesulcoc"
+    label: "Pancreatite aguda edematosa intersticial (Balthazar C) (conclusão)"
+    replace: "Aumento volumétrico da cabeça e do processo uncinado do pâncreas com densificação peripancreática, admitindo-se inicialmente pancreatite aguda edematosa intersticial (Balthazar C), não se podendo afastar lesão subjacente de outra natureza."
     word: true
 
   - trigger: "panic"
@@ -9965,6 +10470,11 @@ matches:
     replace: "Espessamento peritoneal liso e difuso, com realce pelo meio de contraste, associado a espessamento omental, densificação difusa da gordura mesentérica e linfonodos peritoneais proeminentes. Destacam-se ainda áreas liquefeitas organizadas (coleções) periantral e no omento maior, medindo _ e _ cm. O conjunto de achados, no contexto de hepatopatia e ascite descritos, é compatível com processo inflamatório/infeccioso peritônio-omental (peritonite bacteriana espontânea) com coleções inflamatórias associadas."
     word: true
 
+  - trigger: "pbec"
+    label: "Peritonite bacteriana espontânea com coleções (conclusão)"
+    replace: "Peritonite bacteriana espontânea com coleções inflamatórias associadas."
+    word: true
+
   - trigger: "peb"
     label: "Pelve extrarrenal bilateral"
     replace: Pelve extrarrenal bilateral.
@@ -9973,6 +10483,11 @@ matches:
   - trigger: "pedrafoi"
     label: "Hidroureteronefrose por passagem de cálculo"
     replace: "Discreta hidroureteronefrose à direita, presumivelmente relacionada à passagem recente de cálculo. Há densificação da gordura perirrenal ipsilateral que pode estar relacionada a processo obstrutivo e/ou processo inflamatório/infeccioso. Observa-se cálculo na bexiga urinária, medindo _ cm."
+    word: true
+
+  - trigger: "pedrafoic"
+    label: "Hidroureteronefrose por passagem de cálculo (conclusão)"
+    replace: "Discreta hidroureteronefrose à direita, presumivelmente relacionada à passagem recente de cálculo, e cálculo na bexiga urinária."
     word: true
 
   - trigger: "peliq"
@@ -9985,14 +10500,29 @@ matches:
     replace: "Densificação de planos gordurosos mesentéricos, notadamente na fossa ilíaca direita, com ingurgitamento da arcada vascular e aumento do número de linfonodos regionais. Associa-se hiper-realce mucoso de alças intestinais, notadamente na região do íleo terminal e ceco. Nota-se ainda mínima quantidade de líquido livre na cavidade pélvica. Esse conjunto de achados, embora inespecífico, sugere a possibilidade de processo inflamatório regional. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "pelveinflamadac"
+    label: "Processo inflamatório em fossa ilíaca direita (íleo terminal/ceco) (conclusão)"
+    replace: "Densificação mesentérica na fossa ilíaca direita com hiper-realce mucoso do íleo terminal e do ceco, sugerindo processo inflamatório regional."
+    word: true
+
   - trigger: "pelveureteritecomplicada"
     label: "Pielonefrite/pelveureterite com abscesso perirrenal"
     replace: "Coleções hipodensas, com realce periférico pelo meio de contraste endovenoso e volume aproximado de _ cm³, localizadas no espaço perirrenal anterior esquerdo, com espessamento da cápsula de Gerota e das paredes da pelve e densificação da gordura regional. A possibilidade de pielonefrite/pelveureterite complicada com abscesso perirrenal pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "pelveureteritecomplicadac"
+    label: "Pielonefrite/pelveureterite com abscesso perirrenal (conclusão)"
+    replace: "Coleções perirrenais à esquerda com espessamento das paredes da pelve renal, podendo corresponder a pielonefrite/pelveureterite complicada com abscesso perirrenal."
+    word: true
+
   - trigger: "pesquisaabscesso"
     label: "Pesquisa de abscesso renal (pielonefrite)"
     replace: "Aumento volumétrico do rim esquerdo associado a alteração difusa da densidade do parênquima. Associam-se lâminas líquidas nos espaços perirrenal e pararrenal anterior. A critério clínico, se possível, a fase contrastada do exame poderá fornecer maiores subsídios diagnósticos, especialmente na pesquisa de possíveis complicações de processo inflamatório/infeccioso, como abscessos ou áreas de necrose."
+    word: true
+
+  - trigger: "pesquisaabscessoc"
+    label: "Pesquisa de abscesso renal (pielonefrite) (conclusão)"
+    replace: "Aumento volumétrico do rim esquerdo com alteração difusa da densidade do parênquima e lâminas líquidas perirrenais."
     word: true
 
   - trigger: "pev1"
@@ -10020,9 +10550,19 @@ matches:
     replace: "Pieloectasia e/ou cisto de seio renal à esquerda, melhor avaliada na fase contrastada do exame, se possível."
     word: true
 
+  - trigger: "pieloecc"
+    label: "Pieloectasia/cisto de seio renal (conclusão)"
+    replace: "Pieloectasia e/ou cisto de seio renal à esquerda."
+    word: true
+
   - trigger: "pielonefriteinicial"
     label: "Pielonefrite com abscessos em organização"
     replace: "Duas áreas de hiporrealce no parênquima renal direito, medindo _ cm e _ cm, acompanhadas de densificação do tecido adiposo perirrenal e periureteral e aumento do número de linfonodos adjacentes. Esses achados são sugestivos de processo inflamatório/infeccioso local (pielonefrite com abscessos em organização). Correlacionar com dados clínicos e laboratoriais. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "pielonefriteinicialc"
+    label: "Pielonefrite com abscessos em organização (conclusão)"
+    replace: "Áreas de hiporrealce no rim direito com densificação perirrenal, sugestivas de pielonefrite com abscessos em organização."
     word: true
 
   - trigger: "pipel"
@@ -10050,14 +10590,29 @@ matches:
     replace: "Fígado com contornos lobulados e fissuras acentuadas, achados sugestivos de pseudocirrose, diante do contexto de tratamento quimioterápico para neoplasia mamária. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "pseudocirrose1c"
+    label: "Pseudocirrose hepática pós-quimioterapia (conclusão)"
+    replace: "Fígado com contornos lobulados e fissuras acentuadas, sugestivos de pseudocirrose."
+    word: true
+
   - trigger: "pseudocistoounecrosemurada"
     label: "Pseudocisto/necrose pancreática encapsulada"
     replace: "Pâncreas de volume aumentado, impregnando-se homogeneamente pelo meio de contraste, sem sinais de necrose, dilatação ductal ou calcificações parenquimatosas. Observa-se aumento volumétrico das coleções heterogêneas, predominantemente peripancreáticas, confluentes, com realce parietal após a administração do meio de contraste, que se estendem desde a junção esofagogástrica/hipocôndrio esquerdo até a fossa ilíaca esquerda, medindo, em conjunto, cerca de _ cm, com volume estimado de _ cm³. As possibilidades de pseudocistos ou necrose encapsulada peripancreática podem ser consideradas, em estreita correlação com dados clínicos e laboratoriais. Associam-se áreas de espessamento e realce do peritônio adjacentes às coleções, de aspecto reacional."
     word: true
 
+  - trigger: "pseudocistoounecrosemuradac"
+    label: "Pseudocisto/necrose pancreática encapsulada (conclusão)"
+    replace: "Coleções peripancreáticas heterogêneas e confluentes, com realce parietal e aumento volumétrico, podendo corresponder a pseudocistos ou necrose encapsulada peripancreática."
+    word: true
+
   - trigger: "pseudolipoma"
     label: "Pseudolipoma da cápsula de Glisson"
     replace: "Lesão com densidade de gordura, medindo _ cm, em localização subcapsular junto ao segmento hepático VII, sugerindo pseudolipoma da cápsula de Glisson."
+    word: true
+
+  - trigger: "pseudolipomac"
+    label: "Pseudolipoma da cápsula de Glisson (conclusão)"
+    replace: "Lesão com densidade de gordura, subcapsular, junto ao segmento hepático VII, sugerindo pseudolipoma da cápsula de Glisson."
     word: true
 
   - trigger: "radiver"
@@ -10085,9 +10640,19 @@ matches:
     replace: "Espessamento parietal circunferencial e contínuo, com ingurgitamento da arcada vascular regional e hiper-realce mucoso do reto e dos cólons sigmoide, descendente e transverso. Esse conjunto de achados, embora inespecífico, sugere a possibilidade de doença inflamatória intestinal, destacando-se a hipótese de retocolite. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "retococ"
+    label: "Retocolite (doença inflamatória intestinal) (conclusão)"
+    replace: "Espessamento parietal contínuo do reto e dos cólons sigmoide, descendente e transverso, com hiper-realce mucoso, sugerindo doença inflamatória intestinal, destacando-se retocolite."
+    word: true
+
   - trigger: "retocoliteulcerativa"
     label: "Retocolite ulcerativa"
     replace: "Espessamento parietal do reto, dos cólons sigmoide e descendente e de segmento do ceco, com hiper-realce mucoso pelo meio de contraste endovenoso, ingurgitamento da arcada vascular mesentérica e aumento do número de linfonodos regionais. A possibilidade de doença inflamatória intestinal (destacando-se a hipótese de retocolite ulcerativa) pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "retocoliteulcerativac"
+    label: "Retocolite ulcerativa (conclusão)"
+    replace: "Espessamento parietal com hiper-realce mucoso do reto, dos cólons sigmoide e descendente e do ceco, podendo corresponder a doença inflamatória intestinal, destacando-se retocolite ulcerativa."
     word: true
 
   - trigger: "riedel"
@@ -10105,6 +10670,11 @@ matches:
     replace: "Aumento do saco e colo herniário sob a tela subcutânea através de diástase dos músculos retos abdominais em região infraumbilical, medindo agora _ cm (média _ cm), apresentando conteúdo adiposo e alças intestinais, sem complicações inflamatórias ou obstrutivas."
     word: true
 
+  - trigger: "sacograndec"
+    label: "Hérnia incisional infraumbilical volumosa (conclusão)"
+    replace: "Aumento do saco herniário infraumbilical, com conteúdo adiposo e alças intestinais, sem complicações inflamatórias ou obstrutivas."
+    word: true
+
   - trigger: "sacohidronefrotico"
     label: "Hidronefrose acentuada com perda de parênquima renal"
     replace: "Acentuada hidroureteronefrose à direita, com dilatação dos terços proximal e médio do ureter e afilamento significativo do córtex renal com perda quase total do parênquima, indicando uropatia obstrutiva crônica."
@@ -10115,11 +10685,21 @@ matches:
     replace: "Fígado com dimensões, contornos e densidade normais, exceto por pequena área de menor atenuação no segmento IVb, junto à fissura do ligamento redondo, sem efeito expansivo, sugerindo variante da drenagem venosa (com frequência achado incidental, sem correlação clínica)."
     word: true
 
+  - trigger: "sapeic"
+    label: "Pseudolesão hepática por variante de drenagem venosa (seg. IVb) (conclusão)"
+    replace: "Pequena área de menor atenuação no segmento hepático IVb, sugerindo variante da drenagem venosa."
+    word: true
+
   - trigger: "sembanha"
     label: "Resolução da esteatose hepática (controle)"
     replace: |
       A análise comparativa com o exame realizado em _ evidencia:
       Resolução da esteatose hepática.
+    word: true
+
+  - trigger: "sembanhac"
+    label: "Resolução da esteatose hepática (controle) (conclusão)"
+    replace: "Resolução da esteatose hepática."
     word: true
 
   - trigger: "semcalc"
@@ -10135,6 +10715,11 @@ matches:
   - trigger: "simagas"
     label: "Sinais de manipulação cirúrgica gástrica e intestinal"
     replace: Sinais de manipulação cirúrgica gástrica e intestinal. Correlacionar com dados clínicos.
+    word: true
+
+  - trigger: "simagasc"
+    label: "Sinais de manipulação cirúrgica gástrica e intestinal (conclusão)"
+    replace: "Sinais de manipulação cirúrgica gástrica e intestinal."
     word: true
 
   - trigger: "songa"
@@ -10157,9 +10742,19 @@ matches:
     replace: "Aumento do número de linfonodos mesentéricos, com linfonodomegalias e densificação da gordura adjacente. A possibilidade de adenite mesentérica pode ser considerada dentre os diagnósticos diferenciais, diante de um contexto clínico e laboratorial compatível."
     word: true
 
+  - trigger: "tcadenitec"
+    label: "Adenite mesentérica — com densificação da gordura (conclusão)"
+    replace: "Linfonodomegalias mesentéricas com densificação da gordura adjacente, podendo corresponder a adenite mesentérica."
+    word: true
+
   - trigger: "tcadenoma"
     label: "Adenoma de adrenal esquerda"
     replace: "Nódulo no corpo da glândula adrenal esquerda, medindo _ cm, com densidade de _ UH, inespecífico, porém sugestivo de adenoma."
+    word: true
+
+  - trigger: "tcadenomac"
+    label: "Adenoma de adrenal esquerda (conclusão)"
+    replace: "Nódulo adrenal esquerdo sugestivo de adenoma."
     word: true
 
   - trigger: "tcangiomiolipoma"
@@ -10167,14 +10762,29 @@ matches:
     replace: "Lesão com densidade de gordura, medindo _ cm, localizada no córtex do mesorrenal direito. A possibilidade de angiomiolipoma pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "tcangiomiolipomac"
+    label: "Angiomiolipoma renal direito (conclusão)"
+    replace: "Lesão com densidade de gordura no córtex renal direito, podendo corresponder a angiomiolipoma."
+    word: true
+
   - trigger: "tcangiomiolipomas"
     label: "Angiomiolipomas renais múltiplos (esquerdo)"
     replace: "Lesões com densidade de gordura, medindo _ cm, _ cm e _ cm, localizadas no córtex do rim esquerdo. A possibilidade de angiomiolipomas pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "tcangiomiolipomasc"
+    label: "Angiomiolipomas renais múltiplos (esquerdo) (conclusão)"
+    replace: "Lesões com densidade de gordura no córtex renal esquerdo, podendo corresponder a angiomiolipomas."
+    word: true
+
   - trigger: "tcapendicite"
     label: "Apendicite aguda"
     replace: "Apêndice cecal espessado com obliteração da gordura perivisceral e aumento do número de linfonodos regionais. A possibilidade de processo inflamatório/infeccioso do apêndice cecal pode ser considerada dentre os diagnósticos diferenciais, diante de um contexto clínico e laboratorial compatível."
+    word: true
+
+  - trigger: "tcapendicitec"
+    label: "Apendicite aguda (conclusão)"
+    replace: "Apêndice cecal espessado com obliteração da gordura perivisceral, podendo corresponder a processo inflamatório/infeccioso do apêndice cecal."
     word: true
 
   - trigger: "tcapendicite2"
@@ -10184,14 +10794,29 @@ matches:
       Espessamento e hiper-realce pelo meio de contraste endovenoso do íleo terminal, com ingurgitamento da arcada vascular regional, achados presumivelmente relacionados às alterações acima descritas (ileíte reacional).
     word: true
 
+  - trigger: "tcapendicite2c"
+    label: "Apendicite aguda com ileíte reacional (conclusão)"
+    replace: "Apêndice cecal espessado com obliteração da gordura perivisceral, podendo corresponder a processo inflamatório/infeccioso do apêndice cecal, com provável ileíte reacional."
+    word: true
+
   - trigger: "tcapendiciteperfurada"
     label: "Apendicite aguda perfurada com pneumoperitônio"
     replace: "Apêndice cecal espessado com obliteração da gordura perivisceral e aumento do número de linfonodos regionais. Nota-se apendicolito obstruindo a base do apêndice cecal. Há rotura de suas paredes com pneumoperitônio e líquido livre na cavidade abdominal em pequena quantidade com espessamento reacional do ceco, do íleo terminal, do peritônio parietal adjacente, bem como das fáscias pararrenais ipsilaterais. A possibilidade de processo inflamatório/infeccioso do apêndice cecal perfurado pode ser considerada dentre os diagnósticos diferenciais, diante de um contexto clínico e laboratorial compatível."
     word: true
 
+  - trigger: "tcapendiciteperfuradac"
+    label: "Apendicite aguda perfurada com pneumoperitônio (conclusão)"
+    replace: "Apêndice cecal espessado com apendicolito, rotura parietal e pneumoperitônio, podendo corresponder a processo inflamatório/infeccioso do apêndice cecal perfurado."
+    word: true
+
   - trigger: "tcapendiciteperfurada1"
     label: "Apendicite com sinais de perfuração local"
     replace: "Apêndice cecal espessado com obliteração da gordura perivisceral e aumento do número de linfonodos regionais. Nota-se apendicolito obstruindo a base do apêndice cecal, onde há sinais de perfuração local dessa víscera, representados por pequena quantidade de líquido livre intracavitário e mínimo pneumoperitônio. A possibilidade de processo inflamatório/infeccioso do apêndice cecal com sinais de perfuração visceral pode ser considerada dentre os diagnósticos diferenciais, diante de um contexto clínico e laboratorial compatível."
+    word: true
+
+  - trigger: "tcapendiciteperfurada1c"
+    label: "Apendicite com sinais de perfuração local (conclusão)"
+    replace: "Apêndice cecal espessado com apendicolito e sinais de perfuração local, podendo corresponder a processo inflamatório/infeccioso do apêndice cecal com perfuração."
     word: true
 
   - trigger: "tcbari"
@@ -10204,9 +10829,19 @@ matches:
     replace: "Distensão hidroaérea de alças delgadas, associada a densificação dos planos adiposos, ingurgitamento da arcada vascular mesentérica com aumento do número de linfonodos regionais. Associa-se pequena quantidade de líquido livre na cavidade pélvica. O conjunto de achados acima descritos sugere abdome agudo obstrutivo presumivelmente associado a processo fibroaderencial (bridas)."
     word: true
 
+  - trigger: "tcbridac"
+    label: "Abdome agudo obstrutivo por bridas (conclusão)"
+    replace: "Distensão hidroaérea de alças delgadas, sugerindo abdome agudo obstrutivo presumivelmente associado a processo fibroaderencial (bridas)."
+    word: true
+
   - trigger: "tcbrida1"
     label: "Brida/hérnia interna pós-enterectomia"
     replace: "Sinais de manipulação cirúrgica em alças delgadas (enterectomia). Há densificação da gordura mesentérica com proeminência da arcada vascular na região de flanco/fossa ilíaca à direita, próxima ao sítio de anastomose. Observa-se distensão hidroaérea de alças intestinais delgadas. Esse conjunto de achados, embora inespecífico, sugere a possibilidade de brida/hérnia interna. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "tcbrida1c"
+    label: "Brida/hérnia interna pós-enterectomia (conclusão)"
+    replace: "Sinais de enterectomia, com distensão hidroaérea de alças delgadas e densificação mesentérica junto à anastomose, podendo corresponder a brida/hérnia interna."
     word: true
 
   - trigger: "tccastor"
@@ -10221,9 +10856,19 @@ matches:
       Sinais indiretos de hipertensão portal (ascite moderada, esplenomegalia homogênea e aumento do calibre do sistema venoso esplenoportomesentérico). Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "tccirrosec"
+    label: "Cirrose hepática com sinais de hipertensão portal (conclusão)"
+    replace: "Sinais de hepatopatia parenquimatosa crônica, com sinais indiretos de hipertensão portal."
+    word: true
+
   - trigger: "tccolecistite"
     label: "Colecistite aguda calculosa"
     replace: "Vesícula biliar hidrópica, de paredes espessas, contendo cálculos e apresentando densificação da gordura perivisceral. A possibilidade de colecistite aguda pode ser considerada. Os diagnósticos diferenciais devem ser aplicados."
+    word: true
+
+  - trigger: "tccolecistitec"
+    label: "Colecistite aguda calculosa (conclusão)"
+    replace: "Vesícula biliar hidrópica, de paredes espessas, com cálculos e densificação da gordura perivisceral, podendo corresponder a colecistite aguda."
     word: true
 
   - trigger: "tccolite"
@@ -10231,9 +10876,19 @@ matches:
     replace: "Discreto espessamento parietal circunferencial do reto e dos cólons, com hiper-realce mucoso pelo meio de contraste endovenoso e ingurgitamento da vasa recta. A possibilidade de colite pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais. Recomenda-se prosseguir a investigação diagnóstica."
     word: true
 
+  - trigger: "tccolitec"
+    label: "Colite (espessamento retocólico) (conclusão)"
+    replace: "Espessamento parietal do reto e dos cólons com hiper-realce mucoso, podendo corresponder a colite."
+    word: true
+
   - trigger: "tccolite1"
     label: "Colite do sigmoide"
     replace: "Discreto espessamento parietal circunferencial do cólon sigmoide, com ingurgitamento da vasa recta. Associa-se distensão hidroaérea de alças intestinais cólicas, sem caracterização de fator obstrutivo, bem como mínima quantidade de líquido livre na cavidade pélvica, no flanco e fossa ilíaca esquerdos. A possibilidade de colite pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "tccolite1c"
+    label: "Colite do sigmoide (conclusão)"
+    replace: "Espessamento parietal do cólon sigmoide, podendo corresponder a colite."
     word: true
 
   - trigger: "tccolite2"
@@ -10241,9 +10896,19 @@ matches:
     replace: "Espessamento parietal circunferencial do cólon ascendente, com densificação da gordura pericolônica, ingurgitamento da vasa recta e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias. A possibilidade de colite pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais. Recomenda-se prosseguir a investigação diagnóstica."
     word: true
 
+  - trigger: "tccolite2c"
+    label: "Colite do cólon ascendente (conclusão)"
+    replace: "Espessamento parietal do cólon ascendente com densificação da gordura pericolônica, podendo corresponder a colite."
+    word: true
+
   - trigger: "tccrohn"
     label: "Doença de Crohn (ileíte)"
     replace: "Lesões caracterizadas por áreas de espessamento parietal segmentar do íleo, com densificação da gordura perivisceral, hiper-realce pelo meio de contraste endovenoso, ingurgitamento da arcada vascular regional e aumento do número de linfonodos mesentéricos, com linfonodomegalias. A possibilidade de doença inflamatória intestinal, destacando-se a hipótese de Crohn, pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "tccrohnc"
+    label: "Doença de Crohn (ileíte) (conclusão)"
+    replace: "Espessamento parietal segmentar do íleo com hiper-realce e linfonodomegalias mesentéricas, podendo corresponder a doença inflamatória intestinal, destacando-se doença de Crohn."
     word: true
 
   - trigger: "tccron"
@@ -10256,14 +10921,29 @@ matches:
     replace: "Ovários medianizados e apresentando aumento volumétrico à custa de lesões grosseiramente ovaladas, de aspecto cístico, com realce periférico pelo meio de contraste endovenoso. Associa-se espessamento do paramétrio. A possibilidade de endometriose ovariana e profunda pode ser considerada. Os diagnósticos diferenciais devem ser aplicados. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
     word: true
 
+  - trigger: "tcendometriosec"
+    label: "Endometriose ovariana e profunda (conclusão)"
+    replace: "Lesões císticas ovarianas com espessamento do paramétrio, podendo corresponder a endometriose ovariana e profunda."
+    word: true
+
   - trigger: "tcenterite"
     label: "Enterite (espessamento de delgado)"
     replace: "Espessamento parietal e distensão hidroaérea de alças intestinais delgadas, sem caracterização de fator obstrutivo, com densificação da gordura perivisceral, ingurgitamento da vasa recta e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias. A possibilidade de enterite pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcenteritec"
+    label: "Enterite (espessamento de delgado) (conclusão)"
+    replace: "Espessamento parietal e distensão de alças delgadas, podendo corresponder a enterite."
+    word: true
+
   - trigger: "tcfaltouinferior"
     label: "Ectasia ureteral direita — complementar com abdome inferior"
     replace: "Discreta ectasia do ureter direito, indeterminada. Recomenda-se complementação com exame do abdome inferior para avaliação dos demais segmentos ureterais e da bexiga urinária."
+    word: true
+
+  - trigger: "tcfaltouinferiorc"
+    label: "Ectasia ureteral direita — complementar com abdome inferior (conclusão)"
+    replace: "Discreta ectasia do ureter direito, indeterminada."
     word: true
 
   - trigger: "tcgeca"
@@ -10281,6 +10961,11 @@ matches:
     replace: "Vesícula biliar contraída, de paredes espessas e parcialmente calcificadas, contendo pequena coleção gasosa e apresentando aparente comunicação com a segunda porção do duodeno. Imagem sugestiva de cálculo biliar no íleo distal, medindo _ cm, com distensão hidroaérea de alças delgadas a montante. Esse conjunto de achados sugere a possibilidade de íleo biliar. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcileobiliarc"
+    label: "Íleo biliar (conclusão)"
+    replace: "Vesícula biliar com aparente comunicação com o duodeno e imagem sugestiva de cálculo biliar no íleo distal, com distensão de alças a montante, podendo corresponder a íleo biliar."
+    word: true
+
   - trigger: "tcindica"
     label: "Indicação — estadiamento de neoplasia de próstata"
     replace: |
@@ -10293,9 +10978,19 @@ matches:
     replace: "Sinais de intussuscepção na região do cólon direito/ileocecal, com espessamento parietal local das alças intestinais e conteúdo com densidade de partes moles, determinando discreta distensão de alças a montante. Associam-se densificação do tecido adiposo adjacente, pequena quantidade de líquido na cavidade pélvica e aumento do número de linfonodos mesentéricos e ileocecais. O conjunto de achados sugere suboclusão intestinal por intussuscepção. Os diagnósticos diferenciais devem ser aplicados. Recomenda-se prosseguir a investigação para a pesquisa de possíveis patologias subjacentes, inclusive neoplasia."
     word: true
 
+  - trigger: "tcintussuscepcaoc"
+    label: "Intussuscepção ileocecal (conclusão)"
+    replace: "Sinais de intussuscepção na região ileocecal, sugerindo suboclusão intestinal por intussuscepção."
+    word: true
+
   - trigger: "tcmielolipoma"
     label: "Mielolipoma adrenal direito"
     replace: "Nódulo na glândula adrenal direita, medindo _ cm, com densidade de _ UH, sugerindo mielolipoma."
+    word: true
+
+  - trigger: "tcmielolipomac"
+    label: "Mielolipoma adrenal direito (conclusão)"
+    replace: "Nódulo adrenal direito sugerindo mielolipoma."
     word: true
 
   - trigger: "tcmordida"
@@ -10303,9 +10998,19 @@ matches:
     replace: "Lesão promovendo espessamento parietal segmentar do cólon transverso por extensão aproximada de _ cm, com obliteração da gordura perivisceral e aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias, indeterminada. Colite/diverticulite? Neoplasia?"
     word: true
 
+  - trigger: "tcmordidac"
+    label: "Espessamento segmentar do cólon transverso — colite/diverticulite/neoplasia? (conclusão)"
+    replace: "Espessamento parietal segmentar do cólon transverso, indeterminado, tendo como hipóteses colite/diverticulite ou neoplasia."
+    word: true
+
   - trigger: "tcneoovario"
     label: "Massa ovariana/anexial volumosa com ascite"
     replace: "Massa com densidade heterogênea, sólido/cística, medindo _ cm, com volume de _ cm³, estendendo-se da pelve ao mesogastro, com predomínio à esquerda da linha média, comprimindo/deslocando as estruturas adjacentes e exibindo realce irregular pelo meio de contraste endovenoso. Associa-se volumosa ascite, densificação da raiz do mesentério e aumento do número de linfonodos mesentéricos e retroperitoneais, sem caracterizar linfonodomegalias. A possibilidade de neoplasia de origem ovariana/anexial pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "tcneoovarioc"
+    label: "Massa ovariana/anexial volumosa com ascite (conclusão)"
+    replace: "Massa sólido-cística pélvica com volumosa ascite, podendo corresponder a neoplasia de origem ovariana/anexial."
     word: true
 
   - trigger: "tcneovario"
@@ -10318,9 +11023,19 @@ matches:
     replace: "Distensão hidroaérea do cólon e do reto, sem caracterização de fator obstrutivo na metodologia empregada. Alteração metabólica/pseudo-obstrução colônica/síndrome de Ogilvie? Alteração vascular? Lesão de outra natureza?"
     word: true
 
+  - trigger: "tcolgiviec"
+    label: "Distensão colônica — síndrome de Ogilvie? (conclusão)"
+    replace: "Distensão hidroaérea do cólon e do reto, sem fator obstrutivo caracterizado, tendo como hipóteses alteração metabólica/pseudo-obstrução colônica (síndrome de Ogilvie) ou alteração vascular, não se podendo excluir lesão de outra natureza."
+    word: true
+
   - trigger: "tcpancreatite"
     label: "Pancreatite aguda exsudativa (Balthazar E)"
     replace: "Aumento volumétrico difuso do pâncreas, notadamente na porção da cabeça e processo uncinado, com densificação do tecido adiposo perivisceral, lâminas líquidas de permeio e aumento do número de linfonodos regionais. Associam-se duas coleções em organização peripancreáticas. A possibilidade de pancreatite exsudativa aguda pode ser considerada dentre os diagnósticos diferenciais (Balthazar E)."
+    word: true
+
+  - trigger: "tcpancreatitec"
+    label: "Pancreatite aguda exsudativa (Balthazar E) (conclusão)"
+    replace: "Aumento volumétrico do pâncreas com densificação peripancreática e coleções em organização, podendo corresponder a pancreatite aguda exsudativa (Balthazar E)."
     word: true
 
   - trigger: "tcpelveureterite"
@@ -10328,9 +11043,19 @@ matches:
     replace: "Dois cálculos justapostos na pelve renal direita, ambos medindo _ cm, com densidade de _ UH, associados a discreta hidronefrose e espessamento das paredes da pelve renal e do ureter proximal, com realce pelo meio de contraste endovenoso. A possibilidade de nefrolitíase com pelveureterite pode ser considerada, diante de um contexto clínico e laboratorial adequado."
     word: true
 
+  - trigger: "tcpelveureteritec"
+    label: "Nefrolitíase com pelveureterite (conclusão)"
+    replace: "Cálculos na pelve renal direita com espessamento e realce das paredes da pelve e do ureter proximal, podendo corresponder a nefrolitíase com pelveureterite."
+    word: true
+
   - trigger: "tcpielonefrite"
     label: "Pielonefrite (realce estriado renal)"
     replace: "Densificação da gordura perirrenal direita com parênquima renal exibindo realce de aspecto estriado após a administração do meio de contraste endovenoso. Esse conjunto de achados é sugestivo de pielonefrite, se dados clínicos e laboratoriais compatíveis."
+    word: true
+
+  - trigger: "tcpielonefritec"
+    label: "Pielonefrite (realce estriado renal) (conclusão)"
+    replace: "Densificação da gordura perirrenal direita com realce estriado do parênquima, sugestivas de pielonefrite."
     word: true
 
   - trigger: "tcpielonefrite1"
@@ -10338,9 +11063,19 @@ matches:
     replace: "Discreta densificação dos planos gordurosos adjacentes ao rim direito. Esse achado é sugestivo de pielonefrite, se dados clínicos e laboratoriais compatíveis."
     word: true
 
+  - trigger: "tcpielonefrite1c"
+    label: "Pielonefrite (densificação perirrenal discreta) (conclusão)"
+    replace: "Discreta densificação dos planos gordurosos perirrenais à direita, sugestiva de pielonefrite."
+    word: true
+
   - trigger: "tcpielonefrite2"
     label: "Pielonefrite (aumento renal com densificação perirrenal)"
     replace: "Aumento volumétrico do rim direito, com densificação dos planos gordurosos adjacentes. Esse conjunto de achados é sugestivo de pielonefrite, se dados clínicos e laboratoriais compatíveis."
+    word: true
+
+  - trigger: "tcpielonefrite2c"
+    label: "Pielonefrite (aumento renal com densificação perirrenal) (conclusão)"
+    replace: "Aumento volumétrico do rim direito com densificação dos planos gordurosos adjacentes, sugestivos de pielonefrite."
     word: true
 
   - trigger: "tcpseudomixoma"
@@ -10348,9 +11083,19 @@ matches:
     replace: "Aumento volumétrico dos nódulos peritoneais, o maior no flanco esquerdo, medindo agora _ cm (média _ cm), associados a pequena quantidade de líquido livre na pelve, achados que, no contexto neoplásico primário conhecido, sugerem disseminação neoplásica secundária omentoperitoneal (carcinomatose peritoneal). Associa-se ainda ascite espessa determinando impressão/lobulação junto à borda do lobo hepático direito, sugerindo pseudomixoma peritoneal."
     word: true
 
+  - trigger: "tcpseudomixomac"
+    label: "Carcinomatose peritoneal com pseudomixoma peritoneal (conclusão)"
+    replace: "Aumento volumétrico dos nódulos peritoneais, sugerindo carcinomatose peritoneal, com ascite espessa sugerindo pseudomixoma peritoneal."
+    word: true
+
   - trigger: "tcretocolite"
     label: "Colite com sinal do halo de gordura (retocolite)"
     replace: "Discreto espessamento difuso da parede colônica do reto ao ceco, com deposição de gordura na submucosa observada no reto e perda difusa das haustrações colônicas. Há associado ingurgitamento leve dos vasos retos pericólicos e múltiplos pequenos linfonodos mesentéricos. Pequena quantidade de líquido livre na pelve, mas sem evidência de gás livre. Algumas alças do intestino delgado mostram níveis hidroaéreos, mas não estão dilatadas e têm aparência normal."
+    word: true
+
+  - trigger: "tcretocolitec"
+    label: "Colite com sinal do halo de gordura (retocolite) (conclusão)"
+    replace: "Discreto espessamento parietal difuso do reto ao ceco, com deposição de gordura na submucosa e perda das haustrações colônicas."
     word: true
 
   - trigger: "tcretocolite1"
@@ -10358,14 +11103,29 @@ matches:
     replace: "Discreto espessamento difuso da parede colônica do reto ao ceco, com redução das haustrações colônicas. Há ingurgitamento leve dos vasos retos pericólicos. Embora inespecíficos, tais achados sugerem inicialmente a possibilidade de colite. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcretocolite1c"
+    label: "Colite (espessamento difuso reto-ceco) (conclusão)"
+    replace: "Discreto espessamento parietal difuso do reto ao ceco, sugerindo inicialmente colite."
+    word: true
+
   - trigger: "tcteratoma"
     label: "Teratoma ovariano — esquerdo, com gordura"
     replace: "Lesão ovalada, medindo _ cm, com densidade heterogênea, predominantemente com componente de gordura, localizada em região ovariana/anexial esquerda. A possibilidade de teratoma pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "tcteratomac"
+    label: "Teratoma ovariano — esquerdo, com gordura (conclusão)"
+    replace: "Lesão com componente de gordura em região ovariana/anexial esquerda, podendo corresponder a teratoma."
+    word: true
+
   - trigger: "tcxanto"
     label: "Pielonefrite xantogranulomatosa com cálculo coraliforme"
     replace: "Cálculos coraliformes na pelve e amoldando-se em cálices superiores do rim direito, os maiores medindo _ cm e _ cm. Associa-se acentuada hidronefrose com afilamento do córtex renal, aumento das dimensões viscerais e densificação da gordura parapiélica/perirrenal. Nota-se espessamento das paredes da pelve renal e aumento do número de linfonodos regionais, com linfonodomegalias. Tais achados sugerem a possibilidade de pielonefrite xantogranulomatosa. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
+    word: true
+
+  - trigger: "tcxantoc"
+    label: "Pielonefrite xantogranulomatosa com cálculo coraliforme (conclusão)"
+    replace: "Cálculos coraliformes no rim direito com acentuada hidronefrose e afilamento cortical, podendo corresponder a pielonefrite xantogranulomatosa."
     word: true
 
   - trigger: "tcxantogranulomatosa"
@@ -10388,9 +11148,19 @@ matches:
     replace: Nódulo hipodenso de _ cm na adrenal _ com coeficientes de atenuação em torno de _ UH, compatível com adenoma. Adrenal _ de aspecto preservado.
     word: true
 
+  - trigger: "tt71c"
+    label: "Adenoma de adrenal (conclusão)"
+    replace: "Nódulo adrenal _ compatível com adenoma."
+    word: true
+
   - trigger: "tt72"
     label: "Nódulo adrenal indeterminado — lado a preencher, com contralateral"
     replace: "Nódulo hipodenso de _ cm na adrenal _ com coeficientes de atenuação em torno de _ UH, de aspecto indeterminado. Adrenal _ de aspecto preservado."
+    word: true
+
+  - trigger: "tt72c"
+    label: "Nódulo adrenal indeterminado — lado a preencher, com contralateral (conclusão)"
+    replace: "Nódulo adrenal _ indeterminado."
     word: true
 
   - trigger: "adenomalipidico"
@@ -10398,9 +11168,19 @@ matches:
     replace: "Nódulo na glândula adrenal _ (direita; ou esquerda), medindo _ cm, com atenuação de _ UH na fase sem contraste (igual ou inferior a 10 UH), compatível com adenoma rico em lipídios, segundo o ACR."
     word: true
 
+  - trigger: "adenomalipidicoc"
+    label: "Adenoma adrenal rico em lipídios (≤ 10 UH sem contraste, ACR) (conclusão)"
+    replace: "Nódulo adrenal _ (direito; ou esquerdo) compatível com adenoma rico em lipídios."
+    word: true
+
   - trigger: "tumorperiampular"
     label: "Neoplasia periampular/cabeça de pâncreas"
     replace: "Lesão de limites pouco definidos, localizada em região de cabeça de pâncreas/periampular, promovendo dilatação das vias biliares intra e extra-hepáticas, bem como do ducto pancreático principal. Há atrofia do parênquima do corpo e cauda do pâncreas. Nota-se aumento do número de linfonodos regionais. A possibilidade de neoplasia pode ser considerada. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos."
+    word: true
+
+  - trigger: "tumorperiampularc"
+    label: "Neoplasia periampular/cabeça de pâncreas (conclusão)"
+    replace: "Lesão na cabeça do pâncreas/região periampular com dilatação das vias biliares e do ducto pancreático principal, podendo corresponder a neoplasia."
     word: true
 
   - trigger: "tuovario"
@@ -10518,6 +11298,11 @@ matches:
     replace: "Conteúdo hiperdenso na vesícula biliar, sugerindo barro biliar/microcálculos. Correlacionar com achados ultrassonográficos."
     word: true
 
+  - trigger: "vesc"
+    label: "Barro biliar/microcálculos (conclusão)"
+    replace: "Conteúdo hiperdenso na vesícula biliar, sugerindo barro biliar/microcálculos."
+    word: true
+
   - trigger: "tt110"
     label: "Hérnia hiatal"
     replace: Hérnia gástrica hiatal.
@@ -10526,6 +11311,11 @@ matches:
   - trigger: "tt73"
     label: "Massa adrenal"
     replace: Massa na adrenal _ medindo _ cm.
+    word: true
+
+  - trigger: "tt73c"
+    label: "Massa adrenal (conclusão)"
+    replace: "Massa adrenal _."
     word: true
 
   - trigger: "tt81"
@@ -10558,6 +11348,11 @@ matches:
     replace: "Imagens ovaladas hipodensas nas corticais renais, a maior localizada no rim esquerdo medindo _ cm, inespecíficas ao protocolo empregado."
     word: true
 
+  - trigger: "cistoscc"
+    label: "Cistos renais corticais simples (conclusão)"
+    replace: "Imagens hipodensas nas corticais renais, inespecíficas no protocolo empregado."
+    word: true
+
   - trigger: "pcno"
     label: "Pequenos cálculos renais não obstrutivos"
     replace: "Pequenos cálculos renais à _, menores que 0,4 cm, não obstrutivos."
@@ -10568,9 +11363,19 @@ matches:
     replace: "Espessamento peritoneal liso e difuso, com realce pelo meio de contraste endovenoso, associado a espessamento omental, densificação difusa da gordura mesentérica e líquido livre na cavidade abdominal. Destacam-se coleções com realce periférico localizadas _, medindo _ cm. A possibilidade de peritonite com coleções inflamatórias associadas pode ser considerada. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcperitonitec"
+    label: "Peritonite com coleções (conclusão)"
+    replace: "Espessamento peritoneal e omental com coleções, podendo corresponder a peritonite com coleções inflamatórias associadas."
+    word: true
+
   - trigger: "herniaparede"
     label: "Hérnia de parede abdominal (sem obstrução)"
     replace: "Hérnia de parede abdominal anterior mediana e paramediana esquerda, com extensão craniocaudal de _ cm e diástase dos músculos retos abdominais de _ cm, através da qual há protrusão de gordura intra-abdominal e alças delgadas sob a tela subcutânea. Não há evidências tomográficas de obstrução ou isquemia de alças contidas no saco herniário."
+    word: true
+
+  - trigger: "herniaparedec"
+    label: "Hérnia de parede abdominal (sem obstrução) (conclusão)"
+    replace: "Hérnia de parede abdominal anterior mediana e paramediana esquerda com diástase dos músculos retos abdominais, contendo gordura e alças delgadas, sem sinais de obstrução ou isquemia."
     word: true
 
   - trigger: "diverduvida"
@@ -10578,9 +11383,19 @@ matches:
     replace: "Densificação de planos gordurosos adjacentes à face mesocólica do ceco com obliteração dos contornos de divertículo nessa região, aumento do número de linfonodos adjacentes e ingurgitamento da arcada vascular regional. Há espessamento parietal do ceco. A possibilidade de diverticulite (Hinchey Ia)/colite pode ser inicialmente considerada dentre os diagnósticos diferenciais, se dados clínicos e laboratoriais compatíveis. Recomenda-se controle do estudo após a terapêutica estabelecida."
     word: true
 
+  - trigger: "diverduvidac"
+    label: "Diverticulite/colite cecal (dúvida diagnóstica) (conclusão)"
+    replace: "Densificação adjacente a divertículo cecal com espessamento parietal do ceco, podendo corresponder a diverticulite (Hinchey Ia)/colite."
+    word: true
+
   - trigger: "tcapendagite"
     label: "Apendagite epiploica (cólon descendente)"
     replace: "Imagem ovoide com densidade de gordura, medindo _ cm, localizada na face mesocólica do terço inferior do cólon descendente, acompanhada de densificação de planos gordurosos regionais. A possibilidade de apendagite epiploica pode ser considerada dentre os diagnósticos diferenciais."
+    word: true
+
+  - trigger: "tcapendagitec"
+    label: "Apendagite epiploica (cólon descendente) (conclusão)"
+    replace: "Imagem ovoide com densidade de gordura junto ao cólon descendente, com densificação adjacente, podendo corresponder a apendagite epiploica."
     word: true
 
   - trigger: "tcapendagite1"
@@ -10588,9 +11403,19 @@ matches:
     replace: "Densificação de planos adiposos junto à face mesocólica do ângulo hepático do cólon, achado inespecífico na metodologia empregada, porém sugestivo de processo inflamatório/infeccioso, destacando-se a hipótese de apendagite epiploica. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "tcapendagite1c"
+    label: "Apendagite epiploica (ângulo hepático) (conclusão)"
+    replace: "Densificação de planos adiposos junto ao ângulo hepático do cólon, sugerindo processo inflamatório/infeccioso, destacando-se apendagite epiploica."
+    word: true
+
   - trigger: "tcdiverticulite"
     label: "Diverticulite sigmoide (Hinchey Ia)"
     replace: "Densificação de planos gordurosos adjacentes à face mesocólica do sigmoide com obliteração dos contornos de divertículo nessa região, aumento do número de linfonodos adjacentes e ingurgitamento da arcada vascular regional. A possibilidade de diverticulite (Hinchey Ia) pode ser considerada dentre os diagnósticos diferenciais, se dados clínicos e laboratoriais compatíveis."
+    word: true
+
+  - trigger: "tcdiverticulitec"
+    label: "Diverticulite sigmoide (Hinchey Ia) (conclusão; também de tcdiverticulite1)"
+    replace: "Densificação adjacente a divertículo do sigmoide, podendo corresponder a diverticulite (Hinchey Ia)."
     word: true
 
   - trigger: "tcdiverticulite1"
@@ -10630,6 +11455,11 @@ matches:
     replace: "Hérnia de parede abdominal posterior, lombar esquerda, com colo de _ cm, através da qual há protrusão de gordura intra-abdominal e segmento de alça cólica (hérnia lombar inferior, através do triângulo de Petit)."
     word: true
 
+  - trigger: "petitc"
+    label: "Hérnia lombar de Petit (parede posterior) (conclusão)"
+    replace: "Hérnia lombar inferior esquerda, através do triângulo de Petit, contendo gordura e alça cólica."
+    word: true
+
   - trigger: "calinfo"
     label: "Aumento difuso do número de linfonodos abdominais"
     replace: "Aumento do número de linfonodos do anel linfático da cárdia, hilares hepáticos, celíacos, mesentéricos, retroperitoneais, ilíacos e inguinais, sem caracterizar linfonodomegalias."
@@ -10651,6 +11481,11 @@ matches:
     replace: "Lesão expansiva, de aspecto infiltrativo, corticoexofítica, localizada no polo superior do rim direito, medindo _ cm (CC x AP x LL), exibindo realce heterogêneo pelo meio de contraste endovenoso. A lesão é predominantemente exofítica, cruza a linha polar superior e mantém contato com o sistema coletor e os vasos do hilo renal, sem sinais macroscópicos de invasão dessas estruturas (RENAL Nephrometry Score 9x - complexidade intermediária). A possibilidade de neoplasia renal primária deve ser considerada."
     word: true
 
+  - trigger: "neorenalc"
+    label: "Neoplasia renal primária à direita (conclusão)"
+    replace: "Lesão expansiva corticoexofítica no polo superior do rim direito (nefrometria RENAL 9x, complexidade intermediária), devendo-se considerar neoplasia renal primária."
+    word: true
+
   - trigger: "tclinfo"
     label: "Linfonodos abdominais aumentados em número (sem linfonodomegalia)"
     replace: "Aumento do número de linfonodos hilares hepáticos, celíacos, mesentéricos e retroperitoneais, sem caracterizar linfonodomegalias."
@@ -10666,6 +11501,11 @@ matches:
     replace: "Lesão expansiva, de aspecto infiltrativo, promovendo espessamento parietal circunferencial e irregular do reto, subestenosante, com extensão aproximada de _ cm. Há invasão da gordura perirretal, com maior componente às 06 horas, estendendo-se ao espaço pré-sacral. Associa-se aumento do número de linfonodos perirretais e retais superiores, sem caracterizar linfonodomegalias. A possibilidade de neoplasia retal pode ser considerada dentre os diagnósticos diferenciais. Recomenda-se prosseguir a investigação diagnóstica."
     word: true
 
+  - trigger: "neoreto2c"
+    label: "Neoplasia retal com invasão perirretal (conclusão)"
+    replace: "Lesão expansiva infiltrativa e subestenosante do reto, com invasão da gordura perirretal e extensão ao espaço pré-sacral, podendo corresponder a neoplasia retal."
+    word: true
+
   - trigger: "alarg3"
     label: "Alargamento bilateral dos canais inguinais"
     replace: Alargamento dos canais inguinais por conteúdo adiposo.
@@ -10679,6 +11519,11 @@ matches:
   - trigger: "bos2"
     label: "Cisto renal Bosniak II (esquerda)"
     replace: "Cisto cortical à esquerda, medindo _ cm, de conteúdo hiperdenso, de provável natureza hemática e/ou hiperproteica (Bosniak II)."
+    word: true
+
+  - trigger: "bos2c"
+    label: "Cisto renal Bosniak II (esquerda) (conclusão)"
+    replace: "Cisto renal cortical à esquerda (Bosniak II)."
     word: true
 
   - trigger: "ccl"
@@ -10699,6 +11544,11 @@ matches:
   - trigger: "cistouraco"
     label: "Massa de parede abdominal - possível cisto de úraco infectado"
     replace: "Formação tecidual, com densidade de partes moles, medindo _ cm, com volume de _ cm³, localizada na parede abdominal anterior, em região peri e infraumbilical, paramediana direita, comprometendo o tecido subcutâneo profundo, o músculo reto abdominal direito e a cavidade abdominal (espaço de Retzius), deslocando as estruturas adjacentes. Há densificação dos planos gordurosos adjacentes. Admitem-se inicialmente as possibilidades de coleção de natureza inflamatória/infecciosa (fleimão/abscesso em organização) ou hematoma; entretanto, outros diagnósticos diferenciais devem ser aplicados. Cisto de úraco infectado? Lesão de outra natureza?"
+    word: true
+
+  - trigger: "cistouracoc"
+    label: "Massa de parede abdominal - possível cisto de úraco infectado (conclusão)"
+    replace: "Formação com densidade de partes moles na parede abdominal anterior peri e infraumbilical, podendo corresponder a coleção inflamatória/infecciosa (fleimão/abscesso em organização) ou hematoma, tendo como outra hipótese cisto de úraco infectado, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "clt"
@@ -10771,9 +11621,19 @@ matches:
     replace: "Formação espontaneamente hiperdensa, medindo _ cm, com volume de _ cm³, sem realce pelo meio de contraste endovenoso, promovendo expansão do músculo reto abdominal esquerdo. A possibilidade de hematoma pode ser inicialmente considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "hematomaretoabdc"
+    label: "Hematoma do músculo reto abdominal (conclusão)"
+    replace: "Formação espontaneamente hiperdensa no músculo reto abdominal esquerdo, podendo corresponder a hematoma."
+    word: true
+
   - trigger: "hems"
     label: "Nódulos hiperdensos hepáticos"
     replace: Nódulos hiperdensos circunscritos localizados no segmento VII, medindo _ cm.
+    word: true
+
+  - trigger: "hemsc"
+    label: "Nódulos hiperdensos hepáticos (conclusão)"
+    replace: "Nódulos hiperdensos no segmento hepático VII."
     word: true
 
   - trigger: "herniainci"
@@ -10781,9 +11641,19 @@ matches:
     replace: "Solução de continuidade de planos musculares da parede abdominal anterior, no quadrante superior direito, com colo de _ cm (provável hérnia incisional)."
     word: true
 
+  - trigger: "herniaincic"
+    label: "Hérnia incisional (suspeita) (conclusão)"
+    replace: "Solução de continuidade da parede abdominal anterior no quadrante superior direito (provável hérnia incisional)."
+    word: true
+
   - trigger: "herniaincisionalvesicula"
     label: "Hérnia incisional no quadrante superior direito"
     replace: "Hérnia de parede abdominal anterior no quadrante superior direito, apresentando colo de _ cm, através da qual há protrusão de gordura abdominal (provável hérnia incisional)."
+    word: true
+
+  - trigger: "herniaincisionalvesiculac"
+    label: "Hérnia incisional no quadrante superior direito (conclusão)"
+    replace: "Hérnia de parede abdominal anterior no quadrante superior direito, com conteúdo adiposo (provável hérnia incisional)."
     word: true
 
   - trigger: "herniaparede3"
@@ -10791,9 +11661,19 @@ matches:
     replace: "Hérnia de parede abdominal anterior mediana, em região umbilical e supraumbilical, contendo gordura proveniente da cavidade abdominal e segmentos de alças delgadas, sem evidências de obstrução. O saco herniário mede em repouso _ cm, com colo de _ cm e mede durante a manobra de Valsalva _ cm, com colo de _ cm."
     word: true
 
+  - trigger: "herniaparede3c"
+    label: "Hérnia de parede umbilical volumosa (conclusão)"
+    replace: "Hérnia de parede abdominal anterior umbilical e supraumbilical, contendo gordura e alças delgadas, sem sinais de obstrução."
+    word: true
+
   - trigger: "hnfmulti"
     label: "Hiperplasia nodular focal hepática múltipla"
     replace: 'Múltiplas lesões nodulares relativamente hiperdensas esparsas pelo parênquima, com intenso realce pelo meio de contraste na fase arterial, com realce persistente nas fases seguintes (sem "washout"), a maior no segmento VIII/V, medindo _ cm e apresentando cicatriz central hipoatenuante medindo _ cm. Os achados sugerem como principal hipótese diagnóstica hiperplasia nodular focal. Os diagnósticos diferenciais devem ser aplicados, em estreita correlação com dados clínicos e laboratoriais.'
+    word: true
+
+  - trigger: "hnfmultic"
+    label: "Hiperplasia nodular focal hepática múltipla (conclusão)"
+    replace: "Múltiplas lesões hepáticas hipervasculares, sugerindo hiperplasia nodular focal."
     word: true
 
   - trigger: "hum"
@@ -10804,6 +11684,11 @@ matches:
   - trigger: "hum1"
     label: "Hérnia umbilical com medidas"
     replace: "Hérnia umbilical com colo de _ cm e saco herniário apresentando conteúdo gorduroso proveniente da cavidade abdominal, medindo _ cm (CC X LL X AP)."
+    word: true
+
+  - trigger: "hum1c"
+    label: "Hérnia umbilical com medidas (conclusão; também de humbi)"
+    replace: "Hérnia umbilical com conteúdo adiposo."
     word: true
 
   - trigger: "humb"
@@ -10848,6 +11733,11 @@ matches:
     replace: "Sinais de manipulação cirúrgica no músculo reto abdominal direito, com lipossubstituição parcial de seu ventre, presumivelmente representando área de denervação. À manobra de esforço, nota-se abaulamento dessa região, inferindo frouxidão local, sem falhas aponeuróticas."
     word: true
 
+  - trigger: "musculodenervadoc"
+    label: "Denervação do músculo reto abdominal (pós-cirúrgica) (conclusão)"
+    replace: "Lipossubstituição parcial do músculo reto abdominal direito após manipulação cirúrgica, presumivelmente por denervação, com frouxidão local à manobra de esforço."
+    word: true
+
   - trigger: "nabot"
     label: "Cistos de Naboth"
     replace: Cistos de Naboth no colo uterino.
@@ -10858,13 +11748,23 @@ matches:
     replace: "Área de espessamento parietal circunferencial, subestenosante, localizada no reto, com extensão aproximada de _ cm, distando cerca de _ cm da borda anal. Associa-se acentuada quantidade de resíduos fecais em alças cólicas e líquido livre na cavidade abdominal. A possibilidade de neoplasia retal pode ser considerada dentre os diagnósticos diferenciais. Recomenda-se prosseguir a investigação diagnóstica."
     word: true
 
+  - trigger: "neoretoc"
+    label: "Neoplasia retal (suspeita) (conclusão)"
+    replace: "Espessamento parietal circunferencial e subestenosante do reto, podendo corresponder a neoplasia retal."
+    word: true
+
   - trigger: "neoreto1"
     label: "Neoplasia retal vegetante"
     replace: "Lesão expansiva de aspecto vegetante, medindo cerca de _ cm no plano axial, com extensão aproximada de _ cm, promovendo acometimento semicircunferencial do reto entre 12 horas e 07 horas, distando cerca de _ cm da borda anal. A possibilidade de neoplasia retal pode ser considerada dentre os diagnósticos diferenciais. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos, especialmente para avaliar a relação da lesão com a fáscia mesorretal e na pesquisa de linfonodos regionais possivelmente acometidos."
     word: true
 
+  - trigger: "neoreto1c"
+    label: "Neoplasia retal vegetante (conclusão)"
+    replace: "Lesão expansiva vegetante semicircunferencial do reto, podendo corresponder a neoplasia retal."
+    word: true
+
   - trigger: "nlb"
-    label: "Nefrolitíase bilateral"
+    label: "Nefrolitíase bilateral (conclusão de micro, microta, multical)"
     replace: Nefrolitíase bilateral.
     word: true
 
@@ -10874,12 +11774,12 @@ matches:
     word: true
 
   - trigger: "nld"
-    label: "Nefrolitíase à direita"
+    label: "Nefrolitíase à direita (conclusão de micro1d, microd, calcald, calcrd)"
     replace: Nefrolitíase à direita.
     word: true
 
   - trigger: "nle"
-    label: "Nefrolitíase à esquerda"
+    label: "Nefrolitíase à esquerda (conclusão de micro1e, microe, calcale, calcre)"
     replace: Nefrolitíase à esquerda.
     word: true
 
@@ -10923,6 +11823,11 @@ matches:
     replace: "Rim direito de dimensões reduzidas, contornos lobulados e córtex afilado, sugerindo nefropatia parenquimatosa crônica. Correlacionar com dados clínicos e laboratoriais."
     word: true
 
+  - trigger: "rimzimc"
+    label: "Nefropatia parenquimatosa crônica direita — com correlação clínica e laboratorial (conclusão; também de rimzin, rimc)"
+    replace: "Rim direito de dimensões reduzidas, contornos lobulados e córtex afilado, sugerindo nefropatia parenquimatosa crônica."
+    word: true
+
   - trigger: "rimzin"
     label: "Nefropatia parenquimatosa crônica direita — frase curta"
     replace: "Rim direito de dimensões reduzidas, contornos lobulados e parênquima afilado (sugere nefropatia parenquimatosa crônica)."
@@ -10943,6 +11848,11 @@ matches:
     replace: Sinais de manipulação cirúrgica no quadrante inferior direito da parede abdominal anterior. Correlacionar com dados clínicos.
     word: true
 
+  - trigger: "tccicac"
+    label: "Sinais de cicatriz cirúrgica em parede abdominal (FID) (conclusão)"
+    replace: "Sinais de manipulação cirúrgica no quadrante inferior direito da parede abdominal anterior."
+    word: true
+
   - trigger: "tccorte"
     label: "Sinais de cicatriz cirúrgica em parede abdominal (FID)"
     replace: Sinais de manipulação cirúrgica no quadrante inferior direito da parede abdominal anterior. Correlacionar com dados clínicos.
@@ -10953,9 +11863,19 @@ matches:
     replace: "Formações teciduais, de limites mal definidos, com densidade de partes moles e pequenas coleções gasosas de permeio, localizadas no tecido subcutâneo das nádegas, junto ao sulco interglúteo. A critério clínico, se possível, o estudo dessa região por imagens de ressonância magnética poderá fornecer maiores subsídios diagnósticos, especialmente na pesquisa de fístulas perianais."
     word: true
 
+  - trigger: "tcfistulaanalc"
+    label: "Pesquisa de fístula perianal (conclusão)"
+    replace: "Formações teciduais com gás de permeio no tecido subcutâneo das nádegas, junto ao sulco interglúteo."
+    word: true
+
   - trigger: "tchernia"
     label: "Hérnia inguinoescrotal direita"
     replace: Hérnia inguinoescrotal direita, através da qual há protrusão de gordura intra-abdominal e de segmento de alça ileal, sem evidências de obstrução. A lesão apresenta volume de _ cm³ em repouso e de _ cm³ durante a manobra de Valsalva.
+    word: true
+
+  - trigger: "tcherniac"
+    label: "Hérnia inguinoescrotal direita (conclusão)"
+    replace: "Hérnia inguinoescrotal direita, contendo gordura e alça ileal, sem sinais de obstrução."
     word: true
 
   - trigger: "tcherniaparede"
@@ -10968,6 +11888,11 @@ matches:
     replace: "Imagem nodular cálcica no corpo uterino, medindo _ cm, podendo representar leiomioma."
     word: true
 
+  - trigger: "tcleiomiomac"
+    label: "Leiomioma uterino calcificado (conclusão)"
+    replace: "Imagem nodular cálcica no corpo uterino, podendo representar leiomioma."
+    word: true
+
   - trigger: "tcmioma"
     label: "Leiomioma uterino calcificado"
     replace: "Imagem nodular cálcica no corpo uterino, medindo _ cm, podendo representar leiomioma."
@@ -10978,9 +11903,19 @@ matches:
     replace: "Imagens nodulares cálcicas no corpo uterino, podendo representar leiomiomas, melhor avaliadas por estudo dirigido."
     word: true
 
+  - trigger: "tcmiomasc"
+    label: "Leiomiomas uterinos calcificados múltiplos (conclusão)"
+    replace: "Imagens nodulares cálcicas no corpo uterino, podendo representar leiomiomas."
+    word: true
+
   - trigger: "tcnefrocalcinose"
     label: "Nefrocalcinose bilateral"
     replace: Tênues calcificações na junção corticomedular de ambos os rins. A possibilidade de nefrocalcinose pode ser considerada dentre os diagnósticos diferenciais.
+    word: true
+
+  - trigger: "tcnefrocalcinosec"
+    label: "Nefrocalcinose bilateral (conclusão)"
+    replace: "Tênues calcificações na junção corticomedular de ambos os rins, podendo corresponder a nefrocalcinose."
     word: true
 
   - trigger: "tcpipa"
@@ -11003,6 +11938,11 @@ matches:
   - trigger: "ursanervosa"
     label: "Doença ulcerosa péptica (transição piloroduodenal)"
     replace: "Aparente espessamento parietal da transição piloroduodenal com sinais de irregularidade da superfície mucosa, achados inespecíficos ao método, porém sugestivos de doença ulcerosa péptica. Caso persista a indicação clínica, recomenda-se estudo direcionado."
+    word: true
+
+  - trigger: "ursanervosac"
+    label: "Doença ulcerosa péptica (transição piloroduodenal) (conclusão)"
+    replace: "Aparente espessamento parietal da transição piloroduodenal com irregularidade mucosa, sugestivo de doença ulcerosa péptica."
     word: true
 
   - trigger: "vba"
@@ -11033,6 +11973,11 @@ matches:
   - trigger: "herabd"
     label: "Hérnia de parede abdominal (flanco esquerdo)"
     replace: "Hérnia de parede abdominal anterior em flanco esquerdo com colo medindo cerca de _ cm, contendo alças delgadas."
+    word: true
+
+  - trigger: "herabdc"
+    label: "Hérnia de parede abdominal (flanco esquerdo) (conclusão)"
+    replace: "Hérnia de parede abdominal anterior no flanco esquerdo, contendo alças delgadas."
     word: true
 
   - trigger: "rd"

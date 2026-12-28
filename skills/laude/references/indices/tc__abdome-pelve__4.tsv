@@ -1,16 +1,108 @@
+# ATENÇÃO: semcalc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
-tcpipa	Pequena quantidade de líquido livre abdominal	achado		0	não	
-tcpipa1	Acentuada quantidade de líquido livre abdominal	achado		0	não	
-tcpre	Nota — achados abdominais em exame específico prévio	achado		1	não	
-ursanervosa	Doença ulcerosa péptica (transição piloroduodenal)	achado		0	não	
-vba	Colecistectomia	achado		0	não	
-vbca	Colecistolitíase	achado		0	não	
-gci	Grupo calicinal inferior	fragmento		0	não	
-gcm	Grupo calicinal médio	fragmento		0	não	
-gcs	Grupo calicinal superior	fragmento		0	não	
-herabd	Hérnia de parede abdominal (flanco esquerdo)	achado		1	não	
-rd	Rim direito	fragmento		0	não	
-re	Rim esquerdo	fragmento		0	não	
-div	Diverticulose colônica sem sinais inflamatórios — esparsos	achado		0	não	
-tt83	Achado incidental — colecistectomia	achado		0	não	
-rimc	Nefropatia parenquimatosa crônica	achado		0	não	
+pipel	Pequena quantidade de líquido livre pélvico	achado		0	não	
+pqp	Pequena quantidade de líquido livre pélvico	achado		0	não	
+prostao	Aparente aumento da próstata	achado		0	não	
+prostao1	Aumento volumétrico da próstata — frase simples	achado		0	não	
+pseudocirrose1	Pseudocirrose hepática pós-quimioterapia	achado	pseudocirrose1c	0	não	
+pseudocirrose1c	Pseudocirrose hepática pós-quimioterapia (conclusão)	conclusão	pseudocirrose1	0	não	
+pseudocistoounecrosemurada	Pseudocisto/necrose pancreática encapsulada	achado	pseudocistoounecrosemuradac	2	sim	
+pseudocistoounecrosemuradac	Pseudocisto/necrose pancreática encapsulada (conclusão)	conclusão	pseudocistoounecrosemurada	0	não	
+pseudolipoma	Pseudolipoma da cápsula de Glisson	achado	pseudolipomac	1	não	
+pseudolipomac	Pseudolipoma da cápsula de Glisson (conclusão)	conclusão	pseudolipoma	0	não	
+radiver	Raros divertículos colônicos sem sinais inflamatórios	achado		0	não	
+rarosdiver	Raros divertículos colônicos sem sinais inflamatórios	achado		0	não	
+redum	Cólon sigmoide redundante	achado		0	não	
+redun	Cólon sigmoide redundante	achado		0	não	
+retoco	Retocolite (doença inflamatória intestinal)	achado	retococ	0	não	
+retococ	Retocolite (doença inflamatória intestinal) (conclusão)	conclusão	retoco	0	não	
+retocoliteulcerativa	Retocolite ulcerativa	achado	retocoliteulcerativac	0	não	
+retocoliteulcerativac	Retocolite ulcerativa (conclusão)	conclusão	retocoliteulcerativa	0	não	
+riedel	Lobo de Riedel (variante anatômica hepática)	achado		0	não	
+rimdagua	Hidronefrose acentuada com perda de parênquima renal	achado		0	não	
+sacogrande	Hérnia incisional infraumbilical volumosa	achado	sacograndec	2	não	
+sacograndec	Hérnia incisional infraumbilical volumosa (conclusão)	conclusão	sacogrande	0	não	
+sacohidronefrotico	Hidronefrose acentuada com perda de parênquima renal	achado		0	não	
+sapei	Pseudolesão hepática por variante de drenagem venosa (seg. IVb)	achado	sapeic	0	não	
+sapeic	Pseudolesão hepática por variante de drenagem venosa (seg. IVb) (conclusão)	conclusão	sapei	0	não	
+sembanha	Resolução da esteatose hepática (controle)	achado	sembanhac	1	não	
+sembanhac	Resolução da esteatose hepática (controle) (conclusão)	conclusão	sembanha	0	não	
+semcalc	Ausência de cálculo urinário ou dilatação coletora	achado		0	não	
+semmais	Demais estruturas abdominopélvicas sem particularidades	achado		0	não	
+simagas	Sinais de manipulação cirúrgica gástrica e intestinal	achado	simagasc	0	não	
+simagasc	Sinais de manipulação cirúrgica gástrica e intestinal (conclusão)	conclusão	simagas	0	não	
+songa	Sonda gástrica	achado		0	não	
+songad	Sonda enteral dobrada na câmara gástrica	achado		0	não	
+songafora	Sonda enteral com extremidade gástrica	achado		0	não	
+tcadenite	Adenite mesentérica — com densificação da gordura	achado	tcadenitec	0	não	
+tcadenitec	Adenite mesentérica — com densificação da gordura (conclusão)	conclusão	tcadenite	0	não	
+tcadenoma	Adenoma de adrenal esquerda	achado	tcadenomac	2	não	
+tcadenomac	Adenoma de adrenal esquerda (conclusão)	conclusão	tcadenoma	0	não	
+tcangiomiolipoma	Angiomiolipoma renal direito	achado	tcangiomiolipomac	1	não	
+tcangiomiolipomac	Angiomiolipoma renal direito (conclusão)	conclusão	tcangiomiolipoma	0	não	
+tcangiomiolipomas	Angiomiolipomas renais múltiplos (esquerdo)	achado	tcangiomiolipomasc	3	não	
+tcangiomiolipomasc	Angiomiolipomas renais múltiplos (esquerdo) (conclusão)	conclusão	tcangiomiolipomas	0	não	
+tcapendicite	Apendicite aguda	achado	tcapendicitec	0	não	
+tcapendicitec	Apendicite aguda (conclusão)	conclusão	tcapendicite	0	não	
+tcapendicite2	Apendicite aguda com ileíte reacional	achado	tcapendicite2c	0	não	
+tcapendicite2c	Apendicite aguda com ileíte reacional (conclusão)	conclusão	tcapendicite2	0	não	
+tcapendiciteperfurada	Apendicite aguda perfurada com pneumoperitônio	achado	tcapendiciteperfuradac	0	não	
+tcapendiciteperfuradac	Apendicite aguda perfurada com pneumoperitônio (conclusão)	conclusão	tcapendiciteperfurada	0	não	
+tcapendiciteperfurada1	Apendicite com sinais de perfuração local	achado	tcapendiciteperfurada1c	0	não	
+tcapendiciteperfurada1c	Apendicite com sinais de perfuração local (conclusão)	conclusão	tcapendiciteperfurada1	0	não	
+tcbari	Sinais de cirurgia bariátrica (gastroplastia)	achado		0	não	
+tcbrida	Abdome agudo obstrutivo por bridas	achado	tcbridac	0	não	
+tcbridac	Abdome agudo obstrutivo por bridas (conclusão)	conclusão	tcbrida	0	não	
+tcbrida1	Brida/hérnia interna pós-enterectomia	achado	tcbrida1c	0	sim	
+tcbrida1c	Brida/hérnia interna pós-enterectomia (conclusão)	conclusão	tcbrida1	0	sim	
+tccastor	Prolongamento do lobo hepático esquerdo (variante)	achado		0	não	
+tccirrose	Cirrose hepática com sinais de hipertensão portal	achado	tccirrosec	0	não	
+tccirrosec	Cirrose hepática com sinais de hipertensão portal (conclusão)	conclusão	tccirrose	0	não	
+tccolecistite	Colecistite aguda calculosa	achado	tccolecistitec	0	não	
+tccolecistitec	Colecistite aguda calculosa (conclusão)	conclusão	tccolecistite	0	não	
+tccolite	Colite (espessamento retocólico)	achado	tccolitec	0	não	
+tccolitec	Colite (espessamento retocólico) (conclusão)	conclusão	tccolite	0	não	
+tccolite1	Colite do sigmoide	achado	tccolite1c	0	não	
+tccolite1c	Colite do sigmoide (conclusão)	conclusão	tccolite1	0	não	
+tccolite2	Colite do cólon ascendente	achado	tccolite2c	0	não	
+tccolite2c	Colite do cólon ascendente (conclusão)	conclusão	tccolite2	0	não	
+tccrohn	Doença de Crohn (ileíte)	achado	tccrohnc	0	não	
+tccrohnc	Doença de Crohn (ileíte) (conclusão)	conclusão	tccrohn	0	não	
+tccron	Doença de Crohn (ileíte)	achado		0	não	
+tcendometriose	Endometriose ovariana e profunda	achado	tcendometriosec	0	não	
+tcendometriosec	Endometriose ovariana e profunda (conclusão)	conclusão	tcendometriose	0	não	
+tcenterite	Enterite (espessamento de delgado)	achado	tcenteritec	0	não	
+tcenteritec	Enterite (espessamento de delgado) (conclusão)	conclusão	tcenterite	0	não	
+tcfaltouinferior	Ectasia ureteral direita — complementar com abdome inferior	achado	tcfaltouinferiorc	0	não	
+tcfaltouinferiorc	Ectasia ureteral direita — complementar com abdome inferior (conclusão)	conclusão	tcfaltouinferior	0	não	
+tcgeca	Enterite (espessamento de delgado)	achado		0	não	
+tchemangioma	Hemangioma hepático	achado		1	não	
+tcileobiliar	Íleo biliar	achado	tcileobiliarc	1	não	
+tcileobiliarc	Íleo biliar (conclusão)	conclusão	tcileobiliar	0	não	
+tcindica	Indicação — estadiamento de neoplasia de próstata	achado		0	não	
+tcintussuscepcao	Intussuscepção ileocecal	achado	tcintussuscepcaoc	0	sim	
+tcintussuscepcaoc	Intussuscepção ileocecal (conclusão)	conclusão	tcintussuscepcao	0	não	
+tcmielolipoma	Mielolipoma adrenal direito	achado	tcmielolipomac	2	não	
+tcmielolipomac	Mielolipoma adrenal direito (conclusão)	conclusão	tcmielolipoma	0	não	
+tcmordida	Espessamento segmentar do cólon transverso — colite/diverticulite/neoplasia?	achado	tcmordidac	1	sim	
+tcmordidac	Espessamento segmentar do cólon transverso — colite/diverticulite/neoplasia? (conclusão)	conclusão	tcmordida	0	sim	
+tcneoovario	Massa ovariana/anexial volumosa com ascite	achado	tcneoovarioc	2	sim	
+tcneoovarioc	Massa ovariana/anexial volumosa com ascite (conclusão)	conclusão	tcneoovario	0	sim	
+tcneovario	Massa ovariana/anexial volumosa com ascite	achado		2	sim	
+tcolgivie	Distensão colônica — síndrome de Ogilvie?	achado	tcolgiviec	0	sim	
+tcolgiviec	Distensão colônica — síndrome de Ogilvie? (conclusão)	conclusão	tcolgivie	0	sim	
+tcpancreatite	Pancreatite aguda exsudativa (Balthazar E)	achado	tcpancreatitec	0	não	
+tcpancreatitec	Pancreatite aguda exsudativa (Balthazar E) (conclusão)	conclusão	tcpancreatite	0	não	
+tcpelveureterite	Nefrolitíase com pelveureterite	achado	tcpelveureteritec	2	não	
+tcpelveureteritec	Nefrolitíase com pelveureterite (conclusão)	conclusão	tcpelveureterite	0	não	
+tcpielonefrite	Pielonefrite (realce estriado renal)	achado	tcpielonefritec	0	não	
+tcpielonefritec	Pielonefrite (realce estriado renal) (conclusão)	conclusão	tcpielonefrite	0	não	
+tcpielonefrite1	Pielonefrite (densificação perirrenal discreta)	achado	tcpielonefrite1c	0	não	
+tcpielonefrite1c	Pielonefrite (densificação perirrenal discreta) (conclusão)	conclusão	tcpielonefrite1	0	não	
+tcpielonefrite2	Pielonefrite (aumento renal com densificação perirrenal)	achado	tcpielonefrite2c	0	não	
+tcpielonefrite2c	Pielonefrite (aumento renal com densificação perirrenal) (conclusão)	conclusão	tcpielonefrite2	0	não	
+tcpseudomixoma	Carcinomatose peritoneal com pseudomixoma peritoneal	achado	tcpseudomixomac	2	sim	
+tcpseudomixomac	Carcinomatose peritoneal com pseudomixoma peritoneal (conclusão)	conclusão	tcpseudomixoma	0	não	
+tcretocolite	Colite com sinal do halo de gordura (retocolite)	achado	tcretocolitec	0	não	
+tcretocolitec	Colite com sinal do halo de gordura (retocolite) (conclusão)	conclusão	tcretocolite	0	não	
+tcretocolite1	Colite (espessamento difuso reto-ceco)	achado	tcretocolite1c	0	não	

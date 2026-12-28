@@ -1,140 +1,114 @@
-# ATENÇÃO: semcalc termina em "c" mas NÃO é conclusão (sem par).
 trigger	label	tipo	par	lacunas	alternativas	titulo
-hemangiomapequenofigado	Hemangioma hepático pequeno	achado		1	não	
-herniaep	Hérnia de parede epigástrica	achado		1	não	
+cibosx	Cistos renais corticais bilaterais (template genérico)	achado		2	não	
+cirros	Hepatopatia crônica (aspecto cirrótico)	achado		0	não	
+cistobartholin	Cisto de Bartholin — TC, introito vaginal	achado	cistobartholinc	1	não	
+cistobartholinc	Cisto de Bartholin — TC, introito vaginal (conclusão)	conclusão	cistobartholin	0	não	
+cistofora	Cisto renal cortical exofítico (Bosniak I)	achado	cistoforac	1	não	
+cistoforac	Cisto renal cortical exofítico (Bosniak I) (conclusão)	conclusão	cistofora	0	não	
+cistohiper	Cisto renal hiperdenso (Bosniak II)	achado		0	sim	
+cistov	Imagem hipodensa ovariana/anexial (template genérico)	achado	cistovc	2	sim	
+cistovc	Imagem hipodensa ovariana/anexial (template genérico) (conclusão)	conclusão	cistov	1	sim	
+cistovd	Imagem cística ovariana/anexial direita	achado	cistovdc	1	sim	
+cistovdc	Imagem cística ovariana/anexial direita (conclusão)	conclusão	cistovd	0	sim	
+cistove	Imagem cística ovariana/anexial esquerda	achado	cistovec	1	sim	
+cistovec	Imagem cística ovariana/anexial esquerda (conclusão)	conclusão	cistove	0	sim	
+cistovs	Cistos ovarianos funcionais bilaterais	achado	cistovsc	2	sim	
+cistovsc	Cistos ovarianos funcionais bilaterais (conclusão)	conclusão	cistovs	0	sim	
+colitepseudomembranosa	Colite pseudomembranosa	achado	colitepseudomembranosac	0	não	
+colitepseudomembranosac	Colite pseudomembranosa (conclusão)	conclusão	colitepseudomembranosa	0	não	
+cologordo	Lipomatose submucosa do ceco/cólon ascendente	achado	cologordoc	0	não	
+cologordoc	Lipomatose submucosa do ceco/cólon ascendente (conclusão)	conclusão	cologordo	0	não	
+colongordo	Lipomatose submucosa do ceco/cólon ascendente	achado		0	não	
+coringapelve	Achados inflamatórios pélvicos/enterite (DII?)	achado	coringapelvec	0	não	
+coringapelvec	Achados inflamatórios pélvicos/enterite (DII?) (conclusão)	conclusão	coringapelve	0	não	
+cotuba	Distensão hidroaérea gástrica	achado		0	não	
+cotuba1	Distensão hidroaérea de alças delgadas	achado		0	não	
+cotuba2	Distensão hidroaérea gástrica e de delgado	achado		0	não	
+cotuba3	Distensão aérea de alças intestinais	achado		0	não	
+cpb	Calcificações pélvicas bilaterais	achado		0	não	
+cpvd	Cateter pielovesical direito	achado		0	não	
+cpve	Cateter pielovesical esquerdo	achado		0	não	
+csr1	Cisto de seio renal direito	achado		0	não	
+csr2	Cisto de seio renal esquerdo	achado		0	não	
+csr3	Cistos de seio renal bilaterais	achado		0	não	
+diver1	Divertículo isolado no cólon descendente	achado		0	não	
+diver2	Demais divertículos colônicos sem sinais inflamatórios	achado		0	não	
+divercontrole	Diverticulite aguda vs neoplasia (controle pós-tratamento)	achado	divercontrolec	0	não	
+divercontrolec	Diverticulite aguda vs neoplasia (controle pós-tratamento) (conclusão)	conclusão	divercontrole	0	não	
+divergas	Divertículo do fundo gástrico	achado		0	não	
+diverticulocalicinal	Divertículo calicinal com cálculo/leite de cálcio	achado	diverticulocalicinalc	2	não	
+diverticulocalicinalc	Divertículo calicinal com cálculo/leite de cálcio (conclusão)	conclusão	diverticulocalicinal	0	não	
+diverticulutedemeckel	Suspeita de divertículo de Meckel	achado	diverticulutedemeckelc	0	não	
+diverticulutedemeckelc	Suspeita de divertículo de Meckel (conclusão)	conclusão	diverticulutedemeckel	0	não	
+dubofe	Sonda enteral na câmara gástrica	achado		0	não	
+duplicaureter	Duplicação ureteral esquerda	achado		0	não	
+duploj	Cateter pielovesical esquerdo	achado		0	não	
+duvidosoespessamento	Espessamento colônico duvidoso (neoplasia vs espasmo)	achado		0	não	
+eglan	Espessamento da glândula adrenal (template genérico)	achado		1	não	
+eglan1	Espessamento da glândula adrenal direita	achado		0	não	
+eglan2	Espessamento da glândula adrenal esquerda	achado		0	não	
+eglans	Espessamento das glândulas adrenais	achado		0	não	
+esteatc	Esteatose hepática (conclusão)	conclusão	esteat	0	não	
+esteat1c	Esteatose hepática leve (conclusão; também de esteatl)	conclusão	esteat1	0	não	
+esteat2c	Esteatose hepática acentuada (conclusão)	conclusão	esteat2	0	não	
+esteat1	Esteatose hepática leve	achado	esteat1c	0	não	
+esteat2	Esteatose hepática acentuada	achado	esteat2c	0	não	
+esteatl	Esteatose hepática leve	achado		0	não	
+estenosejup	Estenose de junção ureteropiélica com hidronefrose	achado	estenosejupc	0	sim	
+estenosejupc	Estenose de junção ureteropiélica com hidronefrose (conclusão)	conclusão	estenosejup	0	não	
+fecaloma	Fecaloma com coproestase	achado	fecalomac	0	não	
+fecalomac	Fecaloma com coproestase (conclusão)	conclusão	fecaloma	0	não	
+ferradu	Rim em ferradura — com ventralização das pelves	achado		0	não	
+figadobranco	Fígado hiperdenso (depósito/uso medicamentoso)	achado	figadobrancoc	1	sim	
+figadobrancoc	Fígado hiperdenso (depósito/uso medicamentoso) (conclusão)	conclusão	figadobranco	0	sim	
+figocis	Cistos hepáticos múltiplos — frase curta com o maior	achado	figocisc	2	não	
+figocisc	Cistos hepáticos múltiplos — frase curta com o maior (conclusão)	conclusão	figocis	0	não	
+finesp	Imagem hepática hipodensa inespecífica	achado	finespc	1	não	
+finespc	Imagem hepática hipodensa inespecífica (conclusão)	conclusão	finesp	0	não	
+fiobucho	Sinais de cirurgia gástrica prévia	achado		0	não	
+fiobuxo	Sinais de cirurgia gástrica prévia	achado		0	não	
+flash	Hemangioma hepático com flash filling	achado		0	não	
+flashf	Nódulo hepático com flash filling (hemangioma x metástase)	achado	flashfc	1	não	
+flashfc	Nódulo hepático com flash filling (hemangioma x metástase) (conclusão)	conclusão	flashf	0	não	
+flebocu	Calcificações pélvicas (flebólito x cálculo ureteral)	achado	flebocuc	0	não	
+flebocuc	Calcificações pélvicas (flebólito x cálculo ureteral) (conclusão)	conclusão	flebocu	0	não	
+flebocu1	Calcificação pélvica à esquerda (flebólito x cálculo)	achado	flebocu1c	1	não	
+flebocu1c	Calcificação pélvica à esquerda (flebólito x cálculo) (conclusão)	conclusão	flebocu1	0	não	
+flebocu2	Calcificações pélvicas bilaterais indeterminadas	achado		0	não	
+flebocu3	Calcificação pélvica à direita indeterminada	achado		0	não	
+flebocu4	Calcificação pélvica com hidroureteronefrose	achado	flebocu4c	1	não	
+flebocu4c	Calcificação pélvica com hidroureteronefrose (conclusão)	conclusão	flebocu4	0	não	
+flebocuzim	Hidroureteronefrose direita com calcificação pélvica	achado	flebocuzimc	1	não	
+flebocuzimc	Hidroureteronefrose direita com calcificação pélvica (conclusão)	conclusão	flebocuzim	0	não	
+flebopos	Cálculo no ureter distal direito — fase excretora	achado	fleboposc	3	não	
+fleboposc	Cálculo no ureter distal direito — fase excretora (conclusão)	conclusão	flebopos	0	não	
+halogordo	Sinal do halo de gordura colônico	achado	halogordoc	0	não	
+halogordoc	Sinal do halo de gordura colônico (conclusão)	conclusão	halogordo	0	não	
+halogordura	Sinal do halo de gordura (achado normal)	achado	halogordurac	0	não	
+halogordurac	Sinal do halo de gordura (achado normal) (conclusão)	conclusão	halogordura	0	não	
+hemangiomapequenofigado	Hemangioma hepático pequeno	achado	hemangiomapequenofigadoc	1	não	
+hemangiomapequenofigadoc	Hemangioma hepático pequeno (conclusão; também de tchemangioma)	conclusão	hemangiomapequenofigado	0	não	
+herniaep	Hérnia de parede epigástrica	achado	herniaepc	1	não	
+herniaepc	Hérnia de parede epigástrica (conclusão)	conclusão	herniaep	0	não	
 herniaepi	Hérnia de parede epigástrica	achado		1	não	
-herniaepis	Hérnias epigástricas múltiplas	achado		2	não	
-herniafemoral	Hérnia femoral encarcerada com obstrução	achado		0	não	
+herniaepis	Hérnias epigástricas múltiplas	achado	herniaepisc	2	não	
+herniaepisc	Hérnias epigástricas múltiplas (conclusão)	conclusão	herniaepis	0	não	
+herniafemoral	Hérnia femoral encarcerada com obstrução	achado	herniafemoralc	0	não	
+herniafemoralc	Hérnia femoral encarcerada com obstrução (conclusão)	conclusão	herniafemoral	0	não	
 herniaincisional	Hérnia incisional com diástase dos retos	achado		0	não	
-herniainguinal	Hérnia inguinal encarcerada com obstrução	achado		0	não	
-herniainterna	Hérnia interna/brida com obstrução	achado		0	não	
-herniaobstru	Hérnia de parede abdominal obstrutiva	achado		1	não	
-herniaparede1	Hérnia periumbilical obstrutiva	achado		2	não	
-herniaparede2	Hérnia de parede infraumbilical	achado		1	não	
-herniaspiegel	Hérnia de Spiegel à direita	achado		1	não	
+herniainguinal	Hérnia inguinal encarcerada com obstrução	achado	herniainguinalc	0	não	
+herniainguinalc	Hérnia inguinal encarcerada com obstrução (conclusão)	conclusão	herniainguinal	0	não	
+herniainterna	Hérnia interna/brida com obstrução	achado	herniainternac	0	não	
+herniainternac	Hérnia interna/brida com obstrução (conclusão)	conclusão	herniainterna	0	não	
+herniaobstru	Hérnia de parede abdominal obstrutiva	achado	herniaobstruc	1	não	
+herniaobstruc	Hérnia de parede abdominal obstrutiva (conclusão)	conclusão	herniaobstru	0	não	
+herniaparede1	Hérnia periumbilical obstrutiva	achado	herniaparede1c	2	não	
+herniaparede1c	Hérnia periumbilical obstrutiva (conclusão)	conclusão	herniaparede1	0	não	
+herniaparede2	Hérnia de parede infraumbilical	achado	herniaparede2c	1	não	
+herniaparede2c	Hérnia de parede infraumbilical (conclusão)	conclusão	herniaparede2	0	não	
+herniaspiegel	Hérnia de Spiegel à direita	achado	herniaspiegelc	1	não	
+herniaspiegelc	Hérnia de Spiegel à direita (conclusão)	conclusão	herniaspiegel	0	não	
 herniaspieguel	Hérnia de Spiegel à direita	achado		1	não	
-herniaumb	Hérnia umbilical/paraumbilical	achado		1	sim	
-hidrodu	Hidroureteronefrose leve à esquerda	achado		0	não	
-hidrorim	Uropatia obstrutiva crônica à esquerda	achado		0	não	
-hidrosemcalculo	Ectasia ureteral por provável passagem de cálculo	achado		0	não	
-hiperport	Sinais de hipertensão portal	achado		1	não	
-hipo4	Imagem hepática hipodensa inespecífica (segmento IV)	achado		0	não	
-hipofi	Imagens hepáticas hipodensas inespecíficas	achado		0	não	
-hipofig	Imagens hepáticas hipodensas subcentimétricas — inespecíficas pelas dimensões	achado		0	não	
-hipofig1	Imagem hepática hipodensa subcentimétrica	achado		1	não	
-hipofig2	Imagens hepáticas hipodensas inespecíficas	achado		0	não	
-hipofiga	Imagens hepáticas hipodensas inespecíficas	achado		0	não	
-hipofigo	Imagens hepáticas hipodensas subcentimétricas — inespecíficas no protocolo	achado		0	não	
-hiporim	Cistos renais (imagens hipodensas)	achado		0	não	
-hiporim1	Cisto renal à esquerda	achado		0	não	
-hiporim1d	Cisto renal à direita	achado		0	não	
-hiporim1e	Cisto renal à esquerda	achado		0	não	
-hiporimb	Cistos renais bilaterais	achado		0	não	
-hiporimbola	Cistos renais bilaterais	achado		0	não	
-hiporimd	Cistos renais à direita	achado		0	não	
-hiporime	Cistos renais à esquerda	achado		0	não	
-ileoadinamico	Íleo adinâmico/metabólico	achado		0	sim	
-isquemiamesenterica	Isquemia mesentérica aguda	achado		0	não	
-jj1	Cateter pielovesical à direita	achado		0	não	
-jj2	Cateter pielovesical à esquerda	achado		0	não	
-lili	Ausência de líquido livre e linfonodomegalias	achado		0	não	
-limer	Linfonodos mesentéricos e retroperitoneais aumentados	achado		0	não	
-limes	Linfonodos mesentéricos aumentados (reacionais)	achado		0	não	
-linfomaintestinal	Linfoma intestinal e mesentérico	achado		2	não	
-lipel	Líquido livre pélvico mínimo	achado		0	não	
-liret	Linfonodos retroperitoneais aumentados	achado		0	não	
-matvb	Cálculo biliar/bile espessa na vesícula	achado		0	não	
-metahepa	Metástases hepáticas múltiplas	achado		4	não	
-metahepa1	Metástase hepática (nódulo único)	achado		1	não	
-micro	Microcálculos renais bilaterais	achado		0	não	
-micro1	Microcálculo renal não obstrutivo	achado		1	não	
-micro1d	Microcálculo renal à direita	achado		0	não	
-micro1e	Microcálculo renal à esquerda	achado		0	não	
-micro3	Microcálculos renais bilaterais	achado		0	não	
-microd	Microcálculos renais à direita	achado		0	não	
-microe	Microcálculos renais à esquerda	achado		0	não	
-microta	Microcálculos renais bilaterais sem dilatação	achado		0	não	
-mijou	Bexiga pouco repleta (avaliação prejudicada)	achado		0	não	
-mijouap	Bexiga pouco repleta e apêndice normal	achado		0	não	
-mijoubala	Bexiga pouco repleta com balonete de sonda	achado		0	não	
-neoampola	Suspeita de neoplasia periampular/pancreática	achado		0	não	
-neoampola1	Dilatação biliar suspeita de neoplasia periampular	achado		0	não	
-neoceco	Neoplasia primária do ceco	achado		1	não	
-neocolon	Neoplasia colônica obstrutiva (flexura esplênica)	achado		1	não	
-neogastrico	Neoplasia gástrica com invasão local	achado		0	não	
-neopancreas	Neoplasia da cabeça do pâncreas	achado		0	sim	
-neoplasiaepitelialovariana	Neoplasia epitelial ovariana (suspeita)	achado		2	sim	
-neorim	Neoplasia renal à esquerda (baixa complexidade)	achado		2	não	
-neotransverso	Neoplasia do cólon transverso	achado		1	não	
-nonastripas2	Isquemia intestinal com pneumatose e portograma aéreo	achado		0	sim	
-nonatripa	Íleo adinâmico/metabólico	achado		0	sim	
-nonatripa1	Suboclusão com isquemia intestinal (fossa ilíaca direita)	achado		0	sim	
-nonatripa2	Obstrução intestinal no íleo terminal (etiologia indeterminada)	achado		0	sim	
-nonatripa3	Suboclusão por provável brida/aderência	achado		0	sim	
-nonatripaduv	Distensão intestinal de causa indeterminada	achado		0	não	
-novoneopancreas	Neoplasia do corpo do pâncreas com invasão vascular	achado		0	não	
-ovariopolicistico	Ovários com aspecto policístico	achado		0	não	
-pancreasmaico	Pancreatite aguda focal vs neoplasia	achado		1	não	
-pancreatitecronica	Pancreatite crônica reagudizada	achado		0	não	
-pancreatitedesulco	Pancreatite paraduodenal (sulco pancreatoduodenal)	achado		0	não	
-pancreatitesulco	Pancreatite aguda edematosa intersticial (Balthazar C)	achado		0	não	
-panic	Paniculite mesentérica — achados indeterminados	achado		0	não	
-panlipo	Pâncreas lipossubstituído	achado		0	não	
-pbe	Peritonite bacteriana espontânea com coleções	achado		2	não	
-peb	Pelve extrarrenal bilateral	achado		0	não	
-pedrafoi	Hidroureteronefrose por passagem de cálculo	achado		1	não	
-peliq	Mínimo líquido livre pélvico	achado		0	não	
-pelveinflamada	Processo inflamatório em fossa ilíaca direita (íleo terminal/ceco)	achado		0	não	
-pelveureteritecomplicada	Pielonefrite/pelveureterite com abscesso perirrenal	achado		1	sim	
-pesquisaabscesso	Pesquisa de abscesso renal (pielonefrite)	achado		0	não	
-pev1	Pelve extrarrenal à direita	achado		0	não	
-pev2	Pelve extrarrenal à esquerda	achado		0	não	
-pev3	Pelve extrarrenal bilateral	achado		0	não	
-phgh	Pequena hérnia hiatal gástrica	achado		0	não	
-pieloec	Pieloectasia/cisto de seio renal	achado		0	não	
-pielonefriteinicial	Pielonefrite com abscessos em organização	achado		2	não	
-pipel	Pequena quantidade de líquido livre pélvico	achado		0	não	
-pqp	Pequena quantidade de líquido livre pélvico	achado		0	não	
-prostao	Aparente aumento da próstata	achado		0	não	
-prostao1	Aumento volumétrico da próstata — frase simples	achado		0	não	
-pseudocirrose1	Pseudocirrose hepática pós-quimioterapia	achado		0	não	
-pseudocistoounecrosemurada	Pseudocisto/necrose pancreática encapsulada	achado		2	sim	
-pseudolipoma	Pseudolipoma da cápsula de Glisson	achado		1	não	
-radiver	Raros divertículos colônicos sem sinais inflamatórios	achado		0	não	
-rarosdiver	Raros divertículos colônicos sem sinais inflamatórios	achado		0	não	
-redum	Cólon sigmoide redundante	achado		0	não	
-redun	Cólon sigmoide redundante	achado		0	não	
-retoco	Retocolite (doença inflamatória intestinal)	achado		0	não	
-retocoliteulcerativa	Retocolite ulcerativa	achado		0	não	
-riedel	Lobo de Riedel (variante anatômica hepática)	achado		0	não	
-rimdagua	Hidronefrose acentuada com perda de parênquima renal	achado		0	não	
-sacogrande	Hérnia incisional infraumbilical volumosa	achado		2	não	
-sacohidronefrotico	Hidronefrose acentuada com perda de parênquima renal	achado		0	não	
-sapei	Pseudolesão hepática por variante de drenagem venosa (seg. IVb)	achado		0	não	
-sembanha	Resolução da esteatose hepática (controle)	achado		1	não	
-semcalc	Ausência de cálculo urinário ou dilatação coletora	achado		0	não	
-semmais	Demais estruturas abdominopélvicas sem particularidades	achado		0	não	
-simagas	Sinais de manipulação cirúrgica gástrica e intestinal	achado		0	não	
-songa	Sonda gástrica	achado		0	não	
-songad	Sonda enteral dobrada na câmara gástrica	achado		0	não	
-songafora	Sonda enteral com extremidade gástrica	achado		0	não	
-tcadenite	Adenite mesentérica — com densificação da gordura	achado		0	não	
-tcadenoma	Adenoma de adrenal esquerda	achado		2	não	
-tcangiomiolipoma	Angiomiolipoma renal direito	achado		1	não	
-tcangiomiolipomas	Angiomiolipomas renais múltiplos (esquerdo)	achado		3	não	
-tcapendicite	Apendicite aguda	achado		0	não	
-tcapendicite2	Apendicite aguda com ileíte reacional	achado		0	não	
-tcapendiciteperfurada	Apendicite aguda perfurada com pneumoperitônio	achado		0	não	
-tcapendiciteperfurada1	Apendicite com sinais de perfuração local	achado		0	não	
-tcbari	Sinais de cirurgia bariátrica (gastroplastia)	achado		0	não	
-tcbrida	Abdome agudo obstrutivo por bridas	achado		0	não	
-tcbrida1	Brida/hérnia interna pós-enterectomia	achado		0	sim	
-tccastor	Prolongamento do lobo hepático esquerdo (variante)	achado		0	não	
-tccirrose	Cirrose hepática com sinais de hipertensão portal	achado		0	não	
-tccolecistite	Colecistite aguda calculosa	achado		0	não	
-tccolite	Colite (espessamento retocólico)	achado		0	não	
-tccolite1	Colite do sigmoide	achado		0	não	
-tccolite2	Colite do cólon ascendente	achado		0	não	
-tccrohn	Doença de Crohn (ileíte)	achado		0	não	
-tccron	Doença de Crohn (ileíte)	achado		0	não	
-tcendometriose	Endometriose ovariana e profunda	achado		0	não	
+herniaumb	Hérnia umbilical/paraumbilical	achado	herniaumbc	1	sim	
+herniaumbc	Hérnia umbilical/paraumbilical (conclusão)	conclusão	herniaumb	0	sim	
+hidrodu	Hidroureteronefrose leve à esquerda	achado	hidroduc	0	não	
