@@ -128,14 +128,14 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `tc__templates-completos-cabecalhos-de-exame-assinaturas` | 19 | 166 |
 | TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos__1` a `__2` | 174 | 0 |
 | TC | Templates completos | templates de tc.yml | `tc__templates__1` a `__3` | 177 | 177 |
-| TC | Abdome / Pelve | NEOPLASIAS | `tc_abd__neoplasias` | 26 | 0 |
-| TC | Abdome / Pelve | OSSO | `tc_abd__neoplasias` | 11 | 0 |
-| TC | Abdome / Pelve | ESTÔMAGO / DUODENO | `tc_abd__neoplasias` | 44 | 0 |
-| TC | Abdome / Pelve | FÍGADO | `tc_abd__figado` | 74 | 0 |
-| TC | Abdome / Pelve | VESÍCULA BILIAR / VIAS BILIARES | `tc_abd__vesicula-biliar-vias-biliares` | 42 | 0 |
-| TC | Abdome / Pelve | PÂNCREAS | `tc_abd__pancreas` | 70 | 0 |
-| TC | Abdome / Pelve | ADRENAIS | `tc_abd__pancreas` | 7 | 0 |
-| TC | Abdome / Pelve | BAÇO | `tc_abd__pancreas` | 11 | 0 |
+| TC | Abdome / Pelve | NEOPLASIAS | `tc_abd__neoplasias` | 46 | 0 |
+| TC | Abdome / Pelve | OSSO | `tc_abd__neoplasias` | 17 | 0 |
+| TC | Abdome / Pelve | ESTÔMAGO / DUODENO | `tc_abd__estomago-duodeno` | 74 | 0 |
+| TC | Abdome / Pelve | FÍGADO | `tc_abd__figado__1` a `__2` | 128 | 0 |
+| TC | Abdome / Pelve | VESÍCULA BILIAR / VIAS BILIARES | `tc_abd__vesicula-biliar-vias-biliares` | 71 | 0 |
+| TC | Abdome / Pelve | PÂNCREAS | `tc_abd__pancreas__1` a `__2` | 120 | 0 |
+| TC | Abdome / Pelve | ADRENAIS | `tc_abd__adrenais` | 10 | 0 |
+| TC | Abdome / Pelve | BAÇO | `tc_abd__adrenais` | 18 | 0 |
 | TC | Abdome / Pelve | RIM | `tc_abd__rim__1` a `__2` | 118 | 0 |
 | TC | Abdome / Pelve | BEXIGA / URETERES | `tc_abd__bexiga-ureteres` | 14 | 0 |
 | TC | Abdome / Pelve | APÊNDICE CECAL | `tc_abd__bexiga-ureteres` | 27 | 0 |

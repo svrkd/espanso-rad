@@ -1,43 +1,72 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
 colecistiteenfisematosa1	Colecistite aguda enfisematosa	achado	colecistiteenfisematosa1c	0	não	
-colecistiteenfisematosa1c	Conclusão — colecistite aguda enfisematosa	conclusão	colecistiteenfisematosa1	0	não	
+colecistiteenfisematosa1c	Colecistite aguda enfisematosa (conclusão de colecistiteenfisematosa2)	conclusão	colecistiteenfisematosa1	0	não	
 drenobiliar	Dreno biliodigestivo pérvio	achado		0	sim	
 remanescentecistico	Cálculos residuais em remanescente cístico pós-colecistectomia	achado		0	não	
 poscolecistectomia	Manipulação cirúrgica pós-colecistectomia, duodenotomia e papilotomia	achado		0	não	
-fistuladuodenal	Coleções abdominais múltiplas com suspeita de fístula duodenal	achado		2	não	
+fistuladuodenal	Coleções abdominais múltiplas com suspeita de fístula duodenal	achado	fistuladuodenalc	2	não	
+fistuladuodenalc	Coleções abdominais múltiplas com suspeita de fístula duodenal (conclusão)	conclusão	fistuladuodenal	0	não	
 colecaopancreatica	Coleção peripancreática de provável origem pancreatítica	achado		0	não	
 drenokehr	Dreno de Kehr no flanco direito	achado		0	não	
 aerobiliavias	Aerobilia	achado		0	não	
 colecistiteenfisematosa2	Colecistite enfisematosa com gás nos ductos biliares	achado		0	não	
-calculopapila1	Cálculo impactado na papila com colangite	achado		1	não	
+calculopapila1	Cálculo impactado na papila com colangite	achado	calculopapila1c	1	não	
+calculopapila1c	Cálculo impactado na papila com colangite (conclusão; também de calculopapila2)	conclusão	calculopapila1	0	não	
 vesiculaporcelana	Vesícula biliar em porcelana	achado		0	sim	
-colecistiteaguda1	Colecistite aguda com provável cálculo no ducto cístico	achado		0	não	
-colecistiteabscedada	Colecistite complicada com abscessos perivesiculares e hepáticos	achado		0	não	
-coledocolitiase1	Coledocolitíase com coleção peri-hepática pós-colecistectomia	achado		4	não	
-coledocolitiase2	Barro biliar tumefativo ou coledocolitíase distal	achado		1	sim	
-coledocolitiase3	Colecistolitíase com cálculo no colédoco distal	achado		0	sim	
-coledocolitiase4	Coledocolitíase múltipla distal	achado		1	não	
-sindromemirizzi	Colecistolitíase com síndrome de Mirizzi	achado		1	sim	
-coledococeleduodeno	Coledococele	achado		1	não	
-cistocoledoco	Cisto de colédoco gigante	achado		1	não	
-colecaoloja	Coleção na loja vesicular — biloma, hematoma ou seroma	achado		2	não	
-abscessoloja1	Abscesso na loja vesicular com extensão hepática	achado		0	não	
-abscessoloja2	Abscesso perivesicular e hepático com extensão ao ligamento falciforme	achado		0	não	
-vesiculaperfurada1	Colecistite aguda com perfuração fúndica	achado		0	não	
-vesiculaperfurada2	Colecistite perfurada com pneumoperitônio	achado		0	sim	
-coledocolitiase5	Coledocolitíase distal com espessamento do hepatocolédoco	achado		2	não	
+colecistiteaguda1	Colecistite aguda com provável cálculo no ducto cístico	achado	colecistiteaguda1c	0	não	
+colecistiteaguda1c	Colecistite aguda com provável cálculo no ducto cístico (conclusão)	conclusão	colecistiteaguda1	0	não	
+colecistiteabscedada	Colecistite complicada com abscessos perivesiculares e hepáticos	achado	colecistiteabscedadac	0	não	
+colecistiteabscedadac	Colecistite complicada com abscessos perivesiculares e hepáticos (conclusão)	conclusão	colecistiteabscedada	0	não	
+coledocolitiase1	Coledocolitíase com coleção peri-hepática pós-colecistectomia	achado	coledocolitiase1c	4	não	
+coledocolitiase1c	Coledocolitíase com coleção peri-hepática pós-colecistectomia (conclusão)	conclusão	coledocolitiase1	0	não	
+coledocolitiase2	Barro biliar tumefativo ou coledocolitíase distal	achado	coledocolitiase2c	1	sim	
+coledocolitiase2c	Barro biliar tumefativo ou coledocolitíase distal (conclusão)	conclusão	coledocolitiase2	0	sim	
+coledocolitiase3	Colecistolitíase com cálculo no colédoco distal	achado	coledocolitiase3c	0	sim	
+coledocolitiase3c	Colecistolitíase com cálculo no colédoco distal (conclusão)	conclusão	coledocolitiase3	0	sim	
+coledocolitiase4	Coledocolitíase múltipla distal	achado	coledocolitiase4c	1	não	
+coledocolitiase4c	Coledocolitíase múltipla distal (conclusão)	conclusão	coledocolitiase4	0	não	
+sindromemirizzi	Colecistolitíase com síndrome de Mirizzi	achado	sindromemirizzic	1	sim	
+sindromemirizzic	Colecistolitíase com síndrome de Mirizzi (conclusão)	conclusão	sindromemirizzi	0	sim	
+coledococeleduodeno	Coledococele	achado	coledococeleduodenoc	1	não	
+coledococeleduodenoc	Coledococele (conclusão)	conclusão	coledococeleduodeno	0	não	
+cistocoledoco	Cisto de colédoco gigante	achado	cistocoledococ	1	não	
+cistocoledococ	Cisto de colédoco gigante (conclusão)	conclusão	cistocoledoco	0	não	
+colecaoloja	Coleção na loja vesicular — biloma, hematoma ou seroma	achado	colecaolojac	2	não	
+colecaolojac	Coleção na loja vesicular — biloma, hematoma ou seroma (conclusão)	conclusão	colecaoloja	0	não	
+abscessoloja1	Abscesso na loja vesicular com extensão hepática	achado	abscessoloja1c	0	não	
+abscessoloja1c	Abscesso na loja vesicular com extensão hepática (conclusão)	conclusão	abscessoloja1	0	não	
+abscessoloja2	Abscesso perivesicular e hepático com extensão ao ligamento falciforme	achado	abscessoloja2c	0	não	
+abscessoloja2c	Abscesso perivesicular e hepático com extensão ao ligamento falciforme (conclusão)	conclusão	abscessoloja2	0	não	
+vesiculaperfurada1	Colecistite aguda com perfuração fúndica	achado	vesiculaperfurada1c	0	não	
+vesiculaperfurada1c	Colecistite aguda com perfuração fúndica (conclusão)	conclusão	vesiculaperfurada1	0	não	
+vesiculaperfurada2	Colecistite perfurada com pneumoperitônio	achado	vesiculaperfurada2c	0	sim	
+vesiculaperfurada2c	Colecistite perfurada com pneumoperitônio (conclusão)	conclusão	vesiculaperfurada2	0	não	
+coledocolitiase5	Coledocolitíase distal com espessamento do hepatocolédoco	achado	coledocolitiase5c	2	não	
+coledocolitiase5c	Coledocolitíase distal com espessamento do hepatocolédoco (conclusão)	conclusão	coledocolitiase5	0	não	
 calculovesicula	Colecistolitíase — descrição, melhor avaliada por estudo dirigido	achado		0	não	
-colecistiteaguda2	Colecistite aguda calculosa com vesícula hidrópica	achado		1	não	
-colecistiteaguda3	Colecistite aguda calculosa incipiente	achado		0	não	
-hematomaloja	Hematoma pós-colecistectomia	achado		2	não	
-colangiteesclerosante	Colangite esclerosante associada a doença inflamatória intestinal	achado		0	não	
+colecistiteaguda2	Colecistite aguda calculosa com vesícula hidrópica	achado	colecistiteaguda2c	1	não	
+colecistiteaguda2c	Colecistite aguda calculosa com vesícula hidrópica (conclusão)	conclusão	colecistiteaguda2	0	não	
+colecistiteaguda3	Colecistite aguda calculosa incipiente	achado	colecistiteaguda3c	0	não	
+colecistiteaguda3c	Colecistite aguda calculosa incipiente (conclusão)	conclusão	colecistiteaguda3	0	não	
+hematomaloja	Hematoma pós-colecistectomia	achado	hematomalojac	2	não	
+hematomalojac	Hematoma pós-colecistectomia (conclusão)	conclusão	hematomaloja	0	não	
+colangiteesclerosante	Colangite esclerosante associada a doença inflamatória intestinal	achado	colangiteesclerosantec	0	não	
+colangiteesclerosantec	Colangite esclerosante associada a doença inflamatória intestinal (conclusão)	conclusão	colangiteesclerosante	0	não	
 calculopapila2	Coledocolitíase impactada na papila com colangite (moderada)	achado		1	não	
-colangiocarcinoma1	Colangiocarcinoma extra-hepático de difícil definição	achado		0	não	
-tumorklatskin3	Colangiocarcinoma hilar com dilatação predominante à esquerda	achado		1	não	
-viasdilatadas	Dilatação de vias biliares intra-hepáticas com linfonodos hilares	achado		0	não	
+colangiocarcinoma1	Colangiocarcinoma extra-hepático de difícil definição	achado	colangiocarcinoma1c	0	não	
+colangiocarcinoma1c	Colangiocarcinoma extra-hepático de difícil definição (conclusão)	conclusão	colangiocarcinoma1	0	não	
+tumorklatskin3	Colangiocarcinoma hilar com dilatação predominante à esquerda	achado	tumorklatskin3c	1	não	
+tumorklatskin3c	Colangiocarcinoma hilar com dilatação predominante à esquerda (conclusão)	conclusão	tumorklatskin3	0	não	
+viasdilatadas	Dilatação de vias biliares intra-hepáticas com linfonodos hilares	achado	viasdilatadasc	0	não	
+viasdilatadasc	Dilatação de vias biliares intra-hepáticas com linfonodos hilares (conclusão)	conclusão	viasdilatadas	0	não	
 duodenoespessado2	Espessamento reacional da primeira porção duodenal	achado		0	não	
-massahilar	Massa do hilo hepático envolvendo o colédoco	achado		2	sim	
-tumorklatskin4	Colangiocarcinoma hilar com invasão vascular	achado		0	não	
-colangiocarcinoma2	Estenose do colédoco distal — manipulação cirúrgica ou neoplasia	achado		2	não	
-fistulacolecistocutanea	Fístula colecistocutânea com coleção de parede	achado		2	não	
-duploducto	Sinal do duplo ducto	achado		0	não	
+massahilar	Massa do hilo hepático envolvendo o colédoco	achado	massahilarc	2	sim	
+massahilarc	Massa do hilo hepático envolvendo o colédoco (conclusão)	conclusão	massahilar	0	não	
+tumorklatskin4	Colangiocarcinoma hilar com invasão vascular	achado	tumorklatskin4c	0	não	
+tumorklatskin4c	Colangiocarcinoma hilar com invasão vascular (conclusão)	conclusão	tumorklatskin4	0	não	
+colangiocarcinoma2	Estenose do colédoco distal — manipulação cirúrgica ou neoplasia	achado	colangiocarcinoma2c	2	não	
+colangiocarcinoma2c	Estenose do colédoco distal — manipulação cirúrgica ou neoplasia (conclusão)	conclusão	colangiocarcinoma2	0	não	
+fistulacolecistocutanea	Fístula colecistocutânea com coleção de parede	achado	fistulacolecistocutaneac	2	não	
+fistulacolecistocutaneac	Fístula colecistocutânea com coleção de parede (conclusão)	conclusão	fistulacolecistocutanea	0	não	
+duploducto	Sinal do duplo ducto	achado	duploductoc	0	não	
+duploductoc	Sinal do duplo ducto (conclusão)	conclusão	duploducto	0	não	
