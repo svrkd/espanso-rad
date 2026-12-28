@@ -1,8 +1,11 @@
 trigger	label	tipo	par	lacunas	alternativas	titulo
-abscessocoxa	Abscessos musculares na coxa	achado		3	não	
+abscessocoxa	Abscessos musculares na coxa	achado	abscessocoxac	3	não	
+abscessocoxac	Abscessos musculares na coxa (conclusão)	conclusão	abscessocoxa	0	não	
 adjo	Artropatia degenerativa femorotibial (joelho)	achado		0	não	
-artrosequadril	Osteoartrose avançada do quadril	achado		0	sim	
-baker	Cisto de Baker	achado		1	não	
+artrosequadril	Osteoartrose avançada do quadril	achado	artrosequadrilc	0	sim	
+artrosequadrilc	Osteoartrose avançada do quadril (conclusão)	conclusão	artrosequadril	0	não	
+baker	Cisto de Baker	achado	bakerc	1	não	
+bakerc	Cisto de Baker (conclusão)	conclusão	baker	0	não	
 edgor	Edema da gordura subcutânea peripatelar	achado		0	não	
 enpat	Entesófito suprapatelar	achado		0	não	
 enpla	Entesófito plantar do calcâneo	achado		0	não	
@@ -10,11 +13,13 @@ enplap	Entesófitos plantar e posterior do calcâneo	achado		0	não
 enpo	Entesófito posterior do calcâneo	achado		0	não	
 epat	Entesófito no polo superior da patela	achado		0	não	
 esup	Entesófito suprapatelar	achado		0	não	
-fraba	Fratura da base do 5º metatarso — irregularidade cortical, possível fratura	achado		0	não	
+fraba	Fratura da base do 5º metatarso — irregularidade cortical, possível fratura	achado	frabac	0	não	
+frabac	Fratura da base do 5º metatarso — irregularidade cortical, possível fratura (conclusão)	conclusão	fraba	0	não	
 galo	Entesófito posterior do calcâneo	achado		0	não	
 galo1	Entesófitos plantar e posterior do calcâneo	achado		0	não	
 galo2	Entesófito plantar do calcâneo	achado		0	não	
-malperfurante	Mal perfurante plantar com fleimão	achado		0	sim	
+malperfurante	Mal perfurante plantar com fleimão	achado	malperfurantec	0	sim	
+malperfurantec	Mal perfurante plantar com fleimão (conclusão)	conclusão	malperfurante	0	não	
 menilimi	Meniscos/ligamentos/cartilagens de avaliação limitada	achado		0	não	
 menudo	Meniscos/ligamentos/cartilagens de avaliação limitada	achado		0	não	
 oam	Osteoartrose femorotibial medial — artropatia com osteofitose	achado		0	não	
@@ -23,25 +28,35 @@ omalaba	Osteofitose marginal lateral nos acetábulos	achado		0	não
 omalat	Osteofitose marginal lateral nos acetábulos	achado		0	não	
 omalat1	Osteofitose marginal lateral no acetábulo	achado		0	não	
 omalat2	Osteoartrose dos acetábulos	achado		0	não	
-osgoodschatter	Doença de Osgood-Schlatter — TC, com tendinopatia patelar	achado		0	não	
-osteomielitecronica	Osteomielite crônica pós-fratura de tíbia	achado		0	não	
-osteonecrosedofemur	Osteonecrose das cabeças femorais	achado		0	não	
+osgoodschatter	Doença de Osgood-Schlatter — TC, com tendinopatia patelar	achado	osgoodschatterc	0	não	
+osgoodschatterc	Doença de Osgood-Schlatter — TC, com tendinopatia patelar (conclusão)	conclusão	osgoodschatter	0	não	
+osteomielitecronica	Osteomielite crônica pós-fratura de tíbia	achado	osteomielitecronicac	0	não	
+osteomielitecronicac	Osteomielite crônica pós-fratura de tíbia (conclusão)	conclusão	osteomielitecronica	0	não	
+osteonecrosedofemur	Osteonecrose das cabeças femorais	achado	osteonecrosedofemurc	0	não	
+osteonecrosedofemurc	Osteonecrose das cabeças femorais (conclusão)	conclusão	osteonecrosedofemur	0	não	
 pitpit	Fosseta de herniação sinovial femoral	achado		1	não	
 prots	Prótese de quadril bem articulada	achado		0	não	
 r20	Entesófito suprapatelar	achado		0	não	
-tccelulitepe	Celulite de pé e tornozelo	achado		0	sim	
-tccoxartrose	Coxartrose avançada direita	achado		0	não	
+tccelulitepe	Celulite de pé e tornozelo	achado	tccelulitepec	0	sim	
+tccelulitepec	Celulite de pé e tornozelo (conclusão)	conclusão	tccelulitepe	0	sim	
+tccoxartrose	Coxartrose avançada direita	achado	tccoxartrosec	0	não	
+tccoxartrosec	Coxartrose avançada direita (conclusão)	conclusão	tccoxartrose	0	não	
 tcjoanete	Lesão por atrito crônico sob 5º metatarso (joanete)	achado		0	sim	
-tcosteocondroma	Osteocondroma da tíbia proximal	achado		2	não	
-tcpaget	Doença de Paget do quadril	achado		0	sim	
+tcosteocondroma	Osteocondroma da tíbia proximal	achado	tcosteocondromac	2	não	
+tcosteocondromac	Osteocondroma da tíbia proximal (conclusão)	conclusão	tcosteocondroma	0	não	
+tcpaget	Doença de Paget do quadril	achado	tcpagetc	0	sim	
+tcpagetc	Doença de Paget do quadril (conclusão)	conclusão	tcpaget	0	não	
 varico	Veias varicosas no joelho	achado		0	não	
 ace	Osteófitos acetabulares	achado		0	não	
 cal	Entesófitos calcâneos	achado		0	não	
 joe	Osteoartrose femorotibial medial — área de carga, osteófitos incipientes	achado		0	não	
-morton	Neuroma de Morton — TC	achado		1	não	
+morton	Neuroma de Morton — TC	achado	mortonc	1	não	
+mortonc	Neuroma de Morton — TC (conclusão)	conclusão	morton	0	não	
 tchoffite	Hoffite lateral (TC)	achado		0	não	
-tcpseudoartrose	Pseudoartrose de fratura femoral	achado		0	não	
-pepodre	Osteomielite do 5º metatarso com fleimão/abscesso	achado		0	sim	
+tcpseudoartrose	Pseudoartrose de fratura femoral	achado	tcpseudoartrosec	0	não	
+tcpseudoartrosec	Pseudoartrose de fratura femoral (conclusão)	conclusão	tcpseudoartrose	0	não	
+pepodre	Osteomielite do 5º metatarso com fleimão/abscesso	achado	pepodrec	0	sim	
+pepodrec	Osteomielite do 5º metatarso com fleimão/abscesso (conclusão)	conclusão	pepodre	0	sim	
 quadrilcame	Morfologia tipo came (ângulo alfa)	achado	quadrilcamec	3	não	
 quadrilcamec	Conclusão — morfologia tipo came	conclusão	quadrilcame	1	não	
 quadrilpincer	Morfologia tipo pincer (sobrecobertura acetabular)	achado	quadrilpincerc	3	não	
@@ -52,11 +67,13 @@ arconecrose2	Osteonecrose da cabeça femoral — ARCO II	achado		1	não
 arconecrose3a	Osteonecrose da cabeça femoral — ARCO IIIA	achado		1	não	
 arconecrose3b	Osteonecrose da cabeça femoral — ARCO IIIB	achado		2	não	
 arconecrose4	Osteonecrose da cabeça femoral — ARCO IV	achado		1	não	
-arconecrosec	Conclusão — osteonecrose da cabeça femoral (ARCO)	achado		2	não	
-brooker	Ossificação heterotópica — Brooker (com tabela)	achado		2	não	
+arconecrosec	Osteonecrose da cabeça femoral (ARCO) (conclusão de arconecrose2, arconecrose3a, arconecrose3b, arconecrose4)	achado		2	não	
+brooker	Ossificação heterotópica — Brooker (com tabela)	achado	brookerc	2	não	
+brookerc	Ossificação heterotópica — Brooker (com tabela) (conclusão)	conclusão	brooker	2	não	
 fraturasacral	Fratura sacral por insuficiência	achado	fraturasacralc	2	não	
 fraturasacralc	Conclusão — fratura sacral por insuficiência	conclusão	fraturasacral	1	não	
-fraturacolo	Fratura do colo femoral — Garden (com tabela)	achado		3	não	
+fraturacolo	Fratura do colo femoral — Garden (com tabela)	achado	fraturacoloc	3	não	
+fraturacoloc	Fratura do colo femoral — Garden (com tabela) (conclusão)	conclusão	fraturacolo	3	não	
 fraturatrocanter	Fratura transtrocanteriana	achado		4	não	
 apc1	Anel pélvico — Young-Burgess APC I	achado		1	não	
 apc2	Anel pélvico — Young-Burgess APC II	achado		2	não	
@@ -65,22 +82,25 @@ lc1	Anel pélvico — Young-Burgess LC I	achado		2	não
 lc2	Anel pélvico — Young-Burgess LC II	achado		1	não	
 lc3	Anel pélvico — Young-Burgess LC III	achado		1	não	
 cisalhamentovertical	Anel pélvico — cisalhamento vertical	achado		1	não	
-anelpelvicoc	Conclusão — fratura do anel pélvico (Young-Burgess)	achado		1	não	
+anelpelvicoc	Fratura do anel pélvico (Young-Burgess) (conclusão de apc1, apc2, apc3, lc1, lc2, lc3, cisalhamentovertical)	achado		1	não	
 schatzker	Fratura do planalto tibial — Schatzker (com tabela)	achado	schatzkerc	3	não	
 schatzkerc	Conclusão — fratura do planalto tibial	conclusão	schatzker	2	não	
 tagt	Distância TA-GT	achado		2	não	
 patelaalta	Altura patelar — Caton-Deschamps	achado		2	não	
-displasiatroclear	Displasia troclear — Dejour (com tabela)	achado		2	não	
+displasiatroclear	Displasia troclear — Dejour (com tabela)	achado	displasiatroclearc	2	não	
+displasiatroclearc	Displasia troclear — Dejour (com tabela) (conclusão)	conclusão	displasiatroclear	2	não	
 patelainclinada	Inclinação patelar	achado		2	não	
 sanders	Fratura do calcâneo — Sanders (com tabela)	achado	sandersc	5	não	
 sandersc	Conclusão — fratura do calcâneo	conclusão	sanders	2	não	
-hawkins	Fratura do colo do tálus — Hawkins (com tabela)	achado		2	não	
+hawkins	Fratura do colo do tálus — Hawkins (com tabela)	achado	hawkinsc	2	não	
+hawkinsc	Fratura do colo do tálus — Hawkins (com tabela) (conclusão)	conclusão	hawkins	2	não	
 lisfranc1	Lesão de Lisfranc	achado	lisfranc1c	4	não	
 lisfranc1c	Conclusão — lesão de Lisfranc	conclusão	lisfranc1	1	não	
 coalizaoossea	Coalizão tarsal óssea	achado		3	não	
 coalizaofibrosa	Coalizão tarsal não óssea	achado		2	não	
-coalizaoc	Conclusão — coalizão tarsal	achado		3	não	
-naviacessorio	Navicular acessório — Geist (com tabela)	achado		2	não	
+coalizaoc	Coalizão tarsal (conclusão de coalizaoossea, coalizaofibrosa)	achado		3	não	
+naviacessorio	Navicular acessório — Geist (com tabela)	achado	naviacessorioc	2	não	
+naviacessorioc	Navicular acessório — Geist (com tabela) (conclusão)	conclusão	naviacessorio	2	não	
 ostrigono	Os trigonum — TC, descrição com lado	achado		1	não	
 charcotpe	Neuroartropatia de Charcot — TC	achado	charcotpec	2	não	
 charcotpec	Conclusão — neuroartropatia de Charcot	conclusão	charcotpe	1	não	
@@ -103,6 +123,3 @@ peplano	Retificação do arco plantar	achado		0	não
 pitpits	Fossetas de herniação sinovial femorais bilaterais	achado		0	não	
 tcbala	Corpos estranhos metálicos em região glútea (PAF)	achado		0	não	
 tcbala1	Ferimento por projétil de arma de fogo (adutor)	achado		0	não	
-tcbala2	Fragmentos de projétil de arma de fogo em região glútea	achado		0	não	
-glut	Tendinopatia dos glúteos médio e mínimo	achado		0	não	
-qua	Entesófito do quadríceps distal	achado		0	não	

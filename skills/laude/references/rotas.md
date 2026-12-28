@@ -121,9 +121,9 @@ Ache a linha pela modalidade e pela região, abra o índice em `indices/` (TSV: 
 | TC | Coluna | COLUNA (CERVICAL, TORÁCICA, LOMBAR, SACROCOCCÍGEA) | `tc__coluna-cervical-toracica-lombar-sacrococcigea__1` a `__3` | 299 | 0 |
 | TC | Tórax | TÓRAX (PULMÃO, MEDIASTINO, CORAÇÃO, ARCOS COSTAIS) | `tc__torax-pulmao-mediastino-coracao-arcos-costais__1` a `__5` | 538 | 0 |
 | TC | Abdome / Pelve | ABDOME / PELVE | `tc__abdome-pelve__1` a `__6` | 616 | 0 |
-| TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 30 | 0 |
-| TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores` | 107 | 0 |
-| TC | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `tc__musculoesqueletico-geral` | 85 | 0 |
+| TC | Membros superiores | MEMBROS SUPERIORES | `tc__membros-superiores` | 38 | 0 |
+| TC | Membros inferiores | MEMBROS INFERIORES | `tc__membros-inferiores__1` a `__2` | 128 | 0 |
+| TC | Musculoesquelético (geral) | MUSCULOESQUELÉTICO (GERAL) | `tc__musculoesqueletico-geral` | 91 | 0 |
 | TC | Vascular | VASCULAR | `tc__vascular` | 77 | 11 |
 | TC | Templates completos | TEMPLATES COMPLETOS / CABEÇALHOS DE EXAME / ASSINATURAS | `tc__templates-completos-cabecalhos-de-exame-assinaturas` | 19 | 166 |
 | TC | Gerais / Diversos | GERAIS / DIVERSOS | `tc__gerais-diversos__1` a `__2` | 154 | 0 |

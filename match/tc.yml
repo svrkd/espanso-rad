@@ -12024,6 +12024,11 @@ matches:
     replace: Aumento de volume e densificação do tecido subcutâneo na região do olécrano sugerindo edema/hematoma. Correlacionar com dados clínicos.
     word: true
 
+  - trigger: "galinhoc"
+    label: "Edema/hematoma no olécrano (conclusão)"
+    replace: "Aumento de volume e densificação do tecido subcutâneo na região do olécrano, sugerindo edema/hematoma."
+    word: true
+
   - trigger: "hcac"
     label: "Hipertrofia capsular acromioclavicular"
     replace: Hipertrofia capsular acromioclavicular.
@@ -12049,6 +12054,11 @@ matches:
     replace: "Lesão medular central na diáfise proximal do úmero, de contornos lobulados, margens escleróticas, sem efeito expansivo. Admite-se inicialmente a possibilidade de lesão de origem condral, destacando-se encondroma. Os diagnósticos diferenciais devem ser aplicados, especialmente com infarto ósseo."
     word: true
 
+  - trigger: "tcencondromac"
+    label: "Encondroma vs infarto ósseo umeral (conclusão)"
+    replace: "Lesão medular central na diáfise proximal do úmero, admitindo-se inicialmente lesão de origem condral, destacando-se encondroma, tendo como diferencial infarto ósseo."
+    word: true
+
   - trigger: "tendinopatiacalcica"
     label: "Tendinopatia calcária do supraespinhal"
     replace: "Calcificações amorfas adjacentes ao tubérculo maior do úmero e no espaço acromioumeral, sugerindo tendinopatia calcárea e/ou bursopatia."
@@ -12059,9 +12069,19 @@ matches:
     replace: "Formação cística, medindo _ cm, localizada em partes moles na face flexora do punho, próxima à artéria radial, na altura da articulação radiocarpal, com aparente comunicação com espaço articular subjacente. A possibilidade de cisto sinovial pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "cistosinovialc"
+    label: "Cisto sinovial do punho (conclusão)"
+    replace: "Formação cística na face flexora do punho, com aparente comunicação com o espaço articular, podendo corresponder a cisto sinovial."
+    word: true
+
   - trigger: "cistoosseoaneurismatico"
     label: "Cisto ósseo aneurismático com fratura patológica"
     replace: Lesão expansiva, de aspecto insuflativo, multicameral/multisseptada, medindo _ cm, localizada na metáfise umeral proximal, com espessamento periosteal e ruptura cortical (fratura patológica). Cisto ósseo aneurismático? Lesão de outra natureza? Recomenda-se prosseguir a investigação diagnóstica.
+    word: true
+
+  - trigger: "cistoosseoaneurismaticoc"
+    label: "Cisto ósseo aneurismático com fratura patológica (conclusão)"
+    replace: "Lesão expansiva insuflativa multisseptada na metáfise umeral proximal, com fratura patológica, provavelmente cisto ósseo aneurismático, não se podendo excluir lesão de outra natureza."
     word: true
 
   - trigger: "coa"
@@ -12090,9 +12110,19 @@ matches:
       Referência (Walch modificada): A1 = erosão central discreta, cabeça umeral centrada; A2 = erosão central acentuada, com protrusão da cabeça umeral na glenoide; B1 = redução do espaço articular posterior, esclerose subcondral e osteófitos; B2 = glenoide bicôncava, com erosão posterior; B3 = glenoide monocôncava com desgaste posterior e retroversão > 15° e/ou subluxação posterior > 70%; C1 = glenoide displásica com retroversão > 25°; C2 = glenoide displásica bicôncava, com perda óssea e translação posterior da cabeça umeral; D = anteversão glenoidal ou subluxação anterior da cabeça umeral.
     word: true
 
+  - trigger: "walchc"
+    label: "Morfologia glenoidal — Walch modificada (com tabela) (conclusão)"
+    replace: "Glenoide _ (direita; ou esquerda) tipo _ de Walch modificada."
+    word: true
+
   - trigger: "fraturaescafoide"
     label: "Fratura do escafoide"
     replace: "Fratura _ (do polo proximal; da cintura; ou do polo distal) do escafoide _ (direito; ou esquerdo), _ (sem desvio; ou com desvio de _ mm), _ (sem; ou com) sinais de consolidação."
+    word: true
+
+  - trigger: "fraturaescafoidec"
+    label: "Fratura do escafoide (conclusão)"
+    replace: "Fratura _ (do polo proximal; da cintura; ou do polo distal) do escafoide _ (direito; ou esquerdo)."
     word: true
 
   - trigger: "escafoidepseudo"
@@ -12155,6 +12185,11 @@ matches:
     replace: "Fratura de morfologia cuneiforme no aspecto posterolateral da cabeça umeral, com fragmento ósseo destacado posteriormente, sugerindo lesão de Hill-Sachs. Associa-se luxação anterior e inferior da cabeça umeral, a qual se encontra impactada no aspecto anterior da glenoide. Nota-se ainda fragmento ósseo destacado do rebordo anterior da glenoide (lesão de Bankart)."
     word: true
 
+  - trigger: "hillsachs3c"
+    label: "Luxação do ombro com Hill-Sachs e Bankart (conclusão)"
+    replace: "Luxação anterior e inferior da cabeça umeral, com fratura sugestiva de lesão de Hill-Sachs e fragmento ósseo do rebordo anterior da glenoide (lesão de Bankart)."
+    word: true
+
   - trigger: "fal"
     label: "Alterações degenerativas interfalangeanas distais"
     replace: Alterações degenerativas das interfalangeanas distais.
@@ -12168,6 +12203,11 @@ matches:
       Referência (Goutallier et al., 1994): 0 = músculo normal; 1 = algumas estrias de gordura; 2 = infiltração gordurosa evidente, com mais músculo que gordura; 3 = quantidades equivalentes de músculo e gordura; 4 = mais gordura que músculo.
     word: true
 
+  - trigger: "goutallierc"
+    label: "Lipossubstituição muscular — Goutallier (com tabela) (conclusão)"
+    replace: "Lipossubstituição do ventre muscular do _ (supraespinhal; infraespinhal; subescapular; ou redondo menor), grau _ de Goutallier."
+    word: true
+
   # ==========================================================================
   # MEMBROS INFERIORES
   # ==========================================================================
@@ -12175,6 +12215,11 @@ matches:
   - trigger: "abscessocoxa"
     label: "Abscessos musculares na coxa"
     replace: Coleções hipodensas, confluentes, com realce periférico pelo meio de contraste endovenoso, localizadas nos músculos vastos intermédio, lateral e cabeça longa do bíceps femoral, medindo em conjunto cerca de _ cm, com volume aproximado de _ cm³, sugerindo abscessos. Há ruptura da fáscia do vasto lateral, com extensão das coleções para a tela subcutânea, distando cerca de _ cm da pele.
+    word: true
+
+  - trigger: "abscessocoxac"
+    label: "Abscessos musculares na coxa (conclusão)"
+    replace: "Coleções com realce periférico nos músculos da coxa, sugerindo abscessos, com extensão à tela subcutânea."
     word: true
 
   - trigger: "adjo"
@@ -12187,9 +12232,19 @@ matches:
     replace: Redução do espaço articular femoroacetabular, notadamente no compartimento superior, com destruição das respectivas cartilagens de revestimento, esclerose/reação óssea hipertrófica marginal e formação de cistos subcondrais (geodos). Sinais de osteoartrose avançada no quadril esquerdo.
     word: true
 
+  - trigger: "artrosequadrilc"
+    label: "Osteoartrose avançada do quadril (conclusão)"
+    replace: "Sinais de osteoartrose avançada no quadril esquerdo."
+    word: true
+
   - trigger: "baker"
     label: "Cisto de Baker"
     replace: "Cisto de Baker com diâmetro longitudinal de _ cm."
+    word: true
+
+  - trigger: "bakerc"
+    label: "Cisto de Baker (conclusão)"
+    replace: "Cisto de Baker."
     word: true
 
   - trigger: "edgor"
@@ -12232,6 +12287,11 @@ matches:
     replace: "Irregularidade cortical da base do 5º metatarso, podendo representar fratura. Correlacionar com dados clínicos."
     word: true
 
+  - trigger: "frabac"
+    label: "Fratura da base do 5º metatarso — irregularidade cortical, possível fratura (conclusão)"
+    replace: "Irregularidade cortical da base do 5º metatarso, podendo representar fratura."
+    word: true
+
   - trigger: "galo"
     label: "Entesófito posterior do calcâneo"
     replace: Entesófito posterior no calcâneo.
@@ -12253,6 +12313,11 @@ matches:
       Lesão cutânea ulcerada plantar no primeiro dedo.
       Espessamento difuso e densificação de planos cutâneos e subcutâneos do pé e tornozelo, sugerindo edema/celulite.
       Espessamento circunferencial e densificação de partes moles do primeiro dedo, com coleções gasosas de permeio, sugerindo processo inflamatório/infeccioso com formação de fleimão. Tais coleções gasosas dissecam para a bainha sinovial do tendão extensor do hálux, podendo corresponder a tenossinovite séptica.
+    word: true
+
+  - trigger: "malperfurantec"
+    label: "Mal perfurante plantar com fleimão (conclusão)"
+    replace: "Lesão cutânea ulcerada plantar no primeiro dedo, com coleções gasosas em partes moles sugerindo processo inflamatório/infeccioso com formação de fleimão, podendo haver tenossinovite séptica do extensor do hálux associada."
     word: true
 
   - trigger: "menilimi"
@@ -12300,6 +12365,11 @@ matches:
     replace: "Calcificação junto à tuberosidade anterior da tíbia, associada a espessamento das fibras distais do tendão patelar. A possibilidade de tendinopatia insercional do patelar relacionada a doença de Osgood-Schlatter pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "osgoodschatterc"
+    label: "Doença de Osgood-Schlatter — TC, com tendinopatia patelar (conclusão)"
+    replace: "Calcificação junto à tuberosidade anterior da tíbia com espessamento do tendão patelar distal, podendo corresponder a tendinopatia patelar relacionada a doença de Osgood-Schlatter."
+    word: true
+
   - trigger: "osteomielitecronica"
     label: "Osteomielite crônica pós-fratura de tíbia"
     replace: |
@@ -12313,9 +12383,19 @@ matches:
       Espessamento de pele e tecido subcutâneo no aspecto anterior do joelho sugerindo edema e/ou celulite.
     word: true
 
+  - trigger: "osteomielitecronicac"
+    label: "Osteomielite crônica pós-fratura de tíbia (conclusão)"
+    replace: "Alterações do trabeculado e da cortical da tíbia com falha cortical, podendo estar relacionadas a sequela de fratura, não se podendo afastar osteomielite crônica concomitante."
+    word: true
+
   - trigger: "osteonecrosedofemur"
     label: "Osteonecrose das cabeças femorais"
     replace: "Lesões escleróticas, de aspecto geográfico, com centro gorduroso, localizadas nas epífises das cabeças femorais, levando a relativa perda de sua esfericidade. Associa-se redução dos espaços articulares femoroacetabulares com reação óssea hipertrófica marginal nos acetábulos."
+    word: true
+
+  - trigger: "osteonecrosedofemurc"
+    label: "Osteonecrose das cabeças femorais (conclusão)"
+    replace: "Lesões escleróticas geográficas nas epífises femorais, com perda relativa da esfericidade das cabeças femorais e redução dos espaços articulares femoroacetabulares."
     word: true
 
   - trigger: "pitpit"
@@ -12338,9 +12418,19 @@ matches:
     replace: Espessamento e densificação do tecido subcutâneo do pé e tornozelo sugerindo edema/celulite. Correlacionar com dados clínicos e laboratoriais.
     word: true
 
+  - trigger: "tccelulitepec"
+    label: "Celulite de pé e tornozelo (conclusão)"
+    replace: "Espessamento e densificação do tecido subcutâneo do pé e do tornozelo, sugerindo edema/celulite."
+    word: true
+
   - trigger: "tccoxartrose"
     label: "Coxartrose avançada direita"
     replace: "Redução do espaço articular femoroacetabular direito, com destruição das respectivas cartilagens de revestimento, cistos subcondrais, esclerose óssea marginal, reação óssea hipertrófica e perda da esfericidade da cabeça femoral, achados relacionados a osteoartrose avançada. Associa-se derrame articular."
+    word: true
+
+  - trigger: "tccoxartrosec"
+    label: "Coxartrose avançada direita (conclusão)"
+    replace: "Osteoartrose avançada do quadril direito, com derrame articular."
     word: true
 
   - trigger: "tcjoanete"
@@ -12353,9 +12443,19 @@ matches:
     replace: "Exostose marginal medial na diáfise proximal da tíbia, contígua às camadas cortical e medular, orientada caudalmente, medindo _ cm, com base de _ cm. A possibilidade de osteocondroma pode ser considerada dentre os diagnósticos diferenciais."
     word: true
 
+  - trigger: "tcosteocondromac"
+    label: "Osteocondroma da tíbia proximal (conclusão)"
+    replace: "Exostose na diáfise proximal da tíbia, podendo corresponder a osteocondroma."
+    word: true
+
   - trigger: "tcpaget"
     label: "Doença de Paget do quadril"
     replace: "Redução do espaço articular femoroacetabular, notadamente no compartimento superior, com destruição das respectivas cartilagens de revestimento, esclerose/reação óssea hipertrófica marginal e formação de cistos subcondrais (geodos). Associa-se alteração grosseira do trabeculado da medular óssea nessa região, bem como heterogeneidade e espessamento da cortical, inespecífica ao método, que pode estar relacionada à doença de base da paciente (Paget)."
+    word: true
+
+  - trigger: "tcpagetc"
+    label: "Doença de Paget do quadril (conclusão)"
+    replace: "Redução do espaço articular femoroacetabular com alterações degenerativas, associada a alteração grosseira do trabeculado e espessamento cortical, que podem estar relacionados à doença de base (Paget)."
     word: true
 
   - trigger: "varico"
@@ -12383,6 +12483,11 @@ matches:
     replace: "Obliteração dos 2º/3º e 3º/4º espaços intermetatársicos distais, sendo que naquele espaço apresenta configuração nodular, medindo cerca de _ cm, podendo representar neuroma de Morton. Associa-se distensão líquida das bursas intermetatársicas nesses espaços."
     word: true
 
+  - trigger: "mortonc"
+    label: "Neuroma de Morton — TC (conclusão)"
+    replace: "Obliteração dos 2º/3º e 3º/4º espaços intermetatársicos, com configuração nodular no 2º/3º espaço, podendo representar neuroma de Morton, e distensão líquida das bursas intermetatársicas."
+    word: true
+
   - trigger: "tchoffite"
     label: "Hoffite lateral (TC)"
     replace: "Densificação do tecido adiposo entre o ligamento patelar e o côndilo femoral lateral, na porção superolateral do coxim adiposo infrapatelar, podendo corresponder a hoffite lateral."
@@ -12391,6 +12496,11 @@ matches:
   - trigger: "tcpseudoartrose"
     label: "Pseudoartrose de fratura femoral"
     replace: "Fratura da diáfise femoral sem sinais de consolidação óssea satisfatória, com fragmentos livres regionais, apresentando corticalização das extremidades dos fragmentos, sugerindo fratura prévia com pseudoartrose. Nota-se angulação posterior do fragmento distal."
+    word: true
+
+  - trigger: "tcpseudoartrosec"
+    label: "Pseudoartrose de fratura femoral (conclusão)"
+    replace: "Fratura da diáfise femoral sem consolidação óssea satisfatória, sugerindo pseudoartrose."
     word: true
 
   - trigger: "pepodre"
@@ -12404,6 +12514,11 @@ matches:
       Espessamento e densificação de pele e tecido subcutâneo do pé sugerindo edema/celulite.
       Ateromatose de vasos do pé.
       Entesófitos plantar e posterior no calcâneo.
+    word: true
+
+  - trigger: "pepodrec"
+    label: "Osteomielite do 5º metatarso com fleimão/abscesso (conclusão)"
+    replace: "Osteomielite da porção remanescente do 5º metatarso, com coleção sugerindo fleimão/abscesso e possível tenossinovite séptica dos extensores dos dedos. Sinais de artropatia de Charcot. Edema/celulite do pé."
     word: true
 
   - trigger: "quadrilcame"
@@ -12466,7 +12581,7 @@ matches:
     word: true
 
   - trigger: "arconecrosec"
-    label: "Conclusão — osteonecrose da cabeça femoral (ARCO)"
+    label: "Osteonecrose da cabeça femoral (ARCO) (conclusão de arconecrose2, arconecrose3a, arconecrose3b, arconecrose4)"
     replace: "Osteonecrose da cabeça femoral _ (direita; ou esquerda), ARCO _ (II; IIIA; IIIB; ou IV)."
     word: true
 
@@ -12476,6 +12591,11 @@ matches:
       Ossificação heterotópica periarticular no quadril _ (direito; ou esquerdo), classe _ de Brooker.
 
       Referência (Brooker et al., 1973): I = ilhas ósseas nas partes moles periarticulares; II = esporões ósseos da pelve ou do fêmur proximal, com distância de pelo menos 1 cm entre as superfícies ósseas opostas; III = esporões com distância inferior a 1 cm; IV = aparente anquilose óssea do quadril.
+    word: true
+
+  - trigger: "brookerc"
+    label: "Ossificação heterotópica — Brooker (com tabela) (conclusão)"
+    replace: "Ossificação heterotópica periarticular no quadril _ (direito; ou esquerdo), classe _ de Brooker."
     word: true
 
   - trigger: "fraturasacral"
@@ -12494,6 +12614,11 @@ matches:
       Fratura _ (subcapital; transcervical; ou basicervical) do colo femoral _ (direito; ou esquerdo), Garden _.
 
       Referência (Garden): I = incompleta ou impactada em valgo; II = completa, sem desvio; III = completa, com desvio parcial (cabeça femoral em varo); IV = completa, com desvio total.
+    word: true
+
+  - trigger: "fraturacoloc"
+    label: "Fratura do colo femoral — Garden (com tabela) (conclusão)"
+    replace: "Fratura _ (subcapital; transcervical; ou basicervical) do colo femoral _ (direito; ou esquerdo), Garden _."
     word: true
 
   - trigger: "fraturatrocanter"
@@ -12537,7 +12662,7 @@ matches:
     word: true
 
   - trigger: "anelpelvicoc"
-    label: "Conclusão — fratura do anel pélvico (Young-Burgess)"
+    label: "Fratura do anel pélvico (Young-Burgess) (conclusão de apc1, apc2, apc3, lc1, lc2, lc3, cisalhamentovertical)"
     replace: "Lesão do anel pélvico, Young-Burgess _ (APC I; APC II; APC III; LC I; LC II; LC III; cisalhamento vertical; ou mecanismo combinado)."
     word: true
 
@@ -12578,6 +12703,11 @@ matches:
       Referência (Dejour): A = tróclea rasa, com morfologia preservada; B = tróclea plana ou convexa, com esporão supratroclear; C = assimetria das facetas, com faceta lateral convexa e faceta medial hipoplásica; D = assimetria das facetas com degrau vertical entre elas e esporão supratroclear.
     word: true
 
+  - trigger: "displasiatroclearc"
+    label: "Displasia troclear — Dejour (com tabela) (conclusão)"
+    replace: "Displasia troclear _ (direita; ou esquerda), tipo _ de Dejour."
+    word: true
+
   - trigger: "patelainclinada"
     label: "Inclinação patelar"
     replace: |
@@ -12607,6 +12737,11 @@ matches:
       Referência (Hawkins, com tipo IV de Canale e Kelly): I = sem desvio; II = com luxação subtalar; III = com luxação subtalar e tibiotalar; IV = com luxação subtalar, tibiotalar e talonavicular.
     word: true
 
+  - trigger: "hawkinsc"
+    label: "Fratura do colo do tálus — Hawkins (com tabela) (conclusão)"
+    replace: "Fratura do colo do tálus _ (direito; ou esquerdo), Hawkins _."
+    word: true
+
   - trigger: "lisfranc1"
     label: "Lesão de Lisfranc"
     replace: "Diástase entre a base do segundo metatarso e o cuneiforme medial do pé _ (direito; ou esquerdo), de _ mm (superior a 2 mm), _ (sem; ou com) fragmento ósseo avulsionado junto à base do segundo metatarso, associada a desalinhamento das articulações tarsometatársicas _ (do segundo raio; ou do segundo ao quinto raios), achados compatíveis com lesão de Lisfranc."
@@ -12628,7 +12763,7 @@ matches:
     word: true
 
   - trigger: "coalizaoc"
-    label: "Conclusão — coalizão tarsal"
+    label: "Coalizão tarsal (conclusão de coalizaoossea, coalizaofibrosa)"
     replace: "Coalizão _ (calcaneonavicular; ou talocalcaneana) _ (óssea; ou não óssea) _ (à direita; ou à esquerda)."
     word: true
 
@@ -12638,6 +12773,11 @@ matches:
       Navicular acessório no pé _ (direito; ou esquerdo), tipo _ de Geist.
 
       Referência (Geist): I = ossículo pequeno no tendão tibial posterior, sem conexão com a tuberosidade do navicular; II = ossículo maior, triangular, unido à tuberosidade por sincondrose; III = tuberosidade proeminente (navicular cornuto), por fusão do ossículo.
+    word: true
+
+  - trigger: "naviacessorioc"
+    label: "Navicular acessório — Geist (com tabela) (conclusão)"
+    replace: "Navicular acessório no pé _ (direito; ou esquerdo), tipo _ de Geist."
     word: true
 
   - trigger: "ostrigono"
@@ -12755,6 +12895,11 @@ matches:
     replace: "Partículas com densidade metálica localizadas em partes moles da região glútea esquerda, bem como na asa ilíaca ipsilateral, compatíveis com corpos estranhos (fragmentos de projétil de arma de fogo alojados nessa região). Associa-se solução de continuidade de planos mioadiposos adjacentes, acompanhada de hematoma e enfisema."
     word: true
 
+  - trigger: "tcbala2c"
+    label: "Fragmentos de projétil de arma de fogo em região glútea (conclusão)"
+    replace: "Fragmentos de projétil de arma de fogo na região glútea esquerda e na asa ilíaca ipsilateral, com hematoma e enfisema adjacentes."
+    word: true
+
   - trigger: "glut"
     label: "Tendinopatia dos glúteos médio e mínimo"
     replace: "Entesófito no trocânter maior, inferindo tendinopatia dos glúteos mínimo e médio."
@@ -12772,6 +12917,11 @@ matches:
   - trigger: "tcmieloma"
     label: "Rarefação óssea difusa — mieloma múltiplo?"
     replace: "Rarefação óssea difusa, com discreta heterogeneidade da medular óssea. Mieloma múltiplo/discrasia plasmocitária? Doença mieloproliferativa? Lesões de outra natureza? Recomenda-se prosseguir a investigação diagnóstica."
+    word: true
+
+  - trigger: "tcmielomac"
+    label: "Rarefação óssea difusa — mieloma múltiplo? (conclusão)"
+    replace: "Rarefação óssea difusa com discreta heterogeneidade da medular óssea, tendo como hipóteses mieloma múltiplo/discrasia plasmocitária ou doença mieloproliferativa, não se podendo excluir lesões de outra natureza."
     word: true
 
   - trigger: "litica1"
@@ -12824,12 +12974,22 @@ matches:
     replace: "Foco esclerótico homogêneo no _ (osso, com o lado), medindo _ cm, de margens espiculadas que se mesclam às trabéculas adjacentes, com atenuação média de _ UH, achados compatíveis com ilhota óssea (enostose)."
     word: true
 
+  - trigger: "ilhotaosseac"
+    label: "Ilhota óssea (enostose) com atenuação medida (conclusão)"
+    replace: "Ilhota óssea (enostose) no _ (osso, com o lado)."
+    word: true
+
   - trigger: "blastica"
     label: "Lesão esclerótica indeterminada (critério de Ulano)"
     replace: |
       Lesão esclerótica no _ (osso, com o lado), medindo _ cm, de margens _ (bem definidas; ou mal definidas), com atenuação média de _ UH e máxima de _ UH, valores abaixo dos limiares que favorecem ilhota óssea, não podendo ser afastada lesão secundária (implante blástico).
 
       Referência (Ulano et al., AJR 2016): em lesão esclerótica não tratada, atenuação média < 885 UH ou máxima < 1060 UH favorece metástase em relação a ilhota óssea (sensibilidade de 95% e especificidade de 96%).
+    word: true
+
+  - trigger: "blasticac"
+    label: "Lesão esclerótica indeterminada (critério de Ulano) (conclusão)"
+    replace: "Lesão esclerótica no _ (osso, com o lado), com atenuação abaixo dos limiares que favorecem ilhota óssea, não se podendo afastar lesão secundária (implante blástico)."
     word: true
 
   - trigger: "metastaseossea"
@@ -12972,6 +13132,11 @@ matches:
     replace: "Lesão lítica alongada na _ (metáfise; ou diáfise) do _ (osso, com o lado), medindo _ cm, com halo esclerótico reacional espesso, podendo corresponder a abscesso intraósseo (abscesso de Brodie)."
     word: true
 
+  - trigger: "abscessobrodiec"
+    label: "Abscesso intraósseo (Brodie) (conclusão)"
+    replace: "Lesão lítica com halo esclerótico no _ (osso, com o lado), podendo corresponder a abscesso intraósseo (abscesso de Brodie)."
+    word: true
+
   - trigger: "artriteinfecciosa"
     label: "Derrame articular com sinovite (artrite séptica?)"
     replace: "Derrame articular no _ (articulação, com o lado), com espessamento e realce sinovial, associado a erosões ósseas subcondrais e densificação das partes moles periarticulares."
@@ -13077,6 +13242,11 @@ matches:
     replace: "Fratura _ (transversa; oblíqua; espiral; ou cominutiva) da _ (epífise; metáfise; ou diáfise) _ (proximal; ou distal) do _ (osso, com o lado), de bordas agudas, sem sinais de consolidação, _ (sem desvio significativo; ou com desvio de _ cm do fragmento distal)."
     word: true
 
+  - trigger: "fraturaagudac"
+    label: "Fratura de aspecto agudo (conclusão)"
+    replace: "Fratura de aspecto agudo do _ (osso, com o lado)."
+    word: true
+
   - trigger: "extensaoarticular"
     label: "Extensão articular do traço com degrau"
     replace: "O traço de fratura estende-se à superfície articular _ (articulação), com degrau articular de _ mm."
@@ -13125,6 +13295,11 @@ matches:
   - trigger: "corpolivre"
     label: "Corpo livre intra-articular"
     replace: "Fragmento ósseo livre no _ (articulação, com o lado), medindo _ cm, situado no _ (recesso ou compartimento), podendo corresponder a corpo livre intra-articular."
+    word: true
+
+  - trigger: "corpolivrec"
+    label: "Corpo livre intra-articular (conclusão)"
+    replace: "Fragmento ósseo livre no _ (articulação, com o lado), podendo corresponder a corpo livre intra-articular."
     word: true
 
   - trigger: "avulsao"
