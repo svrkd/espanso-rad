@@ -14,11 +14,20 @@ Uso:
     python3 scripts/testar_laude.py --listar                 # não gasta nada
     python3 scripts/testar_laude.py --reavaliar <pasta>      # confere de novo respostas já salvas, sem gastar
 
+Outro modelo no lugar do Claude (plano B), por qualquer serviço no formato da API da OpenAI:
+    export LAUDE_API_KEY=...                                 # nunca na linha de comando
+    python3 scripts/testar_laude.py --api https://<serviço>/v1 --modelo <nome> --so rx-torax
+    python3 scripts/testar_laude.py --api http://localhost:1234/v1 --modelo <nome> --paralelo 1 --limite 900   # LM Studio
+Local: abrir o modelo com contexto de pelo menos 64 mil tokens (só o SKILL.md passa de 40 mil). Se o
+serviço não informa o custo, --preco ENTRADA SAIDA (US$ por milhão de tokens) o calcula, sem o desconto
+de cache. Detalhes em scripts/laude_api.py.
+
 Modelo e esforço padrão: os que o usuário usa no dia a dia (--modelo, --esforco para trocar).
 Respostas completas e resumo.json ficam na pasta de --saida. Sai com 1 se algum caso falhar.
 """
 import argparse
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -30,6 +39,8 @@ from difflib import unified_diff
 from pathlib import Path
 
 import yaml
+
+from laude_api import ErroAPI, conferir_url, turno_api
 
 REPO = Path(__file__).resolve().parent.parent
 CASOS = REPO / "testes" / "laude" / "casos.yml"
@@ -79,12 +90,16 @@ def turno(texto, pasta, args, sessao):
 
 
 def rodar(caso, args):
-    turnos, sessao = [], None
+    turnos, sessao, mensagens = [], None, []
     with tempfile.TemporaryDirectory(prefix="laude-") as pasta:
         shutil.copytree(args.skill, Path(pasta) / ".claude" / "skills" / "laude", ignore=shutil.ignore_patterns("__pycache__"))
         for i, pedido in enumerate(caso["pedido"]):
+            texto = ("/laude " if i == 0 else "") + pedido
             try:
-                t = turno(("/laude " if i == 0 else "") + pedido, pasta, args, sessao)
+                if args.api:
+                    t = turno_api(texto, Path(pasta) / ".claude" / "skills" / "laude", args, mensagens)
+                else:
+                    t = turno(texto, pasta, args, sessao)
             except subprocess.TimeoutExpired:
                 t = {"resposta": "", "comandos": [], "custo": 0.0, "segundos": args.limite, "sessao": None,
                      "erro": f"passou de {args.limite} s"}
@@ -137,12 +152,21 @@ def avaliar(caso, turnos):
     return falhas
 
 
+def dolares(turnos):
+    """Soma do custo; "US$ ?" se algum turno veio sem custo informado."""
+    custos = [t["custo"] for t in turnos]
+    return "US$ ?" if None in custos else f"US$ {sum(custos):.2f}"
+
+
 def main():
     ap = argparse.ArgumentParser(description="Casos-teste da skill /laude")
     ap.add_argument("--so", nargs="+", default=[])
     ap.add_argument("--territorio", nargs="+", default=[])
-    ap.add_argument("--modelo", default="claude-opus-5-5")
-    ap.add_argument("--esforco", default="medium")
+    ap.add_argument("--modelo", help="padrão claude-opus-5-5; obrigatório com --api")
+    ap.add_argument("--esforco", help="padrão medium; com --api, só é enviado se informado")
+    ap.add_argument("--api", metavar="URL", help="testa outro modelo por este endereço (formato OpenAI)")
+    ap.add_argument("--chave-env", default="LAUDE_API_KEY", metavar="VARIAVEL", help="variável de ambiente com a chave da --api")
+    ap.add_argument("--preco", type=float, nargs=2, metavar=("ENTRADA", "SAIDA"), help="US$ por milhão de tokens, com --api")
     ap.add_argument("--skill", type=Path, default=REPO / "skills" / "laude")
     ap.add_argument("--paralelo", type=int, default=4)
     ap.add_argument("--limite", type=int, default=300, help="segundos por mensagem")
@@ -150,6 +174,17 @@ def main():
     ap.add_argument("--reavaliar", type=Path, metavar="PASTA")
     ap.add_argument("--listar", action="store_true")
     args = ap.parse_args()
+    if args.api:
+        if not args.modelo:
+            ap.error("--api exige --modelo")
+        args.chave = os.environ.get(args.chave_env, "")
+        try:
+            conferir_url(args.api, args.chave)
+        except ErroAPI as e:
+            ap.error(str(e))
+    else:
+        args.modelo = args.modelo or "claude-opus-5-5"
+        args.esforco = args.esforco or "medium"
 
     casos = carregar()
     faltam = set(args.so) - {c["id"] for c in casos}
@@ -181,10 +216,13 @@ def main():
         falhas = avaliar(c, ts)
         ruins += bool(falhas)
         print(f"{'FALHOU' if falhas else 'ok':7}{c['id']:28} {sum(t['segundos'] for t in ts):6.1f} s  "
-              f"US$ {sum(t['custo'] for t in ts):.2f}  {sum(len(t['comandos']) for t in ts)} chamada(s)")
+              f"{dolares(ts)}  {sum(len(t['comandos']) for t in ts)} chamada(s)")
         for f in falhas:
             print("    " + f.replace("\n", "\n    "))
-    print(f"{len(casos) - ruins} de {len(casos)} casos passaram, US$ {sum(t['custo'] for ts in resultados for t in ts):.2f}")
+    print(f"{len(casos) - ruins} de {len(casos)} casos passaram, {dolares([t for ts in resultados for t in ts])}")
+    ent, sai = (sum(t.get(k, 0) for ts in resultados for t in ts) for k in ("tokens_entrada", "tokens_saida"))
+    if ent:
+        print(f"tokens: {ent} de entrada, {sai} de saída")
     sys.exit(bool(ruins))
 
 
