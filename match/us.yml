@@ -1313,9 +1313,9 @@ matches:
       Ecotextura miometrial de aspecto homogêneo.
       Eco endometrial tênue e centrado, medindo _ cm de espessura.
       Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário direito: _ cm (volume: _ cm³).
+      Medidas do ovário direito: _ cm, com volume de _ cm³.
       Ovário esquerdo em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário esquerdo: _ cm (volume: _ cm³).
+      Medidas do ovário esquerdo: _ cm, com volume de _ cm³.
 
       Conclusão:
       Achados ultrassonográficos dentro dos padrões da normalidade.
@@ -1366,9 +1366,9 @@ matches:
       Ecotextura miometrial de aspecto homogêneo.
       Eco endometrial tênue e centrado, medindo _ cm de espessura.
       Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário direito: _ cm (volume: _ cm³).
+      Medidas do ovário direito: _ cm, com volume de _ cm³.
       Ovário esquerdo em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário esquerdo: _ cm (volume: _ cm³).
+      Medidas do ovário esquerdo: _ cm, com volume de _ cm³.
 
       Conclusão:
       Achados ultrassonográficos dentro dos padrões da normalidade.
@@ -2206,9 +2206,9 @@ matches:
       Vesícula vitelínica visualizada.
       Frequência cardíaca em torno de _ batimentos por minuto (bpm).
       Ovário direito em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário direito: _ cm (volume: _ cm³).
+      Medidas do ovário direito: _ cm, com volume de _ cm³.
       Ovário esquerdo em topografia, morfologia, contornos e dimensões normais. Parênquima com ecotextura habitual.
-      Medidas do ovário esquerdo: _ cm (volume: _ cm³).
+      Medidas do ovário esquerdo: _ cm, com volume de _ cm³.
 
       Conclusão:
       Gestação tópica, única, compatível com _ semanas e _ dias, dado pelo CCN.
@@ -4723,7 +4723,7 @@ matches:
 
   - trigger: "lmis2c"
     label: "Lesão muscular: Apofisite traumática da tuberosidade isquiática (conclusão)"
-    replace: Apofisite traumática da tuberosidade isquiática.
+    replace: Sinais sugestivos de apofisite traumática da tuberosidade isquiática.
     word: true
 
   # --- Lesões musculares: bíceps femoral ---
@@ -4769,7 +4769,7 @@ matches:
 
   - trigger: "lmb2c"
     label: "Lesão muscular: Rotura de alto grau do bíceps braquial distal (conclusão)"
-    replace: Rotura de alto grau da inserção distal do bíceps braquial.
+    replace: Sinais sugestivos de rotura de alto grau da inserção distal do bíceps braquial.
     word: true
 
   - trigger: "lmb3"
@@ -4789,7 +4789,7 @@ matches:
 
   - trigger: "lmb4c"
     label: "Lesão muscular: Rotura da aponeurose bicipital (conclusão)"
-    replace: Rotura da aponeurose bicipital.
+    replace: Sinais sugestivos de rotura da aponeurose bicipital.
     word: true
 
   # --- Lesões musculares: peitoral maior ---
@@ -5033,7 +5033,7 @@ matches:
 
   - trigger: "omb4c"
     label: "Ombro: Bursopatia subacromial-subdeltoidea (conclusão)"
-    replace: Bursopatia subacromial-subdeltoidea.
+    replace: Sinais sugestivos de bursopatia subacromial-subdeltoidea.
     word: true
 
   - trigger: "omb5"
@@ -5299,7 +5299,7 @@ matches:
 
   - trigger: "omr9c"
     label: "Ombro: Rotura de alto grau do subescapular (conclusão)"
-    replace: Rotura de alto grau do subescapular.
+    replace: Sinais sugestivos de rotura de alto grau do subescapular.
     word: true
 
   - trigger: "omr10"
@@ -5325,8 +5325,8 @@ matches:
     word: true
 
   - trigger: "omk2c"
-    label: "Ombro: Calcificações justainsercionais do supraespinhal (entesopatia) (conclusão)"
-    replace: Calcificações justainsercionais do supraespinhal (entesopatia).
+    label: "Ombro: Calcificações justainsercionais do supraespinhal, sugerindo entesopatia (conclusão)"
+    replace: Calcificações justainsercionais do supraespinhal, sugerindo entesopatia.
     word: true
 
   - trigger: "omk3"
@@ -5418,7 +5418,7 @@ matches:
 
   - trigger: "omp4c"
     label: "Ombro: Rerrotura do manguito rotador (conclusão)"
-    replace: Rerrotura do manguito rotador.
+    replace: Provável rerrotura do manguito rotador.
     word: true
 
   # --- Ombro: músculos ---
@@ -5675,7 +5675,7 @@ matches:
 
   - trigger: "omin1c"
     label: "Ombro: Cisto paralabral na incisura espinoglenoidal (conclusão)"
-    replace: Cisto paralabral na incisura espinoglenoidal.
+    replace: Provável cisto paralabral na incisura espinoglenoidal.
     word: true
 
   - trigger: "omin2"
@@ -5685,7 +5685,7 @@ matches:
 
   - trigger: "omin2c"
     label: "Ombro: Neuropatia compressiva do nervo supraescapular (conclusão)"
-    replace: Neuropatia compressiva do nervo supraescapular.
+    replace: Possível neuropatia compressiva do nervo supraescapular.
     word: true
 
   - trigger: "omin3"
@@ -5694,8 +5694,8 @@ matches:
     word: true
 
   - trigger: "omin3c"
-    label: "Ombro: Sinais de instabilidade glenoumeral (conclusão)"
-    replace: Sinais de instabilidade glenoumeral.
+    label: "Ombro: Possível instabilidade glenoumeral (conclusão)"
+    replace: Possível instabilidade glenoumeral.
     word: true
 
   # ==============================================================================
@@ -5944,7 +5944,7 @@ matches:
 
   - trigger: "cob5c"
     label: "Cotovelo: Rotura de alto grau do bíceps distal (conclusão)"
-    replace: Rotura de alto grau da inserção distal do bíceps braquial.
+    replace: Sinais sugestivos de rotura de alto grau da inserção distal do bíceps braquial.
     word: true
 
   - trigger: "cob6"
@@ -5974,7 +5974,7 @@ matches:
 
   - trigger: "cob8c"
     label: "Cotovelo: Rotura da aponeurose bicipital (conclusão)"
-    replace: Rotura da aponeurose bicipital.
+    replace: Sinais sugestivos de rotura da aponeurose bicipital.
     word: true
 
   - trigger: "cob9"
@@ -6304,7 +6304,7 @@ matches:
 
   - trigger: "mof1c"
     label: "Mão: Fibromatose palmar (Dupuytren) (conclusão)"
-    replace: Fibromatose palmar (Dupuytren).
+    replace: Sinais sugestivos de fibromatose palmar (Dupuytren).
     word: true
 
   - trigger: "mof2"
@@ -6314,7 +6314,7 @@ matches:
 
   - trigger: "mof2c"
     label: "Mão: Fibromatose palmar (Dupuytren) com retração (conclusão)"
-    replace: Fibromatose palmar (Dupuytren) com retração.
+    replace: Sinais sugestivos de fibromatose palmar (Dupuytren), com retração.
     word: true
 
   # --- Mão: rizartrose ---
@@ -6325,8 +6325,8 @@ matches:
     word: true
 
   - trigger: "mor1c"
-    label: "Mão: Sinais de rizartrose (conclusão)"
-    replace: Sinais de rizartrose.
+    label: "Mão: Rizartrose (conclusão de mor1)"
+    replace: Rizartrose.
     word: true
 
   - trigger: "mor2"
@@ -6335,8 +6335,8 @@ matches:
     word: true
 
   - trigger: "mor2c"
-    label: "Mão: Sinais de rizartrose (conclusão)"
-    replace: Sinais de rizartrose.
+    label: "Mão: Rizartrose (conclusão de mor2)"
+    replace: Rizartrose.
     word: true
 
   # --- Mão: sinovite ---
@@ -6485,8 +6485,8 @@ matches:
     word: true
 
   - trigger: "moe1c"
-    label: "Mão: Sinais de estiramento do complexo extensor (conclusão)"
-    replace: Sinais de estiramento do complexo extensor.
+    label: "Mão: Estiramento do complexo extensor (conclusão)"
+    replace: Estiramento do complexo extensor.
     word: true
 
   - trigger: "moe2"
@@ -6495,8 +6495,8 @@ matches:
     word: true
 
   - trigger: "moe2c"
-    label: "Mão: Sinais de rotura parcial do complexo extensor (conclusão)"
-    replace: Sinais de rotura parcial do complexo extensor.
+    label: "Mão: Rotura parcial do complexo extensor (conclusão)"
+    replace: Rotura parcial do complexo extensor.
     word: true
 
   - trigger: "moe3"
@@ -6505,8 +6505,8 @@ matches:
     word: true
 
   - trigger: "moe3c"
-    label: "Mão: Sinais de rotura completa do complexo extensor (conclusão)"
-    replace: Sinais de rotura completa do complexo extensor.
+    label: "Mão: Rotura completa do complexo extensor (conclusão)"
+    replace: Rotura completa do complexo extensor.
     word: true
 
   - trigger: "moe4"
@@ -6516,7 +6516,7 @@ matches:
 
   - trigger: "moe4c"
     label: "Mão: Rotura do complexo extensor com avulsão óssea (conclusão)"
-    replace: Sinais de rotura completa do complexo extensor, com avulsão óssea.
+    replace: Rotura completa do complexo extensor, com avulsão óssea.
     word: true
 
   # --- Mão: trauma dos flexores ---
@@ -6528,7 +6528,7 @@ matches:
 
   - trigger: "mofx1c"
     label: "Mão: Rotura aguda do flexor superficial (conclusão)"
-    replace: Sinais de rotura transfixante aguda do tendão flexor superficial do segundo dedo.
+    replace: Rotura transfixante aguda do tendão flexor superficial do segundo dedo.
     word: true
 
   - trigger: "mofx2"
@@ -6538,7 +6538,7 @@ matches:
 
   - trigger: "mofx2c"
     label: "Mão: Rotura crônica do flexor superficial (conclusão)"
-    replace: Sinais de rotura transfixante crônica do tendão flexor superficial do segundo dedo.
+    replace: Rotura transfixante crônica do tendão flexor superficial do segundo dedo.
     word: true
 
   # --- Mão: polia A2 / placa volar ---
@@ -6572,7 +6572,7 @@ matches:
 
   - trigger: "moce1c"
     label: "Mão: Corpo estranho no tecido celular subcutâneo (conclusão)"
-    replace: Corpo estranho no tecido celular subcutâneo.
+    replace: Provável corpo estranho no tecido celular subcutâneo.
     word: true
 
   # --- Punho: compartimentos extensores / De Quervain / intersecções ---
@@ -6639,7 +6639,7 @@ matches:
 
   - trigger: "pue8c"
     label: "Punho: Síndrome de intersecção proximal (conclusão)"
-    replace: Síndrome de intersecção proximal.
+    replace: Sinais sugestivos de síndrome de intersecção proximal.
     word: true
 
   - trigger: "pue9"
@@ -6649,7 +6649,7 @@ matches:
 
   - trigger: "pue9c"
     label: "Punho: Síndrome de intersecção distal (conclusão)"
-    replace: Síndrome de intersecção distal.
+    replace: Sinais sugestivos de síndrome de intersecção distal.
     word: true
 
   # --- Punho: flexores ---
@@ -6839,7 +6839,7 @@ matches:
 
   - trigger: "pud1c"
     label: "Punho: Bossa carpal (conclusão)"
-    replace: Bossa carpal.
+    replace: Sinais sugestivos de bossa carpal.
     word: true
 
   - trigger: "pud2"
@@ -7022,7 +7022,7 @@ matches:
 
   - trigger: "qda1c"
     label: "Quadril: Artropatia degenerativa coxofemoral (conclusão)"
-    replace: Artropatia degenerativa coxofemoral.
+    replace: Sinais sugestivos de artropatia degenerativa coxofemoral.
     word: true
 
   - trigger: "qda2"
@@ -7032,7 +7032,7 @@ matches:
 
   - trigger: "qda2c"
     label: "Quadril: Cisto paralabral (conclusão)"
-    replace: Cisto paralabral.
+    replace: Provável cisto paralabral.
     word: true
 
   # --- Quadril: tendões dos glúteos ---
@@ -7403,7 +7403,7 @@ matches:
 
   - trigger: "joa8c"
     label: "Joelho: Osgood-Schlatter (conclusão)"
-    replace: Apofisite por tração da tuberosidade anterior da tíbia (Osgood-Schlatter).
+    replace: Provável apofisite por tração da tuberosidade anterior da tíbia (Osgood-Schlatter).
     word: true
 
   - trigger: "joa9"
@@ -7621,7 +7621,7 @@ matches:
 
   - trigger: "jopo7c"
     label: "Joelho: Rotura parcial de cisto poplíteo (conclusão)"
-    replace: Rotura parcial de cisto poplíteo.
+    replace: Sinais sugestivos de rotura parcial de cisto poplíteo.
     word: true
 
   - trigger: "jopo8"
@@ -7787,7 +7787,7 @@ matches:
 
   - trigger: "tzc3c"
     label: "Tornozelo: Peritendinite do calcâneo (conclusão)"
-    replace: Peritendinite do calcâneo.
+    replace: Sinais sugestivos de peritendinite do calcâneo.
     word: true
 
   - trigger: "tzc4"
@@ -8127,7 +8127,7 @@ matches:
 
   - trigger: "tzfp5c"
     label: "Tornozelo: Fibroma / fibromatose plantar (conclusão)"
-    replace: Fibroma / fibromatose plantar.
+    replace: Sinais sugestivos de fibroma / fibromatose plantar.
     word: true
 
   # --- Tornozelo: ligamentos (talofibular anterior) ---
@@ -8149,7 +8149,7 @@ matches:
 
   - trigger: "tzl3c"
     label: "Tornozelo: Estiramento do ligamento talofibular anterior (conclusão)"
-    replace: Estiramento do ligamento talofibular anterior.
+    replace: Sinais sugestivos de estiramento do ligamento talofibular anterior.
     word: true
 
   - trigger: "tzl4"
@@ -8224,7 +8224,7 @@ matches:
 
   - trigger: "tzl11c"
     label: "Tornozelo: Rotura crônica do ligamento talofibular anterior (conclusão)"
-    replace: Rotura crônica do ligamento talofibular anterior.
+    replace: Sinais sugestivos de rotura crônica do ligamento talofibular anterior.
     word: true
 
   - trigger: "tzl12"
@@ -8412,7 +8412,7 @@ matches:
 
   - trigger: "pdf4c"
     label: "Pé: Fibroma / fibromatose plantar (conclusão)"
-    replace: Fibroma / fibromatose plantar.
+    replace: Sinais sugestivos de fibroma / fibromatose plantar.
     word: true
 
   # --- Pé: neuroma ---
@@ -8510,7 +8510,7 @@ matches:
 
   - trigger: "pdp3c"
     label: "Pé: Degeneração / rotura crônica da placa plantar (conclusão)"
-    replace: Degeneração / rotura crônica da placa plantar.
+    replace: Sinais sugestivos de degeneração / rotura crônica da placa plantar.
     word: true
 
   - trigger: "pdp4"
@@ -8641,13 +8641,13 @@ matches:
     word: true
 
   - trigger: "te2"
-    label: "Testículo/bolsa escrotal: Sinais de varicocele à _ (achado descritivo)"
+    label: "Testículo/bolsa escrotal: Varicocele à _ (achado descritivo)"
     replace: Dilatação e tortuosidade de vasos do plexo pampiniforme à _, o maior medindo _ cm em ortostatismo à manobra de Valsalva (diagnóstico a partir de 0,3 cm), associada a refluxo de _ segundos ao estudo Doppler (patológico acima de 2 segundos).
     word: true
 
   - trigger: "te2c"
-    label: "Testículo/bolsa escrotal: Sinais de varicocele à _"
-    replace: Sinais de varicocele à _.
+    label: "Testículo/bolsa escrotal: Varicocele à _ (conclusão)"
+    replace: Varicocele à _.
     word: true
 
   - trigger: "te3"
@@ -9925,7 +9925,7 @@ matches:
     word: true
 
   - trigger: "tvp1"
-    label: "TVP (trombo agudo): Sinais de trombose venosa de origem recente (achado descritivo)"
+    label: "TVP (trombo agudo): Trombose venosa de origem recente (achado descritivo)"
     replace: Veia _ de calibre aumentado, com material hipoecogênico, sugestivo de trombo, incompressível à manobra de estudo, avascular ao estudo Doppler.
     word: true
 
@@ -9942,8 +9942,8 @@ matches:
     word: true
 
   - trigger: "tvp1c"
-    label: "TVP (trombo agudo): Sinais de trombose venosa de origem recente"
-    replace: Sinais de trombose venosa de origem recente.
+    label: "TVP (trombo agudo): Trombose venosa de origem recente na veia _ (conclusão)"
+    replace: Trombose venosa de origem recente na veia _.
     word: true
 
   - trigger: "tvp2"
@@ -10092,7 +10092,7 @@ matches:
 
   - trigger: "mapa14c"
     label: "Mapeamento venoso: tromboflebite superficial (conclusão)"
-    replace: Tromboflebite superficial da veia _ _, estendendo-se de _ até _.
+    replace: Tromboflebite superficial aguda da veia _ _, estendendo-se de _ até _.
     word: true
 
   - trigger: "mapa15"
@@ -10104,7 +10104,7 @@ matches:
 
   - trigger: "mapa15c"
     label: "Mapeamento venoso: trombose venosa profunda aguda (conclusão)"
-    replace: Trombose venosa profunda da veia _ _, estendendo-se de _ até _.
+    replace: Trombose venosa profunda aguda da veia _ _, estendendo-se de _ até _.
     word: true
 
   - trigger: "mapa16"

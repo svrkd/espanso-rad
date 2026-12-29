@@ -145,7 +145,7 @@ matches:
 
   - trigger: "pseudopulmonarc"
     label: "Conclusão — pseudoaneurisma de artéria pulmonar"
-    replace: "Pseudoaneurisma de ramo da artéria pulmonar do lobo _."
+    replace: "Dilatação sacular de ramo da artéria pulmonar do lobo _, sugerindo pseudoaneurisma."
     word: true
 
   - trigger: "pulmonarausente"
@@ -1024,7 +1024,7 @@ matches:
 
   - trigger: "venosaprofundac"
     label: "Conclusão — trombose do sistema venoso profundo"
-    replace: "Trombose do sistema venoso profundo, com edema talâmico bilateral."
+    replace: "Trombose do sistema venoso profundo, associada a hipoatenuação talâmica bilateral, sugerindo edema venoso."
     word: true
 
   - trigger: "transversofino"
@@ -1202,7 +1202,7 @@ matches:
 
   - trigger: "aneuinflamatorioc"
     label: "Conclusão — aneurisma inflamatório da aorta abdominal"
-    replace: "Aneurisma inflamatório da aorta abdominal."
+    replace: "Aneurisma da aorta abdominal com manto periaórtico de partes moles, sugerindo aneurisma inflamatório."
     word: true
 
   - trigger: "aneuinfeccioso"
@@ -1368,7 +1368,7 @@ matches:
 
   - trigger: "mesentericaostialc"
     label: "Conclusão — oclusão aterotrombótica da mesentérica superior"
-    replace: "Oclusão aterotrombótica da artéria mesentérica superior."
+    replace: "Oclusão da artéria mesentérica superior a partir de sua origem, sugerindo trombose sobre estenose aterosclerótica."
     word: true
 
   - trigger: "isquemianaooclusiva"
@@ -1418,7 +1418,7 @@ matches:
 
   - trigger: "pseudovisceralc"
     label: "Conclusão — pseudoaneurisma de artéria visceral"
-    replace: "Pseudoaneurisma da artéria _."
+    replace: "Formação arredondada em contiguidade com a artéria _, sugerindo pseudoaneurisma."
     word: true
 
   # ==========================================================================
@@ -1806,7 +1806,7 @@ matches:
 
   - trigger: "ponteestenosec"
     label: "Conclusão — estenose de enxerto de derivação"
-    replace: "Estenose da _ do enxerto de derivação (ponte) _."
+    replace: "Estenose da _ do enxerto de derivação (ponte) _, podendo corresponder a hiperplasia intimal."
     word: true
 
   - trigger: "ponteocluida"

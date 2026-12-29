@@ -950,7 +950,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | omk1 | Ombro: Focos ecogênicos / depósitos cálcicos |
 | omk1c | Ombro: Tendinopatia do supraespinhal com prováveis depósitos cálcicos (conclusão) |
 | omk2 | Ombro: Calcificações justainsercionais (entesopatia) |
-| omk2c | Ombro: Calcificações justainsercionais do supraespinhal (entesopatia) (conclusão) |
+| omk2c | Ombro: Calcificações justainsercionais do supraespinhal, sugerindo entesopatia (conclusão) |
 | omk3 | Ombro: Tendinopatia calcária com sombra acústica |
 | omk3c | Ombro: Tendinopatia calcária do supraespinhal (conclusão) |
 | omk4 | Ombro: Tendinopatia calcária em reabsorção (sem sombra) |
@@ -1021,7 +1021,7 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | omin2 | Ombro: Neuropatia compressiva do nervo supraescapular |
 | omin2c | Ombro: Neuropatia compressiva do nervo supraescapular (conclusão) |
 | omin3 | Ombro: Instabilidade glenoumeral (manobra dinâmica) |
-| omin3c | Ombro: Sinais de instabilidade glenoumeral (conclusão) |
+| omin3c | Ombro: Possível instabilidade glenoumeral (conclusão) |
 
 ## Músculo-Esquelético — Cotovelo
 
@@ -1134,9 +1134,9 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | mof2 | Mão: Fibromatose palmar com retração |
 | mof2c | Mão: Fibromatose palmar (Dupuytren) com retração (conclusão) |
 | mor1 | Mão: Rizartrose discreta |
-| mor1c | Mão: Sinais de rizartrose (conclusão) |
+| mor1c | Mão: Rizartrose (conclusão de mor1) |
 | mor2 | Mão: Rizartrose acentuada |
-| mor2c | Mão: Sinais de rizartrose (conclusão) |
+| mor2c | Mão: Rizartrose (conclusão de mor2) |
 | mos1 | Mão: Espessamento sinovial sem Doppler |
 | mos1c | Mão: Espessamento sinovial da articulação _ (conclusão) |
 | mos2 | Mão: Sinovite com atividade ao Doppler |
@@ -1164,11 +1164,11 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | mol5 | Mão: Lesão de Stener |
 | mol5c | Mão: Lesão de Stener (conclusão) |
 | moe1 | Mão: Estiramento do complexo extensor |
-| moe1c | Mão: Sinais de estiramento do complexo extensor (conclusão) |
+| moe1c | Mão: Estiramento do complexo extensor (conclusão) |
 | moe2 | Mão: Rotura parcial do complexo extensor |
-| moe2c | Mão: Sinais de rotura parcial do complexo extensor (conclusão) |
+| moe2c | Mão: Rotura parcial do complexo extensor (conclusão) |
 | moe3 | Mão: Rotura completa do complexo extensor |
-| moe3c | Mão: Sinais de rotura completa do complexo extensor (conclusão) |
+| moe3c | Mão: Rotura completa do complexo extensor (conclusão) |
 | moe4 | Mão: Rotura do complexo extensor com avulsão óssea |
 | moe4c | Mão: Rotura do complexo extensor com avulsão óssea (conclusão) |
 | mofx1 | Mão: Rotura aguda do flexor superficial |
@@ -1554,8 +1554,8 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | te7 | Testículo/bolsa escrotal: Testículo ectópico |
 | te1 | Testículo: ausência de fluxo, hipótese de torção (achado descritivo) |
 | te1c | Testículo: ausência de fluxo, hipótese de torção (conclusão) |
-| te2 | Testículo/bolsa escrotal: Sinais de varicocele à _ (achado descritivo) |
-| te2c | Testículo/bolsa escrotal: Sinais de varicocele à _ |
+| te2 | Testículo/bolsa escrotal: Varicocele à _ (achado descritivo) |
+| te2c | Testículo/bolsa escrotal: Varicocele à _ (conclusão) |
 | te3 | Testículo/bolsa escrotal: Sinais sugestivos de orquiepididimite à _ (achado descritivo) |
 | te3c | Testículo/bolsa escrotal: Sinais sugestivos de orquiepididimite à _ |
 | te4 | Bolsa escrotal: hérnia inguinoescrotal com encarceramento (achado descritivo) |
@@ -1763,10 +1763,10 @@ Gerado por `scripts/gen_cheatsheet.py` a partir dos campos `trigger`/`label`. N�
 | ustvpmie | Doppler venoso MIE completo — normal |
 | ustvpmsd | Doppler venoso MSD — normal |
 | ustvpmse | Doppler venoso MSE — normal |
-| tvp1 | TVP (trombo agudo): Sinais de trombose venosa de origem recente (achado descritivo) |
+| tvp1 | TVP (trombo agudo): Trombose venosa de origem recente (achado descritivo) |
 | ustvpc | TVP: trombose venosa profunda (conclusão genérica) |
 | tvppaulo | Doppler venoso MI: veias pérvias, bloco descritivo |
-| tvp1c | TVP (trombo agudo): Sinais de trombose venosa de origem recente |
+| tvp1c | TVP (trombo agudo): Trombose venosa de origem recente na veia _ (conclusão) |
 | tvp2 | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica (achado descritivo) |
 | tvp2c | TVP (sequela crônica): Sinais de cicatrização pós-trombótica crônica |
 
