@@ -1,34 +1,46 @@
 # espanso-rad
 
-Configuração pessoal do [Espanso](https://espanso.org) para laudos radiológicos em português do Brasil: cerca de 9 mil atalhos que expandem em frases e máscaras de RX, TC, angio-TC, RM, US, mamografia e densitometria.
+Atalhos de texto para laudos radiológicos em português do Brasil, feitos para o `Espanso` (programa gratuito de expansão de texto, [espanso.org](https://espanso.org)). Cerca de 9 mil atalhos: ao digitar um gatilho curto, o programa o troca por uma frase ou um laudo-modelo completo de radiografia, tomografia, angiotomografia, ressonância magnética, ultrassonografia, mamografia ou densitometria óssea.
+
+Exemplo: digitar `codc` escreve "Correlacionar com dados clínicos.".
 
 ## Instalação
 
-O jeito mais simples é baixar o pacote pronto da [última release](https://github.com/svrkd/espanso-rad/releases/latest):
+Baixe o pacote da [última versão publicada](https://github.com/svrkd/espanso-rad/releases/latest):
 
-| Pacote | Conteúdo |
+| Pacote | Para quem | Conteúdo |
+|---|---|---|
+| `portable-win` | Windows, sem instalar nada | `Espanso` portátil com os atalhos já dentro de `.espanso/`: extrair e abrir |
+| `portable-linux` | Linux | `Espanso-X11.AppImage` com os scripts `iniciar-espanso.sh` e `parar-espanso.sh` |
+| `mac` | macOS | pastas `match/` e `config/` com instruções (para macOS o `Espanso` só existe como instalador `.dmg`) |
+| `beeftext-portable` | Windows, com o `BeefText` no lugar do `Espanso` | `BeefText` portátil com todos os atalhos já carregados |
+| pacote base | quem já tem o `Espanso` instalado | só `match/`, `config/` e o pôster de US |
+
+Instalação manual: com o `Espanso` instalado, copie as pastas `config/` e `match/` para a pasta de configuração do programa (o comando `espanso path` mostra onde fica) e reinicie o programa.
+
+## Como consultar os atalhos
+
+| Onde | O quê |
 |---|---|
-| Windows portátil | Espanso Portable com `match/` e `config/` já dentro de `.espanso/`: extrair e rodar |
-| Linux | `Espanso-X11.AppImage` com scripts `iniciar-espanso.sh` / `parar-espanso.sh` |
-| macOS | `match/` e `config/` com instruções (o Espanso para macOS só tem instalador `.dmg`) |
-| BeefText portátil | BeefText com todos os atalhos já carregados (`comboList.json`) |
-| Base | só `match/`, `config/` e o pôster de US |
+| `web/index.html` | página de busca por gatilho ou por texto, com todos os arquivos |
+| `docs/poster-us.pdf` | pôster de parede com os atalhos de US mais usados (também anexado a cada versão) |
+| `docs/cheatsheet-us.md` | lista completa dos atalhos de US, por seção |
 
-Instalação manual: com o Espanso instalado, copie `config/` e `match/` para a pasta de configuração (`espanso path` mostra onde) e reinicie o Espanso.
+## Organização
 
-## Consulta
-
-- Página de busca de todos os atalhos: `web/index.html` (publicada pelo GitHub Pages do repositório).
-- Pôster de parede dos atalhos de US: `docs/poster-us.pdf`, também anexado a cada release.
-- Lista completa dos atalhos de US: `docs/cheatsheet-us.md`.
+Cada arquivo em `match/` reúne os atalhos de um método: `rx.yml`, `tc.yml`, `tc_abd.yml` (achados de TC de abdome), `angio.yml`, `rm.yml`, `us.yml`, `mmg.yml`, `do.yml` (densitometria), `geral.yml` (frases comuns a todos), `malu.yml` (máscaras musculoesqueléticas de outra radiologista) e `legado.yml` (grafias antigas de gatilhos renomeados). A divisão é só organizacional: o programa carrega todos os arquivos juntos, então um gatilho não pode se repetir entre eles.
 
 ## Contribuindo
 
-Regras de redação e de nome de trigger em `CONVENTIONS.md`. Antes de abrir PR:
+As regras de redação e de nome de gatilho estão em `CONVENTIONS.md`. Antes de abrir um PR, rode:
 
 ```
 python3 scripts/check_matches.py
 python3 scripts/gen_laude_index.py
 ```
 
-O workflow `checks.yml` roda as mesmas checagens em todo PR.
+O workflow `checks.yml` repete essas checagens em todo PR.
+
+## Licença
+
+MIT, ver `LICENSE`.
