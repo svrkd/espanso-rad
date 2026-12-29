@@ -627,7 +627,7 @@ matches:
     word: true
 
   - trigger: "hsubgaleal1c"
-    label: "Hematoma subgaleal, forma descritiva (conclusão; também de subgalo)"
+    label: "Hematoma subgaleal, forma descritiva (conclusão)"
     replace: "Hematoma subgaleal na região _ (frontal; parietal; temporal; ou occipital) _ (direita; ou esquerda)."
     word: true
 
@@ -3149,7 +3149,7 @@ matches:
 
   - trigger: "sinusagudac"
     label: "Conclusão — sinusopatia aguda"
-    replace: "Sinusopatia aguda _ (maxilar, frontal ou esfenoidal, com o lado)."
+    replace: "Provável sinusopatia aguda _ (maxilar, frontal ou esfenoidal, com o lado)."
     word: true
 
   - trigger: "conteudodenso"
@@ -3389,7 +3389,7 @@ matches:
 
   - trigger: "chandler5c"
     label: "Conclusão — trombose do seio cavernoso (Chandler V)"
-    replace: "Trombose do seio cavernoso _ (direito; esquerdo; ou bilateral) (Chandler V)."
+    replace: "Provável trombose do seio cavernoso _ (direito; esquerdo; ou bilateral) (Chandler V)."
     word: true
 
   - trigger: "globosnl"
@@ -7954,7 +7954,7 @@ matches:
 
   - trigger: "lungrads0c"
     label: "Lung-RADS 0 — inconclusivo, nódulo único (conclusão; também de lungrads0nodulo)"
-    replace: "Nódulo pulmonar, categoria Lung-RADS 0 (ACR, v2026)."
+    replace: "Nódulo pulmonar de aspecto sugestivo de processo infeccioso ou inflamatório, categoria Lung-RADS 0 (ACR, v2026)."
     word: true
 
   - trigger: "lungrads0cs"
@@ -8619,7 +8619,7 @@ matches:
 
   - trigger: "tetinhasc"
     label: "Ginecomastia bilateral (com recomendação clínica) (conclusão)"
-    replace: "Sinais de ginecomastia bilateral."
+    replace: "Ginecomastia bilateral."
     word: true
 
   - trigger: "vf"
@@ -11587,6 +11587,11 @@ matches:
     word: true
 
   - trigger: "diverc"
+    label: "Conclusão — divertículos colônicos"
+    replace: "Divertículos colônicos."
+    word: true
+
+  - trigger: "divercdd"
     label: "Conclusão — diverticulose cólica não complicada (CDD tipo 0)"
     replace: "Divertículos cólicos, sem sinais de complicação aguda (CDD tipo 0)."
     word: true
@@ -12605,7 +12610,7 @@ matches:
 
   - trigger: "fraturasacralc"
     label: "Conclusão — fratura sacral por insuficiência"
-    replace: "Fratura sacral por insuficiência _ (à direita; à esquerda; ou bilateral)."
+    replace: "Provável fratura sacral por insuficiência _ (à direita; à esquerda; ou bilateral)."
     word: true
 
   - trigger: "fraturacolo"
@@ -13214,7 +13219,7 @@ matches:
 
   - trigger: "hematomamuscularc"
     label: "Conclusão — hematoma muscular"
-    replace: "Hematoma no músculo _ (com o lado)."
+    replace: "Provável hematoma no músculo _ (com o lado)."
     word: true
 
   - trigger: "morellavallee"
@@ -14662,7 +14667,7 @@ matches:
 
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, associada a dilatação desproporcional do sistema ventricular supratentorial com sinais discretos de transudação ependimária. As fissuras sylvianas encontram-se alargadas e os sulcos corticais apagados na alta convexidade.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Imagens ovaladas cálcicas localizadas nos hemisférios cerebrais (granulomas calcificados).
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
@@ -14675,7 +14680,7 @@ matches:
       Conclusão:
       Acentuação dos sulcos e cisternas encefálicas, associada a dilatação desproporcional do sistema ventricular supratentorial com sinais discretos de transudação ependimária. As fissuras sylvianas encontram-se alargadas e os sulcos corticais apagados na alta convexidade. Considerar a possibilidade de hidrocefalia de pressão normal.
       Imagens ovaladas cálcicas localizadas nos hemisférios cerebrais (granulomas calcificados).
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
       Sinais de mastoidopatia crônica à direita.
     word: true
@@ -14749,7 +14754,7 @@ matches:
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária.
       Sistema ventricular com dimensões normais.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -14759,7 +14764,7 @@ matches:
 
       Conclusão:
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -15424,7 +15429,7 @@ matches:
       Áreas com coeficiente de atenuação semelhante ao líquor localizadas nos lobos frontal e occipital direitos (encefalomalácia / gliose).
       Lesões de aspecto lacunar crônico nos núcleos da base e tálamo bilateralmente, bem como na ponte.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
       Estruturas da linha mediana sem desvios significativos.
@@ -15436,7 +15441,7 @@ matches:
       Áreas com coeficiente de atenuação semelhante ao líquor localizadas nos lobos frontal e occipital direitos (encefalomalácia / gliose).
       Lesões de aspecto lacunar crônico nos núcleos da base e tálamo bilateralmente, bem como na ponte.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
       Sinais de otite média crônica à esquerda.
     word: true
@@ -15621,7 +15626,7 @@ matches:
       Análise:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -15632,7 +15637,7 @@ matches:
       Conclusão:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -15647,7 +15652,7 @@ matches:
       Análise:
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -15658,7 +15663,7 @@ matches:
       Conclusão:
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -15673,7 +15678,7 @@ matches:
       Análise:
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente, bem como nos centros semiovais.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -15684,7 +15689,7 @@ matches:
       Conclusão:
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente, bem como nos centros semiovais.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -15698,7 +15703,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.
       Adrenais com aspecto normal.
@@ -15988,7 +15992,7 @@ matches:
 
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Sistema ventricular com morfologia e dimensões normais.
       Estruturas da linha mediana sem desvios significativos.
@@ -15997,7 +16001,7 @@ matches:
 
       Conclusão:
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -16164,7 +16168,7 @@ matches:
       Análise:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -16175,7 +16179,7 @@ matches:
       Conclusão:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -16241,7 +16245,7 @@ matches:
       Áreas com coeficiente de atenuação semelhante ao líquor localizadas nos lobos frontal, parietal, temporal e occipital à direita (encefalomalácia / gliose).
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -16253,7 +16257,7 @@ matches:
       Áreas com coeficiente de atenuação semelhante ao líquor localizadas nos lobos frontal, parietal, temporal e occipital à direita (encefalomalácia / gliose).
       Lesões de aspecto lacunar crônico em núcleos da base e tálamo, bilateralmente.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -16879,7 +16883,7 @@ matches:
 
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Sistema ventricular com morfologia e dimensões normais.
       Estruturas da linha mediana sem desvios significativos.
@@ -16888,7 +16892,7 @@ matches:
 
       Conclusão:
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -17036,7 +17040,7 @@ matches:
       Análise:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -17047,7 +17051,7 @@ matches:
       Conclusão:
       Lesões de aspecto lacunar crônico em núcleos da base bilateralmente.
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -17094,7 +17098,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Veias porta e hepáticas pérvias.
       Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.
@@ -17117,7 +17120,6 @@ matches:
 
       Análise:
       Fígado de volume, contornos e densidade normais, sem evidência de lesões focais.
-      Veias porta e supra-hepáticas pérvias e de calibre preservado.
       Não se observa dilatação das vias biliares intra e extra-hepáticas.
       Vesícula biliar sem sinais de alterações ao método.
       Baço de volume e impregnação usuais.
@@ -17144,8 +17146,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Veias porta e hepáticas pérvias.
-      Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.
       Adrenais com aspecto normal.
@@ -17191,7 +17191,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Veias porta e hepáticas pérvias.
       Vesícula biliar sem sinais de alterações ao método.
       Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
@@ -17216,7 +17215,6 @@ matches:
 
       Análise:
       Fígado de volume, contornos e densidade normais, sem evidência de lesões focais.
-      Veias porta e supra-hepáticas pérvias e de calibre preservado.
       Não se observa dilatação das vias biliares intra e extra-hepáticas.
       Vesícula biliar sem sinais de alterações ao método.
       Baço de volume e impregnação usuais.
@@ -17247,8 +17245,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Veias porta e hepáticas pérvias.
-      Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.
       Adrenais com aspecto normal.
@@ -17423,7 +17419,7 @@ matches:
 
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -17433,7 +17429,7 @@ matches:
 
       Conclusão:
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -17448,7 +17444,7 @@ matches:
       Análise:
       Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária.
       Sistema ventricular com dimensões preservadas.
-      Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+      Hipoatenuação da substância branca periventricular e dos centros semiovais.
       Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
       Tronco cerebral e cerebelo de aspecto conservado.
       Quarto ventrículo com morfologia e situação conservadas.
@@ -17458,7 +17454,7 @@ matches:
 
       Conclusão:
       Sinais de redução volumétrica encefálica difusa.
-      Microangiopatia/gliose.
+      Provável microangiopatia/gliose.
       Ateromatose de base de crânio.
     word: true
 
@@ -17625,7 +17621,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.
       Adrenais com aspecto normal.
@@ -17649,7 +17644,6 @@ matches:
 
       Análise:
       Fígado com dimensões normais, contornos regulares e atenuação preservada.
-      Veias porta e hepáticas pérvias.
       Ausência de dilatação das vias biliares.
       Pâncreas com dimensões normais e atenuação habitual.
       Baço com aspecto normal.

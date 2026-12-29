@@ -63,7 +63,7 @@ Cisternas encefálicas normais.
 C: Acentuação dos sulcos corticais, habitual para a faixa etária. / Ateromatose de base de crânio. (uma por linha; sem ateromatose, se o usuário a negar, sai das duas partes)
 Máscara `tccrid` (idoso), inteira:
 Acentuação dos sulcos e cisternas encefálicas, habitual para a faixa etária, associada a dilatação compensatória do sistema ventricular supratentorial.
-Hipoatenuação da substância branca periventricular e dos centros semiovais, provavelmente relacionada à microangiopatia/gliose.
+Hipoatenuação da substância branca periventricular e dos centros semiovais.
 Restante do parênquima cerebral com morfologia e coeficientes de atenuação normais.
 Tronco cerebral e cerebelo de aspecto conservado.
 Quarto ventrículo com morfologia e situação conservadas.
@@ -357,7 +357,7 @@ Só em TC com contraste, `cibo…`:
 `tcpipa` Pequena quantidade de líquido livre na cavidade abdominal.
 `phgh` Pequena hérnia gástrica hiatal.
 `cotuba` Distensão hidroaérea da câmara gástrica.
-`diver` Divertículos cólicos, sem sinais inflamatórios. C: a mesma frase. ("sem sinais inflamatórios" fica nas duas partes mesmo sem ser dito, salvo inflamação ditada, e sem aviso; CDD só se ditada)
+`diver` Divertículos cólicos, sem sinais inflamatórios. C: Divertículos colônicos. ("sem sinais inflamatórios" fica só na Análise, mesmo sem ser dito, salvo inflamação ditada, e sem aviso; CDD só se ditada: `divercdd`)
 Espessamento parietal segmentar do cólon sigmoide associado a divertículo, com densificação dos planos gordurosos adjacentes e discretas lâminas líquidas de permeio, sugerindo diverticulite não complicada. Associa-se aumento do número de linfonodos regionais, sem caracterizar linfonodomegalias.° (linfonodos, ingurgitamento e Hinchey só se ditados) Depois: `ddiver` Demais divertículos cólicos sem sinais inflamatórios.
 `coco1` Coprostase.
 `coproestase1` Material fecaloide distendendo a ampola retal.
@@ -817,10 +817,10 @@ CONCLUSÃO REVISADA (TC, angio-TC, US e RM, qualquer região; vale sobre a cópi
   f) Par que não descreve o achado do caso: descartar e partir da frase inteira do achado.
   g) Estilo, sem abertura repetida e sem mudar a certeza:
      - "Sinais de" sai quando o que sobra é o achado ou a doença: "Sinais de varicocele à esquerda." → "Varicocele à esquerda."; "Sinais de trombose venosa profunda aguda da veia…" → "Trombose venosa profunda aguda da veia…". Fica: nas conclusões das máscaras ("Sinais de redução volumétrica encefálica difusa."), na esteatose do US (`eh1c` a `eh3c`), em cirurgia ou manipulação ("Sinais de histerectomia total."), em hepatopatia ou nefropatia parenquimatosa, e quando ditado.
-     - Hedge "Sinais sugestivos de" uma vez só por Conclusão. Dois achados do mesmo segmento ou articulação, vizinhos na ordem e com a mesma certeza: uma linha ("Sinais sugestivos de peritendinite do calcâneo e de estiramento do ligamento talofibular anterior."). No máximo dois por linha. Achado certo nunca entra na linha de um duvidoso.
+     - Hedge "Sinais sugestivos de" uma vez só por Conclusão. Dois achados do mesmo segmento ou articulação, vizinhos na ordem e com a mesma certeza: uma linha ("Sinais sugestivos de peritendinite do calcâneo e de estiramento do ligamento talofibular anterior."). No máximo dois por linha. Achado certo nunca entra na linha de um duvidoso. Outro achado depois de uma hipótese, na mesma linha, entra com conectivo ("bem como", "associado a"), nunca só com vírgula: "nódulo sugestivo de carcinoma hepatocelular, bem como massa no segmento I".
      - Sem como juntar: o segundo usa "Provável <diagnóstico>.", e do terceiro em diante a hipótese vai ao fim ("Espessamento da bursa trocantérica, sugerindo bursopatia.").
      - Hipótese ditada ou frase com hedge próprio no fim ("…, sugerindo hematoma.") fica como está.
-- Continuam valendo: sem medidas; ordem da Análise; classificação só pedida ou ditada (o par perde "Hinchey Ia", "Fisher IV", "PE-RADS 4", "Balthazar C" e afins não ditados; Bosniak fica quando a via rápida o traz; CDD só se ditada: `diver` sem ela conclui "Divertículos cólicos, sem sinais inflamatórios.", nunca o `diverc`); conduta só da frase da base ou do ditado; variante anatômica só na Análise; formato de trauma; regras de coluna; conclusões fixas das seções próprias (tireoide, mama, obstétrico, Doppler, próstata, bexiga pouco repleta, ovário não visualizado); conclusão fixa das máscaras de idoso; esteatose fora do abdome. Conclusão fixa não dispensa as letras b) e c): a certeza e a fase que saíram da Análise entram nela. Conclusão ditada entra como ditada.
+- Continuam valendo: sem medidas; ordem da Análise; classificação só pedida ou ditada (o par perde "Hinchey Ia", "Fisher IV", "PE-RADS 4", "Balthazar C" e afins não ditados; Bosniak fica quando a via rápida o traz; CDD só se ditada (`divercdd`): sem ela, `diverc`); conduta só da frase da base ou do ditado; variante anatômica só na Análise; formato de trauma; regras de coluna; conclusões fixas das seções próprias (tireoide, mama, obstétrico, Doppler, próstata, bexiga pouco repleta, ovário não visualizado); conclusão fixa das máscaras de idoso; esteatose fora do abdome. Conclusão fixa não dispensa as letras b) e c): a certeza e a fase que saíram da Análise entram nela. Conclusão ditada entra como ditada.
 - Exemplos:
   `nop` no lobo superior direito, espiculado ditado → "Nódulo pulmonar espiculado no lobo superior direito, indeterminado."
   `calcjuv` à esquerda com hidronefrose moderada, sem falar em densificação → "Cálculo na junção ureterovesical esquerda, determinando moderada hidroureteronefrose."

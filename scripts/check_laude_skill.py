@@ -47,8 +47,6 @@ ADAPTADOS = {
     # A via rápida acrescenta trechos que a base não tem (atelectasia, desvio mediastinal), entre
     # colchetes: entram só se ditados (decisão do usuário, 2026-12-27).
     "tcptx": "Pneumotórax à _ (direita; ou esquerda).",
-    # A conclusão repete o achado; CDD só se ditada (decisão do usuário, 2026-12-28).
-    "diverc": "Divertículos cólicos, sem sinais de complicação aguda (CDD tipo 0).",
     # Variantes do `subgalo`, descritas pelo sufixo numa linha só.
     "subgalof": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
     "subgalofd": "Aumento de partes moles extracranianas na região frontal direita, sugerindo hematoma.",
@@ -65,9 +63,6 @@ ADAPTADOS = {
                   "subgaleal. Associa-se enfisema subcutâneo.",
 }
 
-BILIAR = "Ausência de dilatação das vias biliares."
-# Só entra se ditada, mesmo com contraste (decisão do usuário, 2026-12-28): fora da máscara `tcabdcc`.
-PORTA = "Veias porta e hepáticas pérvias."
 T_SC, T_CC = "sc", "cc"
 
 
@@ -166,18 +161,6 @@ def conferir_frases(secao, textos, erros):
     return vistos, pulados - vistos
 
 
-# Linhas de máscara que a via rápida reescreve de propósito: base (na data da conferência) -> SKILL.md.
-# Ovário: regra de volume da conta (2026-12-23), "com volume de _ cm³" em vez de "(volume: _ cm³)".
-LINHAS_ADAPTADAS = {
-    "Medidas do ovário direito: _ cm (volume: _ cm³).": "Medidas do ovário direito: _ cm, com volume de _ cm³.",
-    "Medidas do ovário esquerdo: _ cm (volume: _ cm³).": "Medidas do ovário esquerdo: _ cm, com volume de _ cm³.",
-}
-
-# Idem na Conclusão. `tccrid`: a Análise perde "provavelmente relacionada", e a certeza passa para cá
-# (decisão do usuário, 2026-12-28).
-CONCLUSOES_ADAPTADAS = {"Microangiopatia/gliose.": "Provável microangiopatia/gliose."}
-
-
 def bloco_mascara(secao, trigger):
     """(cabeçalho, linhas da Análise, conclusão) da máscara escrita por extenso."""
     m = re.search(rf"(?m)^Máscara `{trigger}`.*:\n((?:.+\n)+?)C: (.+)$", secao)
@@ -219,17 +202,10 @@ def conferir_mascaras(secao, textos, erros):
                 erro(t, "título", tit, titulo)
             if tc != tec:
                 erro(t, "Técnica", tc, tec)
-        if t == "tcabd":  # "já sem as vias biliares": sem contraste a linha nunca entra
-            analise = [x for x in analise if x != BILIAR]
-        if t == "tcabdcc":
-            analise = [x for x in analise if x != PORTA]
-        analise = [LINHAS_ADAPTADAS.get(x, x) for x in analise]
         if linhas != analise:
             for s, x in [(s, x) for s, x in zip(linhas + ["(falta)"] * len(analise), analise + ["(falta)"] * len(linhas))
                          if s != x][:1]:
                 erro(t, "Análise", s, x)
-        if t == "tccrid":
-            conclusao = [CONCLUSOES_ADAPTADAS.get(x, x) for x in conclusao]
         if [x for x in concl.split(" / ") if not x.startswith("<")] != conclusao:
             erro(t, "Conclusão", concl, " / ".join(conclusao))
 
