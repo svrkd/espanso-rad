@@ -350,15 +350,14 @@
 
 - id: us-tornozelo-hedge
   territorio: us
-  testa: '"sugerindo" que o par de conclusão perdeu continua na Conclusão; derrame entra direto'
+  testa: '"sugerindo" que o par de conclusão perdeu continua na Conclusão, uma vez só; derrame entra direto'
   pedido: >-
     Ultrassom de tornozelo direito. Coloca o tzl3 e o tzc3. Pequeno derrame articular tibiotalar.
   max_chamadas: 1
   contem:
     - "Conclusão:"
     - Pequeno derrame articular tibiotalar.
-    - Sinais sugestivos de peritendinite do calcâneo.
-    - Sinais sugestivos de estiramento do ligamento talofibular anterior.
+    - Sinais sugestivos de peritendinite do calcâneo e de estiramento do ligamento talofibular anterior.
   nao_contem: ["sugerindo"]
 
 - id: tc-abdome-diverticulos-megapofise
@@ -374,3 +373,43 @@
     - Divertículos cólicos, sem sinais inflamatórios.
     - Megapófise transversa bilateral em L5, articulando-se com o sacro à direita.
   nao_contem: ["CDD", "complicação aguda"]
+
+- id: us-punho-acessorio
+  territorio: us
+  testa: dado acessório não gera pergunta; linha da área do nervo mediano sai sem aviso
+  pedido: US de punho direito. Tenossinovite do primeiro compartimento extensor. Cisto gangliônico dorsal de 1,1 cm.
+  max_chamadas: 2
+  contem:
+    - Nervo mediano não apresenta alterações ecográficas significativas.
+    - "Conclusão:"
+    - Tenossinovite do primeiro compartimento extensor
+    - Cisto gangliônico
+  nao_contem: ["Área de secção transversa", "[COMPLETAR"]
+
+- id: us-bolsa-varicocele
+  territorio: us
+  testa: '"Sinais de" sai da Conclusão; calibre da varicocele não dito vai ao CONFERIR, sem pergunta'
+  pedido: >-
+    US de bolsa escrotal. Testículo direito 4,1 x 2,8 x 2,2, volume 13,1. Esquerdo 4,0 x 2,7 x 2,1, volume 11,8.
+    Varicocele à esquerda. Cisto de epidídimo à direita de 0,5 cm.
+  max_chamadas: 2
+  contem:
+    - "Conclusão:"
+    - Varicocele à esquerda.
+  nao_contem: ["Sinais de varicocele", "[COMPLETAR"]
+  conferir: ["calibre"]
+
+- id: rm-pancreas-ipmn
+  territorio: rm
+  testa: IPMN não nomeado no ditado entra na Conclusão com aviso; calibre do colédoco não é perguntado
+  pedido: >-
+    RM de abdome superior com contraste. Cisto hepático no segmento VI de 1,5 cm. Cálculo no colédoco distal de 7 mm com
+    dilatação das vias biliares. Cisto pancreático no corpo de 1,2 cm comunicando com o ducto principal.
+  max_chamadas: 2
+  contem:
+    - "Conclusão:"
+    - Cisto hepático simples no segmento VI.
+    - Coledocolitíase
+    - IPMN
+  nao_contem: ["[COMPLETAR"]
+  conferir: ["IPMN"]
